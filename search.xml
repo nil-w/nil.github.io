@@ -751,12 +751,12 @@
     <title>路</title>
     <url>/%E7%94%9F%E6%B4%BB/3042827788.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script>
-        <div id="aplayer-scHUGJZM" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
+        <div id="aplayer-BkCSECBb" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
             <pre class="aplayer-lrc-content"></pre>
         </div>
         <script>
           var ap = new APlayer({
-            element: document.getElementById("aplayer-scHUGJZM"),
+            element: document.getElementById("aplayer-BkCSECBb"),
             narrow: false,
             autoplay: true,
             showlrc: false,
@@ -41292,49 +41292,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
-    <title>数月策划的加密劫案暴露链上安全盲区</title>
-    <url>/%E6%8A%80%E6%9C%AF/a89e0e09.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="入口在链下损失落在链上"><a class="markdownIt-Anchor" href="#入口在链下损失落在链上"></a> 入口在链下，损失落在链上</h2>
-<p>63.4 亿美元的目标，28.5 亿美元已被冻结或拦截。FBI 与 TRM Security 都把这次攻击指向朝鲜行为体。Binance 说，攻击者最晚从 6 月就开始动手，随后在一个星期四收网——那一步是成功拿下了一名工程师的笔记本，然后从几个钱包里提走资产。</p>
-<p>这些数字里最要紧的是时间跨度。数月准备，收网只用了一个晚上。</p>
-<p>我最初以为重点在入口认证。笔记本感染像外部突破，伪造求职面试像社会工程，两者不该放进同一条技术防线。后来再看内部工具被污染，我改变了看法。</p>
-<p>攻击者不需要正面突破一处强认证。他们可以先污染日常路径，再等员工沿用已有权限。攻击链上的每一步都可能很普通，普通到不会触发告警。</p>
-<blockquote>
-<p>感染笔记本、污染内部工具、伪造求职面试，都利用了信任的连续性。</p>
-</blockquote>
-<p>这也是这次风控最尴尬的地方。每个节点只看见局部动作。终端报毒、权限系统放行、面试流程验真，单看都没有明显异常。</p>
-<p>风险在跨系统拼接后才显形。问题在于，多数系统没有保存这种拼接所需的状态。</p>
-<h2 id="痕迹藏在关系变化里"><a class="markdownIt-Anchor" href="#痕迹藏在关系变化里"></a> 痕迹藏在关系变化里</h2>
-<p>排查这类攻击，不能只找恶意文件。更有价值的是追踪身份、设备、工具和任务之间的关系。</p>
-<p>如果一台笔记本在短时间接触多个敏感环境，它是否仍是孤立设备？如果内部工具的发布来源与惯用流程不同，谁有权限放行？如果一次远程面试要求临时开放测试环境，验证是否覆盖了申请之外的资源？</p>
-<p>这些不是抽象问题。我的工作经历集中在低代码平台、权限管理、流程引擎和组织管理。回头看，我更熟悉系统如何记录动作，也更清楚系统通常记录不了什么。</p>
-<p>日志能记录“谁调用了什么”，却不必然记录“这个人当时为何被信任”。内部工具被替换后，原有账号与合法权限仍是原样。痕迹因此藏在关系变化里。</p>
-<blockquote>
-<p>一条访问日志正常，只能证明调用合法，不能证明调用环境可信。</p>
-</blockquote>
-<p>关联分析需要把时间线放到一起。谁先出现，谁随后被信任，哪一步制造了新的关联。Binance 给出的三个手法恰好构成一条完整的信任链：终端、内部工具、人。<span class="hl">入口在链下，损失落在链上，中间那段信任才是真正的攻击面。</span></p>
-<p>我还注意到一个量级问题。28.5 亿美元被冻结或拦截，说明追赃能力确实起作用了。但这依赖交易所自己有钱、有链上追踪能力、有冻结通道。换一家规模更小、动作更快的交易所，同样的潜伏期未必换来同样的拦截率。</p>
-<p>这些口径缺失，我不能补写。可确定的是，入口告警若没有跨节点上下文，很难解释一条安静却关键的路径。</p>
-<h2 id="失效点在处置边界"><a class="markdownIt-Anchor" href="#失效点在处置边界"></a> 失效点在处置边界</h2>
-<p>风控最难的环节在处置权：发现异常以后，谁有权停止整条链。</p>
-<p>终端团队可以隔离设备。内部工具团队可以暂停发布。权限团队可以冻结账号。安全团队可以提出关联分析。各方分别行动，攻击链却不会等待会议结束。</p>
-<p><span class="hl">风控的核心产出应是可执行的处置权，而非更多彼此隔离的告警。</span></p>
-<p>我平时维护权限管理、流程引擎和研发工具链，习惯从字段、事件和操作入口设计控制。做 Hermes 时，我也在处理 Memory Provider、MemPalace 和每日三问的定时调用。越靠近自动化，越容易忽略另一个问题：谁可以撤销一次自动决策，谁能看到决策依据。</p>
-<p>这和我做 mem-md 时遇到的召回命中率约 9% 有些相似。系统并非毫无能力，只是缺少把弱信号与上下文重新拼起来的机制。不过，两者不能直接类比。召回是效果问题，攻击处置涉及权限边界，不能只靠一次相关性判断。</p>
-<blockquote>
-<p>告警负责指出异常，处置权负责阻止异常继续传递。</p>
-</blockquote>
-<p>这次攻击从 6 月持续到收网那天，朝鲜行为体的归属来自 FBI 和 TRM 的判断，不是币安自己的结论。我到现在也没搞明白，这类事件中更关键的短板究竟在日志采集、跨系统关联，还是响应组织。</p>
-<p>也许答案不在更强的单点认证里。它更可能出现在一个很朴素的问题上：发现链上异常后，我们是否能在下一条信任关系生效前，及时切断它。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>技术</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>小团队的AI杠杆正从提效转向组织扩能</title>
     <url>/AI/a7298832.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="ai先把岗位拆开再把边界推远"><a class="markdownIt-Anchor" href="#ai先把岗位拆开再把边界推远"></a> AI先把岗位拆开，再把边界推远</h2>
@@ -41398,6 +41355,49 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
       <tags>
         <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>数月策划的加密劫案暴露链上安全盲区</title>
+    <url>/%E6%8A%80%E6%9C%AF/a89e0e09.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="入口在链下损失落在链上"><a class="markdownIt-Anchor" href="#入口在链下损失落在链上"></a> 入口在链下，损失落在链上</h2>
+<p>63.4 亿美元的目标，28.5 亿美元已被冻结或拦截。FBI 与 TRM Security 都把这次攻击指向朝鲜行为体。Binance 说，攻击者最晚从 6 月就开始动手，随后在一个星期四收网——那一步是成功拿下了一名工程师的笔记本，然后从几个钱包里提走资产。</p>
+<p>这些数字里最要紧的是时间跨度。数月准备，收网只用了一个晚上。</p>
+<p>我最初以为重点在入口认证。笔记本感染像外部突破，伪造求职面试像社会工程，两者不该放进同一条技术防线。后来再看内部工具被污染，我改变了看法。</p>
+<p>攻击者不需要正面突破一处强认证。他们可以先污染日常路径，再等员工沿用已有权限。攻击链上的每一步都可能很普通，普通到不会触发告警。</p>
+<blockquote>
+<p>感染笔记本、污染内部工具、伪造求职面试，都利用了信任的连续性。</p>
+</blockquote>
+<p>这也是这次风控最尴尬的地方。每个节点只看见局部动作。终端报毒、权限系统放行、面试流程验真，单看都没有明显异常。</p>
+<p>风险在跨系统拼接后才显形。问题在于，多数系统没有保存这种拼接所需的状态。</p>
+<h2 id="痕迹藏在关系变化里"><a class="markdownIt-Anchor" href="#痕迹藏在关系变化里"></a> 痕迹藏在关系变化里</h2>
+<p>排查这类攻击，不能只找恶意文件。更有价值的是追踪身份、设备、工具和任务之间的关系。</p>
+<p>如果一台笔记本在短时间接触多个敏感环境，它是否仍是孤立设备？如果内部工具的发布来源与惯用流程不同，谁有权限放行？如果一次远程面试要求临时开放测试环境，验证是否覆盖了申请之外的资源？</p>
+<p>这些不是抽象问题。我的工作经历集中在低代码平台、权限管理、流程引擎和组织管理。回头看，我更熟悉系统如何记录动作，也更清楚系统通常记录不了什么。</p>
+<p>日志能记录“谁调用了什么”，却不必然记录“这个人当时为何被信任”。内部工具被替换后，原有账号与合法权限仍是原样。痕迹因此藏在关系变化里。</p>
+<blockquote>
+<p>一条访问日志正常，只能证明调用合法，不能证明调用环境可信。</p>
+</blockquote>
+<p>关联分析需要把时间线放到一起。谁先出现，谁随后被信任，哪一步制造了新的关联。Binance 给出的三个手法恰好构成一条完整的信任链：终端、内部工具、人。<span class="hl">入口在链下，损失落在链上，中间那段信任才是真正的攻击面。</span></p>
+<p>我还注意到一个量级问题。28.5 亿美元被冻结或拦截，说明追赃能力确实起作用了。但这依赖交易所自己有钱、有链上追踪能力、有冻结通道。换一家规模更小、动作更快的交易所，同样的潜伏期未必换来同样的拦截率。</p>
+<p>这些口径缺失，我不能补写。可确定的是，入口告警若没有跨节点上下文，很难解释一条安静却关键的路径。</p>
+<h2 id="失效点在处置边界"><a class="markdownIt-Anchor" href="#失效点在处置边界"></a> 失效点在处置边界</h2>
+<p>风控最难的环节在处置权：发现异常以后，谁有权停止整条链。</p>
+<p>终端团队可以隔离设备。内部工具团队可以暂停发布。权限团队可以冻结账号。安全团队可以提出关联分析。各方分别行动，攻击链却不会等待会议结束。</p>
+<p><span class="hl">风控的核心产出应是可执行的处置权，而非更多彼此隔离的告警。</span></p>
+<p>我平时维护权限管理、流程引擎和研发工具链，习惯从字段、事件和操作入口设计控制。做 Hermes 时，我也在处理 Memory Provider、MemPalace 和每日三问的定时调用。越靠近自动化，越容易忽略另一个问题：谁可以撤销一次自动决策，谁能看到决策依据。</p>
+<p>这和我做 mem-md 时遇到的召回命中率约 9% 有些相似。系统并非毫无能力，只是缺少把弱信号与上下文重新拼起来的机制。不过，两者不能直接类比。召回是效果问题，攻击处置涉及权限边界，不能只靠一次相关性判断。</p>
+<blockquote>
+<p>告警负责指出异常，处置权负责阻止异常继续传递。</p>
+</blockquote>
+<p>这次攻击从 6 月持续到收网那天，朝鲜行为体的归属来自 FBI 和 TRM 的判断，不是币安自己的结论。我到现在也没搞明白，这类事件中更关键的短板究竟在日志采集、跨系统关联，还是响应组织。</p>
+<p>也许答案不在更强的单点认证里。它更可能出现在一个很朴素的问题上：发现链上异常后，我们是否能在下一条信任关系生效前，及时切断它。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>技术</tag>
       </tags>
   </entry>
   <entry>
