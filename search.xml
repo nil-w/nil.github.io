@@ -335,30 +335,6 @@
       </tags>
   </entry>
   <entry>
-    <title>阿里云mysql外网访问</title>
-    <url>/%E6%9C%8D%E5%8A%A1%E5%99%A8/b4b628e2.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>转载原文评论: <a href="https://segmentfault.com/q/1010000009603559?sort=created">阿里云 ecs 上安装了 mysql 但是外网访问不了</a></p>
-<span id="more"></span>
-<p>1.阿里云 ECS 有安全组防火墙.默认只开了 ICMP,22,3389. 在服务器控制台找到 安全组-配置规则-添加安全组规则</p>
-<p><img src="/images/1950746143-596a46107163e_articlex.png" alt="1950746143-596a46107163e_articlex" /></p>
-<p>2.如果是用 root 登录 MySQL,在登陆后 use mysql, user 表 root 对应的 localhost 改为%</p>
-<p>3.mysql 默认只能自本机访问</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">/etc/mysql/mysql.conf.d/mysqld.cnf</span><br><span class="line">#bind-address = 127.0.0.1</span><br><span class="line"></span><br><span class="line">service mysql restart</span><br></pre></td></tr></table></figure>
-<p>4.检查是不是在监听状态</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">netstat -ntpl |grep 3306</span><br></pre></td></tr></table></figure>
-<p>5.防火墙是否对 mysql 端口限制,设置防火墙</p>
-]]></content>
-      <categories>
-        <category>服务器</category>
-      </categories>
-      <tags>
-        <tag>aliyun</tag>
-        <tag>阿里云</tag>
-        <tag>ubuntu 14.04</tag>
-        <tag>mysql</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>生活计划</title>
     <url>/%E7%94%9F%E6%B4%BB/a5f172c4.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>有段没有更新博客了，最近身体状态堪忧，加上忙碌，孩子生病，我也支气管炎，怎么吃药都不见好。<br />
@@ -460,6 +436,30 @@
         <tag>进制</tag>
         <tag>指数</tag>
         <tag>指数法则</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>阿里云mysql外网访问</title>
+    <url>/%E6%9C%8D%E5%8A%A1%E5%99%A8/b4b628e2.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>转载原文评论: <a href="https://segmentfault.com/q/1010000009603559?sort=created">阿里云 ecs 上安装了 mysql 但是外网访问不了</a></p>
+<span id="more"></span>
+<p>1.阿里云 ECS 有安全组防火墙.默认只开了 ICMP,22,3389. 在服务器控制台找到 安全组-配置规则-添加安全组规则</p>
+<p><img src="/images/1950746143-596a46107163e_articlex.png" alt="1950746143-596a46107163e_articlex" /></p>
+<p>2.如果是用 root 登录 MySQL,在登陆后 use mysql, user 表 root 对应的 localhost 改为%</p>
+<p>3.mysql 默认只能自本机访问</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">/etc/mysql/mysql.conf.d/mysqld.cnf</span><br><span class="line">#bind-address = 127.0.0.1</span><br><span class="line"></span><br><span class="line">service mysql restart</span><br></pre></td></tr></table></figure>
+<p>4.检查是不是在监听状态</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">netstat -ntpl |grep 3306</span><br></pre></td></tr></table></figure>
+<p>5.防火墙是否对 mysql 端口限制,设置防火墙</p>
+]]></content>
+      <categories>
+        <category>服务器</category>
+      </categories>
+      <tags>
+        <tag>aliyun</tag>
+        <tag>阿里云</tag>
+        <tag>ubuntu 14.04</tag>
+        <tag>mysql</tag>
       </tags>
   </entry>
   <entry>
@@ -751,12 +751,12 @@
     <title>路</title>
     <url>/%E7%94%9F%E6%B4%BB/3042827788.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script>
-        <div id="aplayer-BkCSECBb" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
+        <div id="aplayer-yiieKymH" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
             <pre class="aplayer-lrc-content"></pre>
         </div>
         <script>
           var ap = new APlayer({
-            element: document.getElementById("aplayer-BkCSECBb"),
+            element: document.getElementById("aplayer-yiieKymH"),
             narrow: false,
             autoplay: true,
             showlrc: false,
@@ -11980,40 +11980,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </tags>
   </entry>
   <entry>
-    <title>读书与账 02：先找到你已经在买的东西</title>
-    <url>/%E8%AF%BB%E4%B9%A6/b24e9d17.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>彼得·林奇在麦哲伦基金管了十三年，年化 <strong>29%</strong>，他给业余投资者的建议里能直接拿来用的排在最前面一步。</p>
-<p>别找赛道，先看你每天在买什么、点什么。</p>
-<h2 id="十倍股的线索长在日常里"><a class="markdownIt-Anchor" href="#十倍股的线索长在日常里"></a> 十倍股的线索长在日常里</h2>
-<p>林奇给的识别特征有五条：主营业务一句话讲得清，市场份额在扩大，门店在扩张而单店销售稳定，口碑传播出来而不是广告砸出来，竞争对手不多。</p>
-<p>这几条讲的是「你在生活里能观察到的变化」，跟财务报表没关系。书里举的例子都很小，在商场看见某家连锁店排队的人变多，发现孩子脚上的运动鞋总是同一个牌子，看到办公室的打印机租赁合同来自施乐某个部门。</p>
-<p>从现象到投资，中间隔着一整套验证，林奇强调这条线只是起点，后面还得用财报去核，不能因为自己用着好就断定股票值得买。</p>
-<h2 id="我读过-687-本书"><a class="markdownIt-Anchor" href="#我读过-687-本书"></a> 我读过 687 本书</h2>
-<p>这句话在我这儿只说明一件事，我做了一次盘点。</p>
-<p>实体书库 12 个分类目录里有 <strong>573 个</strong>电子书文件，按书名去重 <strong>555 本</strong>；<code>~/iBook</code> 另存 <strong>137 本</strong>，129 个 epub，8 个 pdf；两边重叠 5 本，加起来 <strong>687 本</strong>。真正被我用过、做成了东西的只有 <strong>17 本</strong>，剩下 <strong>670 本</strong>停在硬盘和书架上。</p>
-<p>那 17 本里有 4 本是数学书，《程序员的数学》《程序员的数学2：概率统计》《程序员的数学3：线性代数》《统计思维》，四个书名加起来 <strong>31 篇笔记</strong>，正文 <strong>31573 字</strong>。光《程序员的数学》这一本，我从 2018 年读到 2026 年，前后四轮，笔记 <strong>17 篇</strong>。八六年里干的是同一件事，把一本难书拆成能讲给同行听的顺序。</p>
-<p><strong>这件事本身就是证据，证明我能对某个东西懂得比大多数读者深。</strong></p>
-<h2 id="林奇的第二步我卡住了"><a class="markdownIt-Anchor" href="#林奇的第二步我卡住了"></a> 林奇的第二步，我卡住了</h2>
-<p>我的方向是信息差工具，三年了答不出三件事：解决什么问题，谁付钱，怎么收钱。林奇的路径绕开了这个问题，他不问「哪个行业有前途」，他问「你了解什么」。</p>
-<p>对着 687 本书往下筛，筛法可以很朴素：这本我能不能给一个陌生人讲 40 分钟不念稿，能的 17 本，不能的 670 本。然后对每一本再问一句，它替我省掉了什么麻烦，减掉麻烦就是价值；有人愿意为省掉麻烦付钱，「谁付钱」就有答案了；省掉的麻烦能不能做成可交付的东西，「收什么钱」也有答案了。《穷爸爸富爸爸》省掉的麻烦，是把一张空表填成能看懂的表；《程序员的数学》省掉的麻烦，是让一个写业务代码的人看懂线性代数在哪儿用。</p>
-<h2 id="林奇那句警告得留着"><a class="markdownIt-Anchor" href="#林奇那句警告得留着"></a> 林奇那句警告得留着</h2>
-<p>&quot;产品好&quot;和「值得买」之间不能划等号，理由是价格可能已经把好处算进去了。</p>
-<p>同理，「我懂」和「别人愿意付钱」之间也不一定划等号，<strong>区别在于，我懂的那件事是不是别人的麻烦</strong>。我懂 Rust，懂记忆系统，hexo 部署也是我的工作内容，这些是我的活，不是别人的麻烦；687 本书里如果只有这类书值钱，那 687 本就都白读了。</p>
-<p>所以筛书要挑「我懂」加上「它对我有用」的那一批，再看「它对我有用」这件事对别人算不算麻烦，三件事同时成立，才是一本书能变成产品的地方。</p>
-<h2 id="下一步"><a class="markdownIt-Anchor" href="#下一步"></a> 下一步</h2>
-<p><strong>从 17 本里挑 5 本，每本写一篇「这本书替我省掉了什么麻烦」，写完看哪几篇有人接话。</strong></p>
-<p>接话的人就是我未来的用户。</p>
-]]></content>
-      <categories>
-        <category>读书</category>
-      </categories>
-      <tags>
-        <tag>读书与账</tag>
-        <tag>学以致富</tag>
-        <tag>独立开发</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>读书与账 03：先想清楚，谈崩了我会怎么样</title>
     <url>/%E8%AF%BB%E4%B9%A6/8c1d5a30.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>《策略思维》是 1991 年的书，迪克西特和奈尔伯夫合著，整本讲一件事：结果取决于两件事，你怎么做，以及对方怎么回应。</p>
@@ -12076,6 +12042,40 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
         <tag>读书与账</tag>
         <tag>策略思维</tag>
         <tag>定价</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书与账 02：先找到你已经在买的东西</title>
+    <url>/%E8%AF%BB%E4%B9%A6/b24e9d17.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>彼得·林奇在麦哲伦基金管了十三年，年化 <strong>29%</strong>，他给业余投资者的建议里能直接拿来用的排在最前面一步。</p>
+<p>别找赛道，先看你每天在买什么、点什么。</p>
+<h2 id="十倍股的线索长在日常里"><a class="markdownIt-Anchor" href="#十倍股的线索长在日常里"></a> 十倍股的线索长在日常里</h2>
+<p>林奇给的识别特征有五条：主营业务一句话讲得清，市场份额在扩大，门店在扩张而单店销售稳定，口碑传播出来而不是广告砸出来，竞争对手不多。</p>
+<p>这几条讲的是「你在生活里能观察到的变化」，跟财务报表没关系。书里举的例子都很小，在商场看见某家连锁店排队的人变多，发现孩子脚上的运动鞋总是同一个牌子，看到办公室的打印机租赁合同来自施乐某个部门。</p>
+<p>从现象到投资，中间隔着一整套验证，林奇强调这条线只是起点，后面还得用财报去核，不能因为自己用着好就断定股票值得买。</p>
+<h2 id="我读过-687-本书"><a class="markdownIt-Anchor" href="#我读过-687-本书"></a> 我读过 687 本书</h2>
+<p>这句话在我这儿只说明一件事，我做了一次盘点。</p>
+<p>实体书库 12 个分类目录里有 <strong>573 个</strong>电子书文件，按书名去重 <strong>555 本</strong>；<code>~/iBook</code> 另存 <strong>137 本</strong>，129 个 epub，8 个 pdf；两边重叠 5 本，加起来 <strong>687 本</strong>。真正被我用过、做成了东西的只有 <strong>17 本</strong>，剩下 <strong>670 本</strong>停在硬盘和书架上。</p>
+<p>那 17 本里有 4 本是数学书，《程序员的数学》《程序员的数学2：概率统计》《程序员的数学3：线性代数》《统计思维》，四个书名加起来 <strong>31 篇笔记</strong>，正文 <strong>31573 字</strong>。光《程序员的数学》这一本，我从 2018 年读到 2026 年，前后四轮，笔记 <strong>17 篇</strong>。八六年里干的是同一件事，把一本难书拆成能讲给同行听的顺序。</p>
+<p><strong>这件事本身就是证据，证明我能对某个东西懂得比大多数读者深。</strong></p>
+<h2 id="林奇的第二步我卡住了"><a class="markdownIt-Anchor" href="#林奇的第二步我卡住了"></a> 林奇的第二步，我卡住了</h2>
+<p>我的方向是信息差工具，三年了答不出三件事：解决什么问题，谁付钱，怎么收钱。林奇的路径绕开了这个问题，他不问「哪个行业有前途」，他问「你了解什么」。</p>
+<p>对着 687 本书往下筛，筛法可以很朴素：这本我能不能给一个陌生人讲 40 分钟不念稿，能的 17 本，不能的 670 本。然后对每一本再问一句，它替我省掉了什么麻烦，减掉麻烦就是价值；有人愿意为省掉麻烦付钱，「谁付钱」就有答案了；省掉的麻烦能不能做成可交付的东西，「收什么钱」也有答案了。《穷爸爸富爸爸》省掉的麻烦，是把一张空表填成能看懂的表；《程序员的数学》省掉的麻烦，是让一个写业务代码的人看懂线性代数在哪儿用。</p>
+<h2 id="林奇那句警告得留着"><a class="markdownIt-Anchor" href="#林奇那句警告得留着"></a> 林奇那句警告得留着</h2>
+<p>&quot;产品好&quot;和「值得买」之间不能划等号，理由是价格可能已经把好处算进去了。</p>
+<p>同理，「我懂」和「别人愿意付钱」之间也不一定划等号，<strong>区别在于，我懂的那件事是不是别人的麻烦</strong>。我懂 Rust，懂记忆系统，hexo 部署也是我的工作内容，这些是我的活，不是别人的麻烦；687 本书里如果只有这类书值钱，那 687 本就都白读了。</p>
+<p>所以筛书要挑「我懂」加上「它对我有用」的那一批，再看「它对我有用」这件事对别人算不算麻烦，三件事同时成立，才是一本书能变成产品的地方。</p>
+<h2 id="下一步"><a class="markdownIt-Anchor" href="#下一步"></a> 下一步</h2>
+<p><strong>从 17 本里挑 5 本，每本写一篇「这本书替我省掉了什么麻烦」，写完看哪几篇有人接话。</strong></p>
+<p>接话的人就是我未来的用户。</p>
+]]></content>
+      <categories>
+        <category>读书</category>
+      </categories>
+      <tags>
+        <tag>读书与账</tag>
+        <tag>学以致富</tag>
+        <tag>独立开发</tag>
       </tags>
   </entry>
   <entry>
@@ -41091,46 +41091,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
-    <title>所有客户凭据与代币被盗，暴露的是加密钱包的系统性信任危机</title>
-    <url>/%E9%87%91%E8%9E%8D/24f59ff1.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="凭据失守让个人资产暴露在信任链条上"><a class="markdownIt-Anchor" href="#凭据失守让个人资产暴露在信任链条上"></a> 凭据失守让个人资产暴露在信任链条上</h2>
-<p>一起被称为“多线网络攻击”的事件，同时出现了 AI 代理和路径上的数据窃取。Chainalysis 披露的范围是全部用户——姓名、用户名、密码哈希和有效令牌都交给了攻击者；至今没公布的，是具体用户数量和损失金额。公司随后下线了登录页和实时监控加密资产流向的 KYT 服务，又撤掉了 Reactor 与 Data Solutions 的访问权限。</p>
-<p>但有一点很清楚：加密钱包的风险已经从“私钥会不会泄露”，扩展到了“你的身份能否被验证，你的权限能否被隔离，你的交易环境能否被信任”。</p>
-<p>我更在意的不是某家公司怎样描述事故。身份认证、权限隔离和自托管环境，任何一环失效，都可能把攻击者送进资产控制层。</p>
-<h2 id="身份认证必须独立于资产操作"><a class="markdownIt-Anchor" href="#身份认证必须独立于资产操作"></a> 身份认证必须独立于资产操作</h2>
-<p>钱包安全经常被简化成一句“保管好私钥”。这句话并不完整。私钥解决的是签名问题，身份认证解决的是“谁能发起操作”，权限隔离解决的是“一个账号失守后还能拿走多少”。</p>
-<p>如果登录凭据与交易授权共用同一套入口，攻击者无需破解密码学，就能先接管账户。企业系统里的单点登录、弱恢复流程和共享管理员权限，都会把这种风险带进钱包服务。</p>
-<p><span class="hl">私钥没有泄露，不代表钱包里的资产没有被控制。</span></p>
-<p>多因素认证只能说明某个登录动作通过了验证。它无法阻止恢复邮箱被接管，也无法阻止攻击者借合法会话修改收款地址。对高价值账户而言，恢复流程需要独立验证，敏感操作应有延迟确认和额度边界。</p>
-<blockquote>
-<p>凭据是门禁记录，私钥才是资产控制权。两套入口失守，后果完全不同。</p>
-</blockquote>
-<p>攻击者还可能利用路径上的数据窃取，截取尚未进入加密链路的会话信息。AI 代理扩大了自动操作范围，也让“机器替人确认安全”显得更脆弱。代理可以检查风险，却不应独自拥有最终提款权。</p>
-<h2 id="权限隔离比单点防护更重要"><a class="markdownIt-Anchor" href="#权限隔离比单点防护更重要"></a> 权限隔离比单点防护更重要</h2>
-<p>我以前做权限管理和流程引擎时，很容易把问题理解成“谁拥有哪个菜单”。进入资产场景后，我才意识到，权限真正的对象是动作和额度。</p>
-<p>管理员能查看地址，不等于能修改收款地址；客服能处理申诉，不等于能发起签名；代运营者能调用受限接口，也不该拥有无限提现能力。角色名称可以相同，隔离边界必须不同。</p>
-<p><span class="hl">资产操作需要按额度、用途和时间分别授权。</span></p>
-<p>这类设计会增加日常工作的麻烦，也需要更多验证流程。但事故发生后，限制损失范围比证明系统“本来很安全”更有价值。</p>
-<p>自托管钱包也不能自动获得安全优势。它减少了平台托管这一层，却把密钥备份、设备安全和升级责任交给个人。硬件钱包能隔离签名，恶意插件仍可能在你确认前篡改交易信息。屏幕上的地址必须与设备独立显示的内容核对。</p>
-<blockquote>
-<p>硬件设备负责签名，浏览器负责展示。两者都可信，才构成完整信任。</p>
-</blockquote>
-<p>多签也不是人数越多越好。它可以降低单人失守的影响，却无法消除签名设备、协作流程和恢复方案中的共同风险。共同点越少，隔离越有效。</p>
-<h2 id="钱包安全需要可验证的信任"><a class="markdownIt-Anchor" href="#钱包安全需要可验证的信任"></a> 钱包安全需要可验证的信任</h2>
-<p>这次事件最值得警惕的地方，在于攻击路径同时触及身份、数据和自动化代理。现有公开依据没有披露完整攻击链，不能把所有环节都归因于同一种漏洞。但这种组合提醒我，资产安全不能依赖某个产品的安全承诺。</p>
-<p>Chainalysis 提供区块链数据、AI 软件和调查服务，服务对象包括政府机构、加密企业及金融机构。它的业务依赖链上记录，也处理大量平台侧风险信息。这类机构参与追查和治理，不等于个人用户可以把安全责任外包给分析平台。</p>
-<p>我更愿意把安全目标写成可以验证的问题：谁能登录，谁能签名，谁能改地址，一次异常能损失多少，恢复过程需要几项独立证据。只要答案含糊，所谓“系统可信”就没有落到操作层。</p>
-<p>过去写《333个Tor出口被劫持暴露匿名网络信任危机》时，我关注的是链路加密与出口节点之间的边界。这次加密钱包暴露了另一条边界：链下身份与链上资产之间，也需要权限隔离。</p>
-<p>开放的问题是：个人最终该把多少控制权交给钱包服务，又该保留多少在自己的设备里？这个比例很难统一，但它必须由每个人明确选择，而不是由注册页面的默认设置替你决定。</p>
-]]></content>
-      <categories>
-        <category>金融</category>
-      </categories>
-      <tags>
-        <tag>金融</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>AI 修 Bug 的边界不在效率而在责任归属</title>
     <url>/AI/57832a73.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="修完-bug代码归谁负责"><a class="markdownIt-Anchor" href="#修完-bug代码归谁负责"></a> 修完 Bug，代码归谁负责</h2>
@@ -41170,6 +41130,46 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
       <tags>
         <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>所有客户凭据与代币被盗，暴露的是加密钱包的系统性信任危机</title>
+    <url>/%E9%87%91%E8%9E%8D/24f59ff1.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="凭据失守让个人资产暴露在信任链条上"><a class="markdownIt-Anchor" href="#凭据失守让个人资产暴露在信任链条上"></a> 凭据失守让个人资产暴露在信任链条上</h2>
+<p>一起被称为“多线网络攻击”的事件，同时出现了 AI 代理和路径上的数据窃取。Chainalysis 披露的范围是全部用户——姓名、用户名、密码哈希和有效令牌都交给了攻击者；至今没公布的，是具体用户数量和损失金额。公司随后下线了登录页和实时监控加密资产流向的 KYT 服务，又撤掉了 Reactor 与 Data Solutions 的访问权限。</p>
+<p>但有一点很清楚：加密钱包的风险已经从“私钥会不会泄露”，扩展到了“你的身份能否被验证，你的权限能否被隔离，你的交易环境能否被信任”。</p>
+<p>我更在意的不是某家公司怎样描述事故。身份认证、权限隔离和自托管环境，任何一环失效，都可能把攻击者送进资产控制层。</p>
+<h2 id="身份认证必须独立于资产操作"><a class="markdownIt-Anchor" href="#身份认证必须独立于资产操作"></a> 身份认证必须独立于资产操作</h2>
+<p>钱包安全经常被简化成一句“保管好私钥”。这句话并不完整。私钥解决的是签名问题，身份认证解决的是“谁能发起操作”，权限隔离解决的是“一个账号失守后还能拿走多少”。</p>
+<p>如果登录凭据与交易授权共用同一套入口，攻击者无需破解密码学，就能先接管账户。企业系统里的单点登录、弱恢复流程和共享管理员权限，都会把这种风险带进钱包服务。</p>
+<p><span class="hl">私钥没有泄露，不代表钱包里的资产没有被控制。</span></p>
+<p>多因素认证只能说明某个登录动作通过了验证。它无法阻止恢复邮箱被接管，也无法阻止攻击者借合法会话修改收款地址。对高价值账户而言，恢复流程需要独立验证，敏感操作应有延迟确认和额度边界。</p>
+<blockquote>
+<p>凭据是门禁记录，私钥才是资产控制权。两套入口失守，后果完全不同。</p>
+</blockquote>
+<p>攻击者还可能利用路径上的数据窃取，截取尚未进入加密链路的会话信息。AI 代理扩大了自动操作范围，也让“机器替人确认安全”显得更脆弱。代理可以检查风险，却不应独自拥有最终提款权。</p>
+<h2 id="权限隔离比单点防护更重要"><a class="markdownIt-Anchor" href="#权限隔离比单点防护更重要"></a> 权限隔离比单点防护更重要</h2>
+<p>我以前做权限管理和流程引擎时，很容易把问题理解成“谁拥有哪个菜单”。进入资产场景后，我才意识到，权限真正的对象是动作和额度。</p>
+<p>管理员能查看地址，不等于能修改收款地址；客服能处理申诉，不等于能发起签名；代运营者能调用受限接口，也不该拥有无限提现能力。角色名称可以相同，隔离边界必须不同。</p>
+<p><span class="hl">资产操作需要按额度、用途和时间分别授权。</span></p>
+<p>这类设计会增加日常工作的麻烦，也需要更多验证流程。但事故发生后，限制损失范围比证明系统“本来很安全”更有价值。</p>
+<p>自托管钱包也不能自动获得安全优势。它减少了平台托管这一层，却把密钥备份、设备安全和升级责任交给个人。硬件钱包能隔离签名，恶意插件仍可能在你确认前篡改交易信息。屏幕上的地址必须与设备独立显示的内容核对。</p>
+<blockquote>
+<p>硬件设备负责签名，浏览器负责展示。两者都可信，才构成完整信任。</p>
+</blockquote>
+<p>多签也不是人数越多越好。它可以降低单人失守的影响，却无法消除签名设备、协作流程和恢复方案中的共同风险。共同点越少，隔离越有效。</p>
+<h2 id="钱包安全需要可验证的信任"><a class="markdownIt-Anchor" href="#钱包安全需要可验证的信任"></a> 钱包安全需要可验证的信任</h2>
+<p>这次事件最值得警惕的地方，在于攻击路径同时触及身份、数据和自动化代理。现有公开依据没有披露完整攻击链，不能把所有环节都归因于同一种漏洞。但这种组合提醒我，资产安全不能依赖某个产品的安全承诺。</p>
+<p>Chainalysis 提供区块链数据、AI 软件和调查服务，服务对象包括政府机构、加密企业及金融机构。它的业务依赖链上记录，也处理大量平台侧风险信息。这类机构参与追查和治理，不等于个人用户可以把安全责任外包给分析平台。</p>
+<p>我更愿意把安全目标写成可以验证的问题：谁能登录，谁能签名，谁能改地址，一次异常能损失多少，恢复过程需要几项独立证据。只要答案含糊，所谓“系统可信”就没有落到操作层。</p>
+<p>过去写《333个Tor出口被劫持暴露匿名网络信任危机》时，我关注的是链路加密与出口节点之间的边界。这次加密钱包暴露了另一条边界：链下身份与链上资产之间，也需要权限隔离。</p>
+<p>开放的问题是：个人最终该把多少控制权交给钱包服务，又该保留多少在自己的设备里？这个比例很难统一，但它必须由每个人明确选择，而不是由注册页面的默认设置替你决定。</p>
+]]></content>
+      <categories>
+        <category>金融</category>
+      </categories>
+      <tags>
+        <tag>金融</tag>
       </tags>
   </entry>
   <entry>
@@ -41292,6 +41292,49 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
+    <title>数月策划的加密劫案暴露链上安全盲区</title>
+    <url>/%E6%8A%80%E6%9C%AF/a89e0e09.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="入口在链下损失落在链上"><a class="markdownIt-Anchor" href="#入口在链下损失落在链上"></a> 入口在链下，损失落在链上</h2>
+<p>63.4 亿美元的目标，28.5 亿美元已被冻结或拦截。FBI 与 TRM Security 都把这次攻击指向朝鲜行为体。Binance 说，攻击者最晚从 6 月就开始动手，随后在一个星期四收网——那一步是成功拿下了一名工程师的笔记本，然后从几个钱包里提走资产。</p>
+<p>这些数字里最要紧的是时间跨度。数月准备，收网只用了一个晚上。</p>
+<p>我最初以为重点在入口认证。笔记本感染像外部突破，伪造求职面试像社会工程，两者不该放进同一条技术防线。后来再看内部工具被污染，我改变了看法。</p>
+<p>攻击者不需要正面突破一处强认证。他们可以先污染日常路径，再等员工沿用已有权限。攻击链上的每一步都可能很普通，普通到不会触发告警。</p>
+<blockquote>
+<p>感染笔记本、污染内部工具、伪造求职面试，都利用了信任的连续性。</p>
+</blockquote>
+<p>这也是这次风控最尴尬的地方。每个节点只看见局部动作。终端报毒、权限系统放行、面试流程验真，单看都没有明显异常。</p>
+<p>风险在跨系统拼接后才显形。问题在于，多数系统没有保存这种拼接所需的状态。</p>
+<h2 id="痕迹藏在关系变化里"><a class="markdownIt-Anchor" href="#痕迹藏在关系变化里"></a> 痕迹藏在关系变化里</h2>
+<p>排查这类攻击，不能只找恶意文件。更有价值的是追踪身份、设备、工具和任务之间的关系。</p>
+<p>如果一台笔记本在短时间接触多个敏感环境，它是否仍是孤立设备？如果内部工具的发布来源与惯用流程不同，谁有权限放行？如果一次远程面试要求临时开放测试环境，验证是否覆盖了申请之外的资源？</p>
+<p>这些不是抽象问题。我的工作经历集中在低代码平台、权限管理、流程引擎和组织管理。回头看，我更熟悉系统如何记录动作，也更清楚系统通常记录不了什么。</p>
+<p>日志能记录“谁调用了什么”，却不必然记录“这个人当时为何被信任”。内部工具被替换后，原有账号与合法权限仍是原样。痕迹因此藏在关系变化里。</p>
+<blockquote>
+<p>一条访问日志正常，只能证明调用合法，不能证明调用环境可信。</p>
+</blockquote>
+<p>关联分析需要把时间线放到一起。谁先出现，谁随后被信任，哪一步制造了新的关联。Binance 给出的三个手法恰好构成一条完整的信任链：终端、内部工具、人。<span class="hl">入口在链下，损失落在链上，中间那段信任才是真正的攻击面。</span></p>
+<p>我还注意到一个量级问题。28.5 亿美元被冻结或拦截，说明追赃能力确实起作用了。但这依赖交易所自己有钱、有链上追踪能力、有冻结通道。换一家规模更小、动作更快的交易所，同样的潜伏期未必换来同样的拦截率。</p>
+<p>这些口径缺失，我不能补写。可确定的是，入口告警若没有跨节点上下文，很难解释一条安静却关键的路径。</p>
+<h2 id="失效点在处置边界"><a class="markdownIt-Anchor" href="#失效点在处置边界"></a> 失效点在处置边界</h2>
+<p>风控最难的环节在处置权：发现异常以后，谁有权停止整条链。</p>
+<p>终端团队可以隔离设备。内部工具团队可以暂停发布。权限团队可以冻结账号。安全团队可以提出关联分析。各方分别行动，攻击链却不会等待会议结束。</p>
+<p><span class="hl">风控的核心产出应是可执行的处置权，而非更多彼此隔离的告警。</span></p>
+<p>我平时维护权限管理、流程引擎和研发工具链，习惯从字段、事件和操作入口设计控制。做 Hermes 时，我也在处理 Memory Provider、MemPalace 和每日三问的定时调用。越靠近自动化，越容易忽略另一个问题：谁可以撤销一次自动决策，谁能看到决策依据。</p>
+<p>这和我做 mem-md 时遇到的召回命中率约 9% 有些相似。系统并非毫无能力，只是缺少把弱信号与上下文重新拼起来的机制。不过，两者不能直接类比。召回是效果问题，攻击处置涉及权限边界，不能只靠一次相关性判断。</p>
+<blockquote>
+<p>告警负责指出异常，处置权负责阻止异常继续传递。</p>
+</blockquote>
+<p>这次攻击从 6 月持续到收网那天，朝鲜行为体的归属来自 FBI 和 TRM 的判断，不是币安自己的结论。我到现在也没搞明白，这类事件中更关键的短板究竟在日志采集、跨系统关联，还是响应组织。</p>
+<p>也许答案不在更强的单点认证里。它更可能出现在一个很朴素的问题上：发现链上异常后，我们是否能在下一条信任关系生效前，及时切断它。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>技术</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>小团队的AI杠杆正从提效转向组织扩能</title>
     <url>/AI/a7298832.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="ai先把岗位拆开再把边界推远"><a class="markdownIt-Anchor" href="#ai先把岗位拆开再把边界推远"></a> AI先把岗位拆开，再把边界推远</h2>
@@ -41355,49 +41398,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
       <tags>
         <tag>AI</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>数月策划的加密劫案暴露链上安全盲区</title>
-    <url>/%E6%8A%80%E6%9C%AF/a89e0e09.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="入口在链下损失落在链上"><a class="markdownIt-Anchor" href="#入口在链下损失落在链上"></a> 入口在链下，损失落在链上</h2>
-<p>63.4 亿美元的目标，28.5 亿美元已被冻结或拦截。FBI 与 TRM Security 都把这次攻击指向朝鲜行为体。Binance 说，攻击者最晚从 6 月就开始动手，随后在一个星期四收网——那一步是成功拿下了一名工程师的笔记本，然后从几个钱包里提走资产。</p>
-<p>这些数字里最要紧的是时间跨度。数月准备，收网只用了一个晚上。</p>
-<p>我最初以为重点在入口认证。笔记本感染像外部突破，伪造求职面试像社会工程，两者不该放进同一条技术防线。后来再看内部工具被污染，我改变了看法。</p>
-<p>攻击者不需要正面突破一处强认证。他们可以先污染日常路径，再等员工沿用已有权限。攻击链上的每一步都可能很普通，普通到不会触发告警。</p>
-<blockquote>
-<p>感染笔记本、污染内部工具、伪造求职面试，都利用了信任的连续性。</p>
-</blockquote>
-<p>这也是这次风控最尴尬的地方。每个节点只看见局部动作。终端报毒、权限系统放行、面试流程验真，单看都没有明显异常。</p>
-<p>风险在跨系统拼接后才显形。问题在于，多数系统没有保存这种拼接所需的状态。</p>
-<h2 id="痕迹藏在关系变化里"><a class="markdownIt-Anchor" href="#痕迹藏在关系变化里"></a> 痕迹藏在关系变化里</h2>
-<p>排查这类攻击，不能只找恶意文件。更有价值的是追踪身份、设备、工具和任务之间的关系。</p>
-<p>如果一台笔记本在短时间接触多个敏感环境，它是否仍是孤立设备？如果内部工具的发布来源与惯用流程不同，谁有权限放行？如果一次远程面试要求临时开放测试环境，验证是否覆盖了申请之外的资源？</p>
-<p>这些不是抽象问题。我的工作经历集中在低代码平台、权限管理、流程引擎和组织管理。回头看，我更熟悉系统如何记录动作，也更清楚系统通常记录不了什么。</p>
-<p>日志能记录“谁调用了什么”，却不必然记录“这个人当时为何被信任”。内部工具被替换后，原有账号与合法权限仍是原样。痕迹因此藏在关系变化里。</p>
-<blockquote>
-<p>一条访问日志正常，只能证明调用合法，不能证明调用环境可信。</p>
-</blockquote>
-<p>关联分析需要把时间线放到一起。谁先出现，谁随后被信任，哪一步制造了新的关联。Binance 给出的三个手法恰好构成一条完整的信任链：终端、内部工具、人。<span class="hl">入口在链下，损失落在链上，中间那段信任才是真正的攻击面。</span></p>
-<p>我还注意到一个量级问题。28.5 亿美元被冻结或拦截，说明追赃能力确实起作用了。但这依赖交易所自己有钱、有链上追踪能力、有冻结通道。换一家规模更小、动作更快的交易所，同样的潜伏期未必换来同样的拦截率。</p>
-<p>这些口径缺失，我不能补写。可确定的是，入口告警若没有跨节点上下文，很难解释一条安静却关键的路径。</p>
-<h2 id="失效点在处置边界"><a class="markdownIt-Anchor" href="#失效点在处置边界"></a> 失效点在处置边界</h2>
-<p>风控最难的环节在处置权：发现异常以后，谁有权停止整条链。</p>
-<p>终端团队可以隔离设备。内部工具团队可以暂停发布。权限团队可以冻结账号。安全团队可以提出关联分析。各方分别行动，攻击链却不会等待会议结束。</p>
-<p><span class="hl">风控的核心产出应是可执行的处置权，而非更多彼此隔离的告警。</span></p>
-<p>我平时维护权限管理、流程引擎和研发工具链，习惯从字段、事件和操作入口设计控制。做 Hermes 时，我也在处理 Memory Provider、MemPalace 和每日三问的定时调用。越靠近自动化，越容易忽略另一个问题：谁可以撤销一次自动决策，谁能看到决策依据。</p>
-<p>这和我做 mem-md 时遇到的召回命中率约 9% 有些相似。系统并非毫无能力，只是缺少把弱信号与上下文重新拼起来的机制。不过，两者不能直接类比。召回是效果问题，攻击处置涉及权限边界，不能只靠一次相关性判断。</p>
-<blockquote>
-<p>告警负责指出异常，处置权负责阻止异常继续传递。</p>
-</blockquote>
-<p>这次攻击从 6 月持续到收网那天，朝鲜行为体的归属来自 FBI 和 TRM 的判断，不是币安自己的结论。我到现在也没搞明白，这类事件中更关键的短板究竟在日志采集、跨系统关联，还是响应组织。</p>
-<p>也许答案不在更强的单点认证里。它更可能出现在一个很朴素的问题上：发现链上异常后，我们是否能在下一条信任关系生效前，及时切断它。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>技术</tag>
       </tags>
   </entry>
   <entry>
@@ -43066,6 +43066,146 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
       <tags>
         <tag>技术</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>量子算法破解格密码的速度边界</title>
+    <url>/%E6%8A%80%E6%9C%AF/14a042ac.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="量子算法破解格密码速度边界决定迁移窗口"><a class="markdownIt-Anchor" href="#量子算法破解格密码速度边界决定迁移窗口"></a> 量子算法破解格密码，速度边界决定迁移窗口</h2>
+<p>量子计算对格密码的威胁，不能只用“量子计算机更快”来概括。真正决定迁移窗口的，是算法复杂度、硬件规模和密钥长度之间的约束。</p>
+<p>我最初以为，相关论文主要讨论“量子计算机出现后，格密码是否还安全”。读完后，我更关心另一个问题：现有攻击方法距离真正威胁长期密钥，还有多远的工程距离。</p>
+<p>讨论热度提供了线索。<span class="hl">相关 Hacker News 条目编号为 <code>50707904</code>，<code>Points</code> 为 <code>50707904</code> 旁边的 <code>Points</code> 记录则是 <code>127</code>，评论数达到 <code>50</code>。</span>这些数字只能说明社区关注度，不能替代论文结论。但一篇密码学论文能进入技术社区的视野，至少说明问题已经超出实验室内部讨论。</p>
+<p>迁移不能等“量子计算机成熟”之后再启动。算法复杂度决定攻击者的理论成本，硬件进展决定理论优势何时变成可用能力。</p>
+<h2 id="从经典复杂度看攻击上限"><a class="markdownIt-Anchor" href="#从经典复杂度看攻击上限"></a> 从经典复杂度看攻击上限</h2>
+<p>格密码的安全性依赖一组格问题。常见分析会讨论最短向量问题、最近向量问题等对象，以及寻找非平凡短关系的任务。<span class="hl">经典算法、量子算法和具体参数之间必须放在同一张表里比较，单说某个算法“从指数级变成多项式”很容易造成误解。</span></p>
+<p>复杂度的下降，不代表同等规模密钥会瞬间被破解。它还可能需要更多逻辑量子比特、更深的纠错电路，以及远高于现实实验规模的运行时间。</p>
+<p>这里需要区分两个指标：</p>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>经典攻击成本，反映今天已有计算能力下的安全余量。</p>
+</li>
+<li class="lvl-2">
+<p>量子攻击成本，反映未来容错量子计算环境下的安全余量。</p>
+</li>
+</ul>
+<p>如果经典成本本来就接近部署上限，那么量子方法即使需要庞大的机器，实际迁移压力仍然有限。反过来，如果经典参数已经偏宽松，量子算法带来的复杂度变化就足以提前触发改造。</p>
+<p>我更愿意把格密码看成一组工程约束。算法给出攻击路径，密钥长度决定安全目标，硬件能力限制路径何时能够走完。</p>
+<blockquote>
+<p>论文里的渐近复杂度只回答“能不能降”，没有回答“何时能做完”。</p>
+</blockquote>
+<p>这也是安全评估最容易跳过的一步。密码参数通常面向多年有效期制定，而量子威胁的时间表可能跨越更长时间。企业无法只问“量子计算机明年会不会出现”，还要问设备能否在证书失效前完成攻击。</p>
+<h2 id="速度边界来自三条成本线"><a class="markdownIt-Anchor" href="#速度边界来自三条成本线"></a> 速度边界来自三条成本线</h2>
+<p>第一条成本线是逻辑量子比特。大规模量子算法需要稳定的逻辑量子比特，物理量子比特不能直接等同于可用算力。纠错开销、门错误率和电路深度都会进入最终成本。</p>
+<p>第二条成本线是运行时间。即使某个算法在理论上适合攻击某一类参数，实际执行时间仍可能远超密钥有效期。攻击者还要承担数据装载、纠错和重复执行的成本。</p>
+<p>第三条成本线是经典与量子混合流程。很多实际方案不会把全部工作交给量子计算。经典预筛选、量子子程序和结果验证会共同决定总成本。若经典部分已经消耗大量时间，那么量子环节的优势不能按论文里的理想比例直接代入现实。</p>
+<p>我的判断是，后量子迁移窗口应按“参数风险减去实现时间”倒推。经典攻击余量越薄，越早迁移；量子硬件周期越长，越需要关注算法改进带来的提前量。</p>
+<blockquote>
+<p>一条复杂度曲线不能替代完整威胁模型，硬件路线和混合算法必须一起计算。</p>
+</blockquote>
+<p>公开资料中的搜索结果还出现了 <code>6af</code> 这样的资源编号，以及 <code>30 years</code> 的表述。后者来自一家乳酸制造商介绍自身超过 <code>30 years</code> 的经营历史，与量子密码学没有直接关系。把无关数字塞进技术论证只会制造噪声，因此它们不能支持任何密码学结论。</p>
+<h2 id="迁移应该从资产清单开始"><a class="markdownIt-Anchor" href="#迁移应该从资产清单开始"></a> 迁移应该从资产清单开始</h2>
+<p>后量子迁移的第一步不是更换某个算法名称，而是找出依赖格密码的系统。证书、VPN、代码签名、固件更新、身份认证和数据传输都可能被遗漏。企业还需要确认密钥能否重新签发，旧设备是否支持升级，以及合规期限是否允许并行运行。</p>
+<p>我推的“一人公司”方向仍卡在三个问题：解决什么问题、谁付钱、怎么收钱。密码迁移也有类似结构。算法、部署和付费责任必须分开。先确定哪些资产必须迁移，再讨论算法和预算，容易把技术选择当成完整计划。</p>
+<p>可以先建立参数清单，记录算法、密钥长度、证书有效期和依赖组件。随后按经典攻击余量排序。风险最高的系统先做小规模试点，同时验证性能、兼容性和证书链。</p>
+<p>迁移也不能只盯住最响亮的量子新闻。密钥使用周期、供应链更新能力和设备寿命往往更早产生约束。等待一台理想量子计算机出现，可能正好错过最稳妥的改造窗口。</p>
+<p>我的问题仍未完全解决：论文中的量子优势，能多快转化为真实密码攻击？也许关键日期不会由某台机器决定，而会由经典攻击成本、量子纠错成本和系统迁移周期三条线共同决定。</p>
+<blockquote>
+<p>对后量子安全而言，最重要的计算也许不是量子计算机何时到来，而是组织在它到来之前完成了多少准备。</p>
+</blockquote>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>技术</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>多Agent泡沫破裂后，AI工厂转向意图工程</title>
+    <url>/AI/8c36592f.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="多-agent-的成本账已经容不下试错"><a class="markdownIt-Anchor" href="#多-agent-的成本账已经容不下试错"></a> 多 Agent 的成本账，已经容不下试错</h2>
+<p>多 Agent 的问题，先出在成本结构。</p>
+<p>2025 年被称为“Agent 元年”。到了 2026 年，Agent 已经能拆解任务、调用工具、直接操作业务系统。能力边界扩张很快，部署成本也同步上升。模型调用、上下文传输、工具执行、失败重试，每一层都在消耗 token、时间和算力。</p>
+<p>我最初更看重模型能否完成任务。后来反复做 Hermes Agent，真正拖慢进度的，是系统经常知道用户想做什么，却无法把目标拆成可执行、可验证的步骤。这个判断，我在《办公 Agent 的终局不是模型，而是意图工程》（2026-11-20）里已经写过。</p>
+<p>多 Agent 容易放大这个问题。每个 Agent 都要接收指令、读取上下文、判断边界，再把结果交给下一个节点。链路越长，误差越容易累积。局部看似聪明的判断，放到整条流程里，可能得到无法验收的结果。</p>
+<blockquote>
+<p>一个复杂任务拆成 5 个 Agent，不等于成本变成 5 倍。真正昂贵的部分，是失败后的重试和人工接管。</p>
+</blockquote>
+<p>企业采购也很容易把 Demo 当成生产力。演示环境里的任务由人挑选，失败有人兜底，权限也可以临时放开。系统进入日常流程后，任务来源更杂，数据更脏，权限边界也更模糊。可靠性很快成为主要门槛。</p>
+<p>我认为 Agent 数量应该由任务边界决定。一个 Agent 负责连贯决策，通常比多个 Agent 互相转述更稳。需要并行处理时再拆分，需要独立复核时再增加角色。盲目增加“专家”，只会制造新的通信协议。</p>
+<p><span class="hl">Agent 的价值取决于完成任务后的净收益。可靠性不足时，增加 Agent 只会扩大返工成本。</span></p>
+<h2 id="泡沫退去后意图工程开始决定复用率"><a class="markdownIt-Anchor" href="#泡沫退去后意图工程开始决定复用率"></a> 泡沫退去后，意图工程开始决定复用率</h2>
+<p>意图工程决定系统能否把自然语言转成正确任务、上下文和权限。</p>
+<p>《多模型路由只是入口，办公Agent胜负取决于意图理解》（2026-11-12）里，我把模型路由和意图理解分开讨论。路由解决“用哪个模型”，意图工程处理“用户到底要做什么”。多 Agent 泡沫破裂后，这个层次会变得更关键。模型可以替换，Agent 可以增减，稳定的需求表达不会因此消失。</p>
+<p>一份“整理项目周报”的请求，至少涉及资料范围、时间区间、指标口径、输出格式和接收对象。意图没有解析清楚，多 Agent 只会更快地执行错误任务。它会分别查找资料、汇总进度、生成文档，却可能漏掉关键状态，也可能把未确认的数据写成结论。</p>
+<p>我自己的 mem-md 召回命中率约为 9%。这个数字并不好看，却暴露了同一个问题：系统存了内容，不等于理解了当前意图。记忆需要被筛选、关联并放入正确任务上下文。Agent 数量越多，这种理解精度越重要。</p>
+<blockquote>
+<p>mem-md 的召回命中率约为 9%。没有可靠的理解层，增加执行节点只是在放大噪声。</p>
+</blockquote>
+<p>意图工程还涉及权限。系统识别出用户想做什么以后，还要知道哪些数据可以读取，哪些操作可以执行。意图模糊时，最危险的动作往往不是生成错文本，而是调用错工具或访问错数据。办公 Agent 的难点正落在这里：意图、权限与结果校验必须连成一条链。</p>
+<p>这也解释了为什么 Hermes、MemPalace 和办公 Agent 会逐渐汇合。单靠模型升级无法解决上下文选择。真正的工程工作，是明确目标、状态、约束和验收方式，再把它们交给执行系统。</p>
+<p><span class="hl">意图工程把一句模糊请求，变成有边界、有上下文、可验收的执行计划。</span></p>
+<h2 id="岗位重构从执行步骤开始"><a class="markdownIt-Anchor" href="#岗位重构从执行步骤开始"></a> 岗位重构从“执行步骤”开始</h2>
+<p>岗位重构先从执行步骤开始，随后才轮到组织边界。</p>
+<p>办公 Agent 普及后，重复整理、初步汇总、格式转换等任务会减少。变化不等于某个岗位消失。岗位会从承接动作，转向定义问题、处理例外和审核结果。人需要告诉系统什么算完成，也需要为错误结果负责。</p>
+<p>我之前做过权限管理、流程引擎、组织管理、OKR 项目管理和成本核算。这些工作都有一个共同点：业务规则比界面操作更难自动化。Agent 可以生成流程草稿，却不能独立决定组织授权。系统能列出异常，却不能承担业务判断。</p>
+<p>这种变化也会压缩中间层。过去有人负责收集信息、分配任务、催办进度，Agent 会接管其中一部分。团队更依赖少数能定义结果的人，以及能处理边界情况的人。岗位价值会从“做过多少次”转向“判断过多少次”。</p>
+<p>一人公司会因此获得更多工具，也可能面对更陡峭的运营风险。信息差套利只是方向。Hermes Atlas 知识库要回答的问题仍很清楚：解决什么问题、谁付钱、怎么收钱。没有这些问题，自动化只会加速无效工作。</p>
+<p>企业也会重新计算部署 Agent 的回报。采购关注的不再是“能接多少模型”，而是“有多少流程可以稳定复用”。一个 Agent 覆盖高频、边界清楚的任务，比十个 Agent 演示复杂流程更有价值。</p>
+<blockquote>
+<p>未来更值钱的岗位，是定义结果、处理例外和承担责任的岗位。重复执行会持续交给系统。</p>
+</blockquote>
+<p>多 Agent 泡沫破裂后，机会会落到少数稳定场景。意图工程、权限设计和结果校验会接走最重要的位置。我仍不确定最终的岗位清单会怎样变化，但有一点可以确定：<span class="hl">企业需要的不是更多会行动的 Agent，而是更清楚行动边界的人。</span></p>
+]]></content>
+      <categories>
+        <category>AI</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>百思买重开实体媒体背后是数字娱乐分发模式生变</title>
+    <url>/%E4%BA%92%E8%81%94%E7%BD%91/5ac6d77c.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="百思买重开实体媒体背后是数字娱乐分发模式生变"><a class="markdownIt-Anchor" href="#百思买重开实体媒体背后是数字娱乐分发模式生变"></a> 百思买重开实体媒体背后是数字娱乐分发模式生变</h2>
+<p>实体媒体重新进入零售货架，不会让数字发行退回过去。这场变化的核心，是内容方和平台方开始重新分配控制权。<span class="hl">百思买恢复销售实体媒体，释放出一个明确信号：数字娱乐已经成为主渠道，实体货架则承担起补充发行、展示和获客的新角色。</span></p>
+<p>我最初看到这条消息时，判断很简单。百思买大概是想重新承接实体游戏和影碟需求。可再往下看，实体媒体与数字平台之间已经不只是两种销售方式的竞争。内容发行、用户触达和收益分配都在一起变化。</p>
+<p><span class="hl">百思买官网仍在销售 Denon AVR-X1700H 7.2 Channel 8K Ultra HD Network AV Receiver，页面价格为 $649.99。</span>这个商品和实体媒体没有直接关系，却能说明百思买的基本零售逻辑没有改变：它依靠具体商品、价格、门店和配送连接消费者。实体媒体回归，也要放进这套交易结构里理解。</p>
+<blockquote>
+<p>一条媒体报道获得 95 Points、49 条评论，讨论编号为 50707866。</p>
+</blockquote>
+<p>讨论数据说明，读者关心的不只是“实体游戏是否回归”。他们更关心这种回归能持续多久。实体媒体需要独立发行渠道，平台则掌握用户账号、推荐机制、支付入口和更新服务。双方过去相互替代，现在开始互相借力。</p>
+<h2 id="实体货架承担了什么角色"><a class="markdownIt-Anchor" href="#实体货架承担了什么角色"></a> 实体货架承担了什么角色</h2>
+<p>实体零售仍有三项作用。它让消费者获得可以转售、收藏或借出的商品，也能让小规模发行避开平台审核。实体货架还提供了一个可见的展示位置，让消费者在购买前检查包装、内容版本和本地化情况。</p>
+<p>这些价值过去被数字平台削弱。下载和流媒体让购买不必依赖库存，实体版还要面对二手价格、存储空间和等待更新的问题。可实体版也保留了一些平台很难替代的属性。玩家可以预装、离线游玩或通过官方补丁升级，这些细节仍然影响部分消费者的选择。</p>
+<p>百思买恢复实体媒体销售，说明零售商愿意再次承担库存和结算成本。这不是简单增加一个商品分类。零售商需要判断哪些内容值得备货，发行方需要承受生产、压货和退货风险，双方都会重新计算实体版在收入中的占比。</p>
+<blockquote>
+<p>实体版的价值不只在介质本身。二手市场、收藏和本地化版本，都依赖实体商品持续流通。</p>
+</blockquote>
+<p>我认为实体渠道会收缩，但不会消失。大型作品仍然适合全平台发行。小型作品、独立游戏和特定收藏版本更需要实体零售帮忙，因为数字平台很难为每一款内容承担单独获客成本。</p>
+<h2 id="数字平台仍然掌握主要权力"><a class="markdownIt-Anchor" href="#数字平台仍然掌握主要权力"></a> 数字平台仍然掌握主要权力</h2>
+<p>实体货架增加，不会削弱数字平台对用户关系的控制。多数消费者购买实体版后，仍会回到平台领取补丁、查看成就、加入社群并购买附加内容。发行方如果重视这些服务，就很难彻底绕开平台。</p>
+<p>这也是数字发行模式最关键的变化。商品可以放在实体货架，发行关系依然留在数字平台。百思买负责完成一次商品交易，平台继续负责用户运营。两边合作能降低内容触达成本，也会让发行方多一个依赖。</p>
+<p>我关心的是收益如何分配。实体零售给出售价和销量，平台能够看到大量购买行为，还能通过联机功能持续接触用户。如果发行方只把实体版视作数字平台的补充，实体销量未必能转化为更高的议价能力。</p>
+<blockquote>
+<p>同一款作品可以同时存在于零售货架和用户数字库。商品位置分散了，发行关系仍可能集中。</p>
+</blockquote>
+<p>这让我想起我写《智能体正在取代数据分析工作流》时讨论的边界变化。智能体接管取数、执行查询和调用工具，人的价值回到提问、判断与确认。这里也类似。内容可以复制，数字平台负责分发，用户关系则成为可反复使用的资源。</p>
+<p>我还没想清楚实体销量会不会成为发行方与平台谈判的新筹码。可以确认的是，渠道数量增加，并不自动带来权力分散。实体货架提供了交易场所，数字平台依然掌握触达入口。</p>
+<h2 id="双方都在寻找低摩擦的发行方式"><a class="markdownIt-Anchor" href="#双方都在寻找低摩擦的发行方式"></a> 双方都在寻找低摩擦的发行方式</h2>
+<p>对发行方来说，实体渠道减少了平台依赖，却也增加了成本。生产、运输、库存和退货都要自己处理。对零售商来说，恢复实体媒体能够丰富门店内容，还能把消费者带回其他商品销售。Best Buy官网提供门店定位、店内自提和配送服务，这些能力可以承接实体商品的线下交付。</p>
+<p>双方接下来需要解决分成与定价。数字平台通常要求内容通过统一系统发行，实体零售商则按商品和销量结算。同一作品跨渠道销售后，退款、促销和地区定价如何协调，会影响实际利润。</p>
+<p>这也解释了实体媒体为何适合作为补充渠道。它能覆盖重视收藏、离线使用或特定版本的消费者，又不必放弃数字平台带来的更新与服务。零售商拿到商品销售，平台保住用户连接，发行方则增加一种发行路径。</p>
+<blockquote>
+<p>发行方需要新的结算规则。渠道从 1 个变成 2 个，账目也会从 1 份变成 2 份。</p>
+</blockquote>
+<p>实体媒体回归更像一次分工重排。它让购买、交付和收藏重新有了线下入口，也迫使平台重新展示自己的控制力。接下来值得观察的，是实体版销量能否形成独立议价权，以及平台是否会用联机服务继续绑定用户。</p>
+]]></content>
+      <categories>
+        <category>互联网</category>
+      </categories>
+      <tags>
+        <tag>互联网</tag>
       </tags>
   </entry>
 </search>
