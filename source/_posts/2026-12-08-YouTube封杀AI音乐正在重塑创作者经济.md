@@ -1,12 +1,13 @@
 ---
 title: YouTube封杀AI音乐正在重塑创作者经济
-date: 2026-12-08 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: '38702273'
+date: 2026-12-08 09:00:00
 ---
 
 ## 平台切断收入，AI音乐就从工具变成赌注

@@ -1,12 +1,13 @@
 ---
 title: Self-Evolving Agents 的底座是蚂蚁 Ontology
-date: 2026-12-08 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: f5799a9f
+date: 2026-12-08 09:00:00
 ---
 
 ## 本体建模先于能力升级
