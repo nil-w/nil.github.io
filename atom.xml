@@ -6,7 +6,7 @@
   <link href="https://nilw.rm-rf.ink/atom.xml" rel="self"/>
   
   <link href="https://nilw.rm-rf.ink/"/>
-  <updated>2026-12-07T01:00:00.000Z</updated>
+  <updated>2026-12-08T01:00:00.000Z</updated>
   <id>https://nilw.rm-rf.ink/</id>
   
   <author>
@@ -15,6 +15,69 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>M890优化释放的不是算力而是Agent交付能力</title>
+    <link href="https://nilw.rm-rf.ink/AI/9c23fbe5.html"/>
+    <id>https://nilw.rm-rf.ink/AI/9c23fbe5.html</id>
+    <published>2026-12-08T01:00:00.000Z</published>
+    <updated>2026-12-08T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="m890优化释放的不是算力而是agent交付能力"><a class="markdownIt-Anchor" href="#m890优化释放的不是算力而是agent交付能力"></a> M890优化释放的不是算力而是Agent交付能力</h2><p>我最初把“M890优化”理解成推理性能提升。芯片快了，模型就能多跑一些，Agent 的并发自然上升。这个判断太粗，它混用了算力成本和交付成本。</p><p>真正做 Hermes Atlas 时，我更在意一条任务能否完成：拆解步骤、调用工具、检查结果，再交给人使用。模型单次回答更快，并不会自动补上这些环节。</p><p>多 Agent 的成本争论也常停在这里。Agent 数量越多，Token 消耗越高，调用链越长，失败点也越多。有人据此认为，多 Agent 只是重复烧钱。</p><p>我到现在也没有完全算清 M890 能把交付周期压缩多少。现有公开材料，也没有给出可直接套到 Hermes 工作流里的端到端数据。可调度对象变了，成本账就得重算。</p><blockquote><p>算力指标回答“能跑多少”，交付指标回答“能交付多少”。</p></blockquote><h2 id="agent-的瓶颈落在调度层"><a class="markdownIt-Anchor" href="#agent-的瓶颈落在调度层"></a> Agent 的瓶颈落在调度层</h2><p>M890 优化的价值，需要放进真实负载里看。Agent 任务很少是连续生成一段文字。它更像一组有依赖的作业。</p><p>查资料、抽取字段、生成报告、运行校验，可以并行。访问权限出现冲突，就得等待。选择下一个工具，需要依据中间结果。失败后重试，又会改变后续资源需求。</p><p>这些动作负载不同。短提示适合快速调度，长上下文受 KV Cache 影响，工具调用则受 I/O 和权限约束。把所有请求塞进同一条队列，芯片利用率再高，也会留下空转。</p><p>这也解释了为什么 Agent 的成本不能只用 Token 计价。重复读同一份知识库、反复选择工具、错误重试，都会消耗推理资源，却没有形成交付物。</p><p><span class="hl">我做的 mem-md 召回命中率约 9%。</span>这个痛点说明，推理再快，如果送进模型的上下文仍不准确，结果只会更快地错。</p><blockquote><p>一个任务从 20 分钟缩到 8 分钟，不等于交付成本降到四成。</p></blockquote><p>调度需要识别任务类型，安排执行顺序，控制重试，并把结果交给下一步。它直接决定算力能否变成 Agent 的有效工作。</p><h2 id="aspeed-给出了系统层的参照"><a class="markdownIt-Anchor" href="#aspeed-给出了系统层的参照"></a> Aspeed 给出了系统层的参照</h2><p>这次资料里出现 Aspeed，容易让人以为话题偏了。ASPEED 的核心产品是服务器管理芯片，BMC 负责平台管理。搜索结果中的公开仓库信息也很零碎。</p><p>其中一个项目页面显示 <code>23 MIT</code>，许可清晰，便于查看和复用。页面信息还出现过 <code>0 Updated</code> 与 <code>2 weeks</code>。这组数字并不说明芯片性能，却反映一个很朴素的问题：硬件能力要进入真实系统，配套软件、驱动和维护状态都要被纳入。</p><p>这与 Agent 调度是同一类问题。推理加速只是底层条件。上下文如何装载、请求如何排队、失败如何恢复、结果如何验证，决定上层能否持续交付。</p><p>ASPEED 的产品资料还涉及 AST2700 等 BMC SoC。管理芯片长期驻留在服务器侧，价值不来自一次峰值计算，而来自持续提供可靠的管理能力。</p><p>Agent 平台也一样。真正值钱的环节往往不够显眼。它们藏在队列、缓存、权限和观测日志里。</p><blockquote><p><span class="hl">M890 优化的上限，由它能调度多少种真实负载决定。</span></p></blockquote><h2 id="我更愿意把交付能力放在第一位"><a class="markdownIt-Anchor" href="#我更愿意把交付能力放在第一位"></a> 我更愿意把交付能力放在第一位</h2><p>多 Agent 的成本论并没有错。重复调用会吞掉预算，角色越多，链路越难检查。它适合解释“为什么要调度”，不适合直接推出“少用 Agent”。</p><p>对办公 Agent 来说，用户购买的也不是一次推理。任务要拆解，结果要验证，过程还要能恢复。这正对应我在《办公 Agent 的终局不是模型，而是意图工程》中写过的问题：系统知道目标，不代表能拆出可执行、可验证的步骤。</p><p>推理芯片提供了更强的执行能力。调度系统决定这些能力能否组成工作流。前者接近“能跑多少”，后者才接近“能交付多少”。</p><p>我还在寻找一条能同时解释两者的指标：单位时间内，完成多少个通过验收的 Agent 任务。这个指标会把模型质量、调度效率、工具稳定性和返工成本放进同一张表。</p><p>截至 2026 年 12 月 08 日，我没有看到 M890 在这类负载上的公开数据。下一步该补的，也不是峰值算力榜单，而是真实任务从提交到验收需要多久。</p><p>如果芯片性能继续上升，Agent 交付却仍卡在调度层，行业还会继续争论 Token 账单。真正值得等待的，可能是第一份按任务验收统计的推理平台数据。</p>]]></content>
+    
+    
+    <summary type="html">M890优化释放的不是算力而是Agent交付能力 我最初把“M890优化”理解成推理性能提升。芯片快了，模型就能多跑一些，Agent 的并发自然上升。这个判断太粗，它混用了算力成本和交付成本。 真正做 Hermes Atlas 时，我更在意一条任务能否完成：拆解步骤、调用工具、检查结果，再交给人使用。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Self-Evolving Agents 的底座是蚂蚁 Ontology</title>
+    <link href="https://nilw.rm-rf.ink/AI/f5799a9f.html"/>
+    <id>https://nilw.rm-rf.ink/AI/f5799a9f.html</id>
+    <published>2026-12-08T01:00:00.000Z</published>
+    <updated>2026-12-08T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="本体建模先于能力升级"><a class="markdownIt-Anchor" href="#本体建模先于能力升级"></a> 本体建模先于能力升级</h2><p><span class="hl">我最初理解 Self-Evolving Agents，注意力一直在模型会不会改写自己的提示词、工具调用会不会越来越熟练。</span>这些变化发生在执行层，却依赖执行层之外更稳定的结构：系统知道什么是对象、对象之间有什么关系、哪些事允许发生。</p><p>蚂蚁 Ontology 给我看的正是这层结构。工蚁侦察、蚁后繁殖、幼蚁成长，看似不同任务，背后靠的是共享的本体和明确分工。智能体也一样。没有对象定义，学习结果只能堆在上下文里。</p><p>我做过低代码平台、流程引擎、组织管理和权限管理，这些工作大多围绕同一件事展开：让业务对象进入系统后，能被识别、流转和审计。模型能力再强，也无法自动补齐领域里含糊的责任边界。</p><p>本体也不是静态字典。它要描述实体、关系、状态和约束，还要允许新经验写回原有结构。否则所谓进化，只是在不断生成互不兼容的局部答案。</p><blockquote><p>一个对象如果不能被命名、定位和授权，记忆越多，混乱就越多。</p></blockquote><h2 id="动态记忆需要可验证的边界"><a class="markdownIt-Anchor" href="#动态记忆需要可验证的边界"></a> 动态记忆需要可验证的边界</h2><p>动态记忆常被描述成智能体的长期记忆：保存经历，持续召回，再影响下一次行动。我更关心另一端。记忆写进去以后，谁可以改？依据是什么？旧信息何时失效？</p><p><span class="hl">我自己的 mem-md 是文件系统式记忆系统，不依赖向量库，已知召回命中率约为 9%。</span>这个结果并不好看，却让我看清一个事实：存储方式只是底层问题，召回失败也可能来自内容边界模糊。</p><p>蚂蚁的群体记忆并不等于无限堆积。路线信息通过信息素传递，并会随环境变化衰减。智能体记忆同样需要时效、来源和置信状态。否则一次错误判断会被反复强化，系统还会把重复出现误当成可靠证据。</p><p>可验证的边界可以很朴素。每条记录保留来源、时间与适用范围。召回时先过滤，再比较。冲突出现时保留版本，不急着覆盖旧判断。</p><blockquote><p>命中率约 9% 提醒我，召回数量增加不等于有效记忆增加。</p></blockquote><p>这也涉及模型自身的位置。执行模型可以提出修订，却不应直接拥有修改关键事实的权限。重要记忆经过规则校验或人工确认，才能进入共享本体。进化速度由此降低，错误扩散也会受到限制。</p><h2 id="权限治理决定进化能否持续"><a class="markdownIt-Anchor" href="#权限治理决定进化能否持续"></a> 权限治理决定进化能否持续</h2><p>自主进化最容易让管理者兴奋，也最容易让人忽略授权边界。智能体每多获得一种工具、每多写入一个数据域，系统暴露面都会扩大。能力增长必须与治理能力同步。</p><p>我更愿意把权限拆成三类：观察权限、提议权限、处置权限。智能体可以普遍观察环境，在授权范围内提出修改；涉及身份、资金、删除、对外发布等动作，则需要独立校验。处置权限不应跟着学习过程自动扩张。</p><p>这和《DigitalOcean托管智能体暴露云厂商新战场》（2026-11-17）讨论的问题有关。那篇文章关注托管服务如何承担运行、扩缩容和部署，让我看到持续运行已经成为独立产品层。本文再往底层推一步：持续运行还要有稳定对象、可控记忆和明确授权，否则托管只是替用户承担了更多不透明动作。</p><p>权限也不是外部检查员。好的治理规则应进入智能体执行路径。哪些信息可读，哪些结果可写，什么条件必须停下，都应成为系统约束，而非口头提醒。</p><blockquote><p>智能体可以越来越会做事，但不能让“能做”自动变成“有权做”。</p></blockquote><h2 id="从能力竞赛转向治理底座"><a class="markdownIt-Anchor" href="#从能力竞赛转向治理底座"></a> 从能力竞赛转向治理底座</h2><p>蚂蚁 Ontology 对我的启发，不是给智能体套一层生物学隐喻。它把三个工程问题放到了一起：对象如何被理解，经验如何被保留，行动如何被约束。少掉任何一项，自主进化都可能变成不可审计的能力扩张。</p><p>我仍在思考一个边界：多少治理应该固化进本体，多少应允许智能体通过经验调整。若规则完全固定，系统难以适应环境；若调整权限完全开放，错误又可能进入共享状态。关键选择在于处置权限的归属。</p><p>也许下一代 Self-Evolving Agents 的差异，不主要来自更大的模型，而来自更可靠的本体更新、更诚实的记忆边界，以及更细的权限治理。到那时，“自主”仍然需要回答一个问题：智能体究竟能替谁作出哪种不可撤销的决定？</p>]]></content>
+    
+    
+    <summary type="html">本体建模先于能力升级 我最初理解 Self-Evolving Agents，注意力一直在模型会不会改写自己的提示词、工具调用会不会越来越熟练。 这些变化发生在执行层，却依赖执行层之外更稳定的结构：系统知道什么是对象、对象之间有什么关系、哪些事允许发生。 蚂蚁 Ontology 给我看的正是这层结构。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>YouTube封杀AI音乐正在重塑创作者经济</title>
+    <link href="https://nilw.rm-rf.ink/AI/38702273.html"/>
+    <id>https://nilw.rm-rf.ink/AI/38702273.html</id>
+    <published>2026-12-08T01:00:00.000Z</published>
+    <updated>2026-12-08T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="平台切断收入ai音乐就从工具变成赌注"><a class="markdownIt-Anchor" href="#平台切断收入ai音乐就从工具变成赌注"></a> 平台切断收入，AI音乐就从工具变成赌注</h2><p>YouTube封杀AI音乐，核心影响并非减少几首违规曲目。平台正在撤回AI音乐的付费资格，让创作者失去一条已经可见的变现路径。</p><p>据RSS摘要，YouTube正在对各平台上的AI生成音乐去货币化。此前，Tidal和Deezer也已采取行动，将大部分完全由AI生成的音乐移出版税池。YouTube还准备推出新的声音相似度检测工具。现有工具已用于视频，这次将覆盖歌唱声音。</p><p>我最初把这看成一次版权规则收紧。看到平台陆续移除AI曲目后，我改了看法。去货币化直接切断收入，工具与创作者都要重新定价。</p><blockquote><p>“排除完全由AI生成的曲目”会直接影响订阅分成。</p></blockquote><p>这里最容易混淆的是“AI辅助”与“完全AI生成”。前者仍可能保留创作者价值。后者一旦拿不到版税，很多生成工具就很难仅靠订阅费维持。</p><h2 id="版权收入之外ai音乐还有多少生意"><a class="markdownIt-Anchor" href="#版权收入之外ai音乐还有多少生意"></a> 版权收入之外，AI音乐还有多少生意</h2><p>平台分成是创作者收入的一部分。失去这项收入后，工具商可以转向卖订阅，创作者则可以转向定制歌曲、社交媒体内容和现场演出。</p><p>但这些替代路径的门槛并不一样。工具商可以提高月费，把检测与分发成本交给用户。创作者却很难把每首歌的成本逐项列清，最后只能提高定制价格，或者接受更低的收益。</p><p>我这一年推“一人公司”时，卡在三个问题上：解决什么问题、谁付钱、怎么收钱。AI音乐正好提供了一个反例。生成能力已经很容易获得，平台又开始限制完全AI生成内容的收益。于是“能做出来”不再是生意问题，“谁愿意持续付钱”才是。</p><blockquote><p>一个工具若拿不到内容分发收入，用户规模再大，也可能只是在替平台免费生产素材。</p></blockquote><p>2020年，我算过一张只有两列六行的表，只填了保险那格。表里讨论的是个人怎样承受经营风险。AI音乐公司眼下也面临同一道题：版税被切断后，还能承受多高的获客和生成成本？</p><p>平台没有公布这项政策造成的具体收入变化，所以我不能给出金额。<span class="hl">方向已经足够清楚：完全AI生成音乐的直接变现能力被削弱，商业价值会向可识别的人类创作、透明授权和定制服务集中。</span></p><h2 id="创作者会被迫证明我参与过"><a class="markdownIt-Anchor" href="#创作者会被迫证明我参与过"></a> 创作者会被迫证明“我参与过”</h2><p>声音检测工具让这次调整多了一层影响。平台不只检查音乐如何制作，还要检查它是否借用真实歌手的声音。</p><p><span class="hl">YouTube高级数字主管Michael Nash在公告中表示，排除完全AI生成的曲目是重要一步，新工具则用于标记模仿歌手声音的AI内容。</span>把声音识别扩到歌唱领域，说明平台准备处理“生成内容”和“冒用身份”两类问题。</p><p>我赞成保护歌手声音。问题在于，检测结果若缺少申诉、解释和人工复核，创作者仍可能停在无法证明身份的灰色区域。有人能证明自己参与制作，有人可能只留下模糊的制作记录。</p><blockquote><p>AI音乐最难复制资产，可能不是旋律，而是可核验的创作身份。</p></blockquote><p>工具厂商也会跟着调整。过去的卖点是“几秒生成成品”。以后更有价值的能力可能是保存生成过程、标注人声来源、接入授权记录，并为创作者保留申诉材料。</p><p>这会抬高完全AI生成音乐的制作成本，却给辅助创作留下空间。人类演唱、共同写作、真实演奏和授权采样，会成为影响定价的具体条件。</p><p>我到现在也没搞明白，平台最终会把边界画在生成比例上，还是身份归属上。前一种规则容易测量，后一种规则牵涉真实劳动，也更难标准化。</p><p>开放性问题因此出现了：当平台能够识别声音、生成过程和收益来源，创作者还需证明多少，才配得上AI带来的生产效率？</p>]]></content>
+    
+    
+    <summary type="html">平台切断收入，AI音乐就从工具变成赌注 YouTube封杀AI音乐，核心影响并非减少几首违规曲目。平台正在撤回AI音乐的付费资格，让创作者失去一条已经可见的变现路径。 据RSS摘要，YouTube正在对各平台上的AI生成音乐去货币化。此前，Tidal和Deezer也已采取行动，将大部分完全由AI生成的音乐移出版税池。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
   
   <entry>
     <title>碎片化阅读的终点不是效率工具而是注意力产品</title>
@@ -370,69 +433,6 @@
     
     
     <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>中小企业迁云降本四成，关键在架构而非许可</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/a23d353e.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/a23d353e.html</id>
-    <published>2026-12-02T01:00:00.000Z</published>
-    <updated>2026-12-02T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="迁云省下的钱最后会花在哪里"><a class="markdownIt-Anchor" href="#迁云省下的钱最后会花在哪里"></a> 迁云省下的钱，最后会花在哪里</h2><p>中小企业迁云降本四成，关键在架构而非许可。我最初把这件事理解成软件许可的重新谈判。虚拟机、商业虚拟化工具、订阅套餐，这些数字放在一起，很容易让人把迁移等同于少买几套软件。</p><p>后来我发现，成本表里最容易被漏掉的是运维复杂度。企业离开 VMware 后，还要学习新技术、培训员工，并重新实现依赖 vSphere 内置功能的任务。Romanoff Renovations 替 Home Depot 铺地板，业务铺在 13 个州，员工和分包商超过 500 人，在 vSphere 上待了 15 年以上。他们从 VMware 迁到 Microsoft Hyper-V，信息技术高级经理 Curtis Hanible 说，停下来会让效率提升和新技术的采用都变得更难。</p><p>这句话改变了我对“降本”的理解。Hanible 给的数字是“接近四成”，而且指的是基础设施、托管、订阅和许可费加起来。他自己补充的那半句更关键：VMware 给的续费报价差不多是原支出的 3 倍，不换平台就只能照单收。迁云省下的这四成，可能只是把付款方式换成了学习成本、改造成本和故障成本。能否持续复制，要看架构能否减少新的依赖。</p><blockquote><p>许可费可以一年结算一次，架构债会进入每个上线周期。</p></blockquote><h2 id="四成降幅先看成本表"><a class="markdownIt-Anchor" href="#四成降幅先看成本表"></a> 四成降幅，先看成本表</h2><p>我见过的迁云项目会把成本分成计算、存储、网络和软件许可四类，还会加一张迁移表，包括评估、改造、测试、培训和并行运行。</p><p>这张表最容易漏掉“旧能力”的价格。企业过去依赖 vSphere 的快照、模板、权限、网络隔离和高可用，换到云平台后，某些能力变成产品组合，某些能力需要重新写脚本，某些能力只能通过架构绕开。</p><p>我的判断很直接：降本能否成立，取决于迁移后减少了多少日常操作。他们这次迁了 65 台虚拟机，整体成本降了接近四成，账单里还留着 vCenter 和 vSphere 支撑异地备份和灾备。服务器搬走了不等于总成本下降四成。如果每个工作负载仍需要人工检查、手工发布和跨平台救火，计算账单会下降，管理账单会上升。</p><p>许可成本也有边界。Hanible 说最终选 Hyper-V，图的是扩展性、灵活性、可靠性和价格。这个选择并没有让 VMware 消失，灾备那套环境还在原地。他准备迁移花了 6 周，真正切换只占一个周末：周五晚上拆，周一早上就能用。</p><blockquote><p>一份省下来的账单，和一套能长期跑下去的架构，中间隔着迁移、测试与值班。</p></blockquote><h2 id="我更在意维护动作有没有减少"><a class="markdownIt-Anchor" href="#我更在意维护动作有没有减少"></a> 我更在意维护动作有没有减少</h2><p><span class="hl">我现在判断迁云项目，主要看 4 个数字：每个工作负载的月度人工操作次数、故障平均恢复时间、发布前置时间，以及新旧环境并行天数。</span></p><p>这 4 个数字不够，就不该急着签长期合同。漂亮的迁云前后对比图，常把一次性迁移费用放进“过渡期”，却没有把培训、脚本重写和权限重建放进总账。</p><p>架构的作用，是把企业原来依赖平台默认能力的地方，改造成稳定、可观察、可重复的流程。虚拟机映射成云资源，只是第一步。若每个应用仍靠人工确认规格、恢复旧脚本、临时找兼容方案，许可费省下的部分会被运维吞掉。</p><p>这也解释了 Romanoff Renovations 案例里那个说法。Hanible 的原话是比之前好了不止一个量级——把竞争对手摆在一起看，差别非常明显。比较对象放在一起后，企业能清楚看到哪部分成本下降，哪部分只是换了位置。</p><p>我过去做低代码平台、流程引擎和权限管理，最费时间的通常不是写完功能，而是处理环境差异。迁移只是把差异集中暴露出来。</p><blockquote><p>降本四成若没有对应更少的维护动作，就只是财务口径的胜利。</p></blockquote><h2 id="复制能力藏在变更流程里"><a class="markdownIt-Anchor" href="#复制能力藏在变更流程里"></a> 复制能力藏在变更流程里</h2><p>迁云最难复制的部分通常在架构。试点可以手工迁移，推广必须依靠模板、自动化和清晰的责任边界。培训也不能只讲新按钮，还要重写值班手册、发布检查表和故障处理路径。</p><p><span class="hl">企业可以先选 5 个工作负载，记录迁移前 30 天的人工操作次数，再用同样口径观察迁移后 30 天。</span>若操作没有下降，就继续改架构，不急着扩大范围。并行运行也应设置退出日期，否则临时方案会变成永久系统。</p><p>我到现在也没完全想清楚，40% 应该归因于云弹性、平台折扣，还是架构重做。很多公开材料不会把三者拆开。中小企业可以自己拆：先记成本，再数维护动作，最后才谈续约。</p><p>下一次有人拿迁云报价来问我，我会先问一句：“上线后，每周少做几次人工操作？”这个问题决定了下个月的账单，也决定迁移结束后还会剩下什么。</p>]]></content>
-    
-    
-    <summary type="html">迁云省下的钱，最后会花在哪里 中小企业迁云降本四成，关键在架构而非许可。我最初把这件事理解成软件许可的重新谈判。虚拟机、商业虚拟化工具、订阅套餐，这些数字放在一起，很容易让人把迁移等同于少买几套软件。 后来我发现，成本表里最容易被漏掉的是运维复杂度。</summary>
-    
-    
-    
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
-    
-    
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Anthropic 的格密码量子算法成本仍在天文数字级</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/14a042ac.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/14a042ac.html</id>
-    <published>2026-12-01T01:00:00.000Z</published>
-    <updated>2026-12-01T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="四篇论文一次公开一次澄清"><a class="markdownIt-Anchor" href="#四篇论文一次公开一次澄清"></a> 四篇论文，一次公开，一次澄清</h2><p>2026 年 11 月 30 日 23:01（UTC），Anthropic 在社交平台公开了 4 篇格密码理论论文，成果出自公司内部未发布的 Claude 模型。主论文《Galactic quasi-polynomial quantum algorithms for integral and module lattices》有 283 页，同批还放出了 Lean 4 形式化证明。</p><p>同一天，密码学事件评审组 CIRG 发布初步评估。这个评审组由 21 个密码学家组成，11 月 16 日就收到了论文草稿。</p><p>我最初的判断是「AI 找到了密码学突破」，读完评估才把这句话改掉。CIRG 的结论很克制：针对 NIST 现有的结构化格标准 ML-KEM 和 ML-DSA，新攻击算法需要的计算量远超此前已知最好的攻击方法，而那些已知方法本来就远在可实施范围之外。CIRG 用的词是「银河级」。</p><p><span class="hl">Anthropic 自己的表述是：对现实世界的密钥规模，这个方法仍然远远慢于已有的方法</span></p><p><span class="hl">CIRG 给的量级：即使做 2^1000 次量子操作，也远低于攻击 ML-KEM-512 和 ML-DSA-44 所需的成本</span></p><h2 id="差距在-n-与-k-之间"><a class="markdownIt-Anchor" href="#差距在-n-与-k-之间"></a> 差距在 n 与 k 之间</h2><p>CIRG 给出的渐近界是 n^(poly(k)·log n)，n 是二次分圆环的次数，k 是模格的秩；秩固定时是 n^(O(log n))。这里的「多项式时间」不是「可以用」的同义词。</p><p>关键在脚注那句话：渐进加速出现在次数 n 增长的时候，而 ML-KEM 和 ML-DSA 提高安全级别的办法是增加组件个数，也就是秩 k，同时把 n 固定在 256。</p><p>主论文自己给过更具体的数字：针对 ML-KEM-512，算法某些步骤要作用在秩大于 2^10,400 的格上。NPR 采访的评审专家说得更直白，这套攻击要跑起来需要至少 2^1000 个量子比特的机器，而这样的机器需要的原子数超过可观测宇宙里的原子总数。</p><blockquote><p>「galactic」这个词描述的是渐近意义上的胜利：在现实参数上，它比暴力猜测还慢。</p></blockquote><h2 id="这次结果没有改善哪一类攻击"><a class="markdownIt-Anchor" href="#这次结果没有改善哪一类攻击"></a> 这次结果没有改善哪一类攻击</h2><p>CIRG 的评估里还有一条容易被跳过的内容。Anthropic 说自己在经典攻击上没有找到任何主流格密码系统的改进，在非结构化格的量子攻击上也没有改进。反过来，报告里的其他结论加强了基于非结构化格的密码系统的理论基础，CIRG 把这看作支持主流非结构化格方案后量子安全性的实质证据。</p><p>评估最后给了 4 条建议：继续推进后量子迁移；应用侧选能承受的最高安全级别；鼓励把数学基础不同的方案混着部署；把系统设计成能快速替换单个方案。末尾还建议 NIST 优先标准化更多基于不同设计的公钥密码体系，哪怕牺牲一点效率。</p><p>Anthropic 说自己在公开前把草稿分享给了外部密码学家和美国政府，没有点名具体机构。NIST、BSI、ANSSI 当时都没有公开表态。</p><h2 id="迁移窗口该怎么算"><a class="markdownIt-Anchor" href="#迁移窗口该怎么算"></a> 迁移窗口该怎么算</h2><p>我看完这些材料，判断和几个月前不一样了。</p><p>后量子迁移窗口应按「参数风险减去实现时间」倒推。经典攻击余量越薄，越早迁移；量子硬件周期越长，越需要关注算法改进带来的提前量。这次结果不影响这个判断，反而把它说清楚了：算法复杂度可以一夜之间改善，硬件规模不行。</p><p>我推的「一人公司」方向仍然卡在三个问题：解决什么问题、谁付钱、怎么收钱。密码迁移也是同样的结构。算法、部署和付费责任必须分开。先确定哪些资产必须迁移，再讨论算法和预算，容易把技术选择当成完整计划。</p><p>可以先建立参数清单，记录算法、密钥长度、证书有效期和依赖组件。证书、VPN、代码签名、固件更新、身份认证和数据传输都可能被遗漏。随后按经典攻击余量排序，风险最高的系统先做小规模试点。</p><p>我还没想清楚的问题只有一个：这次论文提到的算法改进如果继续推进，几年后会不会把成本从天文数字级拉回到可以规划的量级。论文本身没有给出时间表，CIRG 的建议也只是「继续评估」。</p><blockquote><p>对后量子安全而言，重要的计算也许不是量子计算机何时到来，而是组织在它到来之前完成了多少准备。</p></blockquote>]]></content>
-    
-    
-    <summary type="html">四篇论文，一次公开，一次澄清 2026 年 11 月 30 日 23:01（UTC），Anthropic 在社交平台公开了 4 篇格密码理论论文，成果出自公司内部未发布的 Claude 模型。</summary>
-    
-    
-    
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
-    
-    
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>多Agent工厂大撤退之后，意图工程才显出成本问题</title>
-    <link href="https://nilw.rm-rf.ink/AI/8c36592f.html"/>
-    <id>https://nilw.rm-rf.ink/AI/8c36592f.html</id>
-    <published>2026-12-01T01:00:00.000Z</published>
-    <updated>2026-12-01T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="二十多个账号烧掉-150-万美元"><a class="markdownIt-Anchor" href="#二十多个账号烧掉-150-万美元"></a> 二十多个账号烧掉 150 万美元</h2><p>2026 年 11 月 30 日，InfoQ 中文编译了一篇 Steve Yegge 的播客访谈。他在 Software Engineering Daily 里讲了自己这一年从造神到拆庙的完整曲线。他有 40 年编程经验，在谷歌和亚马逊都待过，写过《Vibe Coding》。今年 2 月他还在公开预言科技大厂要砍掉 50% 的软件工程师岗位，理由是他的演示里二十多个 AI 员工能 24 小时连轴转写代码。</p><p>半年后他自己把工厂拆了。</p><p>账单的细节最能说明问题。Yegge 自费开了二十多个顶级订阅账号，烧到最后只剩 1 个还有余额，按 API 用量折算一年 150 万美元。在长上下文里随口问一句「现在几点」，要烧掉 11 美元。</p><blockquote><p>一个复杂任务拆成 5 个 Agent，不等于成本变成 5 倍。真正昂贵的是失败后的重试和人工接管。</p></blockquote><p>他为了防 AI 犯错定了 500 条死规矩，结果整个团队互相推诿集体罢工。一脚踢开规矩，这些 Agent 一天内倾泻出 300 个烂尾功能，把真实玩家气到骂街，逼得他连夜回滚。</p><h2 id="真正卡住他的三件事"><a class="markdownIt-Anchor" href="#真正卡住他的三件事"></a> 真正卡住他的三件事</h2><p>我最初以为多 Agent 的问题是模型判断力不够。读完访谈，我更倾向于认为卡住他的是三件更具体的事。</p><p>第一件是燃料。他说未来 18 个月最大的问题就是燃料。Token 价格没有像摩尔定律预期的那样往下降，模型厂商仍然可以训练出更聪明的模型，却可能无法以用户负担得起的价格提供服务。他认为单体式前沿模型撞上的是推理成本这堵墙，数据不是原因。</p><p>第二件是规则。他原本在 Gas Town 里堆了大量机制来防止 Agent 犯蠢，砍掉之后新系统反而更成熟。他的原话是那些东西从一开始就不应该存在，因为模型能力每个月都在指数级涨。</p><p>第三件是人。他高强度对齐 8 小时，得连睡 12 小时才能缓过来。简单活全被 AI 干完，留给人的全是硬骨头。</p><h2 id="岗位化比堆数量省钱"><a class="markdownIt-Anchor" href="#岗位化比堆数量省钱"></a> 岗位化比堆数量省钱</h2><p>访谈里最有价值的一段是关于「把 Agent 当人看」的。主持人问为什么人格化更有效，Yegge 的回答绕过了哲学：<span class="hl">跟哲学、认识论、意识都没关系，就是因为这样更省钱</span>。</p><p>具体做法是给 Agent 安排职位。每个 Agent 需要名字、能被寻址、有收件箱、有一个能保存记忆并共享治理规则的大脑。<span class="hl">告诉它是谁、负责什么、能做什么、不能做什么、由谁考核，实际上就建好了一张信任网络</span>。一个刚启动、什么都不记得的 Agent，得从头建立这张网络。</p><p>这套软件工厂运行在一台 512GB 内存的 Mac Studio 上，部分构建任务分流到 GCE，每天能完成 230 到 300 项有实际意义的游戏功能和问题修复。现在他把大量 Token 从写代码转向代码审查、测试覆盖率和生产环境质量。</p><p>《多模型路由只是入口，办公Agent胜负取决于意图理解》（2026-11-12）里我把模型路由和意图理解分开讨论过。路由解决「用哪个模型」，意图工程处理「用户到底要做什么」。Yegge 的岗位化说的是同一件事的工程版本：把职责、权限和验收方式先定下来，模型只是执行者。</p><p>我自己的 mem-md 召回命中率约为 9%。这个数字不好看，却暴露了同一个问题：系统存了内容，不等于理解了当前意图。Agent 数量越多，这种理解精度越重要。</p><blockquote><p>mem-md 的召回命中率约为 9%。没有可靠的理解层，增加执行节点只是在放大噪声。</p></blockquote><h2 id="拆掉工厂之后剩下什么"><a class="markdownIt-Anchor" href="#拆掉工厂之后剩下什么"></a> 拆掉工厂之后剩下什么</h2><p>下半年他砍掉了繁杂的自动化代码，退回到仅靠 Beads 图谱、Obsidian 知识库和 tmux 终端总线支撑的极简系统 Wheelhouse，甚至专门开发了强制让 AI 熄火休眠的「燃料停车场」，把机器速度降回人类能消化的节奏。</p><p>他的结论讲得很直白：在当前推理成本高得离谱、模型判断力还像个青春期初中生的阶段，指望靠全天候重型编排实现无人值守写代码并替代人类，在商业和工程上根本走不通。与其养一群容易闯祸还要人熬夜擦屁股的 AI 程序员，不如让它们退一步，先去做没有执行权限、专门跨部门催进度和整理文档的技术项目经理。</p><blockquote><p>多 Agent 能走多远，取决于钱包里的算力余额，以及人类大脑审查代码的精力上限。</p></blockquote><p>一人公司会因此获得更多工具，也可能面对更陡峭的运营风险。信息差套利只是方向，Hermes Atlas 知识库要回答的问题仍很清楚：解决什么问题、谁付钱、怎么收钱。</p><p>我之前写过《办公 Agent 的终局不是模型，而是意图工程》（2026-11-20），讨论过办公 Agent 的分工变化。这篇访谈把那个判断补上了成本这一侧。定义结果、处理例外和承担责任的岗位会越来越值钱，重复执行会持续交给系统。</p><p>企业也会重新计算部署 Agent 的回报。采购关注的不再是「能接多少模型」，而是「有多少流程可以稳定复用」。一个 Agent 覆盖高频、边界清楚的任务，比十个 Agent 演示复杂流程更有价值。</p><p>我仍不确定最终的岗位清单会怎样变化，但有一点可以确定：企业需要的不是更多会行动的 Agent，而是更清楚行动边界的人。</p>]]></content>
-    
-    
-    <summary type="html">二十多个账号烧掉 150 万美元 2026 年 11 月 30 日，InfoQ 中文编译了一篇 Steve Yegge 的播客访谈。他在 Software Engineering Daily 里讲了自己这一年从造神到拆庙的完整曲线。他有 40 年编程经验，在谷歌和亚马逊都待过，写过《Vibe Coding》。</summary>
-    
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
     
   </entry>
   
