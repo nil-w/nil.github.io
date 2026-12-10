@@ -1,12 +1,13 @@
 ---
 title: 明星平台停服暴露Vibe Coding的系统性风险
-date: 2026-12-10 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: e7b29a89
+date: 2026-12-10 09:00:00
 ---
 
 ## 生成代码的速度，掩盖不了运维责任
