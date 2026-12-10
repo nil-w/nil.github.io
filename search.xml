@@ -751,12 +751,12 @@
     <title>路</title>
     <url>/%E7%94%9F%E6%B4%BB/3042827788.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script>
-        <div id="aplayer-jPfazgDH" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
+        <div id="aplayer-IBZSVcIf" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
             <pre class="aplayer-lrc-content"></pre>
         </div>
         <script>
           var ap = new APlayer({
-            element: document.getElementById("aplayer-jPfazgDH"),
+            element: document.getElementById("aplayer-IBZSVcIf"),
             narrow: false,
             autoplay: true,
             showlrc: false,
@@ -44476,8 +44476,8 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
-    <title>美联储加息25个基点，机会在倒挂的曲线上</title>
-    <url>/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E/f2b63fc9.html</url>
+    <title>美联储加息25个基点中的机会</title>
+    <url>/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E/d5be4f35.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="加息落地真正的新信息藏在曲线里"><a class="markdownIt-Anchor" href="#加息落地真正的新信息藏在曲线里"></a> 加息落地，真正的新信息藏在曲线里</h2>
 <p>美联储这次加息25个基点，联邦基金利率目标区间升至4.00%至4.25%。市场早已把这件事放进价格。加息概率约为94%至95%，交易员押注的路径也很清楚：短期继续收紧，随后转向降息。</p>
 <p>因此，决议本身的信息量很低。真正值得盯的是债券市场的反应。</p>
@@ -44494,7 +44494,7 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>Natixis北美利率策略主管John Briggs把这概括得很直接：看见鹰派点阵图，短端债券反弹并强烈平坦化，债券市场实际在告诉你，继续走这条路会构成政策错误。</p>
 <p>沃什不认同。他表示美联储没有落后于曲线，也很难把整体金融状况称为紧缩。这个分歧本身就是信息。美联储盯的是通胀路径，市场盯的是政策对金融条件的约束。</p>
 <blockquote>
-<p>2027年底利率中值为4.6%，2028年底回落到4.1%。政策路径清楚，期限结构却不认同。</p>
+<p>2027年底利率中值为4.6%，2028年回落到4.1%。政策路径清楚，期限结构却不认同。</p>
 </blockquote>
 <h2 id="错配有观察点金价方向仍然不清楚"><a class="markdownIt-Anchor" href="#错配有观察点金价方向仍然不清楚"></a> 错配有观察点，金价方向仍然不清楚</h2>
 <p>我的初始判断是，债券市场已经给出一个可检验的结论：美联储继续加息，会把自身的政策空间压窄。这个结论需要后续数据确认，不能只靠一天的倒挂。</p>
