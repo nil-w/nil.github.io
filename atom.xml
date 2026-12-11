@@ -6,7 +6,7 @@
   <link href="https://nilw.rm-rf.ink/atom.xml" rel="self"/>
   
   <link href="https://nilw.rm-rf.ink/"/>
-  <updated>2026-12-10T01:00:00.000Z</updated>
+  <updated>2026-12-11T01:00:00.000Z</updated>
   <id>https://nilw.rm-rf.ink/</id>
   
   <author>
@@ -15,6 +15,48 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Google工程师离职暴露AI狂奔的治理真空</title>
+    <link href="https://nilw.rm-rf.ink/AI/ef5cbc24.html"/>
+    <id>https://nilw.rm-rf.ink/AI/ef5cbc24.html</id>
+    <published>2026-12-11T01:00:00.000Z</published>
+    <updated>2026-12-11T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="速度跑在责任前面"><a class="markdownIt-Anchor" href="#速度跑在责任前面"></a> 速度跑在责任前面</h2><p><span class="hl">Google 工程师 Jeff Klingner 的离职，把一个长期被增长叙事遮住的问题摆到了台面上：AI 开发的速度，已经快过责任机制的建立速度。</span></p><p>据 RSS 原始摘要，Jeff Klingner 在 Google 工作了 14 years 后公开辞职，原因包括 Google 偏离反对建造 AI 武器的立场，以及公司对 AI 开发采取“reckless pace”。这条信息来自来源自述，细节仍需谨慎核对，但工程师因公司路线公开离开，本身已经值得注意。</p><p>我最初把它看成一场围绕 AI 军事用途的职业选择。后来对照 Google 的搜索代理路线图，我改变了看法。个人代理掌握用户兴趣、记忆、邮箱和日程，并开始替用户打电话、比较价格、管理任务。权力继续向代理入口集中，收益也继续向平台集中。</p><p>我更在意的，是谁来承担错误代理造成的后果。</p><blockquote><p>速度越快，责任越容易被写成发布后的补充说明。</p></blockquote><h2 id="搜索代理正在接管入口"><a class="markdownIt-Anchor" href="#搜索代理正在接管入口"></a> 搜索代理正在接管入口</h2><p>Google 公开搜索早已不只提供链接。Google App 提供 Lens、AR、Search Labs 和语音搜索，Chrome、Gmail 与 Google 搜索共同构成用户每天接触的基础服务。这样的入口优势，让 Search 向个人代理延伸具备天然条件。</p><p>我在《Google内部路线图要把搜索改造成个人代理》（2026-12-02）里记录过，Google 面向 2027 年及以后的内部路线图，希望 Search 理解用户兴趣、回答生活问题，并代表用户采取行动。搜索、聊天机器人和 AI 代理逐渐合在一起。</p><p>当时我把重点放在产品形态上。代理入口出现后，搜索会从“找到信息”转向“完成任务”。现在再看，这个变化还涉及账户权限、资金支付和外部联络。代理每多获得一项能力，平台就多掌握一层执行权。</p><p><span class="hl">Google Gmail 页面列出的 15 GB 存储看似普通，它却能成为代理理解工作关系与生活事务的资料入口。</span>信息越完整，代理的判断越贴近用户。错误一旦发生，也可能沿着邮件、日程和联系人继续扩散。</p><blockquote><p>Search 的每一次点击都在降低门槛，代理的每一次执行都在扩大责任。</p></blockquote><p>我认同 Google 把代理做进现有入口。Google 拥有浏览器、邮箱、地图、翻译和搜索，这些产品能把一次回答直接连到一次行动。用户迁移成本很低，平台也能快速获得使用反馈。</p><p>问题出在反馈速度与责任速度并不相等。一次搜索失败，用户可以换个词。一次代理下单、取消预约或联系商家，损失可能已经发生。</p><h2 id="商业激励不会自动补上治理"><a class="markdownIt-Anchor" href="#商业激励不会自动补上治理"></a> 商业激励不会自动补上治理</h2><p>Google 把 Spark 升级成免费 Tasks 时，我关注到平台正在降低试用门槛。Tasks 可以制定餐单、管理日历，也能检索邮件里的周期性支出。这个方向与个人代理路线相连：用户先低成本使用，平台再把任务、账户和服务连接起来。</p><p>免费功能扩大使用规模，也会扩大代理处理敏感信息的范围。每次调用都在增加平台可见性，每项能力都在增加潜在收益。利润动机很清楚。</p><p>《Agent沙箱被Google做成基础设施后创业门槛在别处》（2026-12-05）写的是 Google Cloud 发布 Agent Compute Engine，并公布面向智能体的治理能力。这套基础设施很重要，但它主要解决运行环境与产品供应，没有替平台回答最终责任。</p><p>治理若只存在于文档、设置项和产品后台，就很容易被速度穿过。真正有效的安排，至少要明确代理能替用户做什么、哪些操作必须再次确认、损失由谁承担，以及用户如何追溯执行记录。</p><blockquote><p>产品增加一个按钮只需要一次发布，责任分配往往需要一次组织调整。</p></blockquote><p>我认可 Google 对代理基础设施的投入。速度本身没有错，搜索、翻译、邮箱和浏览器也需要不断重做。可速度不能成为推迟治理的理由。市场会奖励先上线的功能，用户也会先选择更省事的工具。等到事故出现再补规则，规则通常只覆盖已经曝光的部分。</p><p>更麻烦的是，外部性会被拆散。平台获得使用量，代理厂商获得模型调用，商家获得订单，错误却可能落到用户、商家或第三方身上。没有谁承担全部损失，也就没有足够的压力建立完整治理。</p><p>Jeff Klingner 公开辞职，让个人代价进入了公共讨论。对许多员工来说，AI 武器与开发速度不是抽象路线图，而是每天要执行的产品决定。留下可能意味着参与，离开则意味着放弃稳定职业。</p><p>我到现在也没搞明白，责任缺口最终会由工程师、平台、监管者还是用户承担。Google 已经拥有最适合代理化的入口，也拥有最强的商业动力继续加速。下一个问题或许是：当代理拥有行动能力后，Google 愿不愿意公开每次行动的授权链与责任边界？</p>]]></content>
+    
+    
+    <summary type="html">速度跑在责任前面 Google 工程师 Jeff Klingner 的离职，把一个长期被增长叙事遮住的问题摆到了台面上：AI 开发的速度，已经快过责任机制的建立速度。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Amazon再攻效率软件，AI代理正改写SaaS边界</title>
+    <link href="https://nilw.rm-rf.ink/AI/f126faa4.html"/>
+    <id>https://nilw.rm-rf.ink/AI/f126faa4.html</id>
+    <published>2026-12-11T01:00:00.000Z</published>
+    <updated>2026-12-11T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="亚马逊绕过办公套件直接争夺代理入口"><a class="markdownIt-Anchor" href="#亚马逊绕过办公套件直接争夺代理入口"></a> 亚马逊绕过办公套件，直接争夺代理入口</h2><p><span class="hl">亚马逊推出 Quick Docs、Quick Sheets 和 Quick Slides，这组产品说明它不愿只给现有办公软件加一个聊天框。</span>三款应用属于 AWS Quick。AWS Quick 在 2025 年 10 月推出，已经包含 AI 代理、工作流自动化和生成式 AI 聊天机器人。</p><p>我最初以为这只是亚马逊补齐办公软件缺口。看完产品描述，我改了看法。亚马逊真正争夺的是工作入口，也就是员工每天发指令、查资料、修改文档和推动流程的地方。</p><p>办公软件过去围绕文件组织。代理型产品围绕任务组织。文件仍在，但不再占据界面中心。</p><blockquote><p>Quick Docs、Quick Sheets、Quick Slides 对应文档、表格和演示文稿，代理可以直接修改内容、回复评论并留下评论。</p></blockquote><p>亚马逊还给出了代理的工作状态。Quick 带有自己的光标，员工可以看到代理正在哪里工作，修改也会以可追踪的形式呈现。</p><p>这几个设计看似细小。它们决定了员工能否接受代理修改文件，也决定了企业能否审查代理做过什么。</p><h2 id="代理进入文档改的是工作分配"><a class="markdownIt-Anchor" href="#代理进入文档改的是工作分配"></a> 代理进入文档，改的是工作分配</h2><p>传统办公软件把执行权交给人。员工打开文档，编辑内容，再保存和发送。生成式 AI 提供了初稿，人仍然负责检查、搬运和更新。</p><p>AWS Quick 展示的流程更直接。代理可以持续更新数据，回复评论并执行可追踪的编辑。用户仍能看到代理的工作位置，审批和纠错也因此保留了明确对象。</p><p>我的判断很明确：<span class="hl">代理型办公软件的核心变化，是把操作步骤交给代理，让员工管理结果和例外。</span></p><p>这会改变文档在组织里的作用。销售名单不再只是静态表格，代理可以持续维护。演示文稿可以先由代理整理内容，再由人调整判断。文档评论也不必等人逐条处理。</p><p>但这里有一个容易被忽略的问题。代理保存的是历史版本，人承担的是结果责任。谁批准外部报价，谁确认合同信息，谁决定哪些数据可以自动更新？界面里出现光标，只能说明代理正在工作，无法替企业解决责任归属。</p><blockquote><p>Quick 的光标会显示代理当前的工作位置，可追踪编辑则让修改留下来源明确的记录。</p></blockquote><p>缺少权限设计时，代理越能干，风险越集中。</p><h2 id="亚马逊为什么自己做办公应用"><a class="markdownIt-Anchor" href="#亚马逊为什么自己做办公应用"></a> 亚马逊为什么自己做办公应用</h2><p>亚马逊有 AWS、企业客户和现成的 AI 代理能力，做办公应用并不难。更关键的是，它能把这些能力接到同一套企业服务里。问题也在这里。办公套件天然要求长期积累文件、模板、权限和协作习惯。亚马逊可以快速提供功能，却无法靠发布速度建立完整的使用惯性。</p><p>这正是我对“亚马逊将颠覆办公软件”的说法保持怀疑的地方。代理进入文件编辑只是第一步。迁移旧文档、保留复杂权限、适应不同部门的工作方式，都需要时间。</p><p>亚马逊的优势也很明确。它可以直接服务已有企业客户，也能把代理能力放进熟悉的 AWS 环境。它不必复制所有办公软件功能，只需先接管员工最频繁的任务。</p><blockquote><p>AWS Quick 于 2025 年 10 月推出，已包含代理、工作流自动化和生成式 AI 聊天机器人。</p></blockquote><p>这可能是一条不同路线。办公软件不靠完整胜出，而靠代理成为默认操作层。人仍然使用文档和表格，只是越来越频繁地把执行交给代理。</p><p>我更关心代理能否可靠地接入企业系统。它需要读取业务数据，调用内部流程，还要遵守权限规则。任何一个环节出错，影响都会从文档扩到流程。</p><p>这和我 2022 年写的《0. 低代码》有重合。那篇文章把低代码理解为用更少代码交付应用，让开发者不用逐项手工完成工作。代理正在把这条路线推向业务应用层。生成代码只是其中一种输出，直接修改文档、维护数据和推动流程更重要。</p><h2 id="代理改写边界也放大旧问题"><a class="markdownIt-Anchor" href="#代理改写边界也放大旧问题"></a> 代理改写边界，也放大旧问题</h2><p>我到现在也没搞明白，办公软件的最终形态会不会仍然保留今天熟悉的工具栏和文件结构。文档、表格、演示文稿也许会留下，但员工打开它们的目的会改变。人会更多检查目标、权限和结果，编辑动作则交给代理。</p><p>这也让“代理替人工作”有了更严格的含义。自动化过去依赖预设规则，错误通常来自规则配置。代理会理解上下文、选择工具并改变状态。错误可能来自模型判断，也可能来自它获得的权限。</p><p>我关心的是能否追溯。谁发起任务，代理读取了什么，它依据哪些内容完成修改，异常由谁处理。记录越清楚，代理才越适合进入正式流程。记录若只剩一段聊天摘要，企业很难追责。</p><p>开放性问题留在这里：当员工不再亲手修改每一份文档，办公软件的核心资产会变成文件本身，还是一套可信、可控、可复盘的代理执行系统？</p>]]></content>
+    
+    
+    <summary type="html">亚马逊绕过办公套件，直接争夺代理入口 亚马逊推出 Quick Docs、Quick Sheets 和 Quick Slides，这组产品说明它不愿只给现有办公软件加一个聊天框。 三款应用属于 AWS Quick。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
   
   <entry>
     <title>机器人AI基座模型融资潮开启</title>
@@ -395,48 +437,6 @@
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Agent记忆的苦涩教训是别急着压缩</title>
-    <link href="https://nilw.rm-rf.ink/AI/ff1f1bf8.html"/>
-    <id>https://nilw.rm-rf.ink/AI/ff1f1bf8.html</id>
-    <published>2026-12-06T01:00:00.000Z</published>
-    <updated>2026-12-06T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="一个反直觉的结论"><a class="markdownIt-Anchor" href="#一个反直觉的结论"></a> 一个反直觉的结论</h2><p>Hatchery 团队在 12 月 2 日发了一篇文章，标题是《The bitter lesson for agent memory》。他们把标题里的「苦涩教训」落到了一个很具体的做法上：让 Agent 自己跑 SQL 查询和全文检索，去翻自己的原始事件日志。</p><p><span class="hl">结论是：不做任何编码和固化，只保留原始日志让模型自己搜，在全部主要记忆基准上打平或超过那些精心设计的记忆系统。</span></p><p>我最初以为这又是一篇「检索比存储重要」的观点文。读下去才发现，它是一次带着成本的实测。</p><blockquote><p>DolphinBench 上原始日志方案拿到 85.7% 准确率、单次成本 4.73 美元；Graphon 是 84.0%、11.84 美元；Mem0 只有 70.7%，却要 96.21 美元。</p></blockquote><p>同一份工作里，记忆系统的复杂度被推到了对比的另一端。</p><h2 id="他们的测试是怎么搭的"><a class="markdownIt-Anchor" href="#他们的测试是怎么搭的"></a> 他们的测试是怎么搭的</h2><p>作者选了 5 个基准，横跨不同历史类型与规模。DolphinBench 是 600 个任务、约 50 万 token 的对话；LongMemEval V1 分小规模（约 11.5 万）和大规模（约 150 万）两档，各 500 个问题；LongMemEval V2 是 451 个带截图的网页与企业轨迹问题；BEAM 从 10 万到 1000 万 token 分 4 档；Continual Learning Bench 是 40 个有状态的 SQL 轨迹片段，中间还带一次表结构迁移。</p><p>跑模型也拉满了：OpenAI 一侧用 GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Luna 三个档位，Continual Learning Bench 上另加 Anthropic 的 Opus 5.5、Sonnet 5.5、Haiku 5.5。</p><p>这个测试设计里最关键的一点，是检索方式被换掉了。他们的日志方案只暴露几个只读工具：列会话、按 FTS5 全文搜、按序号读原始回合、跑只读 SQL 查询。模型自己决定搜什么、搜到哪一条为止。</p><blockquote><p>记忆系统的价值判断标准，从「存得准不准」变成了「搜索一次要花多少钱、找得到找不到」。</p></blockquote><h2 id="强模型让压缩更不划算"><a class="markdownIt-Anchor" href="#强模型让压缩更不划算"></a> 强模型让压缩更不划算</h2><p>作者的结论之一是：这种方案的优势随模型能力上升而放大。原始日志方案在 DolphinBench 上从 GPT-6 Luna 的 87.2%（2.47 美元）涨到 GPT-6.1 Terra 的 90.5%（20.32 美元），再到 GPT-6.1 Sol 的 93.8%（36.38 美元）。</p><p>在 BEAM 上，从 Luna 换到 Sol 分别带来 6.4、9.9、13.8 个百分点的提升，10M 那一档从 53.2% 走到 67.0%。</p><p><span class="hl">模型越强，直接从原始日志里找信息的效率越高，提前压缩的价值就越低。</span></p><p>我以前做 mem-md 时，召回命中率约 9%，我把这个数字当成「检索层还不够好」。按这套实验的思路，问题可能出在更早一步：我压缩得太早，信息在还没被提问之前就已经丢了。</p><p>具体例子是 Continual Learning Bench 里的一道题，要在库存数据库里找电子产品的平均偏差，陷阱是迁移之后相关表有 3 个价格列。Sonnet 5.5 即使带着日志和 wiki，也用了 4 次数据库查询还答错，它的笔记里没记下该看迁移后的哪一列。Opus 5.5 只用原始日志，1 次查询就答对——它在事件日志里搜到 <code>prc_v2</code> 出现在第 67 到 68 个位置附近，然后直接去读迁移后的那一段尾部。</p><h2 id="固化不是免费的"><a class="markdownIt-Anchor" href="#固化不是免费的"></a> 固化不是免费的</h2><p>作者也测了「睡眠期整理」这一层：在任务之间跑一个反思循环，让做梦 Agent 根据事件日志和任务反馈生成笔记与 wiki。结果分化得很厉害。</p><p>小模型从中受益，Sonnet 5.5 加 0.227，Haiku 5.5 加 0.134，GPT-6 Luna 加 0.118。到了强模型，加益基本消失：GPT-6.1 Sol 只剩 0.039，GPT-6.1 Terra 是负 0.004，Opus 5.5 是负 0.011。</p><blockquote><p>强模型自己就能从原始日志里重建出需要的东西，wiki 这层脚手架就成了负担。</p></blockquote><p>在有状态任务上，原始日志单独用就把无状态基线翻了一倍左右，Opus 5.5 的平均奖励从 0.422 提到 0.768，GPT-6.1 Terra 从 0.282 提到 0.727。</p><p>我过去写《办公 Agent 的终局不是模型，而是意图工程》（2026-11-20），重点放在任务拆解。那篇的核心判断依然成立：Agent 得先知道用户想做什么，才能把目标拆成可执行、可验证的步骤。这篇补的是更前面一层——意图要匹配上下文，前提是那些上下文真的还在。</p><h2 id="我会怎么改自己的做法"><a class="markdownIt-Anchor" href="#我会怎么改自己的做法"></a> 我会怎么改自己的做法</h2><p>作者给出的设计是一个分层结构：L0 是热缓存，按访问频率定容，零跳命中；L1 是索引层，指向事件日志的一跳指针；L2 是事件日志本身，无损、容量不限。</p><p>这个思路和我现在的做法方向相反。我是把原文压成向量再检索，属于把 L2 的内容提前搬进了 L1。搬到 L1 的那一刻，就丢掉了原文里那些当时看着无关、后来才被问到的东西。</p><p>我到现在也没完全想清楚，9% 这个数字里有多少是检索层的问题，有多少是压缩环节的损失。但有一点可以先动手：把原始文件保留成可全文检索的一层，把现在的向量召回退化成兜底，而不是主线。</p><p>记忆架构补上了意图工程之前的那一层。下一轮 Agent 竞争会不会围绕记忆架构展开，我目前还不敢下结论，但至少检索的成本结构这件事，已经有了别人实测过的价格表。</p>]]></content>
-    
-    
-    <summary type="html">一个反直觉的结论 Hatchery 团队在 12 月 2 日发了一篇文章，标题是《The bitter lesson for agent memory》。他们把标题里的「苦涩教训」落到了一个很具体的做法上：让 Agent 自己跑 SQL 查询和全文检索，去翻自己的原始事件日志。</summary>
-    
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>日元贬值揭开政策可信度危机</title>
-    <link href="https://nilw.rm-rf.ink/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E/ecd858ab.html"/>
-    <id>https://nilw.rm-rf.ink/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E/ecd858ab.html</id>
-    <published>2026-12-06T01:00:00.000Z</published>
-    <updated>2026-12-06T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="加息信号没能托住日元市场开始怀疑政策边界"><a class="markdownIt-Anchor" href="#加息信号没能托住日元市场开始怀疑政策边界"></a> 加息信号没能托住日元，市场开始怀疑政策边界</h2><p>日本央行行长植田和男释放了12月加息信号，日元却继续走弱。美元兑日元本周突破160，并迅速升至161。这个结果改变了市场对政策的定价。</p><p>我最初把重点放在日本央行能否加息。<span class="hl">野村仍预测12月加息25个基点，并预计2027年3月再加息一次，政策利率将升至1.75%。</span>这组预期已经相当明确。</p><p>可市场没有为这份确定性支付溢价。原因也很直接。植田和男周一在讲话中说，央行会在每次会议上「包括下一次会议」作出适当的政策决定——野村认为这是加息会议前常见的措辞，构成对12月加息的明确预告。可美国这边，本周公布的ISM制造业、JOLTS职位空缺和建筑支出等数据偏强，美元进一步走强，美元兑日元自11月中旬以来首次突破160，随后迅速升至161。日本央行要同时对抗美元趋势和美日利差，单靠一次口头预告很难扭转资金流向。</p><blockquote><p>美元兑日元站上161，植田和男的加息预告仍没能改变方向。</p></blockquote><p>这也改变了我对“日本央行掌握汇率节奏”的看法。它能决定日本利率，却无法单独决定美元强弱。政策可信度开始接受两场考试：能否加息，能否让市场相信加息足以守住汇率。</p><h2 id="美日的策略从联合行动转向隐性默许"><a class="markdownIt-Anchor" href="#美日的策略从联合行动转向隐性默许"></a> 美日的策略从联合行动转向隐性默许</h2><p>当前最关键的判断，是美国愿意让日本单独干预，却未必愿意再次联合行动。野村认为，美方似乎已为日本财务省单独干预汇市开了绿灯，美元兑日元触及165之前，日本可能获得行动空间。</p><p>这比一句口头支持更实际。它把联合行动的门槛，与单独行动的许可拆开了。</p><p>片山皋月与贝森特会谈后，双方称“对汇率问题有着相同的认识”，并表示将“对偏离基本面的走势采取果断行动”。可汇价仍站在161上方。市场不接受模糊承诺，只看资金是否进场。</p><blockquote><p>4月日美线上会谈几乎未提干预，日本随后仍三度入市，合计3.9万亿日元（约249亿美元）。</p></blockquote><p>这也解释了美国为何保持克制。贝森特一直把汇率当作缓解长端美债收益率上行的工具，却没有对日元空头发出7月至9月那样的强硬警告。若美国此时加入干预，还要承担美元进一步走弱的成本。</p><p>但这并非确认美国不会干预。野村提醒，贝森特仍可能突然释放鹰派信息，其表态影响力也高于日本货币当局的口头干预。</p><p>美债收益率正在提供这种诱因。<span class="hl">自1月22日（美联储汇率检查前一日）以来，10年期和30年期美债收益率分别上行77个基点和53个基点；自7月30日（日美联合干预前一日）以来，又分别上行34个基点和15个基点。</span>美元若继续走强，会压低这些收益率。贝森特也许还没有必要出手。</p><h2 id="亚洲资产的麻烦在重新定价"><a class="markdownIt-Anchor" href="#亚洲资产的麻烦在重新定价"></a> 亚洲资产的麻烦在重新定价</h2><p>日元跌破161，风险已经从单一汇率问题扩散到亚洲资产。美元融资成本上升，套息交易的风险回报比恶化，进口通胀压力也会回到日本央行面前。</p><p>我更在意的不是161这个整数，而是市场是否开始怀疑日本当局的干预意愿。只要美元兑日元能在口头警告后继续上行，政策边界就会通过价格一点点后退。</p><p>亚洲央行的选择也因此变难。若跟随加息，资金成本上升。若少加息，本币可能继续承受卖压。若用外汇储备防守，干预规模又会被市场提前识别。</p><blockquote><p>日本的单独干预只能改变速度，美元周期决定方向。美国是否配合，决定市场把161看成偶然，还是看成新起点。</p></blockquote><p>下周的看点集中在三处。日本这边，周二公布10月每月劳动调查，野村预计工资增长稳健，维持市场对12月加息的定价；周一公布第三季度GDP二次预估；10月国际收支数据用来观察资金是否回流日本。美国这边，FOMC预计周三加息25个基点，关键在美联储对2027年政策利率预测中值的上调幅度，以及主席Warsh在记者会上如何描述金融条件收紧；周四公布11月CPI，周五看理事Waller怎么更新观点——他11月曾表示支持加息50个基点。</p><blockquote><p>野村给出的下周美元兑日元预测区间是158.00至163.00，近期主要在160至162之间波动。</p></blockquote><p>日本央行用25个基点证明加息决心，美国财政部用态度证明行动边界。</p><p>我到现在也没搞明白，最终会不会有一场更强的联合干预。更现实的问题已经出现：投资者还会不会相信，161上方留下的每一次口头警告都具有约束力。</p>]]></content>
-    
-    
-    <summary type="html">加息信号没能托住日元，市场开始怀疑政策边界 日本央行行长植田和男释放了12月加息信号，日元却继续走弱。美元兑日元本周突破160，并迅速升至161。这个结果改变了市场对政策的定价。 我最初把重点放在日本央行能否加息。 野村仍预测12月加息25个基点，并预计2027年3月再加息一次，政策利率将升至1.75%。</summary>
-    
-    
-    
-    <category term="宏观经济" scheme="https://nilw.rm-rf.ink/categories/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E/"/>
-    
-    
-    <category term="宏观经济" scheme="https://nilw.rm-rf.ink/tags/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E/"/>
     
   </entry>
   
