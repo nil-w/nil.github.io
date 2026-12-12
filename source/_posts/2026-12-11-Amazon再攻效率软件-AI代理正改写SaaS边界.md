@@ -1,12 +1,13 @@
 ---
 title: Amazon再攻效率软件，AI代理正改写SaaS边界
-date: 2026-12-11 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: f126faa4
+date: 2026-12-11 09:00:00
 ---
 
 ## 亚马逊绕过办公套件，直接争夺代理入口
