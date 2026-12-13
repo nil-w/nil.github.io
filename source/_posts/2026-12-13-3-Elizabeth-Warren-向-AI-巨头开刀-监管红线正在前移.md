@@ -1,12 +1,13 @@
 ---
 title: Elizabeth Warren 向 AI 巨头开刀，监管红线正在前移
-date: 2026-12-13 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: 3ccfd569
+date: 2026-12-13 09:00:00
 ---
 
 ## 监管红线前移会先改写AI公司的成本结构
