@@ -1,12 +1,13 @@
 ---
 title: Stack Overflow否认衰亡背后是AI时代的知识价值重估
-date: 2026-12-15 09:00:00
 categories:
   - 技术
 tags:
   - 技术
 toc: true
 comments: true
+abbrlink: b63c3fdd
+date: 2026-12-15 09:00:00
 ---
 
 ## Stack Overflow 的问题不只是流量下降
