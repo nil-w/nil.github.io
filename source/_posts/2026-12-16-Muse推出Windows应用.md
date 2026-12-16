@@ -1,12 +1,13 @@
 ---
 title: Muse推出Windows应用
-date: 2026-12-16 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: 2ef5f51e
+date: 2026-12-16 09:00:00
 ---
 
 ## 桌面入口会直接改写AI应用的分发逻辑

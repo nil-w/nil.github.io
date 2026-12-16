@@ -1,12 +1,13 @@
 ---
 title: Hacker News变慢意味着技术信息价值正在重排
-date: 2026-12-16 09:00:00
 categories:
   - 技术
 tags:
   - 技术
 toc: true
 comments: true
+abbrlink: 3caba03f
+date: 2026-12-16 09:00:00
 ---
 
 ## 速度下降只是表象，讨论权正在重新分配
