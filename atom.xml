@@ -6,7 +6,7 @@
   <link href="https://nilw.rm-rf.ink/atom.xml" rel="self"/>
   
   <link href="https://nilw.rm-rf.ink/"/>
-  <updated>2026-12-15T01:00:00.000Z</updated>
+  <updated>2026-12-16T01:00:00.000Z</updated>
   <id>https://nilw.rm-rf.ink/</id>
   
   <author>
@@ -15,6 +15,69 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Hacker News变慢意味着技术信息价值正在重排</title>
+    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/3caba03f.html"/>
+    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/3caba03f.html</id>
+    <published>2026-12-16T01:00:00.000Z</published>
+    <updated>2026-12-16T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="速度下降只是表象讨论权正在重新分配"><a class="markdownIt-Anchor" href="#速度下降只是表象讨论权正在重新分配"></a> 速度下降只是表象，讨论权正在重新分配</h2><p>Hacker News 变慢，可能只是服务器和网络的一次波动。更值得关注的是，开发者的注意力开始从“抢到最新消息”转向“判断哪条消息值得讨论”。</p><p>12 月 16 日 09:02，一位用户发帖描述近期浏览 HN 时出现明显延迟。他还怀疑 AI 工具和抓取程序增加了站点负担。这条讨论获得了 175 Points 和 96 条评论。</p><blockquote><p>这组数字至少证明一件事：读者仍在认真讨论 HN 变慢，争议没有停在“是不是我本地网络出了问题”。</p></blockquote><p>我最初也倾向于把它理解成性能问题。页面加载慢、接口响应慢、数据库承压，这些都能解释几天的卡顿。可讨论展开后，我看到另一个更难验证的问题：提交速度、评论速度和信息抵达速度，原先可能共用同一套注意力机制。</p><p>今天的技术内容生成得太快。AI 可以批量整理摘要、翻译帖子、聚合同类新闻。一个链接在进入讨论区之前，可能已经被多个客户端读取、摘要和转发。原始信息的抵达速度因此提高，人的阅读速度却没有同步变化。</p><p>这会让 HN 显得更拥挤。首页里的每一条都更新得很快，开发者却未必能多理解一个问题。速度指标可能继续增长，讨论深度却由另一套规则决定。</p><h2 id="抢得快已经不够评论质量决定信息价值"><a class="markdownIt-Anchor" href="#抢得快已经不够评论质量决定信息价值"></a> 抢得快已经不够，评论质量决定信息价值</h2><p>在 HN 上，先看到不等于先理解。<span class="hl">提交者争夺的是几分钟内的曝光，评论者却要判断事实、补充经验，再决定是否值得留下 80 个字符的长评。</span></p><p>搜索结果里已经出现了面向 HN 的实时中文摘要、每日 AI 论文整理和 HN 高赞评论聚合。它们解决的是速度问题。用户不必自己逐页翻阅，十几分钟就能得到一轮筛选结果。</p><p>这类工具会提高信息处理效率，也会改变社区讨论的入口。更多人可能先读到摘要，再决定要不要进入原帖。进入原帖的人变少，评论区的读者构成也可能随之变化。</p><p>我自己的阅读习惯已经很依赖摘要。<span class="hl">我的 mem-md 召回命中率约 9%，所以我一直在补一个很朴素的缺口：读到过的信息如何再次找到。</span>摘要能压缩入口，却无法替代评论里的反驳、补充和失败案例。</p><p>《维基百科清理AI生成文本，标志内容信任机制重建》讨论过一个很接近的问题。清理流程可以复制，最终判断仍要交给人。HN 的摘要产品也会遇到同样边界。摘要负责告诉读者“发生了什么”，无法自行证明这段信息为何值得信任。</p><blockquote><p>如果一条消息只留下结论，剩下 96 条评论可能比原帖更能解释它。</p></blockquote><p>我更愿意把评论区视为信息的一部分。提交本身提供问题，评论提供证据等级、适用边界和反对意见。社区变慢若意味着评论者不再急着表态，信息总质量可能反而上升。</p><h2 id="抓取不是唯一变量注意力分配机制更关键"><a class="markdownIt-Anchor" href="#抓取不是唯一变量注意力分配机制更关键"></a> 抓取不是唯一变量，注意力分配机制更关键</h2><p>把变慢全部归因于 AI 抓取，证据还不够。抓取会增加服务器压力，也会挤占注意力和页面曝光。原始帖子的作者提到，HN 对工具和抓取程序一向宽松，他担心这种宽松最终会破坏浏览体验。</p><p>但服务变慢和技术信息贬值之间，没有一条直接因果链。服务器响应速度、商品列表展示速度、讨论增长速度，是三件不同的事。把它们揉成“社区变慢”，很容易错过真正发生的重排。</p><p>《黄仁勋致员工信风波暴露AI领袖权力新边界》对应的 HN 讨论帖编号为 50418016，Points 达到 294。热点本身不能证明事实成立，却说明公众会花数百个赞和大量评论检查权力关系。</p><p>技术社区过去常按提交速度分配注意力。现在发布门槛下降，读者的筛选能力变得稀缺。真正稀缺的资源不再是链接，而是让一个链接获得认真检查的时间。</p><p>这会改变内容生产者的策略。抢首发仍有价值，但可复述的结论很快就会失去优势。能够持续补充证据、接受反驳并修正观点的讨论，可能获得更长的生命周期。</p><blockquote><p>对 HN 来说，速度下降未必是损失。它也可能迫使提交者少发一点，让评论者多说一点。</p></blockquote><p>开放性问题是：如果 HN 的服务器最终恢复速度，注意力已经发生的变化会不会留下？届时我们看到的也许仍是一个加载很快的站点，只是每条评论更难获得、讨论更同质、摘要工具占据更多入口。那会叫“快”，还是另一种形式的慢？</p>]]></content>
+    
+    
+    <summary type="html">速度下降只是表象，讨论权正在重新分配 Hacker News 变慢，可能只是服务器和网络的一次波动。更值得关注的是，开发者的注意力开始从“抢到最新消息”转向“判断哪条消息值得讨论”。 12 月 16 日 09:02，一位用户发帖描述近期浏览 HN 时出现明显延迟。他还怀疑 AI 工具和抓取程序增加了站点负担。</summary>
+    
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>AI交易平台的核心不是荐股而是执行能力</title>
+    <link href="https://nilw.rm-rf.ink/AI/245ee19.html"/>
+    <id>https://nilw.rm-rf.ink/AI/245ee19.html</id>
+    <published>2026-12-16T01:00:00.000Z</published>
+    <updated>2026-12-16T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="ai先要学会听懂交易意图"><a class="markdownIt-Anchor" href="#ai先要学会听懂交易意图"></a> AI先要学会听懂交易意图</h2><p>交易平台里的AI，第一项工作是理解用户到底想做什么。Public正在为带AI能力的交易平台Public Pro开放候补名单。用户可以直接告诉AI助手，自己想查看哪些股票、关注哪些趋势指标，还能让它生成自定义交易工具。</p><p>Public给出的例子很具体。用户可以要求AI助手“create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest”。AI随后生成一个模块，放进可自定义的交易面板。</p><p>这比单纯回答“特斯拉怎么样”多了一层。系统需要把自然语言拆成数据查询、筛选规则和图表组件。它还得理解“异常成交量”“未平仓量大幅增加”这些描述，并把结果持续更新。</p><p>我最初以为AI交易平台的核心会是预测涨跌。看完这个案例，我的判断变了。多数交易问题很难压成一个买卖结论。用户真正需要的是一张围绕自己问题组织的面板。</p><p><code>&lt;span class=&quot;hl&quot;&gt;AI进入交易的第一道门槛，是把模糊意图变成可执行的数据任务。&lt;/span&gt;</code></p><p>这里也有明显风险。用户说“异常”时，平台必须知道异常相对于哪个范围。相对过去20天？相对同类期权？相对当前成交量？</p><blockquote><p>生成热力图只完成了半程。筛选阈值、更新时间、异常口径，缺一项都会改变结果。</p></blockquote><p>生成式AI适合处理表达层，确定性代码适合处理计算层。两者组合起来，才可能形成可用的分析工具。让模型直接计算价格、持仓和风险指标，可靠性会明显下降。</p><h2 id="执行能力决定工具能否留下用户"><a class="markdownIt-Anchor" href="#执行能力决定工具能否留下用户"></a> 执行能力决定工具能否留下用户</h2><p>分析面板做出来之后，平台还要处理订单、成交状态、撤单、权限和异常恢复。这些环节直接影响资金，却不适合交给聊天模型自由发挥。</p><p>Public Pro强调创建自定义交易工具。这个方向比固定功能更有想象力。交易者可以按照自己的方法搭建指标、筛选器和面板，再把研究结果接入交易流程。</p><p>不过，“自定义”会增加操作风险。用户可能写下含糊条件，也可能给出互相冲突的规则。平台需要展示实际生成的逻辑，让用户确认每个动作的范围。</p><p>执行层还必须保留清晰的边界。模型可以生成订单草稿，提交动作则需要明确确认。已有仓位、可用资金、交易时段和账户权限，都要进入检查流程。</p><p><code>&lt;span class=&quot;hl&quot;&gt;交易产品的完成度取决于最后一公里：信号能否变成订单，订单能否被解释，失败能否被恢复。&lt;/span&gt;</code></p><p>这也会改变团队分工。传统交易工具重视固定表格、指标和策略模板。AI产品还需要意图解析、工具调用、结果校验和状态反馈。</p><p>我的工作长期围绕低代码平台、权限管理、流程引擎和表单中心。交易场景虽然专业，结构却相通。表单收集输入，流程推进任务，权限决定谁能操作。</p><blockquote><p>一个会生成代码的模型固然吸引眼球。一个能审计、能撤销、能恢复的交易流程，才适合承接真实资金。</p></blockquote><p>独立开发者也可以从这里切入。公开市场数据接口、期权数据、风险计算、回测工具都容易分别找到。难的是把它们组合成完整执行链。</p><p>我正在推Hermes Atlas知识库，方向也是信息差套利。眼前仍有3个问题没有答案：解决什么问题、谁付钱、怎么收钱。AI交易领域的独立开发机会，同样绕不开这三个问题。</p><h2 id="风控必须独立于ai判断"><a class="markdownIt-Anchor" href="#风控必须独立于ai判断"></a> 风控必须独立于AI判断</h2><p>AI可以扩大交易者的信息处理能力，也会放大错误速度。普通软件出错，通常能撤销。自动交易出错，损失可能在几秒内形成。</p><p>因此，风险控制需要独立于模型。仓位限制、价格保护、异常波动暂停、重复下单拦截，都应该由确定性的规则系统负责。模型可以提出操作建议，不能绕过这些约束。</p><p>Public加入AI能力的方向很明确。它也在把AI从聊天窗口移向仪表盘和工具生成。数字券商正在争夺下一层交互入口。传统行情列表仍然存在，但自然语言会成为新的控制方式。</p><p>问题也随之出现。生成代码容易解释，执行代码难解释；展示一个指标容易证明，展示一次订单为何被拒很难。很多平台会先做好前者，因为它更像AI。后者才决定用户是否敢长期使用。</p><p><code>&lt;span class=&quot;hl&quot;&gt;风控不是交易流程末尾的弹窗，它应该拥有否决AI操作的实际权限。&lt;/span&gt;</code></p><p>系统还需要留下审计记录。用户应该知道哪个指标由什么规则生成，数据来自哪里，订单何时提交，又被哪项限制拦截。</p><blockquote><p>模型负责扩大选择空间，规则负责压缩危险空间。没有第二层，第一层越强，风险越高。</p></blockquote><p>这让我想到《多智能体攻破P与NP仍缺可靠验证》。那篇文章讨论的核心也是验证。多智能体可以并行探索候选答案，但缺少可靠验证器，答案数量增加也不会自动带来可信结果。AI交易也一样，更多信号只会增加待验证的选择。</p><p>AI会重塑交易面板、研究流程和订单草稿。真正形成产品差异的部分，将是这些能力能否稳定进入执行环节。独立开发者的机会也在这里：别只做一个会解释行情的聊天框，去解决信号确认、风险拦截和异常恢复。</p><p>未来最有价值的交易AI，也许不会替用户决定下一笔交易。它会让每笔交易的理由、执行路径和失败边界都更清楚。</p>]]></content>
+    
+    
+    <summary type="html">AI先要学会听懂交易意图 交易平台里的AI，第一项工作是理解用户到底想做什么。Public正在为带AI能力的交易平台Public Pro开放候补名单。用户可以直接告诉AI助手，自己想查看哪些股票、关注哪些趋势指标，还能让它生成自定义交易工具。 Public给出的例子很具体。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Muse推出Windows应用</title>
+    <link href="https://nilw.rm-rf.ink/AI/2ef5f51e.html"/>
+    <id>https://nilw.rm-rf.ink/AI/2ef5f51e.html</id>
+    <published>2026-12-16T01:00:00.000Z</published>
+    <updated>2026-12-16T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="桌面入口会直接改写ai应用的分发逻辑"><a class="markdownIt-Anchor" href="#桌面入口会直接改写ai应用的分发逻辑"></a> 桌面入口会直接改写AI应用的分发逻辑</h2><p>Meta 把 Muse 推上 Windows，模型能力只是起点，桌面入口才决定它能走多远。</p><p>Muse 是一款 AI Agent。它的价值不只在回答问题，还在于能否读取文件、操作应用、跨应用完成任务。网页聊天框能承载问答，却很难稳定承接连续操作。独立应用因此多出一层价值：系统权限、文件访问和后台任务。</p><p>Meta 已经开始补这块能力。<span class="hl">Muse 的 Windows 应用已在 Microsoft Store 上架，支持 x64 与 ARM64 设备。</span>它是完整的 Windows 应用，并非渐进式网页应用。用户还可以自行授予应用使用电脑的权限，权限并非强制开启。</p><p>这次发布的时间也值得记录。Meta 在 2026 年 10 月承诺 Windows 版即将到来，实际正式上线已经过去数月。更早的 Mac 版在 9 月推出，距 Muse 本身发布只晚了一点多周。</p><blockquote><p>Windows 版支持 x64 和 ARM64，权限授权由用户决定。</p></blockquote><p>我看到这个消息后，第一反应是：Meta 终于把 Muse 从网页搬进了桌面。第二个反应更重要。桌面应用正在成为 AI Agent 补足模型能力的一种产品形态，模型公司也因此获得新的分发渠道。</p><h2 id="muse争夺的是任务执行权"><a class="markdownIt-Anchor" href="#muse争夺的是任务执行权"></a> Muse争夺的是任务执行权</h2><p><span class="hl">《AI Agent自建应用折射平台入口争夺战》（2026）里写过，Agent 一旦替用户订餐、购物和处理事务，交互入口就会从平台界面转移到对话框。</span>Muse 的 Windows 版把这件事又往前推了一步。对话框负责表达意图，桌面应用负责取得结果。</p><p>这两层不能混在一起。模型可以写邮件，却未必能访问本地附件。模型可以理解操作步骤，却未必能稳定调用多个应用。独立开发者也可以先用成熟模型完成推理，再把文件、浏览器和本地工具接起来。</p><p>对独立开发者来说，这比单纯更换模型更现实。模型能力受限于训练、算力和服务稳定性，桌面入口却能通过系统权限增加可执行动作。用户安装应用，也意味着授予了明确的操作范围。</p><p>但入口不会自动带来收入。权限越宽，信任成本越高。应用一旦误删文件、发送错误消息，用户首先追问的通常不是模型为何出错，而是应用为什么能碰到这些数据。</p><p>我关注的另一个问题是权限说明能否说人话。授权电脑使用权限，至少要让用户知道它会看哪些文件、能否静默运行、每次操作是否需要确认。若所有权限都藏在一个按钮后面，桌面入口只会放大风险。</p><blockquote><p>可选权限降低了安装阻力，却没有替开发者回答“能做什么”。</p></blockquote><h2 id="独立应用仍有机会绕开模型公司的入口"><a class="markdownIt-Anchor" href="#独立应用仍有机会绕开模型公司的入口"></a> 独立应用仍有机会绕开模型公司的入口</h2><p>Muse 的进入会让桌面应用更热闹，也会让独立开发者承受更直接的分发压力。模型公司掌握模型、更新和品牌，操作系统商店又掌握安装入口。夹在中间的开发者，要同时证明自己的模型足够好，还要证明界面和流程值得长期保留。</p><p>我暂时没想清楚，Muse 这类应用最终会停在通用助手，还是变成少数任务的专用工具。通用助手覆盖文件、搜索和写作，看起来入口很宽。专用工具只处理剪映工程、表格核对或代码迁移，权限反而更容易收窄，用户也更容易判断它是否可靠。</p><p>桌面应用的竞争结果，很可能取决于任务边界，而非模型参数。模型不断接近，独立开发者必须留下模型之外的部分：专有数据、流程知识、权限控制和稳定反馈。</p><p>这和我今年做一人公司的体会一致。我还在寻找“解决什么问题、谁付钱、怎么收钱”，没有理由假装自己已经找到答案。但我能确认，单靠模型能力很难成为产品。模型提供通用答案，桌面应用则必须绑定一个具体任务。</p><blockquote><p>Microsoft Store 提供下载入口，Windows 11 is designed for secure and flexible work。</p></blockquote><p>Muse 上架 Windows，证明了一条可行路径。模型公司可以借桌面入口接近用户，独立开发者也能用相同方式展示执行能力。真正的筛选条件只有一个：用户是否愿意长期留下，并允许它继续工作。</p><p>下一步会出现在哪里？也许就在 Muse 开始接管第一个真实任务之后。</p>]]></content>
+    
+    
+    <summary type="html">桌面入口会直接改写AI应用的分发逻辑 Meta 把 Muse 推上 Windows，模型能力只是起点，桌面入口才决定它能走多远。 Muse 是一款 AI Agent。它的价值不只在回答问题，还在于能否读取文件、操作应用、跨应用完成任务。网页聊天框能承载问答，却很难稳定承接连续操作。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
   
   <entry>
     <title>Stack Overflow否认衰亡背后是AI时代的知识价值重估</title>
@@ -370,69 +433,6 @@
     
     
     <category term="宏观经济" scheme="https://nilw.rm-rf.ink/tags/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>AI Agent自建应用折射平台入口争夺战</title>
-    <link href="https://nilw.rm-rf.ink/AI/e885a4ef.html"/>
-    <id>https://nilw.rm-rf.ink/AI/e885a4ef.html</id>
-    <published>2026-12-12T01:00:00.000Z</published>
-    <updated>2026-12-12T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="平台掌握入口自建应用争夺分发权"><a class="markdownIt-Anchor" href="#平台掌握入口自建应用争夺分发权"></a> 平台掌握入口，自建应用争夺分发权</h2><p>Agent一旦替用户订餐、购物和处理事务，用户接触的服务会从平台界面转移到对话框。WhatsApp 已经感受到这种变化。Instinct 并非唯一被推出 WhatsApp 的 AI Agent，Twin 这样的初创公司同样面临这种处境。</p><p>这说明平台与自建应用的竞争，已经从模型能力延伸到交易入口。平台拥有账号、支付、消息和商家网络，自建应用则试图直接理解意图，再替用户完成动作。</p><p>我最初把 Instinct 的融资看成个人助理赛道的热度信号。<span class="hl">2026年10月10日，Instinct宣布完成10亿美元C轮融资，估值达100亿美元。</span><span class="hl">10月1日的信息显示，它可以通过电话、邮箱和电脑执行预订、购物等任务，年化GMV超10亿美元。</span></p><blockquote><p>10亿美元C轮融资、100亿美元估值、10亿美元年化GMV。</p></blockquote><p>数字放在一起，Instinct 的商业想象力就很清楚了。它卖的是行动结果，而不是另一个聊天窗口。用户给出目标，系统调用应用和设备完成任务。</p><p>这也解释了它为何会碰到 WhatsApp 的边界。平台希望用户留在消息、社交和支付体系里，个人 Agent 则希望把消息变成一个指令入口。入口位置一旦改变，平台掌握的交易数据、分发能力和商家关系都会被重新分配。</p><h2 id="自建应用卖的是任务完成率"><a class="markdownIt-Anchor" href="#自建应用卖的是任务完成率"></a> 自建应用卖的是任务完成率</h2><p>Instinct 的定位很直接：它理解你的工作，并跨应用和设备采取行动。产品价值取决于任务是否完成，而非回答是否流畅。</p><p>这和《办公 Agent 的终局不是模型，而是意图工程》（2026-11-20）里的判断一致。办公 Agent 能否开工，取决于系统能否把需求拆成可执行、可验证的步骤。个人助理同样如此。预订成功、购物完成、邮件发出，才是用户愿意付费的结果。</p><p>自建应用要摆脱平台依赖，至少要解决三个问题。第一，模型和记忆是否足够理解用户。第二，权限是否允许它跨应用执行。第三，失败之后能否恢复或退款。任何一环缺失，Agent 都只能提供建议。</p><blockquote><p>从“回答我”到“替我完成”，中间隔着权限、支付、交付和售后。</p></blockquote><p>商业模式的分界线也随之清楚。仅靠订阅费，Agent 很难覆盖模型调用、基础设施和人工兜底。Instinct 的年化GMV超10亿美元，说明交易型收入至少具有可行性。自建应用可以按任务收费，也可以从商家佣金中分成。</p><p>《企业自建Agent热潮下技术团队价值正在迁移》（2026-12-12）提到，意图工程正在成为技术团队可沉淀的资产。这个判断也能延伸到个人 Agent。真正能跨设备工作的系统，需要积累用户偏好、历史任务、授权边界和失败恢复经验。这些资产属于应用，不属于某个平台里的聊天记录。</p><p>我关注的还有获客逻辑。平台型 Agent 可以依靠已有账号、应用分发和支付网络启动。自建应用缺少这些条件，获客成本自然更高。它们需要先找到一个高频任务，让用户看到完成结果，再逐步增加任务范围。</p><h2 id="获客从流量购买转向任务占领"><a class="markdownIt-Anchor" href="#获客从流量购买转向任务占领"></a> 获客从流量购买转向任务占领</h2><p>自建应用很难复制平台的全量流量。Instinct 选择电话、邮箱和电脑作为执行界面，是一种任务占领策略。用户不需要迁移全部应用，只需交出一类任务。</p><p>Twin 等创业公司同样被推出 WhatsApp，也说明聊天平台可能收紧对跨平台代办的容纳。平台有充分理由保护交易闭环。Agent 若直接替用户完成购物，平台会失去部分界面控制，商家也会失去原有导流路径。</p><blockquote><p>平台保护的是页面，自建应用争夺的是任务。</p></blockquote><p>获客因此需要围绕任务建立闭环。Agent 完成一次差旅预订，就少一次搜索和比价。完成一次采购，就形成一张新的消费记录。用户迁移成本很可能是时间成本逐渐累积的结果。</p><p>这也是自建应用最难跨越的门槛。模型能力可以快速追平，执行经验却依赖真实任务、授权机制和异常处理。《多Agent工厂大撤退之后，意图工程才显出成本问题》（2026-12-01）提到的成本压力，最终仍会落到交付环节。个人 Agent 若频繁失败，订阅续费会先于融资估值暴露问题。</p><p>我到现在也没搞明白，自建应用与平台最终会形成怎样分工。一种可能是平台只提供账号、支付和消息基础设施，Agent 在外部完成任务。另一种可能是平台把任务执行纳入封闭体系，外部 Agent 只能协助，无法直接完成交易。</p><p>无论哪一种，入口争夺都不会只围绕模型展开。谁掌握任务，谁就掌握用户需求。谁掌握执行结果，谁才可能获得持续收入。</p>]]></content>
-    
-    
-    <summary type="html">平台掌握入口，自建应用争夺分发权 Agent一旦替用户订餐、购物和处理事务，用户接触的服务会从平台界面转移到对话框。WhatsApp 已经感受到这种变化。Instinct 并非唯一被推出 WhatsApp 的 AI Agent，Twin 这样的初创公司同样面临这种处境。</summary>
-    
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Meta Muse太可爱，商业化才是硬骨头</title>
-    <link href="https://nilw.rm-rf.ink/AI/42a0d6ac.html"/>
-    <id>https://nilw.rm-rf.ink/AI/42a0d6ac.html</id>
-    <published>2026-12-12T01:00:00.000Z</published>
-    <updated>2026-12-12T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="可爱只是第一层muse-要过的是设备这一关"><a class="markdownIt-Anchor" href="#可爱只是第一层muse-要过的是设备这一关"></a> 可爱只是第一层，Muse 要过的是设备这一关</h2><p>Muse Charm 的可爱，会掩盖它在产品定义上的迷茫。</p><p>我最初把它看成一个陪伴型 AI 硬件。像一张戴在手腕上的脸，随时回应主人的问题，也顺带承担一点记录和提醒工作。</p><p>The Verge 的体验恰好拆掉了这层想象。Muse Charm 看起来像没有表带的大型智能手表，配备 2 英寸 OLED 屏幕，前后都有摄像头。它主要运行 Meta 的 Muse 代理。</p><p>问题也跟着来了：它能做什么？</p><p>体验者用了一周，仍然说不清它究竟面向谁。通知中继等常见智能手表功能，它又做得有限。</p><blockquote><p>一件硬件若只能突出“可爱”，用户很快就会忘记它。</p></blockquote><p>真正明确的需求来自 Meta。它需要一件不依赖 Apple 或 Google 撮合的硬件，把 Muse 送进用户手里。</p><p>这和我在《浮屏上岛不是功能堆叠而是AI入口争夺战》（2026-11-22）里讨论的逻辑相同。设备争夺的是生活流的入口。区别在于，浮屏至少能承接截图、识别和归档，Muse Charm 目前更像一个专职展示代理人格的容器。</p><p>我还没想清楚，普通用户为什么需要第二块随身屏幕。它省下的那几秒，是否足以抵消佩戴、充电和使用的麻烦？</p><h2 id="从人格魅力到任务执行中间隔着一整套服务"><a class="markdownIt-Anchor" href="#从人格魅力到任务执行中间隔着一整套服务"></a> 从人格魅力到任务执行，中间隔着一整套服务</h2><p>Muse 的产品路线很清楚：先用可爱降低距离感，再让代理进入真实任务。</p><p>可爱能让人愿意靠近，却不能自动生成使用习惯。代理要长期工作，需要记住上下文、理解意图，还要处理权限、确认和执行。</p><p>这也是《多模型路由只是入口，办公Agent胜负取决于意图理解》（2026-12-12）留下的难题。接入多个模型，只能解决能力选择。Muse 即使拥有鲜明人格，仍然要回答一个朴素问题：用户到底想让谁做什么。</p><p>摄像头进一步放大了这个问题。它让代理获得观察现实的入口，也带来隐私、授权和数据处理的压力。</p><blockquote><p>人格决定用户是否喜欢它，任务完成度决定用户是否保留它。</p></blockquote><p>Meta 掌握社交关系、内容生态和设备入口。它还能让 Muse 出现在用户原本与 AI 接触不到的地方。</p><p>可硬件入口和代理能力之间，还有一段没有自动填平的距离。摄像头看得见，不代表代理理解得了；代理理解得了，也不代表系统获得了执行权限。</p><p>我更愿意把 Muse Charm 看成一次入口试验。它验证的是 Meta 能否把 AI 代理从应用里搬出来，附着到一个更接近日常生活的小设备上。</p><p>这个方向有吸引力。可用户保留它的理由，必须落在每天重复发生的事情上。</p><h2 id="商业化关键在交易闭环"><a class="markdownIt-Anchor" href="#商业化关键在交易闭环"></a> 商业化关键在交易闭环</h2><p>Muse 想成为交易入口，必须把“喜欢”改写成“使用”，再把“使用”改写成“成交”。</p><p>《沃尔玛联手Meta，AI智能体重构黑五》（2026-11-25）已经露出这条路线。用户可以在 Muse 里通过对话挑选商品，AI 代理开始接手购物任务的起点。</p><p>这里真正变化的是任务分配。搜索框给出商品列表，代理根据场景理解需求，组织选项，并推动用户完成购买。</p><p>但购物代理比陪伴型代理多出一道难题：代理推荐的商品，最后由谁负责？</p><blockquote><p>没有清晰的价格、商品、库存与支付闭环，人格魅力很难转化成收入。</p></blockquote><p>Meta 掌握入口，沃尔玛提供商品和履约体系。双方可以合作，却也会碰到利益分配问题。代理把用户带到谁的商品前面，决定了交易价值，也决定了 Meta 能从哪一段获得收益。</p><p>这和我做一人公司时遇到的三个问题很像：解决什么问题、谁付钱、怎么收钱。Hermes Atlas 还没走出这三问，Muse 则把同样的问题放进了更大的商业环境。</p><p>我暂时没有证据判断 Meta 会怎样收费。现有信息只说明它想把硬件和代理送到用户手中，并借购物等任务连接交易。</p><p><span class="hl">接下来该看的也很具体：Muse 会不会反复出现在真实购买流程里，用户是否愿意让它处理更多任务，以及 Meta 能否从这些任务中获得清晰收益。</span></p><p>&lt; span class=“hl”&gt;Muse 已经证明自己可以被喜欢。</span></p><p>它能否成为一门生意，还要看用户为什么离不开。</p>]]></content>
-    
-    
-    <summary type="html">可爱只是第一层，Muse 要过的是设备这一关 Muse Charm 的可爱，会掩盖它在产品定义上的迷茫。 我最初把它看成一个陪伴型 AI 硬件。像一张戴在手腕上的脸，随时回应主人的问题，也顺带承担一点记录和提醒工作。 The Verge 的体验恰好拆掉了这层想象。</summary>
-    
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>大公司用Mac不是炫技而是在重写工作流</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/201bd38a.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/201bd38a.html</id>
-    <published>2026-12-12T01:00:00.000Z</published>
-    <updated>2026-12-12T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="设备只是表层工作入口才是核心"><a class="markdownIt-Anchor" href="#设备只是表层工作入口才是核心"></a> 设备只是表层，工作入口才是核心</h2><p>我最初把 Apple at Work 理解成企业设备展示会。企业换电脑，本来就是采购问题。Mac 的性能、系统一致性和外设适配，都容易变成宣传重点。</p><p>三顿半的案例让我改变了看法。他们在“返航计划”里回收咖啡空罐，难点却是数清回收数量。设备负责执行，账号负责确认身份，权限控制数据访问，系统再把结果送回业务流程。四个环节缺一不可。</p><blockquote><p>回收计划看起来在数空罐，实际考验的是设备、身份、数据与流程能否连起来。</p></blockquote><p>这和我在企业软件里接触的表单中心很接近。表单只是界面，真正困难的是谁能填、谁审批、谁能看见、数据怎样进入下一环节。Mac 进入公司后，也会碰到同类问题。</p><p><span class="hl">企业采购一台 Mac，买到的是进入工作系统的终端。</span></p><p>企业不会只发一台电脑就结束。员工还要登录 Apple 账户，连接公司服务，获取应用与权限。Apple 官方对 Apple 账户的定位很明确：它用于访问 Apple 服务，并让设备实现无缝协作。Apple at Work 展示的正是这种组合关系。</p><h2 id="权限决定工作入口能否成立"><a class="markdownIt-Anchor" href="#权限决定工作入口能否成立"></a> 权限决定工作入口能否成立</h2><p>以前聊权限，我首先想到后台的角色、菜单和数据范围。这些仍然重要，却不是全部。企业员工换到 Mac 后，文件访问、账户登录、设备管理、云端服务需要一起配置。入口如果无法识别身份，后面的流程再完整也没有用。</p><p>Apple 账户把登录状态与设备协作连接起来。企业账号体系再叠加一层组织管理，才能把个人设备变成受控的工作终端。</p><blockquote><p>一台设备能打开多少功能，取决于账号；一个账号能访问多少数据，取决于权限。</p></blockquote><p>我过去做权限管理时，更关心功能是否可用、流程是否跑通。Apple at Work 让我意识到，企业体验往往从登录之前就开始。设备是否受管、账号如何绑定、权限如何下发，会影响员工对整套系统的第一印象。</p><p>这也是苹果做应用商店代理服务时绕不开的一层。应用可以被 AI 调用，数据访问仍要落到明确的授权关系上。我在《Apple可能为AI代理打造应用商店》（2026）里提到应用商店可能成为代理的调用层。调用层下面，还得有稳定的身份与权限层。</p><p><span class="hl">AI 越能替人行动，权限边界越需要提前写清楚。</span></p><p>设备、账号和权限的关系越紧密，企业越难把它当成一次普通换机。员工的照片、文件、通知与应用，都可能进入工作环境。安全要求会随着便利一起增加。</p><h2 id="ai-要落在现有流程里"><a class="markdownIt-Anchor" href="#ai-要落在现有流程里"></a> AI 要落在现有流程里</h2><p>Apple at Work 与 AI 的联系，也不能只看演示中的问答。AI 如果脱离文件、账号和应用权限，就只是一个独立对话框。真正有价值的状态，是它能理解当前任务，同时遵守企业规定。</p><p>我以前写《多模型路由只是入口，办公Agent胜负取决于意图理解》（2026）时，把办公 Agent 的难点落在“把一句自然语言，稳定地落到正确的任务、上下文和权限上”。Apple 的优势在于它同时控制终端、系统和部分应用入口。</p><p>这仍然有难点。苹果能够组织自己的设备与服务，却无法独自改写第三方系统的权限规则。企业流程也常有历史遗留部分。低代码平台、流程引擎、OKR 和 WBS 项目管理，本身就连接着不同系统与组织角色。</p><blockquote><p>AI 真正进入工作流时，第一项测试往往不是回答质量，而是能否在正确的人、正确的权限范围内完成动作。</p></blockquote><p>Apple at Work 最有价值的内容，也许正是这些具体场景。企业客户需要看到一项技术如何处理身份、数据与流程。空罐数量只是个直观问题，背后连接的是完整业务。</p><p>我到现在也没搞清楚，苹果最终会把 AI 做成贯穿设备的系统能力，还是继续依赖应用各自提供智能。前一种路径更接近工作入口，后一种路径仍要面对权限与协作的断点。</p><p>对企业而言，Mac 的价值不取决于屏幕、芯片或外观。关键在于它能否让员工用熟悉的设备进入受控的身份体系，再把 AI 接到真实任务上。采购发生之后，工作流才真正开始重写。</p>]]></content>
-    
-    
-    <summary type="html">设备只是表层，工作入口才是核心 我最初把 Apple at Work 理解成企业设备展示会。企业换电脑，本来就是采购问题。Mac 的性能、系统一致性和外设适配，都容易变成宣传重点。 三顿半的案例让我改变了看法。他们在“返航计划”里回收咖啡空罐，难点却是数清回收数量。</summary>
-    
-    
-    
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
-    
-    
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
     
   </entry>
   
