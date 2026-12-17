@@ -3,18 +3,49 @@
   page.title = '分类'
 %>
 
+<%
+  var allCategories = site.categories.toArray();
+
+  // 一级分类：无 parent 的分类
+  var rootCategories = allCategories.filter(function(category) {
+    return !category.parent;
+  }).sort(function(a, b) {
+    return b.length - a.length;
+  });
+
+  // 二级分类：parent 指向对应一级分类
+  function childrenOf(root) {
+    return allCategories.filter(function(category) {
+      return category.parent && String(category.parent) === String(root._id);
+    }).sort(function(a, b) {
+      return b.length - a.length;
+    });
+  }
+%>
+
 <div class="categories-wrapper">
-  <h1 class="list-header"><%= site.categories.length || 0 %> 分类 </h1>
-  <div class="list-group category-wrapper">
-    <% site.categories.sort(function(a,b){return parseInt(a.posts.length) - parseInt(b.posts.length);}).each(function(category) { %>
-      <div class="category-group-item">
-        <a class="category" href="<%= url_for(category.path) %>">
-          <%= category.name %>
+  <h1 class="list-header"><%= allCategories.length || 0 %> 分类 </h1>
+  <div class="category-tree-list">
+    <% rootCategories.forEach(function(root) { %>
+      <%
+        var children = childrenOf(root);
+      %>
+      <section class="category-tree">
+        <a class="category-tree-title" href="<%= url_for(root.path) %>">
+          <span class="category-tree-name"><%= root.name %></span>
+          <span class="category-tree-count"><%= root.length || 0 %></span>
         </a>
-        <a class="category-count" href="<%= url_for(category.path) %>">
-          <%= category.posts.length || 0 %>
-        </a>
-      </div>
+        <% if (children.length) { %>
+          <ul class="category-tree-children">
+            <% children.forEach(function(child) { %>
+              <li class="category-tree-item">
+                <a class="category-tree-item-link" href="<%= url_for(child.path) %>"><%= child.name %></a>
+                <span class="category-tree-item-count"><%= child.length || 0 %></span>
+              </li>
+            <% }) %>
+          </ul>
+        <% } %>
+      </section>
     <% }) %>
-  </ul>
+  </div>
 </div>
