@@ -1,9 +1,9 @@
 ---
 title: Notion、Obsidian、飞书——我用下来的真实对比
 categories:
-  - 效率提升
-tags:
-  - 效率提升
+  - 技术
+  - AI 实践与工具
+tags: []
 toc: true
 comments: true
 abbrlink: a879cb62

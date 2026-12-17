@@ -1,7 +1,8 @@
 ---
 title: Google把Spark升级免费Tasks
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

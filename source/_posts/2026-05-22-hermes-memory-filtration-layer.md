@@ -3,11 +3,12 @@ title: 从零构建 Hermes Agent 记忆系统——memory-filtration-layer 迭�
 tags:
   - AI
   - Agent
-  - memory
+  - 记忆系统
   - hermes
-  - Python
-  - MemPalace
-categories: AI
+  - python
+categories:
+  - 技术
+  - Agent 与记忆系统
 abbrlink: 46499b7b
 date: 2026-05-22 00:00:00
 ---

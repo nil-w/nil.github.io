@@ -2,14 +2,14 @@
 title: mysql 'No DataSource Set'解决办法
 tags:
   - mysql
-  - error
-  - jdbc
+  - 调试排查
   - springboot
   - java
 abbrlink: 202678719
 toc: true
 categories:
-  - 工作
+  - 技术
+  - 后端与数据库
 date: 2022-10-10 14:38:01
 ---
 

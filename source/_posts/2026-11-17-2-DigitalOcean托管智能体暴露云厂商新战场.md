@@ -1,7 +1,8 @@
 ---
 title: DigitalOcean托管智能体暴露云厂商新战场
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

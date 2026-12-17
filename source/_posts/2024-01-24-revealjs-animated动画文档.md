@@ -4,12 +4,11 @@ toc: true
 abbrlink: 8212ba91
 date: 2024-01-24 18:00:16
 categories:
-  - 学习
+  - 技术
+  - 前端
 tags:
-  - animate
   - css动画
-  - css
-  - reveal.js
+  - 前端工程化
 ---
 
 

@@ -1,7 +1,8 @@
 ---
 title: AI slop 游戏充斥着 Steam 新品节
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

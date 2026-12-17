@@ -1,12 +1,12 @@
 ---
 title: Cas Server 本地部署
 description: Cas Server 本地部署
-category: Cas
+categories:
+  - 技术
+  - 后端与数据库
 tags:
-  - spring boot
-  - cas client
-  - cas server
-  - sso
+  - springboot
+  - 单点登录
 abbrlink: 6e8cb24c
 date: 2018-10-31 00:00:00
 ---

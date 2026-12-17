@@ -1,9 +1,9 @@
 ---
 title: Rust与WebGPU正在重塑三维开源工具链
 categories:
-  - 技术
-tags:
-  - 技术
+  - 观察评论
+  - AI 与科技
+tags: []
 toc: true
 comments: true
 abbrlink: 4bf0c0d0

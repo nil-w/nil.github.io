@@ -3,14 +3,11 @@ title: mysql count函数正确使用姿势
 abbrlink: 9f600c63
 tags:
   - mysql
-  - count
-  - 聚合函数
-  - InnoDB
-  - MyISAM
   - mybatis
 toc: true
 categories:
-  - 工作
+  - 技术
+  - 后端与数据库
 date: 2024-01-09 15:38:00
 ---
 

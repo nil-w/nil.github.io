@@ -3,14 +3,14 @@ title: 从 OpenClaw 迁移到 Hermes：我的实战记录
 description: 从 OpenClaw 换到 Hermes Agent，迁移过程中遇到的问题、解决方案，以及两个平台记忆系统的真实对比
 tags:
   - AI
-  - Hermes Agent
+  - hermes
   - OpenClaw
-  - 迁移
   - 记忆系统
 abbrlink: 5f9c1a2b
 toc: true
 categories:
-  - 工作
+  - 技术
+  - Agent 与记忆系统
 date: 2026-05-01 22:30:00
 ---
 

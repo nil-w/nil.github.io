@@ -1,11 +1,14 @@
 ---
 title: 改造 Hermes Memory Provider 的曲折历程
 description: 从 MemPalace 到 Filtration Layer 再到 mem-md，一次关于记忆系统本质的回归
+categories:
+  - 技术
+  - Agent 与记忆系统
 tags:
   - hermes
-  - memory
+  - 记忆系统
   - AI
-  - architecture
+  - 架构设计
 abbrlink: 474c79ed
 date: 2026-06-01 12:00:00
 ---

@@ -3,13 +3,11 @@ title: datart-vite 开发历程：把 CRA 时代的 BI 前端搬到 Vite
 date: 2026-11-10 15:00:00
 categories:
   - 技术
+  - 前端
 tags:
-  - datart
-  - vite
-  - React
+  - 数据可视化
   - 前端工程化
-  - BI
-  - antd
+  - react
 description: 一个 17 万行的 React BI 前端，从 CRA 4 + craco 迁到 Vite，顺手升完 React 18、antd 5、Router 6，并补上地图下钻与 UMD 任务产物的二次构建
 toc: true
 comments: true

@@ -2,13 +2,12 @@
 title: rust-泛型与Trait
 toc: false
 categories:
-  - 学习
+  - 技术
+  - Rust
 abbrlink: a1e05b74
 date: 2024-03-17 10:05:28
 tags:
   - rust
-  - trait
-  - generic
 ---
 
 

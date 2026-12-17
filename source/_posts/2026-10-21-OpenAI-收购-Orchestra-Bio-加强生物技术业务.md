@@ -1,7 +1,8 @@
 ---
 title: OpenAI 收购 Orchestra Bio 加强生物技术业务
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

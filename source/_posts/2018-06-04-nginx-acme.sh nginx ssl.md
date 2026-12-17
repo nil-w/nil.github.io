@@ -1,14 +1,13 @@
 ---
 title: nginx支持ssl+acme.sh定时更新证书
 description: acme.sh 、nginx、https
-category: nginx
+categories:
+  - 技术
+  - 运维与部署
 tags:
-  - aliyun
   - 阿里云
   - nginx
-  - ssl
-  - acme.sh
-  - ubuntu 14.04
+  - ubuntu
 abbrlink: 41a22a4b
 date: 2018-06-04 00:00:00
 ---

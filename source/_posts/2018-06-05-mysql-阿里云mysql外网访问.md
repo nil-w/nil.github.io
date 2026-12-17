@@ -1,12 +1,13 @@
 ---
 title: 阿里云mysql外网访问
 description: 阿里云 ecs 上安装了 mysql 但是外网访问不了
-category: 服务器
+categories:
+  - 技术
+  - 运维与部署
 tags:
-  - aliyun
   - 阿里云
   - mysql
-  - ubuntu 14.04
+  - ubuntu
 abbrlink: b4b628e2
 date: 2018-06-05 00:00:00
 ---

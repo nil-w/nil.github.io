@@ -3,13 +3,13 @@ title: 改造 Hermes Agent 记忆系统：基于 MemPalace 的实践
 description: 围绕 Hermes Agent 内置记忆的局限性，讲解如何用 MemPalace 语义记忆层替换改造
 tags:
   - AI
-  - Hermes Agent
-  - MemPalace
+  - hermes
   - 记忆系统
 abbrlink: 38291047
 toc: true
 categories:
-  - 工作
+  - 技术
+  - Agent 与记忆系统
 date: 2026-05-01 18:31:00
 ---
 

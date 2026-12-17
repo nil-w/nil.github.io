@@ -3,12 +3,12 @@ title: 'gitlab & OKR 进行项目管理 '
 tags:
   - gitlab
   - git
-  - okr
   - 项目管理
 abbrlink: 2050102104
 toc: true
 categories:
-  - 工作
+  - 技术
+  - 低代码与研发管理
 date: 2023-03-28 10:40:36
 ---
 

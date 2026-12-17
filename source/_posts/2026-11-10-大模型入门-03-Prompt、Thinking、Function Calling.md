@@ -2,12 +2,10 @@
 title: 大模型入门 03｜Prompt、Thinking、Function Calling
 date: 2026-11-10 11:03:00
 categories:
-  - AI
+  - 技术
+  - 大模型入门
 tags:
   - 大模型
-  - 科普
-  - 系列
-  - 大模型入门
 description: '把一次请求拆开，会看到三件互不相同的事：你给它看什么（Prompt）、它想几步再答（Thinking）、它能动手做什么（FunctionCalling）。'
 toc: true
 abbrlink: 'llm101-03'

@@ -1,7 +1,8 @@
 ---
 title: Grok Build泄密暴露AI编程代理权限失控风险
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

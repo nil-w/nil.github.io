@@ -1,12 +1,13 @@
 ---
 title: 飞书真的能发表格吗？我赌它不能，然后输了
 description: 一个从错误公理到 CardKit v2 的工程故事
+categories:
+  - 技术
+  - Agent 与记忆系统
 tags:
   - hermes
-  - feishu
-  - lark
-  - cardkit
-  - debugging
+  - 飞书
+  - 调试排查
 abbrlink: feishu-markdown-table-truth
 date: 2026-06-03 10:00:00
 ---

@@ -1,11 +1,12 @@
 ---
 title: mybatis动态查询实现
 description: mybatis动态查询实现
-category: mybatis
+categories:
+  - 技术
+  - 后端与数据库
 tags:
   - mybatis
   - mysql
-  - api
 abbrlink: b6474c33
 date: 2018-10-30 00:00:00
 ---
