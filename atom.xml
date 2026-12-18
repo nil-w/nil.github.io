@@ -80,6 +80,31 @@
   </entry>
   
   <entry>
+    <title>GPT-6.3 Astra 的分水岭在每项任务花了多少钱</title>
+    <link href="https://nilw.rm-rf.ink/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/ddb6792a.html"/>
+    <id>https://nilw.rm-rf.ink/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/ddb6792a.html</id>
+    <published>2026-12-18T01:00:00.000Z</published>
+    <updated>2026-12-18T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="榜单只差几分工作成本差了一截"><a class="markdownIt-Anchor" href="#榜单只差几分工作成本差了一截"></a> 榜单只差几分，工作成本差了一截</h2><p>这一代模型的分水岭在每项任务花了多少钱。</p><p>GPT-6.3 Astra 于 2026 年 12 月 11 日发布，离上一代 GPT-6.2 Astra 只隔了 24 天。榜单成绩确实能看。<span class="hl">Terminal-Bench 4.1 上，它的得分是 67.3%，Claude Opus 5.5 和 Claude Fable 5.2 都是 65.8%。</span>差距很小。</p><p>真正拉开距离的是同一张表里的每项任务估计成本。<span class="hl">GPT-6.3 Astra 是 $4.40，Claude Opus 5.5 是 $14.30，Claude Fable 5.2 是 $49.98。</span>官方发布页把这句写成了「在 Terminal-Bench 4.1 上超过 Gemini 4 Neon 和 Claude Fable 5.2，每项任务成本约为 Fable 的十分之一」。</p><blockquote><p>Terminal-Bench 4.1：GPT-6.3 Astra 得分 67.3%，每项任务估计成本 $4.40；Claude Fable 5.2 得分 65.8%，每项任务估计成本 $49.98。</p></blockquote><p>我最初以为，旗舰模型发布仍是一套熟悉流程：分数更高，速度更快，API 价格保持不变。GPT-6.3 Astra 的标准价格确实与 GPT-6.2 Astra 相同。输入每 100 万 token $8.00，输出 $40.00，缓存输入 $0.40。上下文窗口 1,050,000 token，最大输出 128,000 token，知识截止 2026 年 5 月 18 日。</p><p>这些规格回答的是模型能处理多少，不是处理一项工作要付多少钱。</p><p>OpenAI 给出的每项任务估计成本，把问题拉回真实使用方式。程序员面对的交付单位通常是一张工单，一段迁移，或者一个能运行的程序，纯粹的问答在日常开发里反而退居其次。模型在榜单上多拿几分，部署到工作流后可能持续消耗调用资源。更贵的模型如果需要人反复纠正，两者之间的差距会被人工成本迅速抹平。</p><p>这正是《低成本模型冲击正在重写AI应用成本结构》（2026-11-12）讨论的那件事：一项任务的总成本，而不是单次调用的价格。</p><blockquote><p>FrontierCode-AA 2.0：GPT-6.3 Astra 得分 48.4%，每项任务估计成本 $7.78；Claude Fable 5.2 得分 48.8%，每项任务估计成本 $43.37。</p></blockquote><h2 id="持续模式改变了计价单位"><a class="markdownIt-Anchor" href="#持续模式改变了计价单位"></a> 持续模式改变了计价单位</h2><p>持续推理把模型的交付单位从一次问答拉长到一项任务。</p><p>给出目标后，GPT-6.3 Astra 可以持续工作，单轮最长 24 小时。它能调用工具、自查、换方法重试。这个变化比榜单上多出的几分更接近工作现场。</p><p>过去用模型，我通常要拆任务、定提示词、看结果、继续追问。现在可以先定义验收条件，再把一段工作交出去。失败后的排查也属于任务本身。token 单价容易看懂，真正落地后的人工纠错时间很难计入账单，《非英语 token 成本更高，暴露 AI 隐形定价权》（2026-10-30）盯的就是这个缝隙。</p><p>持续模式的效果有内部评测支撑。尚未解决的数学研究问题，max 推理强度 67.3%，持续模式 78.5%。KernelGen 1P 基准上，max 推理强度 60.8%，持续模式 76.5%。每题时间上限 24 小时。</p><blockquote><p>持续模式允许单轮最长 24 小时。官方说明中，模型可以调用工具、自查，并在失败后换方法重试。</p></blockquote><p>另一条变化更隐蔽：模型开始直接读音视频。我 12 月 12 日写《原生理解音视频将重塑AI产品边界与开发者护城河》时，关注的是它怎么改产品结构；这次我盯着同一项能力在账单上留下的痕迹。LVBench 上一小时长视频问答，GPT-6.2 Astra 准确率 89.5%，每次回答估计成本 $5.11；GPT-6.3 Astra 准确率 90.6%，每次回答估计成本 $0.26。准确率只抬了 1.1 个点，成本降到大约二十分之一。帧被一起编码、模型自己决定何时用更高帧率回看，这两处是省钱的来源。</p><p>我还在推自己的信息差项目。Hermes Agent、MemPalace、定时任务都在这套系统里。<span class="hl">mem-md 的召回命中率约 9%，仍是已知痛点。</span>模型能不能自己把失败查清楚，对我这种一人公司的状态影响很大。我不需要它每次都判断正确，我更关心它失败后能不能继续推进，而不是把排查重新丢回给我。</p><p>这也是「每项任务」更对我胃口的原因。它能同时容纳模型调用、工具使用和重试成本。官方给的是每项任务的估计成本，没有把这笔账拆到每一步。</p><h2 id="选模型时先算任务账"><a class="markdownIt-Anchor" href="#选模型时先算任务账"></a> 选模型时先算任务账</h2><p>GPT-6.3 Astra 已经不只是一张新榜单。</p><p>我接下来的做法很简单：选模型时先拿自己的任务做单位成本比较，再看分数。先固定输入、验收标准和重试次数，然后记录完成时间与总费用。编程任务可以先从 Terminal-Bench 4.1 这类智能体编程基准看起。</p><p>榜单分数仍要保留。它说明能力上限，也帮我排除明显不合格的模型。但排名靠前几分的模型，未必适合高频工作流。Terminal-Bench 4.1 上，GPT-6.3 Astra 的 67.3% 对 Claude Fable 5.2 的 65.8%，相差很小；每项任务估计成本是 $4.40 对 $49.98。</p><blockquote><p>选型顺序可以换成三步：先看能否完成任务，再看每项任务估计成本，最后看榜单差距是否值得追加成本。</p></blockquote><p>持续模式也会改变选型方法。要同时评估可接受的完成时间、失败后的重试方式和人工接管点。单次调用便宜，不等于任务便宜。模型调用结束后，仍可能需要人逐项检查、修改指令并重新运行。</p><p>这一代的迭代节奏也值得记一笔。24 天一代，模型更替的速度已经超过人的适应速度。OpenAI 把 ChatGPT Plus、Pro、Business 用户的 Astra 额度提到 GPT-6.2 Astra 的 3 倍，API 标准与快速模式的服务速度各提高 25%，这些都在往「让更多人把它当主力工具」推。</p><p>我还没想清楚，24 小时最终会适合哪些工作。持续时间越长，验收越重要。错误目标运行得再久，也只是把浪费放大。</p><p>模型发布仍会不断刷新榜单。下一次选型时，我会少看一句「谁最高」，多算一张表：这项任务到底花了多少钱，又占用了多少人的时间。</p>]]></content>
+    
+    
+    <summary type="html">榜单只差几分，工作成本差了一截 这一代模型的分水岭在每项任务花了多少钱。 GPT-6.3 Astra 于 2026 年 12 月 11 日发布，离上一代 GPT-6.2 Astra 只隔了 24 天。榜单成绩确实能看。</summary>
+    
+    
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+    <category term="OpenAI" scheme="https://nilw.rm-rf.ink/tags/OpenAI/"/>
+    
+    <category term="GPT" scheme="https://nilw.rm-rf.ink/tags/GPT/"/>
+    
+  </entry>
+  
+  <entry>
     <title>DeepSeek Harness 插件化，工作流正在替代模型本身</title>
     <link href="https://nilw.rm-rf.ink/AI/2eced083.html"/>
     <id>https://nilw.rm-rf.ink/AI/2eced083.html</id>
@@ -423,29 +448,6 @@
     
     
     <summary type="html">单次耗能很低，基础设施账单不会自动消失 OpenAI披露单次 ChatGPT 查询的中位耗电量为0.33 watt-hours，耗水量为0.002 milliliters。 报告还把耗电量换算成约“15 seconds”的电视观看时间。 这组数据让 AI 服务的环境成本显得很轻。</summary>
-    
-    
-    
-    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
-    
-    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>OpenAI扩展证明不等于黎曼猜想被攻克</title>
-    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/a71b9129.html"/>
-    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/a71b9129.html</id>
-    <published>2026-12-14T01:00:00.000Z</published>
-    <updated>2026-12-14T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="lean-验证通过只完成了证明链的一段"><a class="markdownIt-Anchor" href="#lean-验证通过只完成了证明链的一段"></a> Lean 验证通过只完成了证明链的一段</h2><p>我昨天写《AI模型攻克黎曼猜想意味着数学推理进入可验证时代》，把形式化验证看成了争论的压缩器。今天看到 OpenAI 发布扩展黎曼猜想证明手稿，代码已通过 Lean 验证，我的判断需要收紧：<span class="hl">机器检查通过，说明证明可以检查；它还不能单独说明猜想已经解决。</span></p><p>昨天我关心的是“生成结果能否独立检查”。这仍然对。但我把“证明代码通过 Lean 验证”和“数学共同体接受证明”靠得太近了。前者核查证明形式，后者判断命题是否被真正解决，中间还隔着证明假设、语义对应和独立复核。</p><p>今天发布的材料包含 ABC 猜想和扩展黎曼猜想相关手稿。扩展黎曼猜想的代码通过了 Lean 验证，方法基于张量理论。Anthropic 的数学家 Levent Alpöge 也在三周前公布了黎曼猜想证明。两份结果的方法不同，OpenAI 的版本相对容易理解。</p><p>这些信息推进了讨论，却还没有给出终局判断。</p><blockquote><p>Lean 验证可以排除一类错误：代码里的推导不成立。它不能自动排除定义写错、假设偷换和命题表述偏移。</p></blockquote><h2 id="证明假设必须先摊开"><a class="markdownIt-Anchor" href="#证明假设必须先摊开"></a> 证明假设必须先摊开</h2><p>我最初看到“扩展黎曼猜想”时，注意力几乎全落在 Lean 上。验证器通过之后，我下意识地把它当成一道质量印章。现在看，这个顺序有问题。</p><p>“扩展黎曼猜想”是一个被修改过的目标。它和经典黎曼猜想关系紧密，却不能仅凭名称判断两者之间的逻辑强弱。至少要回答几个问题：扩展命题包含哪些假设？采用什么定义？是否依赖尚未独立确认的猜想？张量理论在这里承担的是具体引理，还是整体框架？</p><p>如果其中某项条件只在手稿内部得到证明，验证闭环仍然存在。问题在于手稿引入了什么，而不是机器是否接受手稿里的规则。</p><p>这也是我昨天文章留下的空缺。形式化把自然语言证明压缩成机器可查的证据，却不会自动替作者解释目标与原命题的关系。代码可以忠实检查一个写错的目标。</p><p>我更在意的还有复核链。发布者提供代码、形式化项目和验证日志，只能让其他人重复运行检查。要成为独立复核，至少还需要未参与生成的人检查建模是否忠实，并从关键定理开始重新验证推导。</p><p>OpenAI 与 Anthropic 的方法不同，恰好提供了对照组。一个基于张量理论，一个来自 Levent Alpöge。两边若能分别给出完整材料，再由第三方交叉检查，才有机会判断哪条路线成立，或两条路线能否互相补足。</p><blockquote><p>两份证明采用不同方法，只能说明路线不同。真正的交叉检验，需要双方都公开假设、定义与证明依赖。</p></blockquote><h2 id="我现在还不知道证明是否跨过最后一道门槛"><a class="markdownIt-Anchor" href="#我现在还不知道证明是否跨过最后一道门槛"></a> 我现在还不知道证明是否跨过最后一道门槛</h2><p>我还没有看到足以让我改写昨天判断的材料。手稿公开了，Lean 验证也通过了，但独立复核链尚不能仅凭新闻摘要确认。</p><p>我以前写博客，已经习惯把新工具放回真实问题里判断。开发工具时，我会看依赖、部署和故障恢复。做 Hermes 和 mem-md 时，我也不会把“功能已经跑通”写成“系统已经可靠”。<span class="hl">mem-md 的召回命中率约为 9%，这个已知痛点限制了其价值。</span>系统给出结果是一件事，结果能否被实际调用，是另一件事。</p><p>数学证明也该这样看。Lean 验证很重要，它把争论推进到可重复检查的层面。但验收对象应当包括证明假设、形式化映射和独立复核，而非只看验证器有没有亮绿灯。</p><p>OpenAI 这次发布说明 AI 数学正在进入可验证阶段。昨天那句话没有错。错的是我可能让它听起来过于接近“攻克完成”。</p><p>我到现在也没搞明白，张量理论在这份证明里究竟提供了多少新意。它会成为可复用的证明框架，也可能主要负责组织已有结论。这需要读手稿，也需要等外部数学家给出不依赖发布者的判断。</p><blockquote><p>验证器给出确定答案，人仍要审查它验证的究竟是什么。</p></blockquote><p>下一阶段最重要的信号有三个：完整手稿能否公开复现，核心假设能否被第三方确认，独立复核能否延伸到形式化模型本身。三者都站得住，扩展黎曼猜想的突破才具备更强的可信度。</p>]]></content>
-    
-    
-    <summary type="html">Lean 验证通过只完成了证明链的一段 我昨天写《AI模型攻克黎曼猜想意味着数学推理进入可验证时代》，把形式化验证看成了争论的压缩器。今天看到 OpenAI 发布扩展黎曼猜想证明手稿，代码已通过 Lean 验证，我的判断需要收紧： 机器检查通过，说明证明可以检查；它还不能单独说明猜想已经解决。</summary>
     
     
     
