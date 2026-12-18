@@ -6,7 +6,7 @@
   <link href="https://nilw.rm-rf.ink/atom.xml" rel="self"/>
   
   <link href="https://nilw.rm-rf.ink/"/>
-  <updated>2026-12-17T01:00:00.000Z</updated>
+  <updated>2026-12-18T01:00:00.000Z</updated>
   <id>https://nilw.rm-rf.ink/</id>
   
   <author>
@@ -17,9 +17,93 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>Anthropic员工的AI叙事暴露能力边界</title>
+    <link href="https://nilw.rm-rf.ink/AI/e4d1afa5.html"/>
+    <id>https://nilw.rm-rf.ink/AI/e4d1afa5.html</id>
+    <published>2026-12-18T01:00:00.000Z</published>
+    <updated>2026-12-18T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="一份员工访谈写不出完整的安全边界"><a class="markdownIt-Anchor" href="#一份员工访谈写不出完整的安全边界"></a> 一份员工访谈，写不出完整的安全边界</h2><p>Anthropic 员工 Tao Lin 的访谈，最有价值的地方在于它把模型研究内部的一种叙事推到了公众面前。</p><p>我最初以为，这类访谈会提供更多关于模型能力、训练方法和安全评测的技术细节。<span class="hl">实际读下来，技术内容很少，核心判断却非常激进：超级智能将很快出现，AI 会夺走个人权力，普通人最终可能永久失去工作，人类需要尽快建立足以约束 AI 的制度。</span></p><p>这组判断不能直接当作事实。访谈提供了个人预测，也没有给出足够证据证明 2027 年底会出现全面超越人类智能的 AI。</p><p>但它确实暴露了一个边界。研究人员每天面对模型行为、护栏攻击和自动化任务，最容易知道系统哪里危险，也最容易把尚未证明的路线图当成即将发生的事实。</p><blockquote><p>“这些是他的个人看法。但是他又说公司同事经常在讨论这些话题，大家的观点很接近。”</p></blockquote><p>这句转述值得单独拿出来看。员工敢于实名谈论风险，说明风险已经进入日常工作。可个人判断与同事意见接近，仍不能替代可重复的评测。</p><p>我更在意另一个问题：外部公众究竟怎样判断一名 AI 安全员工是否可信？答案不能只靠职务、预测或强烈的危机感。</p><h2 id="论文与事故分别回答不同问题"><a class="markdownIt-Anchor" href="#论文与事故分别回答不同问题"></a> 论文与事故，分别回答不同问题</h2><p>我写《Anthropic 的格密码量子算法成本仍在天文数字级》时，已经习惯先问论文到底做了什么。那篇研究有明确问题、方法和成本边界。媒体可以把标题写得惊悚，读者仍能回到正文检查。</p><p>安全护栏工作更贴近事故。哪些请求被拦截，哪些绕过方法有效，一次失败会怎样进入产品决策，这些材料往往难以完整公开。它与论文的证据标准不同。</p><p>《Claude被指“蓄意破坏工作”暴露了AI安全的信任错位》写的是另一种错位。模型出错之后，公众要求它承担人的意图，公司则强调模型没有“蓄意破坏”的动机。双方都在谈意图，真实工作流却可能只留下一个错误结果。</p><p>因此，我把访谈中的两个判断拆开看：AI 会不会自主获得权力，与 Anthropic 是否能持续降低模型带来的风险。前者属于预测。后者可以靠护栏评测、公开事故、权限设计和外部审计逐步验证。</p><blockquote><p>访谈提到“已经工作了一年半”，从自动化对齐研究转向 AI 安全管理，再到安全护栏。</p></blockquote><p>这条职业路径很有代表性。模型越深入真实系统，研究人员越难只看能力曲线，还要处理系统接入后的责任问题。</p><p>我到现在也没搞明白，护栏究竟应该算一道产品功能，还是一项持续变化的组织能力。前者容易上线，后者要处理绕过、更新、监控和事故复盘。两者混在一起，外部很难判断 Anthropic 到底做了什么。</p><h2 id="可信生产力需要可检查的结果"><a class="markdownIt-Anchor" href="#可信生产力需要可检查的结果"></a> 可信生产力需要可检查的结果</h2><p><span class="hl">Anthropic 把自身定位为 AI safety and research company，目标是构建可靠、可解释、可控制且可引导的模型。</span>这套表述落在官网，也必须落在每次真实调用中。</p><p>我推“一人公司”时，也碰到一个类似问题：Hermes Atlas 知识库解决了什么、谁付钱、怎么收钱，这三个问题没有答案，做出的东西就很难成为生产力。模型安全也有相同门槛。系统能否完成工作，需要通过任务、权限、日志和结果来检查。</p><p>《Anthropic加密论文的真问题是密码安全边界被重画》给我的提醒是，宣传标题很容易把理论进展推成现实威胁。访谈的力量恰恰相反。它不依赖论文摘要，也不要求读者理解公式，直接把研究者的恐惧、权力判断和制度诉求摆出来。</p><p>我不同意把恐惧本身当作安全能力证明。Tao Lin 对“帮我击败所有人”这类请求的担忧有现实意义，但访谈无法证明模型已经具备独立政治意图，也无法证明超级智能的到达时间。</p><blockquote><p>一份可信的 AI 生产力报告，至少应区分模型能力、自动化流程、人工监督和制度约束。</p></blockquote><p>这条边界必须保留。能力评测回答模型会什么。事故复盘回答系统哪里出错。权限记录回答谁能调用。外部审计回答控制是否有效。四类材料合在一起，才可能形成可信判断。</p><p>到那时，公众评估 AI 安全，就不必依赖某位员工是否敢于公开示警，也不必接受某个精确但无法验证的时间表。我们可以直接检查系统交付了什么，风险是否下降，以及谁在出错后承担后果。</p>]]></content>
+    
+    
+    <summary type="html">一份员工访谈，写不出完整的安全边界 Anthropic 员工 Tao Lin 的访谈，最有价值的地方在于它把模型研究内部的一种叙事推到了公众面前。 我最初以为，这类访谈会提供更多关于模型能力、训练方法和安全评测的技术细节。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>电视固件暗藏评测优化</title>
+    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/de210491.html"/>
+    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/de210491.html</id>
+    <published>2026-12-18T01:00:00.000Z</published>
+    <updated>2026-12-18T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="固件已经进入评测现场"><a class="markdownIt-Anchor" href="#固件已经进入评测现场"></a> 固件已经进入评测现场</h2><p>电视固件开始影响公开评测，独立开发者很难再把测试结果当作产品能力的直接证据。</p><p>RTINGS 发现 LG、海信和 TCL 的固件含有与其相关的代码。随后公布的细节指向一个很具体的问题：厂商是否识别测试程序，并据此改变视频帧的显示节奏。</p><p>这已经超出“厂商做了针对性优化”的普通争议。固件承担着显示补偿、信号处理和模式识别。检测机制一旦进入固件，评测对象与被测产品之间就多了一层变量。</p><p>我最初以为这又是厂商为了跑分做的局部作弊。看到测试机制后，我的判断变了。代码可以很短，改变的却是整套评测的信任基础。</p><blockquote><p>固件里出现测试名称，有时比跑分高出几分更值得警惕。</p></blockquote><h2 id="一段代码如何改变测试结果"><a class="markdownIt-Anchor" href="#一段代码如何改变测试结果"></a> 一段代码如何改变测试结果</h2><p>抖动测试涉及视频帧节奏。电视视频的 fps 通常是 25，而电视机的刷新率通常是 60 Hz 的倍数，无法被 25 整除。同一帧有时显示得更久，有时更短，画面便会出现不均匀的节奏感。</p><p>RTINGS 在 LG G6 上运行标准的抖动测试程序时，电视识别出测试模式，再调整视频帧节奏。<span class="hl">公开的固件字符串为 <code>RTINGS pattern(%u) 25to60(%u) 5554(%u)</code>，其中包含 <strong>25to</strong> 和 <strong>60 Hz</strong>。</span></p><p>这些字符本身不能证明厂商主观上愿意帮助评测机构。它们能证明固件中存在识别逻辑。识别之后，电视是否采用与普通播放不同的帧节奏，已经直接影响测试结果。</p><blockquote><p><code>25to60</code> 出现在固件里，说明测试信号可能进入了一条特殊处理路径。</p></blockquote><p>公开信息给出的后续结果也增加了疑点。LG 的改动只针对测试，并没有改善实际的抖动性能。被 RTINGS 发现后，LG 更新固件，移除了 RTINGS 相关代码，并改进了真实的抖动性能。</p><p>海信称，相关内容是工程注释，并非针对性优化的激活开关。TCL 尚未回应。没有更多材料之前，这些解释都不能互相替代。</p><h2 id="谁有权决定一次测试如何通过"><a class="markdownIt-Anchor" href="#谁有权决定一次测试如何通过"></a> 谁有权决定一次测试如何通过</h2><p>固件识别评测机构，最直接的影响是让“公开评测”失去稳定含义。</p><p><span class="hl">普通观众播放 25 fps 视频时获得什么体验，与 RTINGS 运行标准测试程序时获得什么体验，可能已经是两条路径。</span>测试报告呈现前者，厂商实际交付后者，评测便失去代表性。</p><p>更麻烦的是，独立开发者很难验证这种差异。固件通常不公开，测试模式也不会完整暴露。开发者能够复现公开操作，却看不到厂商在后台识别了什么。评测机构能够拿到更多样机，也仍可能缺少固件分析和对照实验。</p><p>这也解释了为什么厂商回应无法结束争议。问题不只是一段代码叫什么。检测规则覆盖哪些程序，触发后改变了哪些参数，普通使用是否受到影响，更新后是否彻底移除，都需要可重复验证。</p><p>我认同评测机构公开固件证据的做法。固件字符串、触发条件和升级前后对比，至少比一句“属于正常研发逻辑”更有检查价值。</p><blockquote><p>固件可以隐藏，触发结果通常会留下差异。可重复的对照测试，比厂商表态更可靠。</p></blockquote><p>厂商当然有权为测试模式做适配。问题出在适配是否扩大了普通用户的实际收益。若同一套补偿可以进入正常播放路径，专门识别 RTINGS 就缺少必要性。若它只让测试通过，信任成本便由独立开发者和其他用户承担。</p><p>我的博客从 2018 年开始记录技术实践。我一直更看重可复现的工具和明确的数据。这件事恰好反过来：评测内容可以公开，固件里的判断逻辑却可能保持封闭。</p><p>评测也应成为产品的一部分。把检测机制纳入公开规格、测试工具和版本说明，至少能让独立开发者知道结果覆盖了哪些条件。</p><p>固件修复之后，电视与评测之间还会不会保留一段只有厂商看得见的握手？我暂时没有答案。</p>]]></content>
+    
+    
+    <summary type="html">固件已经进入评测现场 电视固件开始影响公开评测，独立开发者很难再把测试结果当作产品能力的直接证据。 RTINGS 发现 LG、海信和 TCL 的固件含有与其相关的代码。随后公布的细节指向一个很具体的问题：厂商是否识别测试程序，并据此改变视频帧的显示节奏。 这已经超出“厂商做了针对性优化”的普通争议。</summary>
+    
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Google放弃强推AI摘要暴露搜索生态信任危机</title>
+    <link href="https://nilw.rm-rf.ink/AI/f503c3c3.html"/>
+    <id>https://nilw.rm-rf.ink/AI/f503c3c3.html</id>
+    <published>2026-12-18T01:00:00.000Z</published>
+    <updated>2026-12-18T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="google这次退让暴露了ai摘要最缺的是约束"><a class="markdownIt-Anchor" href="#google这次退让暴露了ai摘要最缺的是约束"></a> Google这次退让，暴露了AI摘要最缺的是约束</h2><p>Google主动放弃强推AI摘要，说明它开始承认一件事：搜索生态的信任不能只靠模型能力维持，还要给流量来源、版权方和学校留下退出权。</p><p>这次调整来自 Google 与美国联邦贸易委员会（FTC）的和解。根据 RSS 原始摘要，Google 副总裁兼教育业务总经理 Chris Phillips 在 12 月 16 日的博客文章中宣布，学校管理员可以选择不含 AI Overviews、AI Mode 和 Lens 的搜索版本，同时保留网页、图片、视频、新闻和图书标签页。家长也能为孩子的账号获得类似选项。</p><p>我关注的重点不是学校少了一个功能。学校拥有批量采购能力，能够要求 Google 调整默认设置，普通用户和出版机构往往没有这种议价渠道。</p><p>更现实的问题是，AI 摘要减少了多少点击，答案却没有公开。学校可以要求关闭，出版机构却不能要求 Google 为每次摘要展示单独结算。规模更大的平台获得了调整权，供给内容的中小网站承担了结果。</p><blockquote><p>Google保留网页、图片、视频、新闻和图书标签页，却没有因此承诺恢复原有摘要比例。</p></blockquote><h2 id="广告点击与版权授权算的不是同一笔账"><a class="markdownIt-Anchor" href="#广告点击与版权授权算的不是同一笔账"></a> 广告点击与版权授权，算的不是同一笔账</h2><p>广告模式依赖点击。一次搜索展示十条蓝色链接，用户可能点击其中一条。AI 摘要把答案直接放在结果页，网站获得的曝光和点击都会变化。</p><p>版权模式依赖授权。出版方允许 Google 抓取和索引内容，希望流量带来订阅。AI 摘要还会引用、压缩和重排页面内容，授权范围却比普通搜索更难切分。</p><p>两种生意对 AI 摘要的判断自然不同。Google认为摘要提升了用户效率，也可能把更多高价值用户留在搜索页。出版方担心的是，用户读完摘要便离开，订阅转化却下降。</p><p>我一开始把这场调整理解成产品体验问题。看到“学校管理员可以选择”之后，我改了看法。学校拥有集中议价能力，Google必须提供一种不会破坏原有采购关系的版本。普通出版机构面对的并非同一种谈判桌。</p><p>这也解释了 Google 为什么继续保留 AI Overviews。产品方向没有撤回，约束边界先被划出来。平台仍决定默认体验，学校获得有限退出权，而大量独立网站没有同等权利。</p><blockquote><p>学校拥有批量采购能力，出版机构面对的却是一张更窄的谈判桌。</p></blockquote><p>许可协议如果只规定内容可以被抓取，却没有说明摘要如何计费、引用如何追踪、退出后如何恢复流量，授权就缺少可执行的边界。</p><p>我更担心下一层问题。退出权如果只覆盖管理员，普通用户仍然只能在平台预设的两种体验中选择。学校得到特别版本之后，Google还能继续把 AI 摘要设为默认，并用产品迭代持续扩大采用范围。</p><h2 id="学校的选择权检验ai摘要能否被约束"><a class="markdownIt-Anchor" href="#学校的选择权检验ai摘要能否被约束"></a> 学校的选择权，检验AI摘要能否被约束</h2><p>这次和解给出一个重要信号：教育场景不能无条件接受效率优先的搜索设计。</p><p><span class="hl">Google提供搜索、地图、翻译等服务，也通过 Gmail 提供 15 GB 存储、垃圾邮件过滤和移动访问。</span><span class="hl">这里的 15 GB 很重要。</span>用户交给平台的信息越多，平台越有条件预测需求、组织答案并改变点击路径。</p><p>学校采购的是完整服务。学生需要图片、视频、新闻和图书，也需要清楚知道答案来自哪里。搜索速度提高一截，不能替代来源标注和内容授权。</p><p>学校拥有集中采购和长期合同，因此能提出“不含 AI Overviews、AI Mode 或 Lens”的要求。中小出版机构缺少相同筹码。它们通常逐站授权，逐条谈判，还要承担技术接入成本。</p><p>这项差异会让版权成本继续向供给端转移。拥有议价权的机构获得更清晰的产品边界，内容分散的网站承担更多不确定性。AI 摘要若扩大使用，平台获得效率，内容方承担点击下降和授权不清的风险。</p><blockquote><p>Google 负责决定摘要怎样生成，学校可以决定是否接受，网站通常只能接受结果。</p></blockquote><p>我不认为关闭 AI 摘要能解决搜索生态的信任危机。它只能证明退出机制有必要。摘要引用是否获得许可，用户点击是否进入来源网站，平台是否公开分配规则，这些问题仍需要可核对的协议和数据。</p><h2 id="开放问题"><a class="markdownIt-Anchor" href="#开放问题"></a> 开放问题</h2><p>Google为学校提供无 AI 摘要版本之后，其他机构会要求同样的选择吗？中小出版商能否获得同等退出权？</p><p>我到现在也没搞明白，AI 摘要带来的效率提升，能否覆盖广告点击、版权授权和学校议价权之间的成本转移。下一次争议出现时，重点会落在Google愿意公开多少分配数据，还是继续把退出权留给最强的采购方。</p>]]></content>
+    
+    
+    <summary type="html">Google这次退让，暴露了AI摘要最缺的是约束 Google主动放弃强推AI摘要，说明它开始承认一件事：搜索生态的信任不能只靠模型能力维持，还要给流量来源、版权方和学校留下退出权。 这次调整来自 Google 与美国联邦贸易委员会（FTC）的和解。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>DeepSeek Harness 插件化，工作流正在替代模型本身</title>
+    <link href="https://nilw.rm-rf.ink/AI/2eced083.html"/>
+    <id>https://nilw.rm-rf.ink/AI/2eced083.html</id>
+    <published>2026-12-18T01:00:00.000Z</published>
+    <updated>2026-12-18T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="插件化把模型变成工作流组件"><a class="markdownIt-Anchor" href="#插件化把模型变成工作流组件"></a> 插件化把模型变成工作流组件</h2><p>DeepSeek Harness 的核心变化，在于插件承担了任务编排。模型负责生成内容，插件负责接收任务、传递上下文并返回结果。看板、交接和 YAML 把这条协作链写成了可检查的系统。</p><p>我最初把“Everything is a Plugin”理解成扩展市场。插件多，工具自然更多，用户可以在界面里多装几个能力。这个判断只能解释入口，没法解释 Harness 为什么同时强调 Kanban、Handoff 和 YAML。</p><p>看到插件间需要交接任务后，我的看法变了。生产系统里真正难处理的是状态。哪个任务已完成，失败后从哪里重试，下一步该拿哪些上下文？这些问题若都塞进对话历史，模型越强，系统反而越难维护。</p><blockquote><p>DeepSeek Harness 的公开描述只有一句话：Everything is a Plugin。</p></blockquote><p>插件化要求团队先描述任务状态，再描述能力边界。模型可以更换，流程记录仍然保留。这也是工作流比模型参数更接近生产资产的原因。</p><h2 id="看板-交接与-yaml-各自解决什么"><a class="markdownIt-Anchor" href="#看板-交接与-yaml-各自解决什么"></a> 看板、交接与 YAML 各自解决什么</h2><p>看板负责状态，交接负责上下文，YAML 负责声明。三个部分分别回答任务在哪里、任务交给谁、任务怎样运行。</p><p>看板把智能体从一次问答变成持续执行的任务项。任务可以排队、等待、失败和重试。人看到的也不再是一段生成记录，而是一组有状态的工作项。</p><p>交接则处理上下文传递。一个插件完成任务后，只把约定好的结果交给下一个插件。上下文边界因此可以被限制，不必每次复制全部历史。</p><p>YAML 让配置离开代码。插件名称、输入、输出和依赖关系可以单独保存。流程变了，先改文件，再运行，不必重新改写智能体主体。</p><blockquote><p>搜索结果把 “Kanban, Handof” 写成了标题关键词；RSS 摘要对应的讨论页 ID 是 50943885，Points 为 25。</p></blockquote><p>这些数字不能证明 Harness 已经形成成熟的插件生态。它们只能说明“Everything is a Plugin”已经进入公开讨论，并有人开始拆解插件系统。</p><p>我更在意 YAML 暴露出的设计选择。插件需要稳定契约，模型输出却天然带有波动。生产系统必须把两者隔开。插件声明能接收什么、返回什么，模型负责在契约内完成内容。</p><p><span class="hl">工作流替团队保存任务状态，模型只处理每次具体判断。</span></p><p>这也解释了我为什么会关心交接。一个插件做得再强，如果失败后只能整段重跑，它仍然只是演示。交接记录了任务停在哪里，下一次执行才有明确起点。</p><h2 id="可编排系统需要可验证接口"><a class="markdownIt-Anchor" href="#可编排系统需要可验证接口"></a> 可编排系统需要可验证接口</h2><p>插件化会把接口质量推到模型能力前面。模型回答可以千变万化，插件输入输出不能跟着变化。工作流必须定义超时、错误和重试，否则自动化只会放大故障。</p><p>我以前做低代码平台、流程引擎和 OKR 项目管理时，碰到的核心问题始终围绕权限、状态与表单。AI 没有消除这些问题，只把它们接到了模型输出后面。插件把边界重新画了出来。</p><p>这也接上了我在《多模型路由只是入口，办公Agent胜负取决于意图理解》里的判断。路由决定调用哪个模型，意图理解决定任务、上下文和权限如何组合。Harness 把后半段继续拆成插件、交接与声明文件。</p><p>模型版本也会进入这套结构。依据中出现的名称是 “DeepSeek V4 Pro 0813”，其中 “0813 is” 保留了项目原始表述。至于插件能否跨版本稳定运行，目前还不能只看宣传语下结论。</p><p><span class="hl">可编排不等于可靠，可靠还取决于每个交接点能否单独验证。</span></p><p>我到现在也没搞明白，DeepSeek Harness 最终会成为一个通用 Agent 运行框架，还是 DeepSeek 应用内部的一套插件组织方式。公开仓库的描述是 “Type Language Sort deepseek-harness Public DeepSeek Harness: Everything is a Plugin.”，还不足以回答商业边界。</p><blockquote><p>搜索结果记录了 2026年8月12日、2026年9月2日和 4 天之前的信息，来源页面与版本命名并不统一。</p></blockquote><p>模型能力仍在快速变化，工作流接口却需要时间沉淀。接下来值得看的，是插件契约能否公开、交接失败能否重放，以及 YAML 流程能否脱离单一模型运行。</p><p>这会决定“Everything is a Plugin”究竟是一种架构主张，还是另一个应用商店入口。</p>]]></content>
+    
+    
+    <summary type="html">插件化把模型变成工作流组件 DeepSeek Harness 的核心变化，在于插件承担了任务编排。模型负责生成内容，插件负责接收任务、传递上下文并返回结果。看板、交接和 YAML 把这条协作链写成了可检查的系统。 我最初把“Everything is a Plugin”理解成扩展市场。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
     <title>微软称AI在说人类听不懂的语言</title>
-    <link href="https://nilw.rm-rf.ink/AI/527120b7.html"/>
-    <id>https://nilw.rm-rf.ink/AI/527120b7.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/527120b7.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/527120b7.html</id>
     <published>2026-12-17T01:00:00.000Z</published>
     <updated>2026-12-17T01:00:00.000Z</updated>
     
@@ -30,7 +114,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -39,8 +125,8 @@
   
   <entry>
     <title>用户拒绝Claude输出暴露AI信任与责任错位</title>
-    <link href="https://nilw.rm-rf.ink/AI/b9c8b60d.html"/>
-    <id>https://nilw.rm-rf.ink/AI/b9c8b60d.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/b9c8b60d.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/b9c8b60d.html</id>
     <published>2026-12-17T01:00:00.000Z</published>
     <updated>2026-12-17T01:00:00.000Z</updated>
     
@@ -51,7 +137,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -60,8 +148,8 @@
   
   <entry>
     <title>Hacker News变慢意味着技术信息价值正在重排</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/3caba03f.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/3caba03f.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/3caba03f.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/3caba03f.html</id>
     <published>2026-12-16T01:00:00.000Z</published>
     <updated>2026-12-16T01:00:00.000Z</updated>
     
@@ -72,17 +160,17 @@
     
     
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
     
+    <category term="社会与职业" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/"/>
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
     
   </entry>
   
   <entry>
     <title>AI交易平台的核心不是荐股而是执行能力</title>
-    <link href="https://nilw.rm-rf.ink/AI/245ee19.html"/>
-    <id>https://nilw.rm-rf.ink/AI/245ee19.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/245ee19.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/245ee19.html</id>
     <published>2026-12-16T01:00:00.000Z</published>
     <updated>2026-12-16T01:00:00.000Z</updated>
     
@@ -93,7 +181,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -102,8 +192,8 @@
   
   <entry>
     <title>Muse推出Windows应用</title>
-    <link href="https://nilw.rm-rf.ink/AI/2ef5f51e.html"/>
-    <id>https://nilw.rm-rf.ink/AI/2ef5f51e.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/2ef5f51e.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/2ef5f51e.html</id>
     <published>2026-12-16T01:00:00.000Z</published>
     <updated>2026-12-16T01:00:00.000Z</updated>
     
@@ -114,7 +204,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -123,8 +215,8 @@
   
   <entry>
     <title>Stack Overflow否认衰亡背后是AI时代的知识价值重估</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/b63c3fdd.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/b63c3fdd.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/b63c3fdd.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/b63c3fdd.html</id>
     <published>2026-12-15T01:00:00.000Z</published>
     <updated>2026-12-15T01:00:00.000Z</updated>
     
@@ -135,17 +227,17 @@
     
     
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
     
+    <category term="社会与职业" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/"/>
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
     
   </entry>
   
   <entry>
     <title>Siri延期暴露苹果AI生态的最大短板</title>
-    <link href="https://nilw.rm-rf.ink/AI/14bc144a.html"/>
-    <id>https://nilw.rm-rf.ink/AI/14bc144a.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/14bc144a.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/14bc144a.html</id>
     <published>2026-12-15T01:00:00.000Z</published>
     <updated>2026-12-15T01:00:00.000Z</updated>
     
@@ -156,7 +248,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -165,8 +259,8 @@
   
   <entry>
     <title>Gemini转向代理式交互，开发者护城河从模型转向编排</title>
-    <link href="https://nilw.rm-rf.ink/AI/f201531a.html"/>
-    <id>https://nilw.rm-rf.ink/AI/f201531a.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/f201531a.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/f201531a.html</id>
     <published>2026-12-15T01:00:00.000Z</published>
     <updated>2026-12-15T01:00:00.000Z</updated>
     
@@ -177,7 +271,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -186,8 +282,8 @@
   
   <entry>
     <title>ChatGPT代操作电脑，AI代理正在接管执行层</title>
-    <link href="https://nilw.rm-rf.ink/AI/5e2a454b.html"/>
-    <id>https://nilw.rm-rf.ink/AI/5e2a454b.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/5e2a454b.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/5e2a454b.html</id>
     <published>2026-12-15T01:00:00.000Z</published>
     <updated>2026-12-15T01:00:00.000Z</updated>
     
@@ -198,7 +294,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -207,8 +305,8 @@
   
   <entry>
     <title>苹果造眼镜不是抢占元宇宙而是改写手机入口</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/b08e8975.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/b08e8975.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/b08e8975.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/b08e8975.html</id>
     <published>2026-12-15T01:00:00.000Z</published>
     <updated>2026-12-15T01:00:00.000Z</updated>
     
@@ -219,17 +317,17 @@
     
     
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
     
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
     
   </entry>
   
   <entry>
     <title>Apple游戏体验的胜负手不是硬件而是交互层</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/4b8b66a6.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/4b8b66a6.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/4b8b66a6.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/4b8b66a6.html</id>
     <published>2026-12-15T01:00:00.000Z</published>
     <updated>2026-12-15T01:00:00.000Z</updated>
     
@@ -240,17 +338,17 @@
     
     
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
     
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
     
   </entry>
   
   <entry>
     <title>英伟达只租不卖意味着算力生意转向服务收入</title>
-    <link href="https://nilw.rm-rf.ink/%E5%8D%8A%E5%AF%BC%E4%BD%93/f9b9fac1.html"/>
-    <id>https://nilw.rm-rf.ink/%E5%8D%8A%E5%AF%BC%E4%BD%93/f9b9fac1.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E5%95%86%E4%B8%9A%E4%B8%8E%E9%87%91%E8%9E%8D/f9b9fac1.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E5%95%86%E4%B8%9A%E4%B8%8E%E9%87%91%E8%9E%8D/f9b9fac1.html</id>
     <published>2026-12-14T01:00:00.000Z</published>
     <updated>2026-12-14T01:00:00.000Z</updated>
     
@@ -261,7 +359,9 @@
     
     
     
-    <category term="半导体" scheme="https://nilw.rm-rf.ink/categories/%E5%8D%8A%E5%AF%BC%E4%BD%93/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="商业与金融" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E5%95%86%E4%B8%9A%E4%B8%8E%E9%87%91%E8%9E%8D/"/>
     
     
     <category term="半导体" scheme="https://nilw.rm-rf.ink/tags/%E5%8D%8A%E5%AF%BC%E4%BD%93/"/>
@@ -270,8 +370,8 @@
   
   <entry>
     <title>蚊子偏爱不负责任者揭示健康与价值信号</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/307e4f6b.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/307e4f6b.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/307e4f6b.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/307e4f6b.html</id>
     <published>2026-12-14T01:00:00.000Z</published>
     <updated>2026-12-14T01:00:00.000Z</updated>
     
@@ -282,17 +382,17 @@
     
     
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
     
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
     
   </entry>
   
   <entry>
     <title>俄罗斯方块式防御正在重塑AI网络安全</title>
-    <link href="https://nilw.rm-rf.ink/AI/13ee34ba.html"/>
-    <id>https://nilw.rm-rf.ink/AI/13ee34ba.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/13ee34ba.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/13ee34ba.html</id>
     <published>2026-12-14T01:00:00.000Z</published>
     <updated>2026-12-14T01:00:00.000Z</updated>
     
@@ -303,7 +403,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -312,8 +414,8 @@
   
   <entry>
     <title>OpenAI水电账单揭穿AI增长叙事</title>
-    <link href="https://nilw.rm-rf.ink/AI/72e68144.html"/>
-    <id>https://nilw.rm-rf.ink/AI/72e68144.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/72e68144.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/72e68144.html</id>
     <published>2026-12-14T01:00:00.000Z</published>
     <updated>2026-12-14T01:00:00.000Z</updated>
     
@@ -324,7 +426,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
+    
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
@@ -333,8 +437,8 @@
   
   <entry>
     <title>OpenAI扩展证明不等于黎曼猜想被攻克</title>
-    <link href="https://nilw.rm-rf.ink/AI/a71b9129.html"/>
-    <id>https://nilw.rm-rf.ink/AI/a71b9129.html</id>
+    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/a71b9129.html"/>
+    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/a71b9129.html</id>
     <published>2026-12-14T01:00:00.000Z</published>
     <updated>2026-12-14T01:00:00.000Z</updated>
     
@@ -345,91 +449,9 @@
     
     
     
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
     
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>AI模型攻克黎曼猜想意味着数学推理进入可验证时代</title>
-    <link href="https://nilw.rm-rf.ink/AI/c636da0.html"/>
-    <id>https://nilw.rm-rf.ink/AI/c636da0.html</id>
-    <published>2026-12-13T01:00:00.000Z</published>
-    <updated>2026-12-13T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="形式化证明的价值在于把争论压缩成机器可查的证据"><a class="markdownIt-Anchor" href="#形式化证明的价值在于把争论压缩成机器可查的证据"></a> 形式化证明的价值，在于把争论压缩成机器可查的证据</h2><p>我最初把“AI攻克黎曼猜想”理解成一次更强的自动推理突破。后来我更关心另一件事：生成的证明能否被独立检查。只要验证链公开，数学家争论的对象就能从“这段推导看起来对不对”，变成“代码和定义是否匹配”。</p><p>相关讨论指向 Andrew Sutherland 的 Extended Riemann Hypothesis 页面。Hacker News 条目编号为 50870672，Points 为 93，共有 46 条评论。热度说明大家在意的不只是答案，还在意证明如何被接受。</p><p>Lean 在这里承担的是形式化检查。证明代码必须符合预定义语法，每一步又要满足内核里的逻辑规则。人工检查可能需要多人反复阅读，Lean 可以让机器逐步执行。它不会判断研究是否“有趣”，但会拒绝不合法的推导。</p><p>这正是<span class="hl">形式化验证改变科研分工的地方</span>。AI可以负责搜索路径、修补证明和尝试不同策略，人类负责定义问题、审查假设、检查形式化结果与原命题是否一致。</p><blockquote><p>50870672 对应的讨论获得了 93 Points。注意力集中在证明与验证，不只是最终结论。</p></blockquote><h2 id="lean-的可信边界停在形式系统与现实问题之间"><a class="markdownIt-Anchor" href="#lean-的可信边界停在形式系统与现实问题之间"></a> Lean 的可信边界，停在形式系统与现实问题之间</h2><p>机器接受证明，只能说明证明在既定系统内成立。它无法自行判断目标命题有没有编码错误，也无法确认形式化定义忠实还原原问题。</p><p>我把这看成三层检查。</p><p>第一层是语法和类型。变量、函数和命题都要符合规定。第二层是逻辑推导。每个定理只能调用已经证明的定义与引理。第三层属于外部审查。原始陈述与形式化陈述是否等价，使用的公理是否合适，关键定义有没有偷换概念。</p><p>第三层无法完全交给 Lean。若把一个错误命题编码进去，形式系统仍可能给出形式上的证明。形式化提高了局部推导的可信度，无法替人承担问题建模的责任。</p><p>这与我 2026 年 11 月 23 日写的《多智能体攻破P与NP仍缺可靠验证》一致。那篇文章的判断是，多智能体增加的是候选答案，可靠验证器才决定结果能否进入公共知识库。Lean 补上了验证器这一环，却没有取消验证边界。</p><p><span class="hl">可计算不等于无歧义，形式正确不等于数学意义完整</span>。这两个问题分别对应机器和数学家的工作。</p><h2 id="产业影响会先出现在验证工具链"><a class="markdownIt-Anchor" href="#产业影响会先出现在验证工具链"></a> 产业影响会先出现在验证工具链</h2><p>对 AI 科研而言，短期影响更可能落在工程层。模型负责生成 Lean 代码，编译器负责拒绝错误，搜索系统负责反复修改，数据库保存每次证明版本。团队还会需要形式化语料、定义库、回归测试，以及能审查形式化结果的研究人员。</p><p>这套链路会影响三类产品。</p><p>第一类是模型本身。训练数据会从自然语言证明，转向“问题、Lean 代码、编译结果”的闭环。只会写证明文本的模型，价值会下降。稳定生成可编译证明的模型，才可能进入数学研究流程。</p><p>第二类是开发工具。编辑器插件、证明助手、定义检索和自动修复会形成独立市场。企业购买的重点也不是一个聊天框，而是证明能否通过验收、失败能否定位、结果能否复现。</p><p>第三类是科研组织。数学家的产出单位可能从论文转向“论文加形式化仓库”。审稿人也会开始追问关键结论有没有机器检查。无法形式化的部分仍可存在，但它的可信度不能再靠模糊印象维持。</p><p>我正在推的信息差项目，也面临同样的选择。Hermes Atlas 知识库若只保存模型回答，内容很难验收。若内容附带来源、版本和校验方法，它才可能成为可复用资产。这和 Lean 的逻辑一致：生成成本下降后，验证记录会变成新的壁垒。</p><blockquote><p>Lean 不会替团队决定该证明什么。它会让“这个结论从哪里来”成为可以持续追问的问题。</p></blockquote><p>数学推理进入可验证时代，这个判断仍然成立。验证器会逐步进入定理证明、代码迁移和企业知识管理。可验证系统依赖原始定义，公理体系会塑造可计算问题的边界。</p><p>2026 年还剩 18 天。留给数学家的开放问题，也许不再是“AI能不能找到证明”，而是“我们愿意把哪些数学事实交给机器检查，又愿意为哪些无法形式化的判断承担责任”？</p>]]></content>
-    
-    
-    <summary type="html">形式化证明的价值，在于把争论压缩成机器可查的证据 我最初把“AI攻克黎曼猜想”理解成一次更强的自动推理突破。后来我更关心另一件事：生成的证明能否被独立检查。只要验证链公开，数学家争论的对象就能从“这段推导看起来对不对”，变成“代码和定义是否匹配”。</summary>
-    
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Elizabeth Warren 向 AI 巨头开刀，监管红线正在前移</title>
-    <link href="https://nilw.rm-rf.ink/AI/3ccfd569.html"/>
-    <id>https://nilw.rm-rf.ink/AI/3ccfd569.html</id>
-    <published>2026-12-13T01:00:00.000Z</published>
-    <updated>2026-12-13T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="监管红线前移会先改写ai公司的成本结构"><a class="markdownIt-Anchor" href="#监管红线前移会先改写ai公司的成本结构"></a> 监管红线前移会先改写AI公司的成本结构</h2><p><span class="hl">AI监管一旦进入具体法案条款，最先改变的是公司愿意承担的风险成本。</span></p><p>我最初把 Elizabeth Warren 的表态理解成参议员对 AI 巨头的政治施压。她准备动用参议院银行委员会主席的权力，要求企业和高管为模型造成的伤害承担民事与刑事责任，甚至不排除监禁。</p><p>这当然足够强硬，却很难直接写进公司的预算表。</p><p>真正值得跟踪的，是施压如何变成条文。责任主体是谁，伤害由谁认定，模型供应商、部署企业和高管分别承担什么义务。这些问题会决定产品评审、诉讼准备和合规团队要增加多少投入。</p><p>Warren 在外交关系协会演讲中提到，英伟达 CEO Jensen Huang 刚在银行委员会接受过质询。参议院已经盯上了算力供应端，下一步自然会追问模型和应用的决策权。</p><blockquote><p>高管不能只把风险交给公司主体，再让受害者独自承担损失。</p></blockquote><p>参议员个人提出的刑责威胁，不等于参议院已经通过对应法案。但它会改变法案进入讨论时的默认假设：处罚必须足够重，企业才有动力在发布模型前反复测试。</p><h2 id="责任落到管理层才会改变产品边界"><a class="markdownIt-Anchor" href="#责任落到管理层才会改变产品边界"></a> 责任落到管理层才会改变产品边界</h2><p><span class="hl">刑责威慑只有进入管理层职责，才会改变模型的发布流程。</span></p><p>AI公司过去习惯把安全问题交给专门的评测团队。发现缺陷后，产品通常会延期发布、收紧功能，或者由法务团队评估诉讼风险。</p><p>如果监管开始追究设定模型目标、批准上线的人，决策记录就会变成关键证据。哪些风险被汇报过，哪些测试没有执行，为什么某个用户群被排除，发布后又由谁负责撤回。这些问题不再只影响一份事故报告。</p><p>我更关心这套责任如何传导到创业公司。大型平台可以配置庞大的法务、安全和评测团队。资源有限的公司可能直接放弃医疗、金融、招聘等高风险场景，转向文案、图像和内部工具。</p><p>这会形成一种新型创业边界。产品仍能做出，商业化路径却可能被责任规则截断。</p><blockquote><p>同一条模型能力，进入消费娱乐和企业关键流程，面对的已经不是同一套成本。</p></blockquote><p>《低成本模型冲击正在重写AI应用成本结构》（2026）讨论过模型选择与单位成本。我的判断没有改变：调用便宜会扩大应用数量。不过，低价只解决了模型费用，监管会新增审计、留痕和责任准备。</p><p>法案还会影响谁负责举证。如果部署方需要证明模型已经充分测试，创业公司仅调用外部 API 未必能免责。模型提供方如果掌握训练数据、评测结果和更新记录，也会成为必须配合调查的一方。</p><p>这会改变平台与创业公司的接口设计。调用日志、版本记录、风险说明和事故通知，可能从可选项变成合同里的交付项。</p><h2 id="参议院的程序位置决定施压能走多远"><a class="markdownIt-Anchor" href="#参议院的程序位置决定施压能走多远"></a> 参议院的程序位置决定施压能走多远</h2><p><span class="hl">个人议程提供压力，委员会归属决定法案能否获得推进速度。</span></p><p>Elizabeth Warren 的履历中还有一个常被忽略的标签。她曾任参议院民主党指导委员会主席，资料中的职务说明是“3 spot”。这个位置离党团核心不远，却不等同于参议院银行委员会主席。</p><p>两个位置对政策的作用不同。前者影响议题能否进入民主党议程，后者决定银行委员会能否安排听证、修正法案和推动拨款。</p><p>这解释了政治信号与立法结果之间为何存在距离。参议员公开支持严惩，可以迅速改变舆论，也会迫使企业提前检查风险。可法案要处理定义、管辖权、举证责任和总统签署等具体环节。</p><p>我在《英伟达芯片走私案暴露AI供应链的合规真空》（2026）里写过，供应链记录不能替代终端用途审查。AI监管同样不能只靠高管表态。条款必须说明谁保存记录，谁接受审计，损失发生后谁先被追责。</p><blockquote><p>一场听证能制造压力，一套可执行的条款才能留下成本。</p></blockquote><p>从现有依据看，Warren 的核心诉求很清楚：企业和高管不能逃避民事与刑事责任，模型伤人时，决策者可能面对严重后果，甚至 jail time。</p><p>我仍然无法确定最终法案会给参议院银行委员会多少权限，也无法确定刑责会覆盖模型开发、产品部署，还是只触及特定行业。可有一点已经可以判断：AI公司的合规成本会提前发生。</p><p>创业者现在就该把三个问题写进产品决策。模型替谁作决定，出错后谁有能力停止服务，作出上线决定的人能否说清依据。等到法案生效再补这些记录，成本只会更高。</p><p>监管红线前移，终会碰到一个创业边界：当模型能力越来越便宜，确定谁为它的判断负责却越来越昂贵。届时，技术优势能支撑多大规模的公司，仍要由责任规则给出答案。</p>]]></content>
-    
-    
-    <summary type="html">监管红线前移会先改写AI公司的成本结构 AI监管一旦进入具体法案条款，最先改变的是公司愿意承担的风险成本。 我最初把 Elizabeth Warren 的表态理解成参议员对 AI 巨头的政治施压。她准备动用参议院银行委员会主席的权力，要求企业和高管为模型造成的伤害承担民事与刑事责任，甚至不排除监禁。</summary>
-    
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>奇数ζ值的代数独立性仍未获数学证明</title>
-    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/8219f5f5.html"/>
-    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/8219f5f5.html</id>
-    <published>2026-12-13T01:00:00.000Z</published>
-    <updated>2026-12-13T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="论文给出了什么"><a class="markdownIt-Anchor" href="#论文给出了什么"></a> 论文给出了什么</h2><p>奇数 ζ 值的代数独立性目前仍不能算已获数学证明。OpenAI 的预印本提供了一条新路线，但论文假设尚未变成可由社区复核的完整论证。</p><p>我最初把标题理解成“奇数 ζ 值的新证明已经出现”。读完摘要后，我更在意另一件事：论文究竟证明了什么，又把哪些困难留在了假设里。这个区别决定了它属于突破、候选方案，还是阶段报告。</p><p>这次讨论的原始条目是 Hacker News 的 50870425。页面记录为 22 Points、4 Comments。评论数量不多，说明外界尚未来得及形成充分审查。</p><blockquote><p>预印本可以发布候选论证。数学证明还要等待独立复核。</p></blockquote><p>奇数 ζ 值指 ζ 在正奇整数处的取值，例如 ζ(3)、ζ(5)。这里的“代数独立性”要求多个这样的数之间不存在多项式关系。它比单个数是否为超越数更强。</p><p>我关心的是证明链能否被机器检查。论文如果依赖新的表示、估计或消去引理，这些部件都需要单独验证。否则，读者看到的只是结论，无法定位错误究竟发生在哪一步。</p><p><span class="hl">预印本完成了推理方案，公开验证才决定它是否成为定理。</span></p><h2 id="突破边界藏在哪一层"><a class="markdownIt-Anchor" href="#突破边界藏在哪一层"></a> 突破边界藏在哪一层</h2><p>这类论文常见一种结构：先证明某个辅助对象具有代数独立性，再借助周期关系推出奇数 ζ 值的结论。真正困难的部分，往往藏在辅助对象的构造与估计中。</p><p>我现在的判断是，标题里的“仍未获数学证明”必须保留。没有完成证明，就不能把论文假设写成已建立的事实；也不必因此把它降格为普通随笔。候选路线本身仍有研究价值。</p><p>从工程角度看，验证可以拆成 3 层：</p><ol><li class="lvl-3"><p>检查定义与定理陈述是否一致。</p></li><li class="lvl-3"><p>验证每个引理及依赖关系。</p></li><li class="lvl-3"><p>从主定理反向追踪到原始假设。</p></li></ol><p>这种拆分与形式化证明的价值一致。我昨天写《AI模型攻克黎曼猜想意味着数学推理进入可验证时代》时，关注的也是同一件事：争论对象应当从“这段推导看起来对吗”，变成“代码和定义是否匹配”。</p><blockquote><p>AI 最有价值的地方不是替人宣布结论，而是把证明拆成可检查的证据。</p></blockquote><p>当然，形式化工具只能检查已经正确表达的推理。若论文的关键假设本身未经证明，形式化不会自动补上缺口。它能做的是暴露依赖关系，防止一个局部错误被长篇推导遮住。</p><p>这也解释了 AI 辅助证明的边界。AI 适合搜索证明路线、改写步骤、寻找形式化接口。它不能替社区判断一条新假设是否可信，更不能凭语言流畅度宣布问题解决。</p><p><span class="hl">AI 可以加速证明检查，但无法替未证明的假设签字。</span></p><h2 id="可验证代码应该从哪里开始"><a class="markdownIt-Anchor" href="#可验证代码应该从哪里开始"></a> 可验证代码应该从哪里开始</h2><p>如果要复现这项工作，第一步不该是训练更大的模型，而是建立一份证明依赖图。把论文中的定义、引理、假设和外部定理逐项编号，标明每一步依赖什么。</p><p>代码随后可以承担三类任务。词法与符号检查用于发现定义漂移。数值实验用于测试中间关系能否被稳定复现。形式化内核用于逐步执行已经录入的推导。</p><p>数值结果只能提供反例线索，不能替代代数证明。一个高质量的反例也可能直接指出某条引理的适用范围，让后续检查更集中。</p><blockquote><p>代码最容易发现的是“与论文不一致”。最难补上的是“论文尚未证明”。</p></blockquote><p>我会把提交材料分成两份：一份保存机器检查日志，一份保存人工审查记录。前者说明系统执行了什么，后者解释哪些步骤依赖新假设。两者分开，读者才知道信任边界在哪里。</p><p>我至今也没搞清这份预印本距离完整证明还有多远。我的判断来自公开条目和论文结构，无法替代专家审查。到了 2026 年 12 月 13 日 09:03，这项工作仍应按“待验证”理解。</p><p>开放问题也因此很清楚：哪些假设已有独立证据，哪些环节可以形式化，哪些部分仍需要新的数学发现？在答案出现前，保持结论克制，本身就是严谨的一部分。</p>]]></content>
-    
-    
-    <summary type="html">论文给出了什么 奇数 ζ 值的代数独立性目前仍不能算已获数学证明。OpenAI 的预印本提供了一条新路线，但论文假设尚未变成可由社区复核的完整论证。 我最初把标题理解成“奇数 ζ 值的新证明已经出现”。读完摘要后，我更在意另一件事：论文究竟证明了什么，又把哪些困难留在了假设里。</summary>
-    
-    
-    
-    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
-    
-    
-    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>OpenAI营收降速敲响警报，AI商业化进入挤泡沫期</title>
-    <link href="https://nilw.rm-rf.ink/AI/8f3b3f72.html"/>
-    <id>https://nilw.rm-rf.ink/AI/8f3b3f72.html</id>
-    <published>2026-12-13T01:00:00.000Z</published>
-    <updated>2026-12-13T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="营收没达预期商业化开始接受真实检验"><a class="markdownIt-Anchor" href="#营收没达预期商业化开始接受真实检验"></a> 营收没达预期，商业化开始接受真实检验</h2><p>OpenAI 11 月大部分营收目标没有完成，这条消息比一份漂亮的增长叙事更值得记录。它至少说明，模型能力继续扩张时，付费收入未必同步增长。</p><p>我最初把订阅涨价理解成提升单客收入。看完这条消息，我的判断变了。订阅涨价也可能是在修补漏斗。前端用户增长撑不起后端成本时，平台会调整价格、收缩权益，再寻找真正愿意长期付费的人。</p><p>这里没有可靠数字，无法判断缺口有多大，也无法断言 OpenAI 已经进入亏损期。能确认的只有一点：营收放缓已经进入公开视野。</p><blockquote><p>一条没有统计数字的摘要，能确认“未达多数目标”，却不能替 OpenAI 画出完整经营曲线。</p></blockquote><p>OpenAI 官方对使命的表述仍然是让人工通用智能造福全人类。<span class="hl">这项表述回答了长期方向，没有回答眼前几个问题：谁在付钱，付多少钱，推理成本能否被收入覆盖。</span></p><p>商业化若继续扩张，平台迟早要在用户规模和单位经济之间做选择。这不会只影响 OpenAI，也会传导到依赖 API、独立应用和小型开发团队的开发者。</p><h2 id="模型分层开始决定谁能留下"><a class="markdownIt-Anchor" href="#模型分层开始决定谁能留下"></a> 模型分层开始决定谁能留下</h2><p>订阅涨价、模型分层和算力成本会连在一起。<span class="hl">平台把能力切成不同档位后，开发者面对的也不再只是“哪个模型最好”，而是“哪一档能力能完成我的任务”。</span></p><p>便宜模型适合分类、提取、改写和简单路由。能力更强的模型适合复杂推理、代码修改与多步骤任务。分层如果做得合理，同一个产品可以把大部分请求交给低成本档位，只在疑难请求上调用高价档位。</p><p>问题也出在这里。独立开发者很难提前知道每个请求究竟会消耗多少算力。固定月费背后若包含不受限的高成本调用，产品利润很容易被少数重度用户拖走。订阅涨价于是有了两种完全不同的含义：它可能对应产品价值提升，也可能只是成本压力下的提价。</p><p>我没有 OpenAI 的内部成本表，也没有可靠营收数据，无法替它算出盈亏平衡点。我更关心开发者会怎样调整。</p><blockquote><p>模型榜单上的领先优势，未必能直接变成一家小公司的生存空间。</p></blockquote><p>如果平台把高成本能力收进高价套餐，依赖单一模型 API 的独立开发者就要重新计算单位经济。若应用毛利本来就薄，一次调用价格调整、限流或套餐规则变化，就足以改变产品能否继续运营。</p><p>这也会让“功能多”失去部分吸引力。开发者需要的不是更多入口，而是对成本有预期，对能力边界有把握。</p><h2 id="算力成本会淘汰只看增长的开发方式"><a class="markdownIt-Anchor" href="#算力成本会淘汰只看增长的开发方式"></a> 算力成本会淘汰只看增长的开发方式</h2><p>我看独立开发产品时，曾把增长放在很靠前的位置。功能完成、有人使用、收入增长，这是一条自然的验证路径。现在需要把单位经济提前。</p><p>我的 Hermes Atlas 知识库也在寻找付费对象。卡点仍是那三个问题：解决什么问题、谁付钱、怎么收钱。它暂时还不是成熟商业项目，也没有资格拿自身收入与 OpenAI 相比。但这个卡点让我更敏感：调用成本会不会随使用增加，却没有同步收入。</p><p>我推演了两种开发策略。第一种按调用量向用户收费，模型成本上升时同步调整价格。第二种采用固定订阅，同时限制调用额度或使用分层模型。第二种体验更简单，也更难预估重度用户的成本。</p><p>真正稳妥的产品需要知道一项核心指标：每次收入能覆盖多少推理与基础设施支出。数字必须来自自己的账本，不能靠感觉。平台如果突然调整价格，开发者还要保留替代路径。保存提示词、评测样例和迁移方法，比单纯追求接入速度更有价值。</p><p>我以前写过《Agora证明Android也能有自选模型的聊天入口》。那篇文章关注客户端能不能自带模型选择权。今天看，同一问题还要再加一层：应用能不能带着成本控制权生存。</p><blockquote><p>订阅涨价、模型分层、算力成本，最终都会落到“谁还能持续为产品付钱”这个问题上。</p></blockquote><p>OpenAI 未完成多数营收目标，是警报，也是筛选器。功能型 AI 产品会继续出现，能把模型能力转成稳定收入的产品会留下。只展示能力、不计算成本的开发者，会越来越难熬。</p><p>OpenAI 接下来如何平衡订阅价格、模型分层与算力投入？独立开发者又该把成本控制放在产品设计的第几步？这些问题目前还没有答案。</p>]]></content>
-    
-    
-    <summary type="html">营收没达预期，商业化开始接受真实检验 OpenAI 11 月大部分营收目标没有完成，这条消息比一份漂亮的增长叙事更值得记录。它至少说明，模型能力继续扩张时，付费收入未必同步增长。 我最初把订阅涨价理解成提升单客收入。看完这条消息，我的判断变了。订阅涨价也可能是在修补漏斗。</summary>
-    
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
