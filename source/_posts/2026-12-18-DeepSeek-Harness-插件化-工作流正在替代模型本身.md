@@ -1,12 +1,13 @@
 ---
 title: DeepSeek Harness 插件化，工作流正在替代模型本身
-date: 2026-12-18 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: 2eced083
+date: 2026-12-18 09:00:00
 ---
 
 ## 插件化把模型变成工作流组件

@@ -1,12 +1,13 @@
 ---
 title: Anthropic员工的AI叙事暴露能力边界
-date: 2026-12-18 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: e4d1afa5
+date: 2026-12-18 09:00:00
 ---
 
 ## 一份员工访谈，写不出完整的安全边界
