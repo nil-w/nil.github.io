@@ -1,12 +1,13 @@
 ---
 title: Anthropic要让科学家验证Claude的生物发现
-date: 2026-12-19 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: 731beb73
+date: 2026-12-19 09:00:00
 ---
 
 ## 数万条假说仍需人类进入实验室

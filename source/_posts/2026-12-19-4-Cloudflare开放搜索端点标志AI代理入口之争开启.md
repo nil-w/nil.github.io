@@ -1,12 +1,13 @@
 ---
 title: Cloudflare开放搜索端点标志AI代理入口之争开启
-date: 2026-12-19 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: acd3fb61
+date: 2026-12-19 09:00:00
 ---
 
 ## Cloudflare 正在争夺 AI 代理的入口
