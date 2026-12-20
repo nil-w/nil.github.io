@@ -6,7 +6,7 @@
   <link href="https://nilw.rm-rf.ink/atom.xml" rel="self"/>
   
   <link href="https://nilw.rm-rf.ink/"/>
-  <updated>2026-12-19T01:00:00.000Z</updated>
+  <updated>2026-12-20T01:00:00.000Z</updated>
   <id>https://nilw.rm-rf.ink/</id>
   
   <author>
@@ -15,6 +15,111 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>AI能力跃升与公众反弹同步加剧</title>
+    <link href="https://nilw.rm-rf.ink/AI/3f3ca772.html"/>
+    <id>https://nilw.rm-rf.ink/AI/3f3ca772.html</id>
+    <published>2026-12-20T01:00:00.000Z</published>
+    <updated>2026-12-20T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="模型能力越强公众信任越难获得"><a class="markdownIt-Anchor" href="#模型能力越强公众信任越难获得"></a> 模型能力越强，公众信任越难获得</h2><p>模型能力上升与公众反弹同时发生，症结在于两者衡量的是不同东西。模型用任务完成率证明进步，公众用生活后果判断技术值不值得接受。</p><p><span class="hl">The Verge 的年终回顾把 2026 年概括得很直接：AI 从聊天机器人走向智能体，模型能力出现跃升，公众对数据中心、资金流向和科技公司CEO的愤怒也在加深。</span>Anthropic 走向公众视野，Nvidia CEO 黄仁勋走进国会听证会，新一届民主党国会则承诺追究科技行业责任。</p><p>我最初以为，公众愤怒主要来自模型替代岗位。可模型进入现实后，最先扩散的往往不是大规模失业，而是数据中心用电、版权争议、内容污染，以及公司用“效率”解释一切。</p><p>《AI最分心的一年》写于 2026 年 12 月 9 日。那时我判断，模型差距缩小后，开发者最值钱的工作会迁向智能体基建。现在看，这个判断还少了一层：权限、记忆和失败恢复，也可能成为信任工程。</p><blockquote><p>“7, we”不是一组足够支撑宏大结论的数据，却很适合提醒我，摘要能覆盖什么，不能替我回答什么。</p></blockquote><p>The Verge 原始摘要在节目转场处留下了“7, we”。这段残缺文本无法支持任何市场规模或采用率结论。它唯一可靠的价值，在于提醒读者：节目标题可以制造宏大叙事，证据仍然需要逐条核对。</p><p>我至今也没有完全想清楚，公众究竟在反对 AI，还是在反对 AI 收益分配中的缺席。答案很可能同时存在。</p><h2 id="商业采用总比信任建设快一步"><a class="markdownIt-Anchor" href="#商业采用总比信任建设快一步"></a> 商业采用总比信任建设快一步</h2><p>商业采用错位，核心在于企业购买的是可测量的产出，社会承担的是难以撤回的代价。</p><p>模型公司可以按调用量、订阅收入和任务完成率证明价值。社区面对的却是另一种账：创作者的内容被用于训练，用户的搜索习惯被重新分配，公共讨论被批量内容挤占。</p><p>近期搜索结果里，腾讯元宝接入更新的混元 Hy4 模型，强调长程任务和视觉理解；Kimi K3.1 Pro 上线，覆盖复杂编程、3D 模型与金融研究；阿里千问提供搜索、网页总结和 AI PPT。它们展示的进步很具体，用户得到的效率也很具体。</p><p>问题出在决策顺序。企业通常先采购，再评估风险。公众通常先承受风险，再决定是否接受产品。</p><p>《AI slop 游戏充斥Steam 新品节》记录了另一端：AI 降低了制作门槛，也把大量粗糙游戏送进商店。模型提供了更短的内容生产路径，市场用点击量回应。质量下降并不总会被账本及时捕捉。</p><p><span class="hl">我自己的 mem-md 召回命中率约 9%，这个已知痛点反而说明一个道理。</span>能写出来与能被可靠使用之间，距离很长。智能体在演示中连续完成十几步任务，也不能证明它适合长期保存个人资料。</p><blockquote><p>一次演示证明能力上限。连续 12 个月使用，才能检验系统边界。</p></blockquote><p>企业采用往往把前者当成了后者。</p><h2 id="信任赤字会变成产品约束"><a class="markdownIt-Anchor" href="#信任赤字会变成产品约束"></a> 信任赤字会变成产品约束</h2><p>未来限制 AI 商业化的关键因素，会从模型能力转向责任能否被定位。</p><p>信任无法塞进一次发布会。它涉及数据来源、输出责任、申诉渠道和事故记录。任何一项缺失，都会提高实际部署成本。</p><p>这会改变产品的竞争方式。可验证的引用会从加分项变成基本配置，权限控制会成为采购清单，失败后的恢复路径会被写进合同。企业也会更看重本地处理、审计日志和人工复核。</p><p>公众信任也不会因为界面更友好自动恢复。一次错误被包装成“偶发问题”，往往比直接故障更伤信誉。透明的意思，是允许外界检查，而不是提供一份更好看的说明。</p><p>我推“一人公司”时，卡点仍是三个问题：解决什么问题、谁付钱、怎么收钱。Hermes Atlas 知识库还要回答第四个：用户凭什么信任它？信息差可以带来交易，信任决定交易能否持续。</p><p>技术采用与社会授权需要同时推进。模型每提升一次能力，公众就会更认真地追问一次代价。行业的下一轮竞争，可能不再围绕谁的模型最强，而会围绕谁愿意为能力承担可见责任。</p><p>到 2027 年，AI 会继续变强。真正没有答案的问题仍是：社会愿意为它让出多少空间，又要求它承担多少责任？</p>]]></content>
+    
+    
+    <summary type="html">模型能力越强，公众信任越难获得 模型能力上升与公众反弹同时发生，症结在于两者衡量的是不同东西。模型用任务完成率证明进步，公众用生活后果判断技术值不值得接受。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Windows大规模漏洞利用暴露系统入口争夺战</title>
+    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/23b7d93f.html"/>
+    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/23b7d93f.html</id>
+    <published>2026-12-20T01:00:00.000Z</published>
+    <updated>2026-12-20T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="预装组件把攻击面藏进系统内部"><a class="markdownIt-Anchor" href="#预装组件把攻击面藏进系统内部"></a> 预装组件把攻击面藏进系统内部</h2><p>Windows 的大规模漏洞利用，关键问题在于预装组件改变了攻击者的成本结构。</p><p>这次被大规模利用的是 Microsoft IIS <a href="http://ASP.NET">ASP.NET</a> 漏洞。它属于 .NET Framework 的 Web 框架，影响几乎所有 Windows 版本。<a href="http://ASP.NET">ASP.NET</a> 负责把程序生成并交给 IIS 执行，因此漏洞不只影响某个独立软件。<span class="hl">它位于应用代码与系统服务之间，攻击者能够利用逻辑缺陷，向生成的源代码注入恶意 Visual Basic 代码。</span></p><blockquote><p><a href="http://ASP.NET">ASP.NET</a> 几乎覆盖所有 Windows 版本，漏洞天然拥有广泛的组件基础。</p></blockquote><p>微软已在 12 月的月度更新周期中修补该漏洞。<span class="hl">漏洞编号为 CVE-2026-142748，名称是 NemesIIS，严重性评分为 9.8 out of 10, was。</span>原文给出的影响范围非常明确：数千家组织已经遭到利用，很多组织可能还不知道自己受到了攻击。</p><p>攻击者的目标包括云基础设施、凭据、加密货币挖矿程序和其他恶意软件。不同攻击者重复利用同一个入口，也提高了防守方识别攻击痕迹的难度。</p><p>我在《微软画图应用曝出远程代码执行漏洞》（2026-11-07）里关注过预装应用成为系统入口。那篇文章讨论的是画图及其 AI 功能。现在看，NemesIIS 暴露的问题更基础。画图至少还需要用户主动打开，<a href="http://ASP.NET">ASP.NET</a> 却可能已经在 IIS 进程中运行，并且被企业应用长期依赖。</p><p>预装组件的危险在于它同时具备覆盖面和隐蔽性。覆盖面决定潜在目标数量，隐蔽性则影响漏洞进入系统后的停留时间。</p><h2 id="入口位置决定漏洞能否规模化"><a class="markdownIt-Anchor" href="#入口位置决定漏洞能否规模化"></a> 入口位置决定漏洞能否规模化</h2><p>我最初把 NemesIIS 看成一次高危远程代码执行事件。漏洞评分为 9.8 out of 10, was，数千家组织已经中招，这些信息都支持这个判断。但大规模利用还解释了另一件事：攻击者正在争夺系统入口。</p><p>微软修补漏洞只解决了原有入口。攻击者已经进入云环境、取得凭据并安装恶意软件后，企业需要追踪攻击者改过的应用、凭据和基础设施。只更新 IIS 无法替代事故响应。</p><p>更棘手的是，<a href="http://ASP.NET">ASP.NET</a> 的生成代码机制把漏洞放进了信任链。开发人员编写应用，框架生成代码，系统执行代码。恶意 Visual Basic 代码沿着这条链条进入运行环境。</p><p>这也是预装入口与普通第三方软件的关键区别。第三方软件缺失时，管理员还能选择不安装。<a href="http://ASP.NET">ASP.NET</a> 随 .NET Framework 广泛存在，移除它可能直接破坏业务。企业因此倾向于先打补丁，而不是调整系统结构。</p><blockquote><p>数千家组织已经遭到利用，很多组织甚至无法确认自己是否成为其中之一。</p></blockquote><p>这也解释了搜索与 AI 应用为何值得单独观察。搜索框接收文字、图片和链接，AI 应用接收文档、上下文与任务指令。两者都需要解析输入，也都连接外部服务。功能增加的同时，输入路径和权限路径也在增加。</p><p>《AI Agent自建应用折射平台入口争夺战》（2026-12-12）讨论过 Agent 争夺分发权。对攻击者而言，分发权也包括恶意指令进入系统的位置。谁能定义输入格式，谁就能影响解析过程；谁掌握默认应用，谁就能改变用户首先接触的入口。</p><h2 id="ai-开始参与漏洞发现也放大验证难题"><a class="markdownIt-Anchor" href="#ai-开始参与漏洞发现也放大验证难题"></a> AI 开始参与漏洞发现，也放大验证难题</h2><p>NemesIIS 由 Searchlight Security 发现。该团队过去一个月使用 OpenAI 的 Daybreak 模型审查 IIS 安全。这个案例让自动化安全审查从辅助工具进入真实漏洞发现流程。</p><p>我没有相关事件中的具体经历，不能把这次发现包装成亲眼见证的突破。但从机制上看，模型适合扩大审查范围。它可以持续检查组件、代码路径和异常逻辑，再由研究人员验证结果。过去依赖人工逐项排查的工作，现在有机会交给模型并行探索。</p><p>自动化也会改变防守节奏。攻击者和防守者都能使用模型生成测试样本、扩展攻击路径。防守方必须缩短从发现到修补的时间，否则模型带来的效率会同时帮助双方。</p><p>我目前也没完全想清楚，Daybreak 在发现过程中承担了多少具体工作。现有摘要只说明团队使用这些模型审查 IIS 安全，并没有提供更细的实验数据。完整判断仍需等待技术报告。</p><blockquote><p>Searchlight Security 使用 OpenAI 的 Daybreak 模型审查 IIS 安全，漏洞发现因此进入新的工作流。</p></blockquote><p>《Muse推出Windows应用》（2026-12-16）提到，桌面入口会影响 AI 应用的分发逻辑。安全领域也存在类似问题。入口位置越靠前，覆盖用户和应用的效率越高。系统组件天然占据这个位置，画图、搜索、IIS 和预装 AI 应用都可能成为类似节点。</p><p>我的判断很明确：Windows 的防守重点应从单个产品转向入口清单。企业需要知道哪些系统组件正在运行、启用了什么功能、调用了哪些云服务，还要保留足够日志追踪生成代码与异常行为。</p><h2 id="入口清单比补丁速度更能决定损失"><a class="markdownIt-Anchor" href="#入口清单比补丁速度更能决定损失"></a> 入口清单比补丁速度更能决定损失</h2><p>NemesIIS 暴露了预装入口的系统性风险。组件越接近默认工作流，攻击面越难通过卸载来缩小。</p><p>补丁仍然重要，尤其是 9.8 out of 10, was 这一等级对应的严重性。但更新之后，凭据和云环境的检查不能省略。否则修补只关闭了门，已经进入系统的访问权仍然存在。</p><p>接下来值得观察的是，搜索与 AI 应用会怎样进入 Windows 默认工作流。它们会保持独立应用形态，还是获得系统级集成和更高权限？入口越深，攻击收益越高，防守难度也越大。</p><p>系统入口争夺最终会落到一个问题上：Windows 还能否维持一个足够小、足够透明的攻击面？</p>]]></content>
+    
+    
+    <summary type="html">预装组件把攻击面藏进系统内部 Windows 的大规模漏洞利用，关键问题在于预装组件改变了攻击者的成本结构。 这次被大规模利用的是 Microsoft IIS ASP.NET 漏洞。它属于 .NET Framework 的 Web 框架，影响几乎所有 Windows 版本。</summary>
+    
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>90岁发明家用X光和手术刀作画</title>
+    <link href="https://nilw.rm-rf.ink/AI/9d37ae59.html"/>
+    <id>https://nilw.rm-rf.ink/AI/9d37ae59.html</id>
+    <published>2026-12-20T01:00:00.000Z</published>
+    <updated>2026-12-20T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="x光和手术刀降低了创作门槛也把版权问题推到了画面中央"><a class="markdownIt-Anchor" href="#x光和手术刀降低了创作门槛也把版权问题推到了画面中央"></a> X光和手术刀降低了创作门槛，也把版权问题推到了画面中央</h2><p>90岁发明家用X光和手术刀作画。新闻标题很容易把注意力引向“替代传统绘画”，我却更在意另一件事：图像生成正在把创作者的定义拆开。</p><p>普通人的作品通常依赖三种能力。控制材料，理解光线，完成构图。AI把其中一部分变成参数操作后，使用者只需描述意图。90岁发明家借助X光和手术刀形成图像，给出的证据很具体。</p><p>这条消息在 Hacker News 的讨论编号是 50969462，Points 是 61，Comments 是 3。关注度不算高，评论数量更少。它适合作为切口，不适合承担结论。</p><blockquote><p>三个 Comments 之后，真正的问题才刚刚出现。</p></blockquote><h2 id="工具门槛下降之后审美反而更难藏"><a class="markdownIt-Anchor" href="#工具门槛下降之后审美反而更难藏"></a> 工具门槛下降之后，审美反而更难藏</h2><p>我最初以为，“会生成图像”会稀释艺术性。后来我发现，工具每多一种，作品之间就更难靠技术差异区分。</p><p>绘画训练有清晰路径。练习线条、透视和色彩，也能形成可见的进步。生成式AI绕过了大量练习。它接受描述，把结果直接铺开。创作者节省了技术时间，也失去了从这些练习中积累的部分判断力。</p><p>创作门槛降低，并不自动降低表达门槛。描述“我想要一只坐在窗边的猫”很容易。描述猫为什么坐在那里、窗外有什么、情绪落在哪个位置，难度没有消失。</p><p>我自己做 AI 内容时，最费力的部分往往落在写清楚问题。Hermes Atlas 知识库从 2026 年起推进，卡点仍是三个：解决什么问题、谁付钱、怎么收钱。图像生成也绕不开类似问题。提示词只是操作入口，真正的创作始于目的。</p><blockquote><p>AI省下的是执行时间，没有替作者承担选择。</p></blockquote><p>X光和手术刀还有一层特殊意味。摄影机曾改变绘画，图像编辑器曾改变修图。每次变化都扩大了创作范围，也重新划分了摄影师、画家、编辑者和设备之间的边界。X光影像与手术操作加入绘画后，制作者和作品之间的关系更复杂了。</p><h2 id="作品属于谁取决于人怎样参与"><a class="markdownIt-Anchor" href="#作品属于谁取决于人怎样参与"></a> 作品属于谁，取决于人怎样参与</h2><p>如果生成者只输入一句提示词，作品很难说是他的。如果他选择设备、组织材料、反复判断并调整结果，参与程度就足以影响权利归属。</p><p>我认为，AI艺术产权不能只看最后那张图是谁“做出来的”。过程更关键。选题、构图、失败、筛选和修改都记录了人的判断。工具厂商提供的是能力，创作者完成的是表达。</p><p>这也解释了非传统图像生成的价值。它迫使我们观察创作链条。旧规则习惯寻找某个决定性动作，例如亲手落笔。新的规则需要识别一组连续决策。</p><p>不过，公开材料还不足以回答全部问题。这场讨论只有 61 Points 和 3 条 Comments，缺少足够多的版权争议材料。谁拥有设备，谁决定画面，谁从中获利，仍要结合具体创作过程判断。</p><blockquote><p>一张画的权利边界，取决于控制表达的流程。</p></blockquote><p>法律规则也不能只围着最终图像转。训练材料、提示内容、生成过程、编辑过程、商业使用，都可能影响归属。把所有责任塞给点击按钮的人，或全部交给模型厂商，都会漏掉中间环节。</p><h2 id="我还在区分工具贡献与作者贡献"><a class="markdownIt-Anchor" href="#我还在区分工具贡献与作者贡献"></a> 我还在区分工具贡献与作者贡献</h2><p>我现在更愿意把AI看作一种材料。钢材进入雕塑，镜头进入绘画，算法进入图像，作用都很大。材料不会自动替艺术家完成创作，也不会因为新颖就抹去人的作用。</p><p>90岁发明家的做法提供了有用参照。X光和手术刀负责制造视觉材料，人负责选择值得留下的图像。机器承担了难以凭手工完成的呈现，创作者决定什么值得呈现。</p><p><span class="hl">创作门槛可以交给工具降下来，表达责任仍然留在人手里。</span></p><p>我写博客已有 2018 年 5 月开始的时间记录。到了 2026 年 12 月，站内共 282 个 md 文件，其中 60 个是小说。我越来越看重过程能否被说明。AI图像也一样，最终画面只是结果，关键在于人如何抵达它。</p><p>也正因为如此，我拒绝给所有AI作品套一个统一归属规则。独立使用提示词的人，与借助X光、手术刀和反复调整完成作品的人，贡献结构并不相同。权利判断需要尊重这种差别。</p><p><span class="hl">工具越新，作者的判断越需要留下痕迹。</span></p><p>下一步该怎样划分，我仍然没有完全想清楚。或许未来的产权规则会沿创作流程展开，逐段确认人的贡献。那时要保留的，不是“AI画过”这句标签，而是人做过的具体选择。</p>]]></content>
+    
+    
+    <summary type="html">X光和手术刀降低了创作门槛，也把版权问题推到了画面中央 90岁发明家用X光和手术刀作画。新闻标题很容易把注意力引向“替代传统绘画”，我却更在意另一件事：图像生成正在把创作者的定义拆开。 普通人的作品通常依赖三种能力。控制材料，理解光线，完成构图。AI把其中一部分变成参数操作后，使用者只需描述意图。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Windows高危漏洞反复遭利用暴露防守盲区</title>
+    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/7b52c84e.html"/>
+    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/7b52c84e.html</id>
+    <published>2026-12-20T01:00:00.000Z</published>
+    <updated>2026-12-20T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="预装组件扩大了攻击面"><a class="markdownIt-Anchor" href="#预装组件扩大了攻击面"></a> 预装组件扩大了攻击面</h2><p>Windows 高危漏洞反复遭利用，暴露的防守盲区很具体：组件随系统预装，攻击者却能提前找到入口。防守方若连组件是否存在、由谁维护、何时完成修补都不清楚，攻击窗口会被继续放大。</p><p><span class="hl">这次漏洞名为 NemesIIS，编号为 CVE-2026-142748, allows attackers to execute malicious code on IIS。</span>IIS 是 Windows 自带的 Web 服务器。微软在补丁发布数小时内就出现攻击，部分服务器甚至来不及更新。</p><blockquote><p>漏洞严重程度为 9.8，攻击却早于多数组织完成补丁部署。</p></blockquote><p>我最初更关注攻击速度。看到传播数据后，我把注意力转向了安装规模。攻击者能批量扫描 IIS，说明寻找入口的边际成本很低。</p><blockquote><p>已有 3,000 servers 遭到影响，涉及 2,724 customer organizations。</p></blockquote><p>这两个数字放在一起看，影响已经超出单台服务器失陷。攻击者沿着可预测的服务配置推进，一个组织修补一台机器，另一台旧主机仍可能暴露入口。</p><p>预装组件还会改变防守成本。管理员需要确认 IIS 是否启用、功能是否隐藏、版本是否受支持。随后还要部署补丁、验证配置、排查植入痕迹。每一步都需要资产信息。</p><blockquote><p>截至周四，研究机构 Huntress 报告已有 3,000 servers 在 2,724 customer organizations 中遭到“impacted”。</p></blockquote><p>依赖隐藏和补丁窗口形成的时间差，给了攻击者持续试探和回连的空间。系统已经交付，服务却未必进入持续维护清单。</p><h2 id="入口争夺决定首批损失"><a class="markdownIt-Anchor" href="#入口争夺决定首批损失"></a> 入口争夺决定首批损失</h2><p>NemesIIS 的第一轮攻击紧跟微软补丁发布。防守方若能在数小时内识别相关组件并完成更新，损失可以显著压缩。错过窗口后，webshell 会让攻击者获得持久管理权限。</p><p>我关注的不是“AI 会不会写利用代码”这个问题。即便攻击自动化程度下降，扫描入口、投放载荷、维持访问仍有标准化空间。组件存在本身已经提供了足够稳定的路径。</p><p>周末发现的新一轮攻击扩大了影响范围。<span class="hl">研究者报告，多达 90 个美国政府网站被植入 webshell。</span>另有近 600 NemesIIS-spawned webshells 出现在商业、教育、政府和医疗相关基础设施中。</p><blockquote><p>周末的新一轮攻击中，已有 90 个 .gov 网站被植入 webshell，近 600 NemesIIS-spawned webshells 被发现。</p></blockquote><p>政府网站、医疗系统和教育机构的共同点，在于服务器通常不能随意停机。正常发布还要经过变更审批、兼容测试和回滚准备。攻击者却可以先取得控制，再等待防守方行动。</p><blockquote><p>商业、教育、政府和医疗基础设施发现近 600 NemesIIS-spawned webshells。</p></blockquote><p>这解释了首轮损失为何扩大。漏洞修补速度取决于流程速度。预装组件省去了安装和采购时间，也把修补责任压给使用者。组件越常见，沉默运行的时间可能越长。</p><h2 id="修补之外还要清点暴露面"><a class="markdownIt-Anchor" href="#修补之外还要清点暴露面"></a> 修补之外还要清点暴露面</h2><p>这场事件不能只按“有没有装补丁”结案。补丁解决的是新漏洞，无法自动清除此前植入的 webshell。防守方仍需检查异常进程、Web 目录和持久化机制。</p><p>我认为资产清单应先于批量补丁。至少要回答三个问题：哪些服务器运行 IIS，谁负责维护，最近一次补丁验证何时完成。若清单不存在，紧急响应会退化成逐台询问。</p><blockquote><p>任何未在发布最初数小时内安装补丁的服务器，都应按可能失陷处理。</p></blockquote><p>这句话比“尽快打补丁”更有操作意义。攻击发生与发现漏洞之间通常存在间隔。只安装最新补丁，旧 webshell 仍可能留在系统中。</p><p>Windows 的产品搜索结果也显示，Windows 11 is designed for secure and flexible work，提供管理、安全与生产能力。但操作系统设计目标与组织里的实际部署状态之间，隔着资产、流程和责任。</p><p>我的判断仍未完全落到一点：预装组件应该继续留在标准镜像里，还是在非 Web 业务中默认移除。直接移除可能影响旧系统兼容性。保留又要求企业承担更细的资产核查。这部分成本应该由谁承担，行业仍缺少清晰答案。</p>]]></content>
+    
+    
+    <summary type="html">预装组件扩大了攻击面 Windows 高危漏洞反复遭利用，暴露的防守盲区很具体：组件随系统预装，攻击者却能提前找到入口。防守方若连组件是否存在、由谁维护、何时完成修补都不清楚，攻击窗口会被继续放大。</summary>
+    
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>AI试点不等于财务价值，关键在重构决策流程</title>
+    <link href="https://nilw.rm-rf.ink/AI/8db448f5.html"/>
+    <id>https://nilw.rm-rf.ink/AI/8db448f5.html</id>
+    <published>2026-12-20T01:00:00.000Z</published>
+    <updated>2026-12-20T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="试点结束后真正改变结果的是决策流程"><a class="markdownIt-Anchor" href="#试点结束后真正改变结果的是决策流程"></a> 试点结束后，真正改变结果的是决策流程</h2><p>很多企业把 AI 试点当成转型起点。团队选一个场景，接入模型，做几轮演示，再整理一份效果报告。报告里的回答速度、处理效率和使用反馈都不错。</p><p>可这些材料很难回答管理层最关心的问题：这件事究竟值不值得继续投入？</p><p>我过去做低代码平台、流程引擎和成本核算时，习惯先看功能有没有人用，再看需求是否稳定。换成 AI 项目，这套判断框架仍然能帮我们拆问题。模型能完成某项任务，只能证明技术可行。业务愿意改变原有流程，并持续为结果付费，才能证明它有财务价值。</p><p>试点项目最容易漏掉的环节，是旧流程里那些没人愿意改的动作。</p><blockquote><p>一份漂亮的演示可以证明模型会做事，却无法证明组织愿意采用它。</p></blockquote><h2 id="财务价值来自重新分配决策权"><a class="markdownIt-Anchor" href="#财务价值来自重新分配决策权"></a> 财务价值来自重新分配决策权</h2><p>AI 项目常见的推进方式，是让技术团队寻找可自动化的工作，再向业务部门申请试用机会。这样做通常能快速做出成果，因为工具主动寻找的是边界清楚、输入稳定、反馈及时的任务。</p><p>问题出在财务结果的承接位置。技术团队交付了效率，节省下来的时间却没有对应到收入、成本或风险指标。业务部门也很为难。<span class="hl">他们无法确认减少的人工作业，是否等于释放了预算；模型偶尔出错造成的人工复核，应该由谁承担，也没有明确答案。</span></p><p>我推 Hermes Atlas 知识库时，卡在三个问题：解决什么问题、谁付钱、怎么收钱。这三个问题看起来简单，却会迫使项目从“做个工具”转向“谁为结果负责”。目前我还没有答案。也正因如此，我更愿意把注意力放在决策链路上。</p><p>一个项目至少要写清四件事：</p><ul class="lvl-0"><li class="lvl-2"><p>原始决策由谁作出；</p></li><li class="lvl-2"><p>AI 提供什么信息或建议；</p></li><li class="lvl-2"><p>哪个环节可以自动执行；</p></li><li class="lvl-2"><p>谁接受剩余风险。</p></li></ul><p>如果这四件事没有变化，AI 只是一个外挂工具。企业得到的可能是使用量、工单量和满意度，很难得到可归因的利润。</p><blockquote><p>节省工时必须落到一个经营变量，否则它只是项目汇报里的好材料。</p></blockquote><h2 id="用真实业务约束替代演示指标"><a class="markdownIt-Anchor" href="#用真实业务约束替代演示指标"></a> 用真实业务约束替代演示指标</h2><p>我整理过一批读书材料。实体书、iBook 和去重后的文件合计有 687 本，最终能形成可验证下游成果的只有 18 本。这个过程让我意识到，数量不能替代转化。输入再丰富，如果它没有进入一次具体决策，就只是库存。</p><p>AI 试点也一样。</p><p>评估项目时，我会先看业务闭环是否完整。<span class="hl">系统给出的建议能否进入原有审批链，谁能看到依据，谁有权限驳回，错误如何回流，节省的时间对应什么经营动作。</span>答案越模糊，项目距离利润越远。</p><p>这里还要区分局部效率和组织成本。自动生成一份报告可以减少几次复制粘贴，也可能增加复核和返工。若复核由客户承担，财务结果可能变差。若系统让业务方更早发现问题，价值也会出现在风险减少上。</p><p>所以，我更看重三类证据：</p><ul class="lvl-0"><li class="lvl-2"><p>AI 介入后，哪项决策更快或更稳；</p></li><li class="lvl-2"><p>节省出的资源是否被投入更高价值的业务；</p></li><li class="lvl-2"><p>错误成本有没有被明确计量和约束。</p></li></ul><blockquote><p>一个试点如果只能证明“大家愿意试用”，它就还没有证明企业愿意持续付费。</p></blockquote><h2 id="让价值验证成为流程的一部分"><a class="markdownIt-Anchor" href="#让价值验证成为流程的一部分"></a> 让价值验证成为流程的一部分</h2><p>企业常把试点和规模化部署分成两个阶段。前者验证技术，后者验证回报。这个划分容易让价值判断断层，因为业务边界、数据质量和组织习惯都会在规模化时发生变化。</p><p>更有效的做法，是从第一次试点就固定价值验证机制。每次上线都要回答：目标经营指标是什么，由谁观察，何时复盘，未达预期后停止或调整什么。复盘还要保留“放弃”的选项。否则团队会为了证明前期投入正确而继续追加资源。</p><p>这会改变项目评价标准。模型准确率仍然重要，但它只属于链路的一段。真正的结果来自建议进入流程、流程推动行动、行动最终改善经营变量。</p><p>我的判断很直接：AI 项目越接近核心决策，越不该由技术团队单独负责。财务、业务和流程负责人需要一起进入验证过程。谁拥有决策权，谁就应该参与判断收益与风险。</p><h2 id="留下一个值得继续追的问题"><a class="markdownIt-Anchor" href="#留下一个值得继续追的问题"></a> 留下一个值得继续追的问题</h2><p>也许下一轮 AI 试点不该问“模型还能做什么”，而该问“哪一个经营变量会因为这次决策改变而改善”。</p><p>我还不能确定，这个变量应该由收入端、成本端，还是风险端承接。企业也没有通用答案。每条业务链的付款人、授权人和责任边界都不同。</p><p>但有一点越来越清楚：AI 产生的价值，取决于它能否进入一套被重新设计、持续观察、允许纠错的决策流程。</p><p>这次重构会改变谁的工作，又由谁为结果负责？</p>]]></content>
+    
+    
+    <summary type="html">试点结束后，真正改变结果的是决策流程 很多企业把 AI 试点当成转型起点。团队选一个场景，接入模型，做几轮演示，再整理一份效果报告。报告里的回答速度、处理效率和使用反馈都不错。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
   
   <entry>
     <title>AI生成假说不等于生物学突破</title>
@@ -340,117 +445,6 @@
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Stack Overflow否认衰亡背后是AI时代的知识价值重估</title>
-    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/b63c3fdd.html"/>
-    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/b63c3fdd.html</id>
-    <published>2026-12-15T01:00:00.000Z</published>
-    <updated>2026-12-15T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="stack-overflow-的问题不只是流量下降"><a class="markdownIt-Anchor" href="#stack-overflow-的问题不只是流量下降"></a> Stack Overflow 的问题不只是流量下降</h2><p>Stack Overflow 正在把重心从开发者问答转向企业软件与 AI，这是一次业务重构，不是简单的流量波动。</p><p>CEO Prashanth Chandrasekar 在 Decoder 采访中提到，AI Agent 已经能生成大量代码。过去那种“提出编程问题、回答编程问题”的社区，只剩 Stack Overflow 业务的一部分。公司还推出了一个完全面向 Agent 的新版站点，并准备继续押注企业软件。</p><p>我最初以为，“Stack Overflow 衰亡”是流量问题。搜索引擎、GitHub 和 AI 编程工具都在截获访问，用户不再来提问，广告模式自然承压。</p><p>看完这次访谈，我更关心另一个问题：<span class="hl">知识社区还能靠什么创造价值？</span></p><p>答案可能藏在 Stack Overflow 过去忽略的三个业务里：企业数据、招聘信号和 AI 可调用的知识接口。它们都指向同一个变化。知识正在从给人阅读，转为给系统执行。</p><blockquote><p>Stack Overflow CEO Prashanth Chandrasekar 第三次参加 Decoder，三次讨论的公司定位已经明显不同。</p></blockquote><h2 id="企业软件接过了社区流量"><a class="markdownIt-Anchor" href="#企业软件接过了社区流量"></a> 企业软件接过了社区流量</h2><p>Stack Overflow 过去依赖公开问答产生流量，再通过广告和招聘服务变现。这个链条依赖三件事同时成立：开发者持续提问，搜索引擎持续带来访问，雇主愿意为筛选能力付费。</p><p>AI Agent 打破了第一环的一部分。</p><p>Agent 可以同时查询互联网上的多个数据库。它不必打开网页、阅读十个相似答案，再复制其中一段代码。接口返回经过筛选的答案，成本更低，流程也更短。</p><p>这会直接削弱公开问答页面的访问价值。Stack Overflow 因此把企业软件放到更靠前的位置。企业知识库、内部部署、权限控制、审计与数据接入，都比单纯增加页面浏览量更接近新需求。</p><blockquote><p>公司在 10 月发布《The Reports of Stack Overflow’s Death Are Greatly Exaggerated》，标题先压住了外界对关停的传言。</p></blockquote><p>问题在于，“公司仍然存在”和“原来的商业模式仍然成立”是两件事。</p><p>企业客户愿意购买内部知识系统，不等于公开社区可以永远维持原来的免费供给。公共问答原本承担产品演示和内容入口。AI 提高内容使用效率后，免费贡献的成本与收益也会被重新计算。</p><p>我更愿意把这次转型理解成一次收费方式迁移：从依靠公开页面吸引流量，转向出售组织知识管理能力。<span class="hl">流量没有消失，它只是从免费入口变成了企业产品的一部分。</span></p><h2 id="招聘和社区之间正在重新定价"><a class="markdownIt-Anchor" href="#招聘和社区之间正在重新定价"></a> 招聘和社区之间正在重新定价</h2><p>Stack Overflow 还有一个不太像互联网公司的业务：开发者招聘。</p><p>它掌握的技术问答记录，曾被雇主用于判断候选人。公开标签、问题质量、回答细节，构成了一份开发者行为档案。招聘产品因此比页面流量更接近公司的数据资产。</p><p>AI Coding Agent 带来的冲击很直接。代码生成越来越容易，“能写出某段代码”不再足以区分开发者。雇主需要寻找更细的信号，例如系统设计能力、调试过程、文档质量和协作记录。</p><p>这可能让 Stack Overflow 的招聘业务升值，前提是企业相信社区数据足够可信。若问答被批量生成、复制或由 Agent 自动维护，行为记录与真实能力之间的联系就会变薄。</p><p>招聘连接还可能与《AI Agent自建应用折射平台入口争夺战》形成对照。那篇文章讨论 Agent 接管订餐、购物和事务后，平台入口如何转移到对话框。招聘同样可能发生这种迁移。</p><p>过去，招聘者进入 Stack Overflow 搜索人才。未来，Agent 会替招聘者读取候选人资料、比较项目经历，再生成筛选结果。Stack Overflow 需要出售的，也许是可信数据的接口，而不是候选人的浏览页面。</p><blockquote><p>访谈预告写着：1 月 7 日 2PM，Decoder 将在拉斯维加斯进行现场直播。</p></blockquote><h2 id="我更担心免费知识供给被掏空"><a class="markdownIt-Anchor" href="#我更担心免费知识供给被掏空"></a> 我更担心免费知识供给被掏空</h2><p>Stack Overflow 的难题并不只属于它自己。</p><p>AI 训练和推理需要大量高质量技术内容。公开问答恰好具备结构清晰、问题明确、答案可验证等特点。它过去依靠志愿者维持，如今却为模型提供了大量可用材料。</p><p>社区常有的不安是：内容被模型学习，答案又由模型生成，贡献者却拿不到对应回报。这个循环如果持续，最愿意投入时间的人会减少，内容质量随之下降。</p><p>Stack Overflow 转向企业软件，可以在收入上绕开部分问题。它还能把优质内容、验证机制和权限系统打包出售。但这也意味着公司的核心价值可能从“大家共享知识”转向“企业控制自己的知识”。</p><p>这会让平台更稳定。免费公共社区则面临另一套逻辑：贡献越有价值，AI 越能替代人工阅读，免费供给越难持续。</p><p>我赞同 Stack Overflow 没有衰亡。它在重新定义自己。不过，<span class="hl">一家以公共知识社区起家的公司，成功转向企业 AI，并不代表社区模式也成功了。</span></p><p>企业数据需要付费，优质内容需要回报，Agent 需要稳定接口。这三件事最终会指向同一个问题：AI 时代，人们还愿意为怎样的知识共享付费？我到现在也没完全想明白。</p>]]></content>
-    
-    
-    <summary type="html">Stack Overflow 的问题不只是流量下降 Stack Overflow 正在把重心从开发者问答转向企业软件与 AI，这是一次业务重构，不是简单的流量波动。 CEO Prashanth Chandrasekar 在 Decoder 采访中提到，AI Agent 已经能生成大量代码。</summary>
-    
-    
-    
-    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
-    
-    <category term="社会与职业" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/"/>
-    
-    
-  </entry>
-  
-  <entry>
-    <title>Siri延期暴露苹果AI生态的最大短板</title>
-    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/14bc144a.html"/>
-    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/14bc144a.html</id>
-    <published>2026-12-15T01:00:00.000Z</published>
-    <updated>2026-12-15T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="延迟的是功能暴露的是苹果的代理入口缺口"><a class="markdownIt-Anchor" href="#延迟的是功能暴露的是苹果的代理入口缺口"></a> 延迟的是功能，暴露的是苹果的代理入口缺口</h2><p>Siri Recap 和 Live Rewind 延期，说明苹果还没准备好让 AI 持续监听设备。</p><p><span class="hl">苹果官方发言人 Nikki Rothberg 对 The Verge 表示，团队正在完善这些功能，并回应客户及更广泛社区的反馈。</span>Siri Recap 和 Live Rewind 仍会保留在开发者测试版与公开测试版中。</p><p>这两项功能原本计划于今年推出。它们属于 Audio Intelligence 功能套件，目标是把 Apple Watch Series 12 and Ultra 4 into always-listening devices。</p><p>延期的影响不只在语音助手。苹果需要重新处理一个更基础的问题：谁有权监听，听到什么，如何调用设备里的服务，以及用户能否随时收回控制权。</p><blockquote><p>“12 and” “4 into” 这组设备升级，最终都要落到一个稳定的代理入口上。</p></blockquote><p>我最初把 Siri Recap 和 Live Rewind 看成语音功能的延期。</p><p>持续监听、回顾一天、重新播放现场声音，这些功能都依赖 Siri 能否稳定理解环境。它显然比回答天气或设置闹钟更难。</p><p>后来我意识到，苹果当前缺的不是某个 Siri 功能。代理入口还没有被完整搭起来。</p><p>这里的“入口”不是聊天窗口。它包括一套调用规则：用户发出指令后，系统选择哪个服务，服务能读取哪些数据，操作完成后如何反馈。</p><p>我自己在做 Hermes Atlas 时，卡点始终是三个问题：解决什么问题、谁付钱、怎么收钱。AI 产品的入口再漂亮，调用链不清晰，服务仍然无法稳定落地。</p><p>Apple 的问题更复杂。它面对的是手机、手表、耳机、音箱和电脑，还要接入第三方服务。</p><p>苹果已经展示过 Siri AI 的能力。它能在系统内进行更自然的对话，也能根据当下情境，在 Messages、Music、Reminders 等应用中执行操作。</p><p>这些能力背后有设备、账户、隐私和权限。代理要完成一项任务，还要决定该调用哪个服务，以及服务之间如何传递上下文。</p><p>苹果现有系统擅长保护用户隐私。Siri 可以理解用户需求，同时不会把问题与用户的 Apple 账户关联起来。设备端技术也可以在保护隐私的前提下提供个性化体验。</p><p>隐私能力解决的是边界问题。代理入口解决的是任务执行问题。</p><blockquote><p>一套功能可以成功保护隐私，同时找不到真正该调用的服务。</p></blockquote><p>这也是 Siri Recap 和 Live Rewind 延期最值得关注的地方。它们让手表承担持续感知能力，测试的不只是语音识别。</p><p>苹果还要决定音频数据在哪里处理，摘要保存在哪里，哪段内容可以被调用，以及用户撤回授权后哪些状态需要删除。</p><p>任何一环不清楚，功能都可能停留在测试版。</p><h2 id="应用商店需要变成服务的调用层"><a class="markdownIt-Anchor" href="#应用商店需要变成服务的调用层"></a> 应用商店需要变成服务的调用层</h2><p>苹果的 AI 生态短板，集中在第三方服务缺少稳定调用方式。</p><p>这正是我在《Apple可能为AI代理打造应用商店》（2026-12-07）里留下的悬念。那篇文章讨论的核心，是应用商店可能成为代理的调用层。</p><p>过去的分发路径很清楚。用户进入 App Store，选择应用，再打开具体服务完成操作。</p><p>代理加入后，路径会缩短。用户说出目标，系统直接选择服务并发起调用。应用仍然提供服务，但入口从图标变成 Siri。</p><p>苹果随后推出的系统内置代理，可能让第三方开发者面临新的接入问题。开发者的功能要暴露给 Siri 调用，还要接受苹果对权限、支付和结果格式的管理。</p><p>Apple Watch Series 12 and Ultra 4 into always-listening devices 代表设备入口继续扩张。第三方服务如果无法被调用，功能再多也只能留在各自 App 里。</p><p>这也是苹果与开放平台最明显的差异。Android 生态已经存在大量语音助手和第三方服务，开发者也熟悉接口分发。苹果需要重新建立一套调用规范。</p><p><span class="hl">这套规范至少要回答 4 个问题：</span></p><ul class="lvl-0"><li class="lvl-2"><p>Siri 如何找到合适的服务？</p></li><li class="lvl-2"><p>服务如何声明自己的能力和授权范围？</p></li><li class="lvl-2"><p>用户如何知道 Siri 正在调用哪个服务？</p></li><li class="lvl-2"><p>服务失败后，任务由谁继续处理？</p></li></ul><p>苹果还需要决定，Siri 是直接调用第三方服务，还是先经过一个内置代理转发。前一种路径更开放，后一种路径更容易控制体验。</p><p>这两种选择都会改变开发者投入。调用规则若不清晰，开发者很难提前判断，改造旧服务是否值得。</p><blockquote><p>应用商店过去分发 App。未来它还要分发可组合的能力。</p></blockquote><p>这也是应用商店商业模式的延伸。过去的收入来自下载、订阅和内购。未来还可能出现按调用计费，以及多个服务共同完成任务后的分成。</p><p>具体模式目前没有足够事实支撑，我不该继续推演。但入口位置已经很清楚。苹果要决定谁定义任务格式，谁管理调用权限，谁承担失败后的重试。</p><p>这些问题比增加一个 AI 应用分类更重要。</p><h2 id="苹果能否把系统能力变成统一任务接口"><a class="markdownIt-Anchor" href="#苹果能否把系统能力变成统一任务接口"></a> 苹果能否把系统能力变成统一任务接口</h2><p>苹果拥有设备、系统和账户。Siri AI 已经能跨设备工作。</p><p>问题出在任务接口还不够统一。</p><p>同一个意图，用户可能从 iPhone、Apple Watch、Mac 或 Vision Pro 发起。各设备都要理解目标，再把任务交给正确的服务。上下文还要在不同设备之间连续流动。</p><p>这种连续性依赖账号、权限和系统状态。苹果具备这些条件，但它也必须处理多设备同时请求的情况。</p><p>比如，手表捕捉到一段音频，用户要求回顾其中内容。代理需要同时处理音频索引、时间定位、摘要生成和设备权限。</p><p>Live Rewind 与 Recap 都依赖这条链路。延期说明苹果还在调整其中的边界。</p><blockquote><p>单一设备上的功能可以靠系统整合。跨设备代理需要统一的任务协议。</p></blockquote><p>苹果可能低估了服务层的工作量。过去的系统整合围绕 App 展开。每个 App 有清晰的界面和输入输出，代理只能模拟用户操作。</p><p>新一代 Siri AI 可以直接执行操作。代理要理解服务能力，还要识别动作是否完成。它不能只根据接口返回“成功”就结束任务。</p><p>第三方服务更加复杂。服务状态会变化，接口会超时，权限会过期，支付也可能失败。苹果需要定义失败后的反馈和重试规则。</p><p>这些工作很难通过一次发布会完成。产品演示可以展示流畅场景，正式服务必须承受长期使用中的异常。</p><p>这也解释了为什么公开测试仍有价值。测试版让开发者和用户暴露问题，苹果再调整协议。正式延期则把成本和风险留在了苹果内部。</p><blockquote><p>测试版的问题越多，正式版的入口越稳定。延期本身不等于失败。</p></blockquote><p>我更关心苹果会否让代理调用成为系统级能力。如果它只覆盖自家服务，生态优势仍然有限。开发者投入改造后，还要承担被锁在单一入口的风险。</p><p>苹果过去依靠 App Store 完成了移动服务的分发。今天，它需要让服务可以被组合。这个变化会影响权限、支付、审核和开发工具。</p><p>我也没有完全想清楚，代理入口究竟应该由苹果统一控制，还是交给开发者竞争。答案取决于苹果愿意开放多少系统能力。</p><p>接下来的观察重点可以很具体。第三方服务何时进入 Siri 测试范围，调用权限如何展示，付费动作如何确认，失败任务由谁接手。</p><p>Siri Recap 和 Live Rewind 延期，只推迟了两项功能。它把苹果 AI 生态真正缺失的部分推到台前：一套可信、统一、可以扩展的任务调用规则。</p><p>苹果能否补上这一层，将决定 Siri 是系统功能，还是整个生态的工作入口。</p>]]></content>
-    
-    
-    <summary type="html">延迟的是功能，暴露的是苹果的代理入口缺口 Siri Recap 和 Live Rewind 延期，说明苹果还没准备好让 AI 持续监听设备。 苹果官方发言人 Nikki Rothberg 对 The Verge 表示，团队正在完善这些功能，并回应客户及更广泛社区的反馈。</summary>
-    
-    
-    
-    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
-    
-    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Gemini转向代理式交互，开发者护城河从模型转向编排</title>
-    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/f201531a.html"/>
-    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/f201531a.html</id>
-    <published>2026-12-15T01:00:00.000Z</published>
-    <updated>2026-12-15T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="google补上代理入口开发者要重新计算产品结构"><a class="markdownIt-Anchor" href="#google补上代理入口开发者要重新计算产品结构"></a> Google补上代理入口，开发者要重新计算产品结构</h2><p>Gemini转向主动代理后，开发者真正要护住的东西已经变了。</p><p>Google正在给Gemini做一次明显改版。它在Gemini里加入新的“Agent”标签页，把产品定位推向“personal, proactive”。Google承认这次多少是在追赶Meta的Muse。</p><p>我最初把这类更新看成产品入口之争。聊天框、Agent标签页、免费开放的Tasks，看起来都只是多一个按钮。直到我回头看自己12月5日写的《Agent沙箱被Google做成基础设施后创业门槛在别处》，判断才逐渐清楚。</p><p>那次写的是Google Cloud发布Agent Compute Engine，以及面向智能体的治理能力。我当时关注的是执行环境。模型负责决定做什么，沙箱负责限制怎么做，权限、审计和治理负责控制代价。</p><p>这层判断现在依然成立。变化发生在模型与用户之间。</p><p>过去，模型等待提问。代理式交互要求它持续观察任务状态，主动发起动作，还能根据中间结果调整后续步骤。产品因此从回答问题变成接管一段流程。</p><blockquote><p>聊天框解决一次问答，Agent需要承担一段没有明确终点的工作。</p></blockquote><p>Google此前推出的Gemini Spark已经接近这个方向。它起初被放在Google AI Ultra套餐后面，后来改名为Tasks并免费开放。新的Agent标签页，则把这种能力推到更显眼的入口。</p><p>我担心的不是Google追不上。Google有模型，有云环境，也有企业权限体系。真正的问题是，开发者围绕聊天框搭起来的产品，会不会失去原来的入口。</p><h2 id="模型能力趋同编排能力开始决定结果"><a class="markdownIt-Anchor" href="#模型能力趋同编排能力开始决定结果"></a> 模型能力趋同，编排能力开始决定结果</h2><p>模型之间的能力差距会继续缩小，任务编排与治理会变成开发者护城河的主要来源。</p><p>这不等于模型不再重要。模型决定任务能否完成，也决定主动代理犯错时有多难收拾。但用户直接感受到的差异，通常来自整个任务链是否顺畅。</p><p>同一件事交给不同代理，结果可能完全不同。一个会读取项目资料，生成方案，调用工具执行，再把结果交给人确认。另一个只会给出建议，随后要求用户自己复制、粘贴和运行。</p><p>后者模型再强，也很难成为工作流里的代理。</p><p>这也解释了Google为什么要强调“personal, proactive”。主动意味着它必须决定何时行动、行动到什么程度、何时停下来请求确认。每个决定都会进入产品逻辑，也进入治理逻辑。</p><p>我做Hermes时，最难的部分一直不是接一个模型，而是记忆、工具、飞书卡片和定时任务怎样连在一起。<span class="hl">mem-md的召回命中率约9%，这是已知痛点。</span>它提醒我，代理产品即使拥有可用模型，也很容易卡在上下文组织和工具调用上。</p><p>模型提供能力上限。编排决定能力能否稳定到达用户。</p><blockquote><p>同样调用一个模型，能完成任务的系统仍要处理权限、失败、重试、确认和记忆。</p></blockquote><p>独立开发者过去常把护城河放在模型封装、提示词和界面设计上。以后这三项都更难独占。调用模型越来越容易，主动代理的入口也更容易被平台收回。</p><p>护城河会向两端移动。向上是任务理解，包括知道用户真正要完成什么。向下是执行治理，包括知道哪些动作可以做，哪些结果必须复核。</p><p>Google拥有完整能力栈，可以把这些环节直接放进Gemini。普通开发者若只做一层封装，替代成本会很低。</p><h2 id="机会转向任务编排也转向责任边界"><a class="markdownIt-Anchor" href="#机会转向任务编排也转向责任边界"></a> 机会转向任务编排，也转向责任边界</h2><p>小团队的机会在垂直任务、领域规则和可追责的执行链，不在再造一个通用聊天框。</p><p>我推动“一人公司”时，方向是信息差套利，具体项目是Hermes Atlas知识库。卡点仍是三个问题：解决什么问题、谁付钱、怎么收钱。</p><p>这次Gemini改版让问题更具体了。通用代理能做的事情越多，“再做一个聊天助手”越难回答付费理由。客户会问，为什么不能直接用Gemini。</p><p>答案必须落到任务层。你是否掌握某个领域里散落的信息，是否能把这些信息转成可复用流程，是否能对最终结果承担责任。</p><p>这些内容很难被模型更新直接覆盖。</p><p>治理也因此变成产品能力。代理拥有执行权后，误删文件、错误发送、越权访问、连续重试都需要明确处置方式。人工确认点不能只写在文档里，它要进入每一次工具调用。</p><p>《原生理解音视频将重塑AI产品边界与开发者护城河》里，我关注过输入端变化。<span class="hl">那篇文章讨论了原生音视频理解如何推动产品重构，并提到开发者在12月11日发布GPT-6.3 Astra后需要重新计算产品结构与成本。</span></p><p>输入端变原生，会扩大代理可处理的材料范围。执行端变主动，会提高责任成本。两者叠加后，开发者真正该设计的，是任务闭环。</p><blockquote><p>用户愿意付钱的理由，很可能来自闭环能力：输入更丰富，执行更主动，出了问题还能解释。</p></blockquote><p>这也解释了沙箱为什么先成为基础设施。Google在10月22日的AGNTCon加MCPCon上发布Agent Compute Engine，并公布面向智能体的治理能力。单点模型能力没有这么重要。只要代理开始行动，执行环境、权限边界和审计能力就会先变成刚需。</p><p>我到现在也没有完全想清楚，通用平台最终会吃掉多少编排机会。但方向已经比较明确。</p><p>模型会继续向代理靠拢。开发者需要把时间花在模型难以替代的部分：理解具体任务，设计人机分工，建立可靠反馈，并为错误划定责任边界。</p>]]></content>
-    
-    
-    <summary type="html">Google补上代理入口，开发者要重新计算产品结构 Gemini转向主动代理后，开发者真正要护住的东西已经变了。 Google正在给Gemini做一次明显改版。它在Gemini里加入新的“Agent”标签页，把产品定位推向“personal, proactive”。Google承认这次多少是在追赶Meta的Muse。</summary>
-    
-    
-    
-    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
-    
-    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>ChatGPT代操作电脑，AI代理正在接管执行层</title>
-    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/5e2a454b.html"/>
-    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/5e2a454b.html</id>
-    <published>2026-12-15T01:00:00.000Z</published>
-    <updated>2026-12-15T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="电脑操作能力把竞争推到了执行层"><a class="markdownIt-Anchor" href="#电脑操作能力把竞争推到了执行层"></a> 电脑操作能力把竞争推到了执行层</h2><p>ChatGPT 代操作电脑，AI 代理的竞争已经进入执行层。OpenAI 正在升级 ChatGPT 的 macOS 桌面应用，新界面名为 Skydive。它可以点击应用、编辑文件、操作用户浏览器，底层采用 GPT-6.1 Terra 模型。RSS 原始摘要提到，Skydive 的运行速度达到此前能力的 17 times。</p><p>这个变化值得独立开发者关注。聊天框回答“应该怎么做”，代理开始直接“替我做完”。</p><p>我最初把电脑操作看成模型能力的一次升级。模型能看懂屏幕、识别按钮，再按步骤点击，确实比单纯生成文本更接近真实工作。但看到 Skydive 的定位后，我改了看法。关键已经落在执行速度与流程覆盖上。</p><p>OpenAI 的说法很直接。它让 ChatGPT 以远低于人工操作所需的时间完成任务。Anthropic、Perplexity、Google 和 Microsoft 也都推出过电脑操作能力。如今多家公司同时进入同一区域，模型演示仍然重要，产品差异却会越来越小。</p><blockquote><p>从“回答问题”到“点击、编辑、提交”，用户衡量的单位会变成节省了多少次操作。</p></blockquote><p>这会改变独立开发者寻找需求的方式。过去，大家容易盯住模型能生成什么。写文案、画图片、读文件，每个能力都能单独包装成功能。接下来还要追问另一件事：哪些任务能被代理稳定完成。</p><h2 id="高频任务比炫技更值得入口"><a class="markdownIt-Anchor" href="#高频任务比炫技更值得入口"></a> 高频任务比炫技更值得入口</h2><p>独立开发者应该从高频、可验证、重复度高的任务入手。任务只发生一次，很难形成稳定入口。流程每天重复，代理的价值才会累积。</p><p>我也在推自己的“一人公司”，方向是信息差套利，做 Hermes Atlas 知识库。这个项目还卡在 3 个问题：解决什么问题、谁付钱、怎么收钱。电脑操作代理给了我一个新的解题角度。</p><p>过去，我可能继续围绕知识库增加功能。现在我更想检查维护流程：资料从哪里来，怎样去重，失败后能否重试，结果怎样归档。代理真正适合切入这些重复动作。</p><p>这和我 2026 年 11 月 12 日写的《多模型路由只是入口，办公Agent胜负取决于意图理解》有关。那篇文章讨论模型路由，结论落在意图理解。现在要再往前推一步：系统理解任务之后，还要能操作文件、应用和网页。理解只是起点，执行结果才是用户看到的交付。</p><blockquote><p>用户不关心背后调用了几个模型，只关心文件有没有改好，网页有没有提交。</p></blockquote><p>筛选任务时，可以先问 4 个问题。它多久发生一次？输入是否明确？结果能否验收？失败后是否容易恢复？4 个答案都清楚，才适合交给代理尝试。</p><p>我自己的工具链也能提供一些候选。博客使用 hexo、kami、自建 AI 味检测器和 Writing DNA 蒸馏工具。发布前检查、格式调整、文件修改都有重复流程。它们比“让代理自由操作整个电脑”更适合成为具体入口。</p><h2 id="产品入口要从按钮改成任务清单"><a class="markdownIt-Anchor" href="#产品入口要从按钮改成任务清单"></a> 产品入口要从按钮改成任务清单</h2><p>代理产品需要把入口直接写成待完成任务。ChatGPT 接管执行层后，产品设计不能只增加一个聊天框。用户应该能提交目标、补充条件，再看到执行记录和结果。</p><p>我 2018 年 5 月开始写博客。2026 年 12 月共有 282 个 md 文件，其中 60 个是小说，222 个是文章、笔记和专栏。这个规模已经让“记住哪些文件需要更新”成为具体问题。</p><p>过去我会打开目录，逐个找文件，再手工修改。以后可以让代理先生成任务清单，只处理符合规则的文件。人类保留删除、发布和覆盖这类高风险操作的确认权。</p><p>权限设计也会因此改变。我 2026 年 11 月 15 日写过《AI编程代理泄密敲响警报，独立开发者须给权限上锁》。那篇文章关注代码与运行权限。电脑操作代理把暴露面继续推向桌面、浏览器和本地文件。</p><p>代理要能点按钮，也要知道不能点哪些按钮。<span class="hl">可执行范围必须成为产品规则，不能只写在提示词里。</span>文件白名单、敏感目录、提交前确认，这些都应进入流程。</p><p>速度数据也不能直接替代可靠性。17 times 很有吸引力，但办公任务通常包含更多状态变化。打开文件简单，保存到正确位置更难。改动一份表格、提交一条表单、处理一次失败，都需要留下记录。</p><p>我更愿意把代理产品理解为一张持续更新的任务清单。用户看进度，也能插进去改条件。<span class="hl">人的角色从逐步点击，转向选择任务、设定边界和验收结果。</span></p><p>电脑操作代理会催生一批新入口。独立开发者不必追逐每一次模型演示。先找每天重复发生的流程，再把入口、权限和验收一起设计。模型负责动手，产品负责让行动可控。至于哪些流程会最先被代理接管，我还没有确定答案。</p>]]></content>
-    
-    
-    <summary type="html">电脑操作能力把竞争推到了执行层 ChatGPT 代操作电脑，AI 代理的竞争已经进入执行层。OpenAI 正在升级 ChatGPT 的 macOS 桌面应用，新界面名为 Skydive。它可以点击应用、编辑文件、操作用户浏览器，底层采用 GPT-6.1 Terra 模型。</summary>
-    
-    
-    
-    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
-    
-    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>苹果造眼镜不是抢占元宇宙而是改写手机入口</title>
-    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/b08e8975.html"/>
-    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/b08e8975.html</id>
-    <published>2026-12-15T01:00:00.000Z</published>
-    <updated>2026-12-15T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="眼镜争夺的是手机入口"><a class="markdownIt-Anchor" href="#眼镜争夺的是手机入口"></a> 眼镜争夺的是手机入口</h2><p>苹果造眼镜的核心目标，是接管下一代个人计算入口。公开信息只确认了苹果将在 iPhone 推出 20 周年之际带来一批新产品。这个节点适合回顾，也适合重新判断产品方向。</p><p>我最初把眼镜看成 iPhone 的外设。手机负责计算，眼镜负责显示，语音负责输入。这样的组合能提供更大画面，也能减少掏手机的动作。</p><p>这个判断忽略了一件事。眼镜如果始终依赖手机，交互上限就由手机决定。镜片、重量和续航可以优化，用户最后仍要拿起 iPhone 才能完成复杂任务。</p><p>真正的入口竞争，发生在用户表达意图、确认结果和调动应用的完整链路里。</p><h2 id="交互层决定眼镜能否替代手机"><a class="markdownIt-Anchor" href="#交互层决定眼镜能否替代手机"></a> 交互层决定眼镜能否替代手机</h2><p>iPhone 的核心交互经历了按键、触屏和多任务。眼镜带来的变化，不只是把屏幕移到眼前，而是让环境、视线、语音和动作一起进入输入过程。</p><p>用户看见路边的招牌，可以直接发问。戴着眼镜走路时，双手可能都被占用，文字输入会变得笨拙。语音因此承担更多工作，界面则必须围绕短问题、确认和结果组织。</p><p>这和我写过的《Apple游戏体验的胜负手不是硬件而是交互层》是同一个问题。硬件提供能力，交互方式决定能力能否被用户理解。眼镜若把手机应用直接搬进眼前，只会让界面更拥挤。</p><p>对开发者而言，现有 App 需要被重新拆分。搜索、导航、消息、支付、相机，各自都可能成为眼镜里的一个动作。应用的价值会从页面数量，转向能否被系统代理调用。</p><p>Apple 账户承担连接作用。苹果官方说明，Apple 账户可访问全部 Apple 服务，并让设备实现无缝协作。眼镜能否成为独立设备，关键要看它能否调用账户、服务与设备关系。</p><blockquote><p>眼镜替代手机，不取决于多一块屏幕，而取决于一次意图能否直接抵达服务。</p></blockquote><p>这里也解释了苹果为何可能给 AI 代理留下应用调用层。<span class="hl">我在《Apple可能为AI代理打造应用商店》中写过，系统代理接入第三方服务后，应用商店会从下载入口变成调用层。</span></p><p>眼镜把这件事推到更前面。用户未必需要选择 App，只需说出目标。代理负责找到服务、拼接动作，再把需要确认的部分送回用户。</p><h2 id="ai-代理让眼镜摆脱手机依赖"><a class="markdownIt-Anchor" href="#ai-代理让眼镜摆脱手机依赖"></a> AI 代理让眼镜摆脱手机依赖</h2><p>眼镜要取代 iPhone，AI 代理必须能持续理解环境，也必须知道何时行动、何时停下。持续感知会增加耗电，也会带来隐私压力。苹果此前押后的 Siri Recap 和 Live Rewind，恰好暴露了代理入口的缺口。</p><p>我在《Siri延期暴露苹果AI生态的最大短板》里把问题放在持续监听和设备协作上。现在看，眼镜会放大这些限制。手机可以锁屏，眼镜却始终戴在脸上。代理如果不能处理“何时看、何时说、何时不记录”，用户很快就会摘下它。</p><p>代理真正接管任务，还需要一套权限规则。读取日历、发送消息、完成支付，不能全靠模型自由判断。确认界面必须短，风险等级必须清楚，关键动作必须可撤回。</p><blockquote><p>一副能看见世界的眼镜，如果不能控制自己的记录边界，就只能成为另一台需要频繁取下的设备。</p></blockquote><p>Apple Watch 已经展示了部分空间计算方向。<span class="hl">苹果官方资料显示，新款 Apple Watch 能指出设备所在的大致方位和距离，并方便控制 iPhone 自拍合影。</span>眼镜很可能沿用这条路线，让设备理解位置、动作与附近对象。</p><p>这会改变开发者面对的平台。App 不再只是等待点击，而要提供清晰的动作接口。代理能否调用这些接口，决定 iPhone 之后还有多少应用价值。</p><blockquote><p>未来真正稀缺的，可能不是屏幕上的功能，而是设备在正确时刻替用户调用功能的能力。</p></blockquote><p>苹果是否已经准备好开放这样的代理层，眼镜只是入口变化。Apple 账户与服务协作能提供连接基础，系统代理和应用接口仍决定最终体验。</p><p>也许下一代 iPhone 的周年产品不会立刻减少手机使用。它更可能先把一部分入口交给眼镜，再逐步改变开发者和用户对手机角色的理解。</p><p>眼镜能否改写手机入口，最终要看用户能否少掏一次手机，而把更多任务交给设备完成。</p>]]></content>
-    
-    
-    <summary type="html">眼镜争夺的是手机入口 苹果造眼镜的核心目标，是接管下一代个人计算入口。公开信息只确认了苹果将在 iPhone 推出 20 周年之际带来一批新产品。这个节点适合回顾，也适合重新判断产品方向。 我最初把眼镜看成 iPhone 的外设。手机负责计算，眼镜负责显示，语音负责输入。这样的组合能提供更大画面，也能减少掏手机的动作。</summary>
-    
-    
-    
-    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
-    
-    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
-    
     
   </entry>
   
