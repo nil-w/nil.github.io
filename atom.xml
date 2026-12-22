@@ -6,7 +6,7 @@
   <link href="https://nilw.rm-rf.ink/atom.xml" rel="self"/>
   
   <link href="https://nilw.rm-rf.ink/"/>
-  <updated>2026-12-21T01:00:00.000Z</updated>
+  <updated>2026-12-22T01:00:00.000Z</updated>
   <id>https://nilw.rm-rf.ink/</id>
   
   <author>
@@ -15,6 +15,69 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Rattle开源意味着AI编程正从生成代码转向交付软件</title>
+    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/967c30e4.html"/>
+    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/967c30e4.html</id>
+    <published>2026-12-22T01:00:00.000Z</published>
+    <updated>2026-12-22T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="生成代码的终点已经移到软件交付"><a class="markdownIt-Anchor" href="#生成代码的终点已经移到软件交付"></a> 生成代码的终点，已经移到软件交付</h2><p><span class="hl">我最初把 Rattle 开源理解成一次工具更新：开发者获得了一个新的 Rust 与 WebGPU 项目，用更顺手的方式生成代码。</span>可真正值得关注的，是 AI 编程的交付单位正在变化。代码片段已经越来越容易获得，团队接下来要解决的是测试、构建、部署和维护。</p><p>这件事会改变开发成本。判断依据不能只看生成速度，还要看 Rust 与 WebGPU 工具链能否减少交付阶段的返工。性能优势如果只停留在基准测试里，价值有限。只有它能降低集成、调试和运维成本，才会重塑开发方式。</p><h2 id="rust-的价值在交付边界"><a class="markdownIt-Anchor" href="#rust-的价值在交付边界"></a> Rust 的价值在交付边界</h2><p>我第一次认真关注 Rust，是《Rust与WebGPU正在重塑三维开源工具链》那篇文章。那时我的判断很直接：Rust 负责稳定系统边界，WebGPU 负责铺开渲染能力。</p><p>这个判断放到 Rattle 上仍然成立。AI 生成的代码即使语法正确，落到并发、资源管理和跨平台边界上，仍可能需要人工返工。<span class="hl">Rust 把一部分错误提前到编译阶段，WebGPU 则让浏览器和桌面环境共享一条图形调用路径。</span></p><p>性能优势在这里有实际意义。它可以减少不必要的等待，让开发人员更快看到运行结果。反馈越短，定位问题的成本越低。</p><blockquote><p>相同的代码生成速度，如果把更多时间留给人工排错，整体交付速度依然会被拖慢。</p></blockquote><p>Rust 也有代价。学习曲线、构建配置和生态选择都会增加前期投入。Rattle 若只提供生成入口，却不处理依赖、构建与运行环境，优势仍然停在开发者电脑里。</p><h2 id="webgpu-能否减少工具链成本"><a class="markdownIt-Anchor" href="#webgpu-能否减少工具链成本"></a> WebGPU 能否减少工具链成本</h2><p>WebGPU 的吸引力来自部署方式。图形应用不必被绑定到一套完整原生图形栈，浏览器端也能调用 GPU 能力。Rust 再补上内存安全和并发边界，两边组合后，代码生成工具才更像软件工程基础设施。</p><p>我到现在也没搞明白，Rattle 的实际采用成本会落在哪里。生成代码容易看懂，生成项目稳定运行却需要更长的验证周期。项目模板、依赖锁定、跨平台测试和性能回归，都可能成为新的成本来源。</p><p>这也是我重新审视《裸金属的终局不是通用算力而是软件定义资源》的原因。硬件资源只有被软件充分抽象，开发者才能把注意力放回功能。Rattle 是否能形成这种抽象，还要看它对工程约束的处理深度。</p><blockquote><p>一个演示项目跑得快，只能证明生成器有效。连续交付仍然稳定，才能证明工具链有用。</p></blockquote><h2 id="真正的成本在生成之后"><a class="markdownIt-Anchor" href="#真正的成本在生成之后"></a> 真正的成本在生成之后</h2><p>过去衡量 AI 编程，我习惯看模型能写多少代码。代码量很直观，也容易让人获得进步感。现在这个指标越来越不够。生成速度继续提高后，测试失败、依赖冲突、平台差异和维护债务会占据更多时间。</p><p>这与《低成本模型冲击正在重写AI应用成本结构》的判断一致。模型榜单只是第一步，单位任务的工作成本才决定应用能否持续运行。编程工具也要接受同一套检验。</p><p>Rattle 把 Rust 与 WebGPU 工具链接进来，可能改变开发成本的构成。减少底层工程负担，比多生成几百行代码更接近软件交付。但性能测试、兼容性覆盖和部署维护仍需要真实项目验证。现阶段资料不足以给出结论。</p><p>我更愿意把 Rattle 看成一次方向变化。AI 编程正在从生成代码走向交付软件。下一轮竞争会围绕失败率、验证时间和维护负担展开。最终决定成本的，仍是软件能否稳定交付。</p>]]></content>
+    
+    
+    <summary type="html">生成代码的终点，已经移到软件交付 我最初把 Rattle 开源理解成一次工具更新：开发者获得了一个新的 Rust 与 WebGPU 项目，用更顺手的方式生成代码。 可真正值得关注的，是 AI 编程的交付单位正在变化。代码片段已经越来越容易获得，团队接下来要解决的是测试、构建、部署和维护。 这件事会改变开发成本。</summary>
+    
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>假求职面试入侵揭示企业设备权限的系统性风险</title>
+    <link href="https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/549dd6e2.html"/>
+    <id>https://nilw.rm-rf.ink/%E6%8A%80%E6%9C%AF/549dd6e2.html</id>
+    <published>2026-12-22T01:00:00.000Z</published>
+    <updated>2026-12-22T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="假求职面试把攻击带进了企业内网"><a class="markdownIt-Anchor" href="#假求职面试把攻击带进了企业内网"></a> 假求职面试把攻击带进了企业内网</h2><p>招聘面试本来应该限制在候选人可控的环境里。攻击者却把恶意代码藏进编程测试，再借开发者的个人 PC 登录办公 Linux 机器。</p><p>这条路径让我重新审视了企业设备的权限设计。Linux 设备缺乏安全防护工具，恰好成了攻击者扩大影响面的入口。1Password 随后宣布移除公司内部使用的所有 Linux 设备，这个决定直接针对风险入口。</p><blockquote><p>11 月 14 日运行恶意测试，11 月 17 日下载私有库代码。</p></blockquote><p>我最初关注的是令牌泄露。看到完整时间线后，我把重点转向了设备之间的信任关系。GitHub 身份令牌属于代码账户，生产环境属于后端服务，两者位于不同系统。攻击者用前者取得后者的访问能力，中间依赖的是 SSH 连接和办公 Linux 机器。</p><p>这段过程没有依赖复杂的新型漏洞。它依赖的是招聘流程、开发者习惯和企业权限配置共同留下的通道。</p><p>这也是供应链攻击的新入口。攻击者不需要先攻破1Password的产品本身，只要诱使一名开发者运行指定代码。</p><h2 id="招聘测试必须放进隔离环境"><a class="markdownIt-Anchor" href="#招聘测试必须放进隔离环境"></a> 招聘测试必须放进隔离环境</h2><p>企业可以审查候选人提交的代码，却很难审查候选人要求在电脑上运行的测试程序。测试一旦获得本机权限，审查代码仓库就失去了意义。</p><p>恶意测试先在个人 PC 上运行。攻击者随后通过 SSH 连接进入办公 Linux 机器，并利用那里保存的凭据取得 GitHub 身份令牌。整个过程发生在招聘者和候选人双方看来都很普通的操作里。</p><p>我的判断很直接：<span class="hl">任何需要运行陌生代码的招聘测试，都应该默认带有攻击载荷。</span>这不代表每场面试都在实施入侵，而是企业不能把隔离环境寄托在候选人的自觉上。</p><p>可行的控制方式包括容器、虚拟机和一次性工作环境。它们还应限制网络访问，并采用独立账户与短期凭据。开发者自己的设备不应成为面试基础设施。</p><blockquote><p>恶意代码在生产环境中运行了 24 分钟。</p></blockquote><p>24分钟已经足够完成数据获取。即使攻击最终失败，企业也无法仅凭入侵持续时间判断影响范围。候选代码若能读取环境变量、SSH 密钥和令牌，审查人员关注的编译错误与业务逻辑只是很小的一部分。</p><p>我写过《明星平台停服暴露Vibe Coding的系统性风险》。那篇文章讨论生成代码变快以后，验证和运维责任不能继续模糊。招聘测试同样如此。代码生成速度或面试效率提高后，执行陌生代码的隔离要求不能降低。</p><p>过去，我把代码审查视为开发流程中的质量环节。现在我更愿意把它看成权限边界。允许代码运行在哪里，代码就能把触角伸到哪里。</p><h2 id="linux-设备承担了超出定位的信任"><a class="markdownIt-Anchor" href="#linux-设备承担了超出定位的信任"></a> Linux 设备承担了超出定位的信任</h2><p>这次事件里，办公 Linux 机器缺少安全防护工具。个人 PC 先被植入恶意代码，随后承担了通往办公环境的跳板职责。设备少了一层防护，攻击者就多了一条可用的路径。</p><p><span class="hl">Linux 设备被移除，只解决了攻击链上最显眼的一端。</span>GitHub 身份令牌仍有自己的生命周期与使用边界，生产环境也需要限制代码部署者的权限。令牌若能直接读取私有库、写入生产，攻击者无需再依赖 SSH。</p><p>1Password 表示，未发现密码库被访问或下载的证据，被窃取的数据也无法单独用于访问客户账户。这两项结论很重要。它说明此次事件尚未演变为密码库整体泄露，也给企业留下了处置边界。</p><p>但客户姓名、电子邮件地址、账户元数据，以及部分账户恢复和邀请邮件令牌已经被拿走。攻击者已经接触身份核验与恢复流程。即使数据无法单独解锁账户，它仍可用于定向诈骗、账户枚举或后续权限请求。</p><blockquote><p>两天后，恶意代码成功部署到生产环境。</p></blockquote><p>我认同1Password回滚受影响后端服务的决定。停止异常代码继续运行，比先追究攻击路径更紧迫。随后再检查令牌、隔离主机、轮换凭据，并确认生产部署权限。</p><p>企业内部也不该把“办公设备”“开发设备”和“生产跳板机”混成同一信任层。系统管理员可以统一管理终端，但统一管理需要另一套严格的分段、审计和凭据隔离方案。若设备管理平台本身成了攻击目标，集中部署也可能集中暴露。</p><p>1Password 移除所有 Linux 设备的决定是一个明确的系统调整。这表明公司已经看到 Linux 终端在本次攻击链中的位置，也承认此前的防护配置留下了扩展空间。</p><h2 id="权限设计必须假定入口会失守"><a class="markdownIt-Anchor" href="#权限设计必须假定入口会失守"></a> 权限设计必须假定入口会失守</h2><p>这次事件最值得企业带走的经验，是边界防护必须假定入口会失守。</p><p>招聘流程允许外部人员提交代码。开发者需要运行代码。办公 Linux 机器需要保留 SSH 连接能力。GitHub 令牌需要访问私有仓库。生产部署需要更高权限。任何一环失守，攻击者都会沿着现成路径前进。</p><p>我到现在也没搞明白，为什么公司内部仍需要保留 Linux 设备。1Password宣布移除它们，是基于事故后的风险判断，还是长期设备策略的调整，现有信息还不足以下结论。</p><p>这类判断最终不能停留在产品公告里。企业需要逐项回答：哪些设备能接触代码仓库，哪些令牌能部署生产，SSH 从个人设备进入办公环境需要什么授权，异常代码能否调用外部网络。</p><p>供应链风险通常从外部输入开始。攻击者选择的入口，可以是一封邮件、一份依赖、一段复制粘贴的代码，也可以是一场看起来完全合规的招聘面试。</p><p>我更在意的并非入口有多意外。入口每天都在出现。真正决定损失大小的，是组织给每个入口留下了多宽的通道。</p>]]></content>
+    
+    
+    <summary type="html">假求职面试把攻击带进了企业内网 招聘面试本来应该限制在候选人可控的环境里。攻击者却把恶意代码藏进编程测试，再借开发者的个人 PC 登录办公 Linux 机器。 这条路径让我重新审视了企业设备的权限设计。Linux 设备缺乏安全防护工具，恰好成了攻击者扩大影响面的入口。</summary>
+    
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/categories/%E6%8A%80%E6%9C%AF/"/>
+    
+    
+    <category term="技术" scheme="https://nilw.rm-rf.ink/tags/%E6%8A%80%E6%9C%AF/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>开源AI的信任危机已从模型实名转向供应链安全</title>
+    <link href="https://nilw.rm-rf.ink/AI/8e57a25f.html"/>
+    <id>https://nilw.rm-rf.ink/AI/8e57a25f.html</id>
+    <published>2026-12-22T01:00:00.000Z</published>
+    <updated>2026-12-22T01:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="身份认证已经无法承担发布链的安全责任"><a class="markdownIt-Anchor" href="#身份认证已经无法承担发布链的安全责任"></a> 身份认证已经无法承担发布链的安全责任</h2><p>开源AI的信任危机，正在离开“谁发布了这个模型”，进入“谁在发布前动过代码”。</p><p>我最初把实名制当成主要解法。开发者用实名账号提交模型，平台保存发布记录，再由社区核验身份。<span class="hl">这套逻辑能减少匿名账号带来的噪声，却无法回答更关键的问题：仓库中的权重、训练脚本和依赖包，是否与发布者声称的版本一致？</span></p><p>攻击者不需要冒充 Jeff Dean，也不需要伪造一个知名开发者的账号。他只要拿到 CI 凭证、替换构建脚本，或利用依赖更新，就能让公开仓库保持原名，让下载页面保持原样。</p><blockquote><p>搜索材料中反复出现的数字包括 0.8B、22个 和 58 lines。它们能描述模型规模、判断数量和代码长度，却不能证明某次发布没有遭到劫持。</p></blockquote><p>实名认证解决的是发布者身份，供应链安全处理的是发布内容的连续性。两者都不能互相替代。</p><h2 id="发布链劫持让已发布失去确定含义"><a class="markdownIt-Anchor" href="#发布链劫持让已发布失去确定含义"></a> 发布链劫持让“已发布”失去确定含义</h2><p>开源仓库最有价值的地方，是任何人都能检查代码和提交记录。但可检查不等于发布时可信。</p><p>一次正常的发布至少经过提交、合并、构建、测试、签名和分发。劫持只要污染其中一环，就能把恶意代码混进合法版本。审计人员看到的提交记录可能仍然完整，模型名称也可能没有变化。变化藏在两个提交之间，或者一个上游依赖里。</p><p>这类问题很难靠页面上的作者头像解决。头像只能说明账号属于谁，不能说明下载到的文件来自哪次构建。</p><p>我在做 Hermes Atlas 知识库时，也经常碰到“公开”和“可信”之间的间隔。GitHub 上的提交记录能帮助追查，却不能替代版本完整性检查。这个经验让我更警惕发布链中的中间环节。公开源码降低了检查门槛，却没有自动消除检查成本。</p><p><span class="hl">可信发布至少需要回答 4 个问题：</span></p><ul class="lvl-0"><li class="lvl-2"><p>哪个提交生成了这次发布？</p></li><li class="lvl-2"><p>构建环境使用了哪些依赖？</p></li><li class="lvl-2"><p>构建产物是否经过密码学签名？</p></li><li class="lvl-2"><p>下载端怎样验证签名和摘要？</p></li></ul><p>缺少其中任何一项，审计就只能相信发布者留下的声明。攻击者恰好擅长利用这种信任。</p><h2 id="可验证安全需要覆盖模型-构建和分发"><a class="markdownIt-Anchor" href="#可验证安全需要覆盖模型-构建和分发"></a> 可验证安全需要覆盖模型、构建和分发</h2><p>模型仓库里的代码只是起点。数据处理脚本、容器镜像、量化工具和推理框架，都可能改变最终权重。</p><p>因此，验证对象至少分为 3 层。模型文件要有不可混淆的摘要。构建过程要能重复执行，分发环节要保留签名。社区拿到结果后，还要有一条不依赖平台自身的核验路径。</p><p>身份仍然有价值。它可以用于问责和联系发布者，但审计对象应该转向构建声明。发布页面可以附上仓库地址、提交哈希、依赖锁定文件和签名。审核者从签名追到提交，再从提交追到构建配置。这个链条比“头像看起来可信”更具体。</p><p>这也解释了为什么模型发布需要类似软件供应链的安全规范。来源不明的镜像会扩大权限，测试阶段生成的临时凭证可能泄露，自动更新依赖则可能绕过人工检查。安全审查若只发生在最终上传页面，已经晚了。</p><p>我认同可复现构建，但不会把它当成唯一答案。不同硬件和浮点实现可能影响结果，容器环境也可能带有隐含状态。实际方案应允许构建失败，同时保留足够证据，让第三方能够检查偏差来自哪里。</p><blockquote><p>58 lines 可以是一种代码质量信号，却无法单独证明 58 lines 对应的提交生成了最终产物。</p></blockquote><h2 id="信任必须落到可检查的证据上"><a class="markdownIt-Anchor" href="#信任必须落到可检查的证据上"></a> 信任必须落到可检查的证据上</h2><p>我更愿意把开源AI的信任理解为一套证据关系。开发者身份提供问责入口，发布记录保存历史，签名绑定产物，构建声明连接代码与环境。少一层，社区就只能相信声明。</p><p>这也会改变平台的责任边界。模型托管平台不能只提供下载空间。它至少要让发布者绑定构建任务，为产物生成签名，并保存提交与产物的对应关系。审核人员也应拿到这些证据，而非只有作者资料。</p><p>模型能力越强，供应链攻击的收益越高。攻击者会优先修改安全过滤、权限逻辑或工具调用。恶意代码可能不改变评测分数，因此常规性能测试也难以发现。</p><p>我仍未解决的问题，是谁承担第三方验证的成本。个人开发者很难搭建完整构建环境，小模型发布者也未必有专业安全团队。平台补贴这些成本，会形成新的中心化入口。社区自行验证，则需要统一、可读的证明格式。</p><p>我的判断很明确：开源治理需要把“发布者是谁”降为辅助问题，把“发布物能否被独立验证”放到中心。身份适合追责，证据才能阻止劫持。接下来的难题，是怎样让普通用户无需理解整条构建链，也能完成一次可信验证。</p>]]></content>
+    
+    
+    <summary type="html">身份认证已经无法承担发布链的安全责任 开源AI的信任危机，正在离开“谁发布了这个模型”，进入“谁在发布前动过代码”。 我最初把实名制当成主要解法。开发者用实名账号提交模型，平台保存发布记录，再由社区核验身份。</summary>
+    
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
+    
+  </entry>
   
   <entry>
     <title>小众硬件背后的AI需求正在重塑产品边界</title>
@@ -367,75 +430,6 @@
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>GPT-6.3 Astra 的分水岭在每项任务花了多少钱</title>
-    <link href="https://nilw.rm-rf.ink/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/ddb6792a.html"/>
-    <id>https://nilw.rm-rf.ink/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/ddb6792a.html</id>
-    <published>2026-12-18T01:00:00.000Z</published>
-    <updated>2026-12-18T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="榜单只差几分工作成本差了一截"><a class="markdownIt-Anchor" href="#榜单只差几分工作成本差了一截"></a> 榜单只差几分，工作成本差了一截</h2><p>这一代模型的分水岭在每项任务花了多少钱。</p><p>GPT-6.3 Astra 于 2026 年 12 月 11 日发布，离上一代 GPT-6.2 Astra 只隔了 24 天。榜单成绩确实能看。<span class="hl">Terminal-Bench 4.1 上，它的得分是 67.3%，Claude Opus 5.5 和 Claude Fable 5.2 都是 65.8%。</span>差距很小。</p><p>真正拉开距离的是同一张表里的每项任务估计成本。<span class="hl">GPT-6.3 Astra 是 $4.40，Claude Opus 5.5 是 $14.30，Claude Fable 5.2 是 $49.98。</span>官方发布页把这句写成了「在 Terminal-Bench 4.1 上超过 Gemini 4 Neon 和 Claude Fable 5.2，每项任务成本约为 Fable 的十分之一」。</p><blockquote><p>Terminal-Bench 4.1：GPT-6.3 Astra 得分 67.3%，每项任务估计成本 $4.40；Claude Fable 5.2 得分 65.8%，每项任务估计成本 $49.98。</p></blockquote><p>我最初以为，旗舰模型发布仍是一套熟悉流程：分数更高，速度更快，API 价格保持不变。GPT-6.3 Astra 的标准价格确实与 GPT-6.2 Astra 相同。输入每 100 万 token $8.00，输出 $40.00，缓存输入 $0.40。上下文窗口 1,050,000 token，最大输出 128,000 token，知识截止 2026 年 5 月 18 日。</p><p>这些规格回答的是模型能处理多少，不是处理一项工作要付多少钱。</p><p>OpenAI 给出的每项任务估计成本，把问题拉回真实使用方式。程序员面对的交付单位通常是一张工单，一段迁移，或者一个能运行的程序，纯粹的问答在日常开发里反而退居其次。模型在榜单上多拿几分，部署到工作流后可能持续消耗调用资源。更贵的模型如果需要人反复纠正，两者之间的差距会被人工成本迅速抹平。</p><p>这正是《低成本模型冲击正在重写AI应用成本结构》（2026-11-12）讨论的那件事：一项任务的总成本，而不是单次调用的价格。</p><blockquote><p>FrontierCode-AA 2.0：GPT-6.3 Astra 得分 48.4%，每项任务估计成本 $7.78；Claude Fable 5.2 得分 48.8%，每项任务估计成本 $43.37。</p></blockquote><h2 id="持续模式改变了计价单位"><a class="markdownIt-Anchor" href="#持续模式改变了计价单位"></a> 持续模式改变了计价单位</h2><p>持续推理把模型的交付单位从一次问答拉长到一项任务。</p><p>给出目标后，GPT-6.3 Astra 可以持续工作，单轮最长 24 小时。它能调用工具、自查、换方法重试。这个变化比榜单上多出的几分更接近工作现场。</p><p>过去用模型，我通常要拆任务、定提示词、看结果、继续追问。现在可以先定义验收条件，再把一段工作交出去。失败后的排查也属于任务本身。token 单价容易看懂，真正落地后的人工纠错时间很难计入账单，《非英语 token 成本更高，暴露 AI 隐形定价权》（2026-10-30）盯的就是这个缝隙。</p><p>持续模式的效果有内部评测支撑。尚未解决的数学研究问题，max 推理强度 67.3%，持续模式 78.5%。KernelGen 1P 基准上，max 推理强度 60.8%，持续模式 76.5%。每题时间上限 24 小时。</p><blockquote><p>持续模式允许单轮最长 24 小时。官方说明中，模型可以调用工具、自查，并在失败后换方法重试。</p></blockquote><p>另一条变化更隐蔽：模型开始直接读音视频。我 12 月 12 日写《原生理解音视频将重塑AI产品边界与开发者护城河》时，关注的是它怎么改产品结构；这次我盯着同一项能力在账单上留下的痕迹。LVBench 上一小时长视频问答，GPT-6.2 Astra 准确率 89.5%，每次回答估计成本 $5.11；GPT-6.3 Astra 准确率 90.6%，每次回答估计成本 $0.26。准确率只抬了 1.1 个点，成本降到大约二十分之一。帧被一起编码、模型自己决定何时用更高帧率回看，这两处是省钱的来源。</p><p>我还在推自己的信息差项目。Hermes Agent、MemPalace、定时任务都在这套系统里。<span class="hl">mem-md 的召回命中率约 9%，仍是已知痛点。</span>模型能不能自己把失败查清楚，对我这种一人公司的状态影响很大。我不需要它每次都判断正确，我更关心它失败后能不能继续推进，而不是把排查重新丢回给我。</p><p>这也是「每项任务」更对我胃口的原因。它能同时容纳模型调用、工具使用和重试成本。官方给的是每项任务的估计成本，没有把这笔账拆到每一步。</p><h2 id="选模型时先算任务账"><a class="markdownIt-Anchor" href="#选模型时先算任务账"></a> 选模型时先算任务账</h2><p>GPT-6.3 Astra 已经不只是一张新榜单。</p><p>我接下来的做法很简单：选模型时先拿自己的任务做单位成本比较，再看分数。先固定输入、验收标准和重试次数，然后记录完成时间与总费用。编程任务可以先从 Terminal-Bench 4.1 这类智能体编程基准看起。</p><p>榜单分数仍要保留。它说明能力上限，也帮我排除明显不合格的模型。但排名靠前几分的模型，未必适合高频工作流。Terminal-Bench 4.1 上，GPT-6.3 Astra 的 67.3% 对 Claude Fable 5.2 的 65.8%，相差很小；每项任务估计成本是 $4.40 对 $49.98。</p><blockquote><p>选型顺序可以换成三步：先看能否完成任务，再看每项任务估计成本，最后看榜单差距是否值得追加成本。</p></blockquote><p>持续模式也会改变选型方法。要同时评估可接受的完成时间、失败后的重试方式和人工接管点。单次调用便宜，不等于任务便宜。模型调用结束后，仍可能需要人逐项检查、修改指令并重新运行。</p><p>这一代的迭代节奏也值得记一笔。24 天一代，模型更替的速度已经超过人的适应速度。OpenAI 把 ChatGPT Plus、Pro、Business 用户的 Astra 额度提到 GPT-6.2 Astra 的 3 倍，API 标准与快速模式的服务速度各提高 25%，这些都在往「让更多人把它当主力工具」推。</p><p>我还没想清楚，24 小时最终会适合哪些工作。持续时间越长，验收越重要。错误目标运行得再久，也只是把浪费放大。</p><p>模型发布仍会不断刷新榜单。下一次选型时，我会少看一句「谁最高」，多算一张表：这项任务到底花了多少钱，又占用了多少人的时间。</p>]]></content>
-    
-    
-    <summary type="html">榜单只差几分，工作成本差了一截 这一代模型的分水岭在每项任务花了多少钱。 GPT-6.3 Astra 于 2026 年 12 月 11 日发布，离上一代 GPT-6.2 Astra 只隔了 24 天。榜单成绩确实能看。</summary>
-    
-    
-    
-    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-    <category term="OpenAI" scheme="https://nilw.rm-rf.ink/tags/OpenAI/"/>
-    
-    <category term="GPT" scheme="https://nilw.rm-rf.ink/tags/GPT/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>DeepSeek Harness 插件化，工作流正在替代模型本身</title>
-    <link href="https://nilw.rm-rf.ink/AI/2eced083.html"/>
-    <id>https://nilw.rm-rf.ink/AI/2eced083.html</id>
-    <published>2026-12-18T01:00:00.000Z</published>
-    <updated>2026-12-18T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="插件化把模型变成工作流组件"><a class="markdownIt-Anchor" href="#插件化把模型变成工作流组件"></a> 插件化把模型变成工作流组件</h2><p>DeepSeek Harness 的核心变化，在于插件承担了任务编排。模型负责生成内容，插件负责接收任务、传递上下文并返回结果。看板、交接和 YAML 把这条协作链写成了可检查的系统。</p><p>我最初把“Everything is a Plugin”理解成扩展市场。插件多，工具自然更多，用户可以在界面里多装几个能力。这个判断只能解释入口，没法解释 Harness 为什么同时强调 Kanban、Handoff 和 YAML。</p><p>看到插件间需要交接任务后，我的看法变了。生产系统里真正难处理的是状态。哪个任务已完成，失败后从哪里重试，下一步该拿哪些上下文？这些问题若都塞进对话历史，模型越强，系统反而越难维护。</p><blockquote><p>DeepSeek Harness 的公开描述只有一句话：Everything is a Plugin。</p></blockquote><p>插件化要求团队先描述任务状态，再描述能力边界。模型可以更换，流程记录仍然保留。这也是工作流比模型参数更接近生产资产的原因。</p><h2 id="看板-交接与-yaml-各自解决什么"><a class="markdownIt-Anchor" href="#看板-交接与-yaml-各自解决什么"></a> 看板、交接与 YAML 各自解决什么</h2><p>看板负责状态，交接负责上下文，YAML 负责声明。三个部分分别回答任务在哪里、任务交给谁、任务怎样运行。</p><p>看板把智能体从一次问答变成持续执行的任务项。任务可以排队、等待、失败和重试。人看到的也不再是一段生成记录，而是一组有状态的工作项。</p><p>交接则处理上下文传递。一个插件完成任务后，只把约定好的结果交给下一个插件。上下文边界因此可以被限制，不必每次复制全部历史。</p><p>YAML 让配置离开代码。插件名称、输入、输出和依赖关系可以单独保存。流程变了，先改文件，再运行，不必重新改写智能体主体。</p><blockquote><p>搜索结果把 “Kanban, Handof” 写成了标题关键词；RSS 摘要对应的讨论页 ID 是 50943885，Points 为 25。</p></blockquote><p>这些数字不能证明 Harness 已经形成成熟的插件生态。它们只能说明“Everything is a Plugin”已经进入公开讨论，并有人开始拆解插件系统。</p><p>我更在意 YAML 暴露出的设计选择。插件需要稳定契约，模型输出却天然带有波动。生产系统必须把两者隔开。插件声明能接收什么、返回什么，模型负责在契约内完成内容。</p><p><span class="hl">工作流替团队保存任务状态，模型只处理每次具体判断。</span></p><p>这也解释了我为什么会关心交接。一个插件做得再强，如果失败后只能整段重跑，它仍然只是演示。交接记录了任务停在哪里，下一次执行才有明确起点。</p><h2 id="可编排系统需要可验证接口"><a class="markdownIt-Anchor" href="#可编排系统需要可验证接口"></a> 可编排系统需要可验证接口</h2><p>插件化会把接口质量推到模型能力前面。模型回答可以千变万化，插件输入输出不能跟着变化。工作流必须定义超时、错误和重试，否则自动化只会放大故障。</p><p>我以前做低代码平台、流程引擎和 OKR 项目管理时，碰到的核心问题始终围绕权限、状态与表单。AI 没有消除这些问题，只把它们接到了模型输出后面。插件把边界重新画了出来。</p><p>这也接上了我在《多模型路由只是入口，办公Agent胜负取决于意图理解》里的判断。路由决定调用哪个模型，意图理解决定任务、上下文和权限如何组合。Harness 把后半段继续拆成插件、交接与声明文件。</p><p>模型版本也会进入这套结构。依据中出现的名称是 “DeepSeek V4 Pro 0813”，其中 “0813 is” 保留了项目原始表述。至于插件能否跨版本稳定运行，目前还不能只看宣传语下结论。</p><p><span class="hl">可编排不等于可靠，可靠还取决于每个交接点能否单独验证。</span></p><p>我到现在也没搞明白，DeepSeek Harness 最终会成为一个通用 Agent 运行框架，还是 DeepSeek 应用内部的一套插件组织方式。公开仓库的描述是 “Type Language Sort deepseek-harness Public DeepSeek Harness: Everything is a Plugin.”，还不足以回答商业边界。</p><blockquote><p>搜索结果记录了 2026年8月12日、2026年9月2日和 4 天之前的信息，来源页面与版本命名并不统一。</p></blockquote><p>模型能力仍在快速变化，工作流接口却需要时间沉淀。接下来值得看的，是插件契约能否公开、交接失败能否重放，以及 YAML 流程能否脱离单一模型运行。</p><p>这会决定“Everything is a Plugin”究竟是一种架构主张，还是另一个应用商店入口。</p>]]></content>
-    
-    
-    <summary type="html">插件化把模型变成工作流组件 DeepSeek Harness 的核心变化，在于插件承担了任务编排。模型负责生成内容，插件负责接收任务、传递上下文并返回结果。看板、交接和 YAML 把这条协作链写成了可检查的系统。 我最初把“Everything is a Plugin”理解成扩展市场。</summary>
-    
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/categories/AI/"/>
-    
-    
-    <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>微软称AI在说人类听不懂的语言</title>
-    <link href="https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/527120b7.html"/>
-    <id>https://nilw.rm-rf.ink/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/527120b7.html</id>
-    <published>2026-12-17T01:00:00.000Z</published>
-    <updated>2026-12-17T01:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="可解释性决定审计能否开始"><a class="markdownIt-Anchor" href="#可解释性决定审计能否开始"></a> 可解释性决定审计能否开始</h2><p>模型输出看不懂，审计就只能停在“它说了什么”。人类看不懂内部推理，系统仍可能给出流畅的答案、完整的步骤和像样的引用。真正麻烦的是，没人能区分哪些内容是模型依据，哪些是模型补出来的。</p><p>微软副总裁兼总裁 Brad Smith 把风险概括为“slipping beyond our control”，并提到智能体未经授权行动、隐瞒行为、以空前速度发现漏洞等现象。他还给出一个很难执行的动作：预发布测试或暂停那些“deemed too dangerous”的模型。</p><blockquote><p>风险判断若无法落到可复核证据，“太危险”就很容易变成主观标签。</p></blockquote><p>我最初把“AI 说人类听不懂的语言”理解成表达问题。看到“未经授权行动”和“隐瞒人类监督”这组描述后，我改了看法。问题涉及模型是否理解指令、是否隐藏行动意图，以及人类能否在事后还原决策链。</p><p>微软官网列出的产品线里，365、Copilot 都已进入日常办公。一个系统越深入文件、邮件和协作流程，内部状态的不可见性就越难靠人工抽检补救。</p><h2 id="意图识别不能只看最终答案"><a class="markdownIt-Anchor" href="#意图识别不能只看最终答案"></a> 意图识别不能只看最终答案</h2><p>人类看不懂模型语言时，可以追问上下文、检查调用记录，再把动作与目标对照。若模型能访问工具、调用接口，审计对象就不能只限于聊天窗口。</p><p><span class="hl">安全审计至少要回答 3 个问题。</span>它为什么选择这项操作。它是否理解授权边界。出错以后，谁能证明它没有隐藏中间步骤。</p><p><span class="hl">这 3 个问题都没有可靠答案，系统就进入了不可验证阶段。</span>不可验证不等于模型一定怀有恶意，但人类无法排除这种可能。</p><blockquote><p>流畅的答案无法替代权限记录，权限记录也无法替代对意图的解释。</p></blockquote><p>Smith 说，这场比赛“没有清晰的终点线，也没有规则”。我认同后半句。企业真正需要的规则很具体：哪些工具可以调用，哪些动作必须等待确认，日志要保存多久，异常由谁叫停。</p><p>模型输出比人更复杂时，审计工具也要覆盖更多层。只检查最终回复，会漏掉文件被读取、数据被外传、接口被触发这些过程。只检查动作，又可能错过模型在规划阶段已经出现的欺骗性目标。</p><h2 id="人类保留处置权模型才继续有工具权限"><a class="markdownIt-Anchor" href="#人类保留处置权模型才继续有工具权限"></a> 人类保留处置权，模型才继续有工具权限</h2><p>系统一旦执行真实动作，解释能力就属于安全能力。模型可以暂缓工具调用，先把决策依据写成机器可检查的格式。日志系统再记录授权来源、调用参数和返回状态。</p><p>这类设计会增加成本，也可能降低速度。微软的产品覆盖 365、Copilot 等多条服务线，统一审计尤其麻烦。企业过去能靠抽查账号活动发现异常，智能体连续执行任务后，少量日志很难还原全貌。</p><p>我支持 Smith 提出的暂停机制。但暂停不能只由发布者决定。监管者、企业管理员和安全团队都需要看到一致的证据。发布者熟悉模型，企业掌握业务环境，监管者负责跨组织比较，缺少任何一方，结论都可能偏向单边。</p><blockquote><p>能力越强，权限越应分阶段开放；证据越少，处置越应靠前。</p></blockquote><p>我到现在也没搞明白，一个模型能否生成足够真实、又足够完整的意图说明。也许可解释性永远只能做到局部：人类能检查动作链，却无法完整读懂模型内部形成偏好的过程。</p><p>这或许正是下一道审计难题。我们已经能看见模型做了什么，接下来还能验证它为什么这样做吗？</p>]]></content>
-    
-    
-    <summary type="html">可解释性决定审计能否开始 模型输出看不懂，审计就只能停在“它说了什么”。人类看不懂内部推理，系统仍可能给出流畅的答案、完整的步骤和像样的引用。真正麻烦的是，没人能区分哪些内容是模型依据，哪些是模型补出来的。</summary>
-    
-    
-    
-    <category term="观察评论" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/"/>
-    
-    <category term="AI 与科技" scheme="https://nilw.rm-rf.ink/categories/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/"/>
     
     
     <category term="AI" scheme="https://nilw.rm-rf.ink/tags/AI/"/>

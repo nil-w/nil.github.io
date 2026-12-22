@@ -722,12 +722,12 @@
     <title>路</title>
     <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/3042827788.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script>
-        <div id="aplayer-rRrTHTdO" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
+        <div id="aplayer-NVfsCUqL" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
             <pre class="aplayer-lrc-content"></pre>
         </div>
         <script>
           var ap = new APlayer({
-            element: document.getElementById("aplayer-rRrTHTdO"),
+            element: document.getElementById("aplayer-NVfsCUqL"),
             narrow: false,
             autoplay: true,
             showlrc: false,
@@ -1370,6 +1370,19 @@
       </tags>
   </entry>
   <entry>
+    <title>29岁,再见！</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/1873749776.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
+<p>我：儿子，你再也没有29岁的爸爸了。<br />
+冬冬：因为你明天过生日了吗？</p>
+</blockquote>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>随笔与诗</category>
+      </categories>
+  </entry>
+  <entry>
     <title>打造自己的产品 1</title>
     <url>/%E6%8A%80%E6%9C%AF/%E4%BD%8E%E4%BB%A3%E7%A0%81%E4%B8%8E%E7%A0%94%E5%8F%91%E7%AE%A1%E7%90%86/1000976984.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
@@ -1454,19 +1467,6 @@
       <tags>
         <tag>边缘计算</tag>
       </tags>
-  </entry>
-  <entry>
-    <title>29岁,再见！</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/1873749776.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
-<p>我：儿子，你再也没有29岁的爸爸了。<br />
-冬冬：因为你明天过生日了吗？</p>
-</blockquote>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>随笔与诗</category>
-      </categories>
   </entry>
   <entry>
     <title>安全风险评估</title>
@@ -6289,29 +6289,6 @@ ExcelUtil --> RecordHandler</pre>
       </tags>
   </entry>
   <entry>
-    <title>redis主从-哨兵模式</title>
-    <url>/%E6%8A%80%E6%9C%AF/%E8%BF%90%E7%BB%B4%E4%B8%8E%E9%83%A8%E7%BD%B2/8f0491a1.html</url>
-    <content><![CDATA[<div class="hbe hbe-container" id="hexo-blog-encrypt" data-wpm="糟糕！密码错误了." data-whm="OOPS, these decrypted content may changed, but you can still have a look.">
-  <script id="hbeData" type="hbeData" data-hmacdigest="d3d974b29008aff606283f0e4978d7bf8e58543d1d3a787740a0ae1e7049f1ed">89730641517f40fad9fb11d8e72e80bf06c939f51e30e9318348e356012ae93802623e7e7460999b3f7e8ba755c0d29599ae788f4544e2d8c77419f7d87eed449b7d6813e006fe13f540d0d66182fef8c50ebd9d211e40be206647f7e00fd685b86946fa705ad4651c18ab2a320b4a69699ab0980126725a179cb3c64faa8f2509c4dddd4adebe64d5cd4207643b74cb951ade33149cd6cd51d669bce78e7df026fe1abb945332d7c0a9e2f0c8bc51b46617f418a10ed53af1ad8a5de091ee7b9161a36c5a28454693301b254151eaad572fe3718480827cbcb2b29cbbe2dd52029dfad21eac08db5c648820175597abb4a0c5ff69693595d1d3fe51de4c4f9c4194b77a63e7b407560fa73f56328d3cbee56843f26b4272acb3eeeaa0e46d01c1c94262bdc858905a4d80759515d1db386e90b995b088a668ce7196174ca5a1b9fde0d6c59e81ace0635b7e811b6eb4</script>
-  <div class="hbe hbe-content">
-    <div class="hbe hbe-input hbe-input-wave">
-      <input class="hbe hbe-input-field hbe-input-field-wave" type="password" id="hbePass">
-      <label class="hbe hbe-input-label hbe-input-label-wave" for="hbePass">
-        <span class="hbe hbe-input-label-content hbe-input-label-content-wave">输入密码查看内容</span>
-      </label>
-      <svg class="hbe hbe-graphic hbe-graphic-wave" width="300%" height="100%" viewBox="0 0 1200 60" preserveAspectRatio="none">
-        <path d="M0,56.5c0,0,298.666,0,399.333,0C448.336,56.5,513.994,46,597,46c77.327,0,135,10.5,200.999,10.5c95.996,0,402.001,0,402.001,0"></path>
-      </svg>
-    </div>
-  </div>
-</div>
-<script data-pjax src="/lib/hbe.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">]]></content>
-      <categories>
-        <category>技术</category>
-        <category>运维与部署</category>
-      </categories>
-  </entry>
-  <entry>
     <title>rust-智能指针</title>
     <url>/%E6%8A%80%E6%9C%AF/Rust/92f6c3d8.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="智能指针"><a class="markdownIt-Anchor" href="#智能指针"></a> 智能指针</h2>
@@ -6374,6 +6351,29 @@ ExcelUtil --> RecordHandler</pre>
       <tags>
         <tag>rust</tag>
       </tags>
+  </entry>
+  <entry>
+    <title>redis主从-哨兵模式</title>
+    <url>/%E6%8A%80%E6%9C%AF/%E8%BF%90%E7%BB%B4%E4%B8%8E%E9%83%A8%E7%BD%B2/8f0491a1.html</url>
+    <content><![CDATA[<div class="hbe hbe-container" id="hexo-blog-encrypt" data-wpm="糟糕！密码错误了." data-whm="OOPS, these decrypted content may changed, but you can still have a look.">
+  <script id="hbeData" type="hbeData" data-hmacdigest="d3d974b29008aff606283f0e4978d7bf8e58543d1d3a787740a0ae1e7049f1ed">89730641517f40fad9fb11d8e72e80bf06c939f51e30e9318348e356012ae93802623e7e7460999b3f7e8ba755c0d29599ae788f4544e2d8c77419f7d87eed449b7d6813e006fe13f540d0d66182fef8c50ebd9d211e40be206647f7e00fd685b86946fa705ad4651c18ab2a320b4a69699ab0980126725a179cb3c64faa8f2509c4dddd4adebe64d5cd4207643b74cb951ade33149cd6cd51d669bce78e7df026fe1abb945332d7c0a9e2f0c8bc51b46617f418a10ed53af1ad8a5de091ee7b9161a36c5a28454693301b254151eaad572fe3718480827cbcb2b29cbbe2dd52029dfad21eac08db5c648820175597abb4a0c5ff69693595d1d3fe51de4c4f9c4194b77a63e7b407560fa73f56328d3cbee56843f26b4272acb3eeeaa0e46d01c1c94262bdc858905a4d80759515d1db386e90b995b088a668ce7196174ca5a1b9fde0d6c59e81ace0635b7e811b6eb4</script>
+  <div class="hbe hbe-content">
+    <div class="hbe hbe-input hbe-input-wave">
+      <input class="hbe hbe-input-field hbe-input-field-wave" type="password" id="hbePass">
+      <label class="hbe hbe-input-label hbe-input-label-wave" for="hbePass">
+        <span class="hbe hbe-input-label-content hbe-input-label-content-wave">输入密码查看内容</span>
+      </label>
+      <svg class="hbe hbe-graphic hbe-graphic-wave" width="300%" height="100%" viewBox="0 0 1200 60" preserveAspectRatio="none">
+        <path d="M0,56.5c0,0,298.666,0,399.333,0C448.336,56.5,513.994,46,597,46c77.327,0,135,10.5,200.999,10.5c95.996,0,402.001,0,402.001,0"></path>
+      </svg>
+    </div>
+  </div>
+</div>
+<script data-pjax src="/lib/hbe.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">]]></content>
+      <categories>
+        <category>技术</category>
+        <category>运维与部署</category>
+      </categories>
   </entry>
   <entry>
     <title>OpenClaw 0</title>
@@ -7487,6 +7487,36 @@ ExcelUtil --> RecordHandler</pre>
       </tags>
   </entry>
   <entry>
+    <title>为什么我很少在社交媒体发言</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/9d757751.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="技术博客的读者群体与社交媒体的读者群体"><a class="markdownIt-Anchor" href="#技术博客的读者群体与社交媒体的读者群体"></a> 技术博客的读者群体与社交媒体的读者群体</h2>
+<p>技术博客的读者是主动找上门的人，他们有具体问题，有耐心读完三千字的文章。社交媒体的读者是滑过信息流的人，<span class="hl">注意力是稀缺的，内容必须立刻产生价值</span>。这两个生态对作者的要求截然不同。</p>
+<blockquote>
+<p>我在技术博客写一篇文章，平均需要四到六小时。在社交媒体发一条动态，平均需要二十分钟。前者的投入产出比，对我更有意义。</p>
+</blockquote>
+<p>技术博客能建立<span class="hl">深度信任</span>。读者记住的是你解决了什么具体问题，不是一句巧妙的语录。</p>
+<h2 id="技术博客写作带给我的成就感"><a class="markdownIt-Anchor" href="#技术博客写作带给我的成就感"></a> 技术博客写作带给我的成就感</h2>
+<p>写完一篇技术文章，看到读者说&quot;这个问题困扰了我两周，读完解决了&quot;，这种反馈是即时的，也是持久的。</p>
+<p>社交媒体上的互动是<span class="hl">消耗型的</span>。点赞和转发不等于理解，更不等于认同。一条帖子发出去，热度最多持续两天，然后就沉下去了。</p>
+<p>我需要的是能够<span class="hl">沉淀</span>的东西。博客文章五年后仍然能被搜索引擎找到，社交媒体的帖子两天后就已经没人记得。</p>
+<h2 id="技术博客与社交媒体的内容差异化"><a class="markdownIt-Anchor" href="#技术博客与社交媒体的内容差异化"></a> 技术博客与社交媒体的内容差异化</h2>
+<p>技术博客适合承载<span class="hl">完整的论证过程</span>。为什么选择这个方案？有哪些替代方案？权衡在哪里？这些需要篇幅，也需要读者停下来思考。</p>
+<p>社交媒体只能传递结论，不能传递推理。没有人在 Twitter 上写&quot;首先，其次，最后，因此&quot;。</p>
+<blockquote>
+<p>内容形式的差异，本质上是受众心智模式的差异。前者培养思考者，后者培养消费者。</p>
+</blockquote>
+<p>我选择做一个<span class="hl">持续输出深度内容的作者</span>，而不是一个<span class="hl">频繁输出短内容的账号</span>。</p>
+<h2 id="开放性思考"><a class="markdownIt-Anchor" href="#开放性思考"></a> 开放性思考</h2>
+<p>两者能否融合？技术博主用社交媒体引流，把深度内容留在博客，这已经是成熟的模式。</p>
+<p>但对于我，更重要的问题是：<span class="hl">我的时间应该投入在哪里，才能产生最长半衰期的价值？</span></p>
+<p>答案是博客。不是因为社交媒体没有价值，而是因为我的核心竞争力在于<span class="hl">系统性思考和完整表达</span>，这是博客的形态，不是社交媒体的。</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>随笔与诗</category>
+      </categories>
+  </entry>
+  <entry>
     <title>防御性编程是一种过度设计吗</title>
     <url>/%E7%94%9F%E6%B4%BB/%E4%B8%96%E7%95%8C%E8%A7%82/f1125d9e.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>防御性编程要求开发者在编写代码时考虑各种异常情况，为程序添加额外的保护层。争议在于：这是<span class="hl">理性设计</span>，还是<span class="hl">过度设计</span>？</p>
@@ -7526,36 +7556,6 @@ ExcelUtil --> RecordHandler</pre>
       <categories>
         <category>生活</category>
         <category>世界观</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>为什么我很少在社交媒体发言</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/9d757751.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="技术博客的读者群体与社交媒体的读者群体"><a class="markdownIt-Anchor" href="#技术博客的读者群体与社交媒体的读者群体"></a> 技术博客的读者群体与社交媒体的读者群体</h2>
-<p>技术博客的读者是主动找上门的人，他们有具体问题，有耐心读完三千字的文章。社交媒体的读者是滑过信息流的人，<span class="hl">注意力是稀缺的，内容必须立刻产生价值</span>。这两个生态对作者的要求截然不同。</p>
-<blockquote>
-<p>我在技术博客写一篇文章，平均需要四到六小时。在社交媒体发一条动态，平均需要二十分钟。前者的投入产出比，对我更有意义。</p>
-</blockquote>
-<p>技术博客能建立<span class="hl">深度信任</span>。读者记住的是你解决了什么具体问题，不是一句巧妙的语录。</p>
-<h2 id="技术博客写作带给我的成就感"><a class="markdownIt-Anchor" href="#技术博客写作带给我的成就感"></a> 技术博客写作带给我的成就感</h2>
-<p>写完一篇技术文章，看到读者说&quot;这个问题困扰了我两周，读完解决了&quot;，这种反馈是即时的，也是持久的。</p>
-<p>社交媒体上的互动是<span class="hl">消耗型的</span>。点赞和转发不等于理解，更不等于认同。一条帖子发出去，热度最多持续两天，然后就沉下去了。</p>
-<p>我需要的是能够<span class="hl">沉淀</span>的东西。博客文章五年后仍然能被搜索引擎找到，社交媒体的帖子两天后就已经没人记得。</p>
-<h2 id="技术博客与社交媒体的内容差异化"><a class="markdownIt-Anchor" href="#技术博客与社交媒体的内容差异化"></a> 技术博客与社交媒体的内容差异化</h2>
-<p>技术博客适合承载<span class="hl">完整的论证过程</span>。为什么选择这个方案？有哪些替代方案？权衡在哪里？这些需要篇幅，也需要读者停下来思考。</p>
-<p>社交媒体只能传递结论，不能传递推理。没有人在 Twitter 上写&quot;首先，其次，最后，因此&quot;。</p>
-<blockquote>
-<p>内容形式的差异，本质上是受众心智模式的差异。前者培养思考者，后者培养消费者。</p>
-</blockquote>
-<p>我选择做一个<span class="hl">持续输出深度内容的作者</span>，而不是一个<span class="hl">频繁输出短内容的账号</span>。</p>
-<h2 id="开放性思考"><a class="markdownIt-Anchor" href="#开放性思考"></a> 开放性思考</h2>
-<p>两者能否融合？技术博主用社交媒体引流，把深度内容留在博客，这已经是成熟的模式。</p>
-<p>但对于我，更重要的问题是：<span class="hl">我的时间应该投入在哪里，才能产生最长半衰期的价值？</span></p>
-<p>答案是博客。不是因为社交媒体没有价值，而是因为我的核心竞争力在于<span class="hl">系统性思考和完整表达</span>，这是博客的形态，不是社交媒体的。</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>随笔与诗</category>
       </categories>
   </entry>
   <entry>
@@ -38798,6 +38798,54 @@ n = 10000：A 做 1000 万次，B 做 1 亿次。<strong>A 快 10 倍。</strong
       </categories>
   </entry>
   <entry>
+    <title>AI 工具正把个人创意游戏推向可交付</title>
+    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/8f3e15bd.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="fable-把个人创意推到了可交付"><a class="markdownIt-Anchor" href="#fable-把个人创意推到了可交付"></a> Fable 把个人创意推到了可交付</h2>
+<p>AI 正在把独立开发从“会写代码的人才能做”，推向“能把想法做完整的人”。变化不只在写代码。需求拆解、原型、测试、素材处理和发行准备，正在被同一个工具链接起来。</p>
+<p>我最初把这类产品看成代码补全器。它能生成函数、处理报错，偶尔搭出完整页面，却很难支撑一个人做完游戏。后来看到 Fable 5.2 的新模型说明，我修正了判断：评价重点该从“能不能写”，转向“能不能持续交付”。</p>
+<p>Anthropic 最近公布了“5.2, our new models for the hardest technical challenges”。Fable 5.2 sets a new bar，后面还出现了“5.2, which”和“5.2, we”这样的官方表述。模型名称本身不能证明成品质量，但至少说明厂商已经把目标放在复杂任务上。</p>
+<blockquote>
+<p>从原型到发行，一个人需要跨越的障碍，往往比写出一段可运行代码更难。</p>
+</blockquote>
+<p>这类文章真正值得看的地方，不在演示视频里出现了什么效果，而在一个人能否独立完成一条完整流程。素材是否可替换，构建是否可重复，错误能否定位，发布后能否更新。每一项都会决定作品是停在文件夹里，还是成为玩家能够下载和评价的产品。</p>
+<h2 id="一人开发的关键是减少交接"><a class="markdownIt-Anchor" href="#一人开发的关键是减少交接"></a> 一人开发的关键是减少交接</h2>
+<p>个人开发者最大的限制通常只有三项：时间、精力和知识边界。AI 可以压缩前两项，也能在第三项里替人完成一部分探索。</p>
+<p>Fable 5.2 面向“hardest technical challenges”，意味着它更适合承担连续任务，而非一次问答。独立开发者可以让它先阅读现有项目，再提出修改计划，随后执行局部改动，并运行测试检查结果。这个顺序比直接要求“帮我做一个游戏”更可靠。</p>
+<p><span class="hl">AI 降低的是执行成本，没有自动消除产品判断。</span></p>
+<p>创意游戏最容易失控的地方，是功能越加越多。开发者被模型的新能力带着走，一周内加入登录、商城、赛季和排行榜，最后连最初的核心玩法都没有打磨。工具越强，这个问题越明显。</p>
+<p>我的做法是把范围写进验收条件。先定义玩家在 10 分钟内体验什么，再列出必须完成的 3 项功能。可交付版本应当能安装、能启动、能通关或结束。每增加一个系统，都说明它服务哪段核心体验。没有答案的功能先不写。</p>
+<blockquote>
+<p>一份合格的交付清单，比十个“很酷”的功能描述更有用。</p>
+</blockquote>
+<p>这类清单也能限制 AI。它不再接受宽泛目标，而要围绕具体文件、输入和输出工作。项目越小，修改越容易验证。作者也更容易发现，答案虽然能运行，却没有解决原问题。</p>
+<h2 id="游戏发行暴露了工具链短板"><a class="markdownIt-Anchor" href="#游戏发行暴露了工具链短板"></a> 游戏发行暴露了工具链短板</h2>
+<p>游戏能否做完，只是交付的第一道门。平台打包、商店页面、截图、预告片、版本说明和更新流程，都需要不同能力。代码模型做得再漂亮，也不会自动补齐这些工作。</p>
+<p>这里正是我仍保留怀疑的地方。Fable 展示出的内容生成能力很强，但“可生成”和“可发布”之间仍有距离。游戏需要稳定帧率、清晰操作、版权明确的素材，以及愿意点击下载的封面。这些环节很难只靠一次生成完成。</p>
+<p>9 月 2 日发布的相关资料提到 Claude Fable 5.1，并给出 $10 的价格口径。它能说明产品已经进入明确的使用成本体系，却无法替代我对真实成品的测试。</p>
+<blockquote>
+<p>发布页上的生成速度很快，玩家实际离开游戏的时刻更慢。</p>
+</blockquote>
+<p>一款创意游戏的价值，取决于核心体验是否成立。画面负责把人带来，机制负责把人留下。我更愿意把 Fable 用在重复且可检查的工作上，例如生成测试样例、整理资源、修复构建错误。核心玩法的取舍仍由作者负责。</p>
+<p>这也延续了我在《Rust与WebGPU正在重塑三维开源工具链》里的看法。底层工具确实能降低专业应用的构建成本，但工具可用与作品成熟之间，还隔着产品设计。Rust 和 WebGPU 改变的是三维应用的工程条件，AI 改变的是自然语言到软件之间的转换效率。</p>
+<h2 id="我会怎样把创意变成游戏"><a class="markdownIt-Anchor" href="#我会怎样把创意变成游戏"></a> 我会怎样把创意变成游戏</h2>
+<p>我准备采用一条短流程：先写出核心循环，再做可玩的灰色原型，然后补齐 3 组内容，最后生成发行材料。Fable 5.2 可以参与每一步，但每次只交付能被验证的结果。</p>
+<p>一篇来自 RSS 原始摘要的案例题为“fable-5-2-one-shot-my-nephews-dream-game”，对应讨论编号 50433659，页面记录为 66 Points，Comments 为 36。讨论热度说明开发者关心这种实践。它不能单独证明一次生成就能完成商业游戏，却适合用来观察别人踩过哪些坑。</p>
+<blockquote>
+<p>66 Points 和 36 条评论，证明大家都在问同一个问题：AI 生成的代码，最后由谁维护？</p>
+</blockquote>
+<p>我的答案很明确：由创造者维护。Fable 可以把门槛降到个人可承受的范围，却不会替作者承担质量责任。独立开发从零代码起步并不可怕。真正需要警惕的是，作者因为工具变强，就误以为自己也能同时负责设计、编程、美术、测试和发行。</p>
+<p><span class="hl">可交付的标准只有一个：陌生玩家拿到作品后，可以独立完成一次完整体验。</span></p>
+<p>我到现在也没搞明白，Fable 5.2 最终会把独立游戏推向哪一类作品。也许是更精致的小品，也许是大量同质化生成物。下一次评测，我会少看演示，多看下载量、留存和更新记录。工具已经打开入口，接下来要由作者证明作品值得走进去。</p>
+]]></content>
+      <categories>
+        <category>观察评论</category>
+        <category>AI 与科技</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>黄仁勋致员工信风波暴露AI领袖权力新边界</title>
     <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/a551bc10.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="黄仁勋的一封信划出了领袖权力的边界"><a class="markdownIt-Anchor" href="#黄仁勋的一封信划出了领袖权力的边界"></a> 黄仁勋的一封信，划出了领袖权力的边界</h2>
@@ -38838,54 +38886,6 @@ n = 10000：A 做 1000 万次，B 做 1 亿次。<strong>A 快 10 倍。</strong
 <p>我更担心制度问题被个人魅力遮住。黄仁勋对AI产业的判断很强，这种能力容易形成光环。光环会提高执行力，也可能让员工放弃质疑。</p>
 <p><span class="hl">公司允许员工指出风险，才算拥有真正的治理能力。</span></p>
 <p>未来几年，AI公司会继续依赖少数关键人物。但依赖个人判断的管理方式，必须配套独立的检查机制。黄仁勋这封员工信最终能造成多大影响，取决于制度能否吸收压力，也能证明公司愿意承担权力带来的责任。</p>
-]]></content>
-      <categories>
-        <category>观察评论</category>
-        <category>AI 与科技</category>
-      </categories>
-      <tags>
-        <tag>AI</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>AI 工具正把个人创意游戏推向可交付</title>
-    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/8f3e15bd.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="fable-把个人创意推到了可交付"><a class="markdownIt-Anchor" href="#fable-把个人创意推到了可交付"></a> Fable 把个人创意推到了可交付</h2>
-<p>AI 正在把独立开发从“会写代码的人才能做”，推向“能把想法做完整的人”。变化不只在写代码。需求拆解、原型、测试、素材处理和发行准备，正在被同一个工具链接起来。</p>
-<p>我最初把这类产品看成代码补全器。它能生成函数、处理报错，偶尔搭出完整页面，却很难支撑一个人做完游戏。后来看到 Fable 5.2 的新模型说明，我修正了判断：评价重点该从“能不能写”，转向“能不能持续交付”。</p>
-<p>Anthropic 最近公布了“5.2, our new models for the hardest technical challenges”。Fable 5.2 sets a new bar，后面还出现了“5.2, which”和“5.2, we”这样的官方表述。模型名称本身不能证明成品质量，但至少说明厂商已经把目标放在复杂任务上。</p>
-<blockquote>
-<p>从原型到发行，一个人需要跨越的障碍，往往比写出一段可运行代码更难。</p>
-</blockquote>
-<p>这类文章真正值得看的地方，不在演示视频里出现了什么效果，而在一个人能否独立完成一条完整流程。素材是否可替换，构建是否可重复，错误能否定位，发布后能否更新。每一项都会决定作品是停在文件夹里，还是成为玩家能够下载和评价的产品。</p>
-<h2 id="一人开发的关键是减少交接"><a class="markdownIt-Anchor" href="#一人开发的关键是减少交接"></a> 一人开发的关键是减少交接</h2>
-<p>个人开发者最大的限制通常只有三项：时间、精力和知识边界。AI 可以压缩前两项，也能在第三项里替人完成一部分探索。</p>
-<p>Fable 5.2 面向“hardest technical challenges”，意味着它更适合承担连续任务，而非一次问答。独立开发者可以让它先阅读现有项目，再提出修改计划，随后执行局部改动，并运行测试检查结果。这个顺序比直接要求“帮我做一个游戏”更可靠。</p>
-<p><span class="hl">AI 降低的是执行成本，没有自动消除产品判断。</span></p>
-<p>创意游戏最容易失控的地方，是功能越加越多。开发者被模型的新能力带着走，一周内加入登录、商城、赛季和排行榜，最后连最初的核心玩法都没有打磨。工具越强，这个问题越明显。</p>
-<p>我的做法是把范围写进验收条件。先定义玩家在 10 分钟内体验什么，再列出必须完成的 3 项功能。可交付版本应当能安装、能启动、能通关或结束。每增加一个系统，都说明它服务哪段核心体验。没有答案的功能先不写。</p>
-<blockquote>
-<p>一份合格的交付清单，比十个“很酷”的功能描述更有用。</p>
-</blockquote>
-<p>这类清单也能限制 AI。它不再接受宽泛目标，而要围绕具体文件、输入和输出工作。项目越小，修改越容易验证。作者也更容易发现，答案虽然能运行，却没有解决原问题。</p>
-<h2 id="游戏发行暴露了工具链短板"><a class="markdownIt-Anchor" href="#游戏发行暴露了工具链短板"></a> 游戏发行暴露了工具链短板</h2>
-<p>游戏能否做完，只是交付的第一道门。平台打包、商店页面、截图、预告片、版本说明和更新流程，都需要不同能力。代码模型做得再漂亮，也不会自动补齐这些工作。</p>
-<p>这里正是我仍保留怀疑的地方。Fable 展示出的内容生成能力很强，但“可生成”和“可发布”之间仍有距离。游戏需要稳定帧率、清晰操作、版权明确的素材，以及愿意点击下载的封面。这些环节很难只靠一次生成完成。</p>
-<p>9 月 2 日发布的相关资料提到 Claude Fable 5.1，并给出 $10 的价格口径。它能说明产品已经进入明确的使用成本体系，却无法替代我对真实成品的测试。</p>
-<blockquote>
-<p>发布页上的生成速度很快，玩家实际离开游戏的时刻更慢。</p>
-</blockquote>
-<p>一款创意游戏的价值，取决于核心体验是否成立。画面负责把人带来，机制负责把人留下。我更愿意把 Fable 用在重复且可检查的工作上，例如生成测试样例、整理资源、修复构建错误。核心玩法的取舍仍由作者负责。</p>
-<p>这也延续了我在《Rust与WebGPU正在重塑三维开源工具链》里的看法。底层工具确实能降低专业应用的构建成本，但工具可用与作品成熟之间，还隔着产品设计。Rust 和 WebGPU 改变的是三维应用的工程条件，AI 改变的是自然语言到软件之间的转换效率。</p>
-<h2 id="我会怎样把创意变成游戏"><a class="markdownIt-Anchor" href="#我会怎样把创意变成游戏"></a> 我会怎样把创意变成游戏</h2>
-<p>我准备采用一条短流程：先写出核心循环，再做可玩的灰色原型，然后补齐 3 组内容，最后生成发行材料。Fable 5.2 可以参与每一步，但每次只交付能被验证的结果。</p>
-<p>一篇来自 RSS 原始摘要的案例题为“fable-5-2-one-shot-my-nephews-dream-game”，对应讨论编号 50433659，页面记录为 66 Points，Comments 为 36。讨论热度说明开发者关心这种实践。它不能单独证明一次生成就能完成商业游戏，却适合用来观察别人踩过哪些坑。</p>
-<blockquote>
-<p>66 Points 和 36 条评论，证明大家都在问同一个问题：AI 生成的代码，最后由谁维护？</p>
-</blockquote>
-<p>我的答案很明确：由创造者维护。Fable 可以把门槛降到个人可承受的范围，却不会替作者承担质量责任。独立开发从零代码起步并不可怕。真正需要警惕的是，作者因为工具变强，就误以为自己也能同时负责设计、编程、美术、测试和发行。</p>
-<p><span class="hl">可交付的标准只有一个：陌生玩家拿到作品后，可以独立完成一次完整体验。</span></p>
-<p>我到现在也没搞明白，Fable 5.2 最终会把独立游戏推向哪一类作品。也许是更精致的小品，也许是大量同质化生成物。下一次评测，我会少看演示，多看下载量、留存和更新记录。工具已经打开入口，接下来要由作者证明作品值得走进去。</p>
 ]]></content>
       <categories>
         <category>观察评论</category>
@@ -44099,48 +44099,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
-    <title>炎症隐蔽开关揭示免疫调节新机制</title>
-    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/e8133010.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="炎症的刹车是有开关的问题在于谁掌握它"><a class="markdownIt-Anchor" href="#炎症的刹车是有开关的问题在于谁掌握它"></a> 炎症的刹车是有开关的，问题在于谁掌握它</h2>
-<p>炎症是免疫防御的一部分。持续太久会伤到健康组织，关节炎、心脏病、糖尿病都跟这条线连着。人体总有一套办法让反应停下来，这套办法的开关藏在脂质里。</p>
-<p>《Nature Communications》上的一项研究给出了线索。研究者招募了 48 名健康志愿者，往前臂注射少量紫外线杀死的 E. coli，引发短暂的炎症反应。然后给注射能抑制 epoxy-oxylipins 自然分解酶活性的药物 GSK2256294。药物让体内 epoxy-oxylipins 含量上升。结果是炎症性疼痛缓解得更快。</p>
-<p>我把这条新闻读了两遍。第一遍读的是机制，第二遍读的是药。</p>
-<h2 id="分子开关比炎症本身更值得定价"><a class="markdownIt-Anchor" href="#分子开关比炎症本身更值得定价"></a> 分子开关比炎症本身更值得定价</h2>
-<p>我最初以为这是一篇标准的机制论文，找一个分子、证明它能调节炎症、给药企递上下一轮研发素材。这类论文每年很多，评审标准也清楚。</p>
-<p>让我改看法的是实验设计的具体形状。48 个健康志愿者，前臂注射灭活细菌，用的是抑制分解酶的药物，测的是疼痛缓解速度。整个验证路径没有依赖任何一处自身免疫疾病模型。它把一个复杂的脂质代谢过程，压缩进了一个可以在健康人身上做的短周期实验。</p>
-<p>这决定了它能不能被估值。</p>
-<p>炎症药的市场逻辑一向靠疾病人数撑。免疫抑制类药物的定价、医保谈判、市场规模，都建立在患者基数上。这项研究没有提供任何疾病人群数据，它提供的是一个能被复制的实验范式和一条明确的干预路径。</p>
-<p>从药理角度看，能抑制分解酶的药物已经存在。GSK2256294 是一个具体的分子标识。这意味着通路验证和工具化合物之间没有额外距离，研发时间主要压在临床终点选择上。</p>
-<blockquote>
-<p>48 名健康志愿者，灭活细菌注射，GSK2256294 抑制分解酶，测疼痛缓解速度。</p>
-</blockquote>
-<p>从工具化合物走到标签药，中间隔着的不是分子发现，是终点和人群。终点端可以先在健康人炎症模型上做剂量、起效窗口、给药频次的横向比较；人群端要换成真实患者，疾病谱宽度、合并用药、终点指标全都换一套。这两段各自的风险完全不同。</p>
-<p>我从这里推出的判断是：<span class="hl">炎症药的价值重估会发生在炎症抑制之外，落在炎症的时限管理上。</span></p>
-<p>炎症的时长比强度更能决定组织损伤。抑制得过头，感染和修复都会被压住。增强自然刹车，好处是保留免疫防御的基本盘，代价小得多。这类叙事对支付方是友好的，因为慢性炎症的长期管理费用主要来自反复损伤和长期用药。</p>
-<h2 id="谁掌握开关谁掌握定价权"><a class="markdownIt-Anchor" href="#谁掌握开关谁掌握定价权"></a> 谁掌握开关，谁掌握定价权</h2>
-<p>估值逻辑还有另一层。</p>
-<p>传统抗炎药是广谱的，价格里含了免疫被压低的溢价。如果药物只调节反应的时间窗，学术上的卖点是精准，商业上却更容易被质疑：既然自然分解酶抑制剂已经存在，为什么患者要换一个分子。</p>
-<p>我的看法偏向另外一个方向。这类药真正的定价支点不在分子本身，在于谁定义这个开关该在什么时候松开、松开多少。</p>
-<p>这需要一个长期、可重复的测量方法。炎症结束的时间点现在靠什么测？临床上常靠血里的炎症标志物和患者主观评分，两者都不精确。要把「刹车机制」做成一个可定价的产品，得有一个稳定、可量化、能反复测的指标，测的是反应何时收尾。这个指标一旦存在，围绕它的诊断、随访、用药调整就能各自成立一个位置。</p>
-<blockquote>
-<p>药物已经存在，缺的其实是终点。</p>
-</blockquote>
-<p>也正因为如此，我到现在也没搞明白这套逻辑能走多远。48 名健康志愿者、前臂、灭活细菌、疼痛评分，这是一条干净的路径，但它验证的是模型内的因果，不是真实疾病里的收益。慢性关节炎的疼痛和一次实验性炎症的疼痛是不是同一个终点，慢性病患者长期用药的收益会不会被感染风险抵消，这些都没有答案。</p>
-<p>机制论文给的是方向。方向和定价之间，隔着支付方愿不愿意为一个「反应收得快一点」付钱。</p>
-<h2 id="油门和刹车的配比还需要人来定"><a class="markdownIt-Anchor" href="#油门和刹车的配比还需要人来定"></a> 油门和刹车的配比还需要人来定</h2>
-<p>我一直对「分子机制解释清楚了，产业就跟着走」这种说法有保留。机制清楚是一种说明能力，不是一种盈利能力。</p>
-<p>这项研究里最有价值的部分，恰好不是那个分子开关本身。它证明了一件事：炎症的结束是一个可以被药物主动推动的过程，而不是只能等免疫系统自己耗尽。这个命题值得往产品方向试。</p>
-<p>我更在意的是接下来谁会接手那两段空白。一段是终点选择，一段是真实人群。工具化合物的存在让第一段的成本降下来了。第二段的成本没有降，谁能把「加速收尾」变成一个患者和医保都认的指标，谁就在这条线上拿到定价权。</p>
-<p>同时也别忽略副作用这一侧的账。刹车踩得更早，感染清除会不会受影响；恢复期的组织修复需要那批环氧脂质信号继续工作吗。这些问题在这项实验里没有被提出，也没有被回答。它们会决定这项技术最后是被当成温和的调节手段，还是又一轮被广泛滥用的免疫抑制。</p>
-<p>炎症的故事一直在两个极端之间摆：要么过度，要么不足。分子开关提供了第三个选项，但选项到方案之间，还差一层把机制翻译成终点标准的工作。这一层暂时没有数据支持，我也不会假装它已经有了。</p>
-<p>对做药的人来说，这大概是条好消息。<span class="hl">对做估值的人来说，48 个志愿者、一支现成药物和一个还没定型的终点，还远远不够写进模型。</span></p>
-]]></content>
-      <categories>
-        <category>观察评论</category>
-        <category>AI 与科技</category>
-      </categories>
-  </entry>
-  <entry>
     <title>明星平台停服暴露Vibe Coding的系统性风险</title>
     <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/e7b29a89.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="生成代码的速度掩盖不了运维责任"><a class="markdownIt-Anchor" href="#生成代码的速度掩盖不了运维责任"></a> 生成代码的速度，掩盖不了运维责任</h2>
@@ -44187,6 +44145,48 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       <tags>
         <tag>AI</tag>
       </tags>
+  </entry>
+  <entry>
+    <title>炎症隐蔽开关揭示免疫调节新机制</title>
+    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/e8133010.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="炎症的刹车是有开关的问题在于谁掌握它"><a class="markdownIt-Anchor" href="#炎症的刹车是有开关的问题在于谁掌握它"></a> 炎症的刹车是有开关的，问题在于谁掌握它</h2>
+<p>炎症是免疫防御的一部分。持续太久会伤到健康组织，关节炎、心脏病、糖尿病都跟这条线连着。人体总有一套办法让反应停下来，这套办法的开关藏在脂质里。</p>
+<p>《Nature Communications》上的一项研究给出了线索。研究者招募了 48 名健康志愿者，往前臂注射少量紫外线杀死的 E. coli，引发短暂的炎症反应。然后给注射能抑制 epoxy-oxylipins 自然分解酶活性的药物 GSK2256294。药物让体内 epoxy-oxylipins 含量上升。结果是炎症性疼痛缓解得更快。</p>
+<p>我把这条新闻读了两遍。第一遍读的是机制，第二遍读的是药。</p>
+<h2 id="分子开关比炎症本身更值得定价"><a class="markdownIt-Anchor" href="#分子开关比炎症本身更值得定价"></a> 分子开关比炎症本身更值得定价</h2>
+<p>我最初以为这是一篇标准的机制论文，找一个分子、证明它能调节炎症、给药企递上下一轮研发素材。这类论文每年很多，评审标准也清楚。</p>
+<p>让我改看法的是实验设计的具体形状。48 个健康志愿者，前臂注射灭活细菌，用的是抑制分解酶的药物，测的是疼痛缓解速度。整个验证路径没有依赖任何一处自身免疫疾病模型。它把一个复杂的脂质代谢过程，压缩进了一个可以在健康人身上做的短周期实验。</p>
+<p>这决定了它能不能被估值。</p>
+<p>炎症药的市场逻辑一向靠疾病人数撑。免疫抑制类药物的定价、医保谈判、市场规模，都建立在患者基数上。这项研究没有提供任何疾病人群数据，它提供的是一个能被复制的实验范式和一条明确的干预路径。</p>
+<p>从药理角度看，能抑制分解酶的药物已经存在。GSK2256294 是一个具体的分子标识。这意味着通路验证和工具化合物之间没有额外距离，研发时间主要压在临床终点选择上。</p>
+<blockquote>
+<p>48 名健康志愿者，灭活细菌注射，GSK2256294 抑制分解酶，测疼痛缓解速度。</p>
+</blockquote>
+<p>从工具化合物走到标签药，中间隔着的不是分子发现，是终点和人群。终点端可以先在健康人炎症模型上做剂量、起效窗口、给药频次的横向比较；人群端要换成真实患者，疾病谱宽度、合并用药、终点指标全都换一套。这两段各自的风险完全不同。</p>
+<p>我从这里推出的判断是：<span class="hl">炎症药的价值重估会发生在炎症抑制之外，落在炎症的时限管理上。</span></p>
+<p>炎症的时长比强度更能决定组织损伤。抑制得过头，感染和修复都会被压住。增强自然刹车，好处是保留免疫防御的基本盘，代价小得多。这类叙事对支付方是友好的，因为慢性炎症的长期管理费用主要来自反复损伤和长期用药。</p>
+<h2 id="谁掌握开关谁掌握定价权"><a class="markdownIt-Anchor" href="#谁掌握开关谁掌握定价权"></a> 谁掌握开关，谁掌握定价权</h2>
+<p>估值逻辑还有另一层。</p>
+<p>传统抗炎药是广谱的，价格里含了免疫被压低的溢价。如果药物只调节反应的时间窗，学术上的卖点是精准，商业上却更容易被质疑：既然自然分解酶抑制剂已经存在，为什么患者要换一个分子。</p>
+<p>我的看法偏向另外一个方向。这类药真正的定价支点不在分子本身，在于谁定义这个开关该在什么时候松开、松开多少。</p>
+<p>这需要一个长期、可重复的测量方法。炎症结束的时间点现在靠什么测？临床上常靠血里的炎症标志物和患者主观评分，两者都不精确。要把「刹车机制」做成一个可定价的产品，得有一个稳定、可量化、能反复测的指标，测的是反应何时收尾。这个指标一旦存在，围绕它的诊断、随访、用药调整就能各自成立一个位置。</p>
+<blockquote>
+<p>药物已经存在，缺的其实是终点。</p>
+</blockquote>
+<p>也正因为如此，我到现在也没搞明白这套逻辑能走多远。48 名健康志愿者、前臂、灭活细菌、疼痛评分，这是一条干净的路径，但它验证的是模型内的因果，不是真实疾病里的收益。慢性关节炎的疼痛和一次实验性炎症的疼痛是不是同一个终点，慢性病患者长期用药的收益会不会被感染风险抵消，这些都没有答案。</p>
+<p>机制论文给的是方向。方向和定价之间，隔着支付方愿不愿意为一个「反应收得快一点」付钱。</p>
+<h2 id="油门和刹车的配比还需要人来定"><a class="markdownIt-Anchor" href="#油门和刹车的配比还需要人来定"></a> 油门和刹车的配比还需要人来定</h2>
+<p>我一直对「分子机制解释清楚了，产业就跟着走」这种说法有保留。机制清楚是一种说明能力，不是一种盈利能力。</p>
+<p>这项研究里最有价值的部分，恰好不是那个分子开关本身。它证明了一件事：炎症的结束是一个可以被药物主动推动的过程，而不是只能等免疫系统自己耗尽。这个命题值得往产品方向试。</p>
+<p>我更在意的是接下来谁会接手那两段空白。一段是终点选择，一段是真实人群。工具化合物的存在让第一段的成本降下来了。第二段的成本没有降，谁能把「加速收尾」变成一个患者和医保都认的指标，谁就在这条线上拿到定价权。</p>
+<p>同时也别忽略副作用这一侧的账。刹车踩得更早，感染清除会不会受影响；恢复期的组织修复需要那批环氧脂质信号继续工作吗。这些问题在这项实验里没有被提出，也没有被回答。它们会决定这项技术最后是被当成温和的调节手段，还是又一轮被广泛滥用的免疫抑制。</p>
+<p>炎症的故事一直在两个极端之间摆：要么过度，要么不足。分子开关提供了第三个选项，但选项到方案之间，还差一层把机制翻译成终点标准的工作。这一层暂时没有数据支持，我也不会假装它已经有了。</p>
+<p>对做药的人来说，这大概是条好消息。<span class="hl">对做估值的人来说，48 个志愿者、一支现成药物和一个还没定型的终点，还远远不够写进模型。</span></p>
+]]></content>
+      <categories>
+        <category>观察评论</category>
+        <category>AI 与科技</category>
+      </categories>
   </entry>
   <entry>
     <title>美联储加息25个基点中的机会</title>
@@ -46420,6 +46420,144 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>Meta 的项目还揭示了另一层矛盾。乡村土地降低了项目门槛，燃气电厂提高了供能确定性，居民账单却可能承担不确定成本。地方阻力未必反对 AI，也未必反对 Meta。它可能只是要求一项新产业不要继续使用旧的成本分摊办法。</p>
 <p><span class="hl">截至 2026 年 12 月 21 日，我仍没有答案：新许可规则究竟会加快多少建设，又会怎样改写地方成本回收规则。</span>审批表上的时间可以压缩，几十年的电力账单很难撤回。</p>
 <p>下一步该观察的，是首批获批项目如何证明成本由谁承担。答案会写在居民的月度账单里。</p>
+]]></content>
+      <categories>
+        <category>AI</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Rattle开源意味着AI编程正从生成代码转向交付软件</title>
+    <url>/%E6%8A%80%E6%9C%AF/967c30e4.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="生成代码的终点已经移到软件交付"><a class="markdownIt-Anchor" href="#生成代码的终点已经移到软件交付"></a> 生成代码的终点，已经移到软件交付</h2>
+<p><span class="hl">我最初把 Rattle 开源理解成一次工具更新：开发者获得了一个新的 Rust 与 WebGPU 项目，用更顺手的方式生成代码。</span>可真正值得关注的，是 AI 编程的交付单位正在变化。代码片段已经越来越容易获得，团队接下来要解决的是测试、构建、部署和维护。</p>
+<p>这件事会改变开发成本。判断依据不能只看生成速度，还要看 Rust 与 WebGPU 工具链能否减少交付阶段的返工。性能优势如果只停留在基准测试里，价值有限。只有它能降低集成、调试和运维成本，才会重塑开发方式。</p>
+<h2 id="rust-的价值在交付边界"><a class="markdownIt-Anchor" href="#rust-的价值在交付边界"></a> Rust 的价值在交付边界</h2>
+<p>我第一次认真关注 Rust，是《Rust与WebGPU正在重塑三维开源工具链》那篇文章。那时我的判断很直接：Rust 负责稳定系统边界，WebGPU 负责铺开渲染能力。</p>
+<p>这个判断放到 Rattle 上仍然成立。AI 生成的代码即使语法正确，落到并发、资源管理和跨平台边界上，仍可能需要人工返工。<span class="hl">Rust 把一部分错误提前到编译阶段，WebGPU 则让浏览器和桌面环境共享一条图形调用路径。</span></p>
+<p>性能优势在这里有实际意义。它可以减少不必要的等待，让开发人员更快看到运行结果。反馈越短，定位问题的成本越低。</p>
+<blockquote>
+<p>相同的代码生成速度，如果把更多时间留给人工排错，整体交付速度依然会被拖慢。</p>
+</blockquote>
+<p>Rust 也有代价。学习曲线、构建配置和生态选择都会增加前期投入。Rattle 若只提供生成入口，却不处理依赖、构建与运行环境，优势仍然停在开发者电脑里。</p>
+<h2 id="webgpu-能否减少工具链成本"><a class="markdownIt-Anchor" href="#webgpu-能否减少工具链成本"></a> WebGPU 能否减少工具链成本</h2>
+<p>WebGPU 的吸引力来自部署方式。图形应用不必被绑定到一套完整原生图形栈，浏览器端也能调用 GPU 能力。Rust 再补上内存安全和并发边界，两边组合后，代码生成工具才更像软件工程基础设施。</p>
+<p>我到现在也没搞明白，Rattle 的实际采用成本会落在哪里。生成代码容易看懂，生成项目稳定运行却需要更长的验证周期。项目模板、依赖锁定、跨平台测试和性能回归，都可能成为新的成本来源。</p>
+<p>这也是我重新审视《裸金属的终局不是通用算力而是软件定义资源》的原因。硬件资源只有被软件充分抽象，开发者才能把注意力放回功能。Rattle 是否能形成这种抽象，还要看它对工程约束的处理深度。</p>
+<blockquote>
+<p>一个演示项目跑得快，只能证明生成器有效。连续交付仍然稳定，才能证明工具链有用。</p>
+</blockquote>
+<h2 id="真正的成本在生成之后"><a class="markdownIt-Anchor" href="#真正的成本在生成之后"></a> 真正的成本在生成之后</h2>
+<p>过去衡量 AI 编程，我习惯看模型能写多少代码。代码量很直观，也容易让人获得进步感。现在这个指标越来越不够。生成速度继续提高后，测试失败、依赖冲突、平台差异和维护债务会占据更多时间。</p>
+<p>这与《低成本模型冲击正在重写AI应用成本结构》的判断一致。模型榜单只是第一步，单位任务的工作成本才决定应用能否持续运行。编程工具也要接受同一套检验。</p>
+<p>Rattle 把 Rust 与 WebGPU 工具链接进来，可能改变开发成本的构成。减少底层工程负担，比多生成几百行代码更接近软件交付。但性能测试、兼容性覆盖和部署维护仍需要真实项目验证。现阶段资料不足以给出结论。</p>
+<p>我更愿意把 Rattle 看成一次方向变化。AI 编程正在从生成代码走向交付软件。下一轮竞争会围绕失败率、验证时间和维护负担展开。最终决定成本的，仍是软件能否稳定交付。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>技术</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>假求职面试入侵揭示企业设备权限的系统性风险</title>
+    <url>/%E6%8A%80%E6%9C%AF/549dd6e2.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="假求职面试把攻击带进了企业内网"><a class="markdownIt-Anchor" href="#假求职面试把攻击带进了企业内网"></a> 假求职面试把攻击带进了企业内网</h2>
+<p>招聘面试本来应该限制在候选人可控的环境里。攻击者却把恶意代码藏进编程测试，再借开发者的个人 PC 登录办公 Linux 机器。</p>
+<p>这条路径让我重新审视了企业设备的权限设计。Linux 设备缺乏安全防护工具，恰好成了攻击者扩大影响面的入口。1Password 随后宣布移除公司内部使用的所有 Linux 设备，这个决定直接针对风险入口。</p>
+<blockquote>
+<p>11 月 14 日运行恶意测试，11 月 17 日下载私有库代码。</p>
+</blockquote>
+<p>我最初关注的是令牌泄露。看到完整时间线后，我把重点转向了设备之间的信任关系。GitHub 身份令牌属于代码账户，生产环境属于后端服务，两者位于不同系统。攻击者用前者取得后者的访问能力，中间依赖的是 SSH 连接和办公 Linux 机器。</p>
+<p>这段过程没有依赖复杂的新型漏洞。它依赖的是招聘流程、开发者习惯和企业权限配置共同留下的通道。</p>
+<p>这也是供应链攻击的新入口。攻击者不需要先攻破1Password的产品本身，只要诱使一名开发者运行指定代码。</p>
+<h2 id="招聘测试必须放进隔离环境"><a class="markdownIt-Anchor" href="#招聘测试必须放进隔离环境"></a> 招聘测试必须放进隔离环境</h2>
+<p>企业可以审查候选人提交的代码，却很难审查候选人要求在电脑上运行的测试程序。测试一旦获得本机权限，审查代码仓库就失去了意义。</p>
+<p>恶意测试先在个人 PC 上运行。攻击者随后通过 SSH 连接进入办公 Linux 机器，并利用那里保存的凭据取得 GitHub 身份令牌。整个过程发生在招聘者和候选人双方看来都很普通的操作里。</p>
+<p>我的判断很直接：<span class="hl">任何需要运行陌生代码的招聘测试，都应该默认带有攻击载荷。</span>这不代表每场面试都在实施入侵，而是企业不能把隔离环境寄托在候选人的自觉上。</p>
+<p>可行的控制方式包括容器、虚拟机和一次性工作环境。它们还应限制网络访问，并采用独立账户与短期凭据。开发者自己的设备不应成为面试基础设施。</p>
+<blockquote>
+<p>恶意代码在生产环境中运行了 24 分钟。</p>
+</blockquote>
+<p>24分钟已经足够完成数据获取。即使攻击最终失败，企业也无法仅凭入侵持续时间判断影响范围。候选代码若能读取环境变量、SSH 密钥和令牌，审查人员关注的编译错误与业务逻辑只是很小的一部分。</p>
+<p>我写过《明星平台停服暴露Vibe Coding的系统性风险》。那篇文章讨论生成代码变快以后，验证和运维责任不能继续模糊。招聘测试同样如此。代码生成速度或面试效率提高后，执行陌生代码的隔离要求不能降低。</p>
+<p>过去，我把代码审查视为开发流程中的质量环节。现在我更愿意把它看成权限边界。允许代码运行在哪里，代码就能把触角伸到哪里。</p>
+<h2 id="linux-设备承担了超出定位的信任"><a class="markdownIt-Anchor" href="#linux-设备承担了超出定位的信任"></a> Linux 设备承担了超出定位的信任</h2>
+<p>这次事件里，办公 Linux 机器缺少安全防护工具。个人 PC 先被植入恶意代码，随后承担了通往办公环境的跳板职责。设备少了一层防护，攻击者就多了一条可用的路径。</p>
+<p><span class="hl">Linux 设备被移除，只解决了攻击链上最显眼的一端。</span>GitHub 身份令牌仍有自己的生命周期与使用边界，生产环境也需要限制代码部署者的权限。令牌若能直接读取私有库、写入生产，攻击者无需再依赖 SSH。</p>
+<p>1Password 表示，未发现密码库被访问或下载的证据，被窃取的数据也无法单独用于访问客户账户。这两项结论很重要。它说明此次事件尚未演变为密码库整体泄露，也给企业留下了处置边界。</p>
+<p>但客户姓名、电子邮件地址、账户元数据，以及部分账户恢复和邀请邮件令牌已经被拿走。攻击者已经接触身份核验与恢复流程。即使数据无法单独解锁账户，它仍可用于定向诈骗、账户枚举或后续权限请求。</p>
+<blockquote>
+<p>两天后，恶意代码成功部署到生产环境。</p>
+</blockquote>
+<p>我认同1Password回滚受影响后端服务的决定。停止异常代码继续运行，比先追究攻击路径更紧迫。随后再检查令牌、隔离主机、轮换凭据，并确认生产部署权限。</p>
+<p>企业内部也不该把“办公设备”“开发设备”和“生产跳板机”混成同一信任层。系统管理员可以统一管理终端，但统一管理需要另一套严格的分段、审计和凭据隔离方案。若设备管理平台本身成了攻击目标，集中部署也可能集中暴露。</p>
+<p>1Password 移除所有 Linux 设备的决定是一个明确的系统调整。这表明公司已经看到 Linux 终端在本次攻击链中的位置，也承认此前的防护配置留下了扩展空间。</p>
+<h2 id="权限设计必须假定入口会失守"><a class="markdownIt-Anchor" href="#权限设计必须假定入口会失守"></a> 权限设计必须假定入口会失守</h2>
+<p>这次事件最值得企业带走的经验，是边界防护必须假定入口会失守。</p>
+<p>招聘流程允许外部人员提交代码。开发者需要运行代码。办公 Linux 机器需要保留 SSH 连接能力。GitHub 令牌需要访问私有仓库。生产部署需要更高权限。任何一环失守，攻击者都会沿着现成路径前进。</p>
+<p>我到现在也没搞明白，为什么公司内部仍需要保留 Linux 设备。1Password宣布移除它们，是基于事故后的风险判断，还是长期设备策略的调整，现有信息还不足以下结论。</p>
+<p>这类判断最终不能停留在产品公告里。企业需要逐项回答：哪些设备能接触代码仓库，哪些令牌能部署生产，SSH 从个人设备进入办公环境需要什么授权，异常代码能否调用外部网络。</p>
+<p>供应链风险通常从外部输入开始。攻击者选择的入口，可以是一封邮件、一份依赖、一段复制粘贴的代码，也可以是一场看起来完全合规的招聘面试。</p>
+<p>我更在意的并非入口有多意外。入口每天都在出现。真正决定损失大小的，是组织给每个入口留下了多宽的通道。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>技术</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>开源AI的信任危机已从模型实名转向供应链安全</title>
+    <url>/AI/8e57a25f.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="身份认证已经无法承担发布链的安全责任"><a class="markdownIt-Anchor" href="#身份认证已经无法承担发布链的安全责任"></a> 身份认证已经无法承担发布链的安全责任</h2>
+<p>开源AI的信任危机，正在离开“谁发布了这个模型”，进入“谁在发布前动过代码”。</p>
+<p>我最初把实名制当成主要解法。开发者用实名账号提交模型，平台保存发布记录，再由社区核验身份。<span class="hl">这套逻辑能减少匿名账号带来的噪声，却无法回答更关键的问题：仓库中的权重、训练脚本和依赖包，是否与发布者声称的版本一致？</span></p>
+<p>攻击者不需要冒充 Jeff Dean，也不需要伪造一个知名开发者的账号。他只要拿到 CI 凭证、替换构建脚本，或利用依赖更新，就能让公开仓库保持原名，让下载页面保持原样。</p>
+<blockquote>
+<p>搜索材料中反复出现的数字包括 0.8B、22个 和 58 lines。它们能描述模型规模、判断数量和代码长度，却不能证明某次发布没有遭到劫持。</p>
+</blockquote>
+<p>实名认证解决的是发布者身份，供应链安全处理的是发布内容的连续性。两者都不能互相替代。</p>
+<h2 id="发布链劫持让已发布失去确定含义"><a class="markdownIt-Anchor" href="#发布链劫持让已发布失去确定含义"></a> 发布链劫持让“已发布”失去确定含义</h2>
+<p>开源仓库最有价值的地方，是任何人都能检查代码和提交记录。但可检查不等于发布时可信。</p>
+<p>一次正常的发布至少经过提交、合并、构建、测试、签名和分发。劫持只要污染其中一环，就能把恶意代码混进合法版本。审计人员看到的提交记录可能仍然完整，模型名称也可能没有变化。变化藏在两个提交之间，或者一个上游依赖里。</p>
+<p>这类问题很难靠页面上的作者头像解决。头像只能说明账号属于谁，不能说明下载到的文件来自哪次构建。</p>
+<p>我在做 Hermes Atlas 知识库时，也经常碰到“公开”和“可信”之间的间隔。GitHub 上的提交记录能帮助追查，却不能替代版本完整性检查。这个经验让我更警惕发布链中的中间环节。公开源码降低了检查门槛，却没有自动消除检查成本。</p>
+<p><span class="hl">可信发布至少需要回答 4 个问题：</span></p>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>哪个提交生成了这次发布？</p>
+</li>
+<li class="lvl-2">
+<p>构建环境使用了哪些依赖？</p>
+</li>
+<li class="lvl-2">
+<p>构建产物是否经过密码学签名？</p>
+</li>
+<li class="lvl-2">
+<p>下载端怎样验证签名和摘要？</p>
+</li>
+</ul>
+<p>缺少其中任何一项，审计就只能相信发布者留下的声明。攻击者恰好擅长利用这种信任。</p>
+<h2 id="可验证安全需要覆盖模型-构建和分发"><a class="markdownIt-Anchor" href="#可验证安全需要覆盖模型-构建和分发"></a> 可验证安全需要覆盖模型、构建和分发</h2>
+<p>模型仓库里的代码只是起点。数据处理脚本、容器镜像、量化工具和推理框架，都可能改变最终权重。</p>
+<p>因此，验证对象至少分为 3 层。模型文件要有不可混淆的摘要。构建过程要能重复执行，分发环节要保留签名。社区拿到结果后，还要有一条不依赖平台自身的核验路径。</p>
+<p>身份仍然有价值。它可以用于问责和联系发布者，但审计对象应该转向构建声明。发布页面可以附上仓库地址、提交哈希、依赖锁定文件和签名。审核者从签名追到提交，再从提交追到构建配置。这个链条比“头像看起来可信”更具体。</p>
+<p>这也解释了为什么模型发布需要类似软件供应链的安全规范。来源不明的镜像会扩大权限，测试阶段生成的临时凭证可能泄露，自动更新依赖则可能绕过人工检查。安全审查若只发生在最终上传页面，已经晚了。</p>
+<p>我认同可复现构建，但不会把它当成唯一答案。不同硬件和浮点实现可能影响结果，容器环境也可能带有隐含状态。实际方案应允许构建失败，同时保留足够证据，让第三方能够检查偏差来自哪里。</p>
+<blockquote>
+<p>58 lines 可以是一种代码质量信号，却无法单独证明 58 lines 对应的提交生成了最终产物。</p>
+</blockquote>
+<h2 id="信任必须落到可检查的证据上"><a class="markdownIt-Anchor" href="#信任必须落到可检查的证据上"></a> 信任必须落到可检查的证据上</h2>
+<p>我更愿意把开源AI的信任理解为一套证据关系。开发者身份提供问责入口，发布记录保存历史，签名绑定产物，构建声明连接代码与环境。少一层，社区就只能相信声明。</p>
+<p>这也会改变平台的责任边界。模型托管平台不能只提供下载空间。它至少要让发布者绑定构建任务，为产物生成签名，并保存提交与产物的对应关系。审核人员也应拿到这些证据，而非只有作者资料。</p>
+<p>模型能力越强，供应链攻击的收益越高。攻击者会优先修改安全过滤、权限逻辑或工具调用。恶意代码可能不改变评测分数，因此常规性能测试也难以发现。</p>
+<p>我仍未解决的问题，是谁承担第三方验证的成本。个人开发者很难搭建完整构建环境，小模型发布者也未必有专业安全团队。平台补贴这些成本，会形成新的中心化入口。社区自行验证，则需要统一、可读的证明格式。</p>
+<p>我的判断很明确：开源治理需要把“发布者是谁”降为辅助问题，把“发布物能否被独立验证”放到中心。身份适合追责，证据才能阻止劫持。接下来的难题，是怎样让普通用户无需理解整条构建链，也能完成一次可信验证。</p>
 ]]></content>
       <categories>
         <category>AI</category>
