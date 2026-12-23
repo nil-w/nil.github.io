@@ -1742,15 +1742,15 @@ html[data-theme='dark'] .giscus-wrap {
 
 /* ---------------------------------------------------------------
    分类页层级结构（layout/categories.ejs）
-   一级分组：加粗标题 + 文章数右对齐；二级条目：左侧竖线缩进 + 文章数右对齐
-   配色全部复用站点 CSS 变量，暗色模式由 footer 脚本覆盖变量后自动适配
+   一级：轻量标题 + 弱化计数，无边框无下划线；二级：小一号字号、灰阶弱化
+   去掉竖线、分隔线等厚重装饰，间距收紧；配色复用站点变量，自动适配暗色
    --------------------------------------------------------------- */
 .categories-wrapper .category-tree-list {
-  margin-top: 0.4rem;
+  margin-top: 0.2rem;
 }
 
 .category-tree {
-  margin: 0 0 1.6rem 0;
+  margin: 0 0 1.05rem 0;
 }
 
 .category-tree-title {
@@ -1758,12 +1758,14 @@ html[data-theme='dark'] .giscus-wrap {
   align-items: baseline;
   justify-content: space-between;
   gap: 1rem;
-  padding-bottom: 0.35rem;
-  border-bottom: 1px solid var(--code-bg-color);
+  padding: 0;
+  border: 0;
   color: var(--text-color);
   font-family: var(--secondary-stack);
-  font-size: 1.05rem;
-  font-weight: 700;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
   text-decoration: none;
 }
 
@@ -1776,19 +1778,20 @@ html[data-theme='dark'] .giscus-wrap {
 }
 
 .category-tree-count {
-  color: var(--secondary-color);
+  color: var(--tertiary-color);
   font-family: var(--secondary-stack);
-  font-size: 0.85rem;
+  font-size: 0.72rem;
   font-variant-numeric: tabular-nums;
   font-weight: 400;
+  opacity: 0.75;
   white-space: nowrap;
 }
 
 .category-tree-children {
   list-style: none;
-  margin: 0.5rem 0 0 0;
-  padding: 0 0 0 1rem;
-  border-left: 2px solid var(--code-bg-color);
+  margin: 0.25rem 0 0 0;
+  padding: 0 0 0 0.9rem;
+  border: 0;
 }
 
 .category-tree-item {
@@ -1797,12 +1800,14 @@ html[data-theme='dark'] .giscus-wrap {
   justify-content: space-between;
   gap: 1rem;
   margin: 0;
-  padding: 0.3rem 0;
+  padding: 0.12rem 0;
 }
 
 .category-tree-item-link {
-  color: var(--text-color);
+  color: var(--secondary-color);
   font-family: var(--body-stack);
+  font-size: 0.82rem;
+  line-height: 1.6;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
@@ -1814,17 +1819,22 @@ html[data-theme='dark'] .giscus-wrap {
 .category-tree-item-count {
   color: var(--tertiary-color);
   font-family: var(--secondary-stack);
-  font-size: 0.8rem;
+  font-size: 0.7rem;
   font-variant-numeric: tabular-nums;
+  opacity: 0.6;
   white-space: nowrap;
 }
 
 @media all and (max-width: 520px) {
   .category-tree-title {
-    font-size: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .category-tree-item-link {
+    font-size: 0.8rem;
   }
 
   .category-tree-children {
-    padding-left: 0.7rem;
+    padding-left: 0.6rem;
   }
 }
