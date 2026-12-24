@@ -1,12 +1,13 @@
 ---
 title: iPhone Duo只是入口苹果眼镜才是开发者新战场
-date: 2026-12-24 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: 9253a2e
+date: 2026-12-24 09:00:00
 ---
 
 ## iPhone Duo 只是入口，眼镜才是开发者要重新争的登录页
