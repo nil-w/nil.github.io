@@ -3,7 +3,7 @@ title: nginx支持ssl+acme.sh定时更新证书
 description: acme.sh 、nginx、https
 categories:
   - 技术
-  - 运维与部署
+  - 工程与运维
 tags:
   - 阿里云
   - nginx

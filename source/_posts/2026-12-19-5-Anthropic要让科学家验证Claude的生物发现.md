@@ -1,7 +1,8 @@
 ---
 title: Anthropic要让科学家验证Claude的生物发现
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

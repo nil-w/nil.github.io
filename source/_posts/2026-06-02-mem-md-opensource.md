@@ -3,7 +3,7 @@ title: mem-md 开源：一个反向量库的 Agent 记忆系统
 description: 从 5.2 万行 MemPalace 到 0.1.0 mem-md，把记忆系统退回到第一性原理
 categories:
   - 技术
-  - Agent 与记忆系统
+  - 大模型与 Agent
 tags:
   - hermes
   - 记忆系统

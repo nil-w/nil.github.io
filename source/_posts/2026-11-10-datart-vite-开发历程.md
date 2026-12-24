@@ -3,7 +3,7 @@ title: datart-vite 开发历程：把 CRA 时代的 BI 前端搬到 Vite
 date: 2026-11-10 15:00:00
 categories:
   - 技术
-  - 前端
+  - 工程与运维
 tags:
   - 数据可视化
   - 前端工程化

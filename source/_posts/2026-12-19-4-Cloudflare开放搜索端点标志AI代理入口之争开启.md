@@ -1,7 +1,8 @@
 ---
 title: Cloudflare开放搜索端点标志AI代理入口之争开启
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

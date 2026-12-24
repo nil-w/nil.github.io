@@ -3,7 +3,7 @@ title: 改造 Hermes Memory Provider 的曲折历程
 description: 从 MemPalace 到 Filtration Layer 再到 mem-md，一次关于记忆系统本质的回归
 categories:
   - 技术
-  - Agent 与记忆系统
+  - 大模型与 Agent
 tags:
   - hermes
   - 记忆系统

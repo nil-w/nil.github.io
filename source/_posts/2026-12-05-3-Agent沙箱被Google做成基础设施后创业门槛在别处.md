@@ -2,7 +2,7 @@
 title: Agent沙箱被Google做成基础设施后创业门槛在别处
 categories:
   - 技术
-  - 架构与方案
+  - 架构与研发管理
 tags:
   - AI
 toc: true

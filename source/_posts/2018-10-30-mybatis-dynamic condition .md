@@ -3,7 +3,7 @@ title: mybatis动态查询实现
 description: mybatis动态查询实现
 categories:
   - 技术
-  - 后端与数据库
+  - 工程与运维
 tags:
   - mybatis
   - mysql

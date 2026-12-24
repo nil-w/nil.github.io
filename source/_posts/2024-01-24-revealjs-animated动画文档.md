@@ -5,7 +5,7 @@ abbrlink: 8212ba91
 date: 2024-01-24 18:00:16
 categories:
   - 技术
-  - 前端
+  - 工程与运维
 tags:
   - css动画
   - 前端工程化

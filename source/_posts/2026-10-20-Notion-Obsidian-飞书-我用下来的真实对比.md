@@ -2,7 +2,7 @@
 title: Notion、Obsidian、飞书——我用下来的真实对比
 categories:
   - 技术
-  - AI 实践与工具
+  - 大模型与 Agent
 tags: []
 toc: true
 comments: true

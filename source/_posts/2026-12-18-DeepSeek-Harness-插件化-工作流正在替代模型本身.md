@@ -1,7 +1,8 @@
 ---
 title: DeepSeek Harness 插件化，工作流正在替代模型本身
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

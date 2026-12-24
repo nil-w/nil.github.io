@@ -3,7 +3,7 @@ title: Transformer模型
 toc: false
 categories:
   - 技术
-  - 其他学习
+  - 数学与算法
 abbrlink: e4b8a22b
 date: 2024-02-22 11:01:14
 tags:

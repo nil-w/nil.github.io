@@ -2,7 +2,7 @@
 title: Dropbox的Cookie审计为何值得独立开发者效仿
 categories:
   - 技术
-  - 前端
+  - 工程与运维
 tags: []
 toc: true
 comments: true

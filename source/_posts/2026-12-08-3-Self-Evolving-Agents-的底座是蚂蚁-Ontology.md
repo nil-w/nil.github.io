@@ -2,7 +2,7 @@
 title: Self-Evolving Agents 的底座是蚂蚁 Ontology
 categories:
   - 技术
-  - Agent 与记忆系统
+  - 大模型与 Agent
 tags:
   - AI
 toc: true

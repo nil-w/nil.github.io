@@ -3,7 +3,7 @@ title: Cas Server 本地部署
 description: Cas Server 本地部署
 categories:
   - 技术
-  - 后端与数据库
+  - 工程与运维
 tags:
   - springboot
   - 单点登录

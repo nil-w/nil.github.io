@@ -3,7 +3,7 @@ title: 飞书真的能发表格吗？我赌它不能，然后输了
 description: 一个从错误公理到 CardKit v2 的工程故事
 categories:
   - 技术
-  - Agent 与记忆系统
+  - 大模型与 Agent
 tags:
   - hermes
   - 飞书

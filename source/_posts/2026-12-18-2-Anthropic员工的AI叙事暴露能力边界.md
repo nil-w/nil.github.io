@@ -1,7 +1,8 @@
 ---
 title: Anthropic员工的AI叙事暴露能力边界
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true

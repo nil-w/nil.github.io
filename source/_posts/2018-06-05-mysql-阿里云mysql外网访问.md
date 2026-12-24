@@ -3,7 +3,7 @@ title: 阿里云mysql外网访问
 description: 阿里云 ecs 上安装了 mysql 但是外网访问不了
 categories:
   - 技术
-  - 运维与部署
+  - 工程与运维
 tags:
   - 阿里云
   - mysql
