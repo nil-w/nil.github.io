@@ -1,7 +1,8 @@
 ---
 title: iPhone Duo只是入口苹果眼镜才是开发者新战场
 categories:
-  - AI
+  - 观察评论
+  - AI 与科技
 tags:
   - AI
 toc: true
