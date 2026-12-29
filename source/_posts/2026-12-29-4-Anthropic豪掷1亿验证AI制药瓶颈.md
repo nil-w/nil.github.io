@@ -1,12 +1,13 @@
 ---
 title: Anthropic豪掷1亿验证AI制药瓶颈
-date: 2026-12-29 09:00:00
 categories:
   - AI
 tags:
   - AI
 toc: true
 comments: true
+abbrlink: 5720b02c
+date: 2026-12-29 09:00:00
 ---
 
 ## 模型已经很会提名，实验台还在排队
