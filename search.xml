@@ -180,39 +180,6 @@
       </tags>
   </entry>
   <entry>
-    <title>过六一的&quot;儿童&quot;们</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/1bc5f237.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
-<h5 id="今天是六一儿童节早早的起床给儿子去打疫苗这对于小家伙来说应该是无比痛苦的吧-不过比起热更痛苦的应该是挨上一针和看着小家伙挨针的心情"><a class="markdownIt-Anchor" href="#今天是六一儿童节早早的起床给儿子去打疫苗这对于小家伙来说应该是无比痛苦的吧-不过比起热更痛苦的应该是挨上一针和看着小家伙挨针的心情"></a> <em>今天是六一儿童节，早早的起床给儿子去打疫苗，这对于小家伙来说应该是无比痛苦的吧。不过，比起热更痛苦的应该是挨上一针，和看着小家伙挨针的心情！！！</em></h5>
-</blockquote>
-<span id="more"></span>
-<blockquote>
-<p>刚才我俩因为给孩子换尿不湿又拌了一次嘴，我想这大概和天气有关系，也和这个日子不太贴合，黄历上说：今天忌老成，得耍点小脾气。</p>
-</blockquote>
-<p><img src="/images/WechatIMG80.jpeg" alt="WechatIMG80" /></p>
-<blockquote>
-<p>我们时常会羡慕别人，为什么自己不是幸运的大多数，偏偏自己就是最不幸的。可是往往我们忽略了，如果幸运降临的时候，你真的能接住吗？<br />
-每次当我有&quot;我不是幸运的大多数&quot;这种想法的时候，我就会怀疑一切。我大概活成了插图一样的命运。</p>
-</blockquote>
-<p><img src="/images/WechatIMG81.jpeg" alt="WechatIMG81" /></p>
-<blockquote>
-<p>我的儿子叫冬冬，今天是五个月十天了。不瞒你们说，我和老婆都有过&quot;<s>是冬冬毁掉了我的生活</s>&quot;这样的想法。很长一段时间夜里没有好好睡过觉，做梦都是围绕着冬冬的情节，电影、美食、逛街…就是看个电视都是奢侈的。<br />
-每天要看着他拉的屎下饭，颜色不正会直接导致你吃不下饭，如果是拉稀你就别想着吃饭了。<br />
-说话要小声，走路要小声，就连呼吸都要思考着呼吸，“这样呼吸对吗？我是不是不该这样呼吸？”</p>
-<h2 id="w-t-f"><a class="markdownIt-Anchor" href="#w-t-f"></a> <s><em>“W T F !!!”</em></s></h2>
-<h2 id="完了完了完了"><a class="markdownIt-Anchor" href="#完了完了完了"></a> <s><em>“完了完了完了！！！”</em></s></h2>
-<h2 id="我的生活是不是就这样了"><a class="markdownIt-Anchor" href="#我的生活是不是就这样了"></a> <s><em>“我的生活是不是就这样了？”</em></s></h2>
-<p>不是的，其实也有快乐的部分，每天早晨冬冬会冲着我们笑，看到漂亮的小妹妹小姐姐会笑，像天使一样，给了我们生活下去的勇气,</p>
-<p>如果因此你更加坚定做一个丁克。如果因此你害怕要孩子，那我只能祝福你们，<s>你们是对的！！！！</s> 你们还只是孩子。</p>
-<p>写完我也准备开始一天的<em>工作</em> 了，六一节快乐！</p>
-</blockquote>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>随笔与诗</category>
-      </categories>
-  </entry>
-  <entry>
     <title>一次ios网页样式问题排查心路历程</title>
     <url>/%E6%8A%80%E6%9C%AF/%E5%B7%A5%E7%A8%8B%E4%B8%8E%E8%BF%90%E7%BB%B4/8e7d0c8.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h4 id="我的开发环境macbook-pro-iphone手机端页面使用-vue-scss-本次出现的问题是一个-css-样式在-iphone-手机端无法正常显示"><a class="markdownIt-Anchor" href="#我的开发环境macbook-pro-iphone手机端页面使用-vue-scss-本次出现的问题是一个-css-样式在-iphone-手机端无法正常显示"></a> 我的开发环境：Macbook pro 、iphone,手机端页面使用 vue、scss。本次出现的问题是一个 css 样式在 iphone 手机端无法正常显示。</h4>
@@ -250,6 +217,39 @@
       <tags>
         <tag>vue</tag>
       </tags>
+  </entry>
+  <entry>
+    <title>过六一的&quot;儿童&quot;们</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/1bc5f237.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
+<h5 id="今天是六一儿童节早早的起床给儿子去打疫苗这对于小家伙来说应该是无比痛苦的吧-不过比起热更痛苦的应该是挨上一针和看着小家伙挨针的心情"><a class="markdownIt-Anchor" href="#今天是六一儿童节早早的起床给儿子去打疫苗这对于小家伙来说应该是无比痛苦的吧-不过比起热更痛苦的应该是挨上一针和看着小家伙挨针的心情"></a> <em>今天是六一儿童节，早早的起床给儿子去打疫苗，这对于小家伙来说应该是无比痛苦的吧。不过，比起热更痛苦的应该是挨上一针，和看着小家伙挨针的心情！！！</em></h5>
+</blockquote>
+<span id="more"></span>
+<blockquote>
+<p>刚才我俩因为给孩子换尿不湿又拌了一次嘴，我想这大概和天气有关系，也和这个日子不太贴合，黄历上说：今天忌老成，得耍点小脾气。</p>
+</blockquote>
+<p><img src="/images/WechatIMG80.jpeg" alt="WechatIMG80" /></p>
+<blockquote>
+<p>我们时常会羡慕别人，为什么自己不是幸运的大多数，偏偏自己就是最不幸的。可是往往我们忽略了，如果幸运降临的时候，你真的能接住吗？<br />
+每次当我有&quot;我不是幸运的大多数&quot;这种想法的时候，我就会怀疑一切。我大概活成了插图一样的命运。</p>
+</blockquote>
+<p><img src="/images/WechatIMG81.jpeg" alt="WechatIMG81" /></p>
+<blockquote>
+<p>我的儿子叫冬冬，今天是五个月十天了。不瞒你们说，我和老婆都有过&quot;<s>是冬冬毁掉了我的生活</s>&quot;这样的想法。很长一段时间夜里没有好好睡过觉，做梦都是围绕着冬冬的情节，电影、美食、逛街…就是看个电视都是奢侈的。<br />
+每天要看着他拉的屎下饭，颜色不正会直接导致你吃不下饭，如果是拉稀你就别想着吃饭了。<br />
+说话要小声，走路要小声，就连呼吸都要思考着呼吸，“这样呼吸对吗？我是不是不该这样呼吸？”</p>
+<h2 id="w-t-f"><a class="markdownIt-Anchor" href="#w-t-f"></a> <s><em>“W T F !!!”</em></s></h2>
+<h2 id="完了完了完了"><a class="markdownIt-Anchor" href="#完了完了完了"></a> <s><em>“完了完了完了！！！”</em></s></h2>
+<h2 id="我的生活是不是就这样了"><a class="markdownIt-Anchor" href="#我的生活是不是就这样了"></a> <s><em>“我的生活是不是就这样了？”</em></s></h2>
+<p>不是的，其实也有快乐的部分，每天早晨冬冬会冲着我们笑，看到漂亮的小妹妹小姐姐会笑，像天使一样，给了我们生活下去的勇气,</p>
+<p>如果因此你更加坚定做一个丁克。如果因此你害怕要孩子，那我只能祝福你们，<s>你们是对的！！！！</s> 你们还只是孩子。</p>
+<p>写完我也准备开始一天的<em>工作</em> 了，六一节快乐！</p>
+</blockquote>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>随笔与诗</category>
+      </categories>
   </entry>
   <entry>
     <title>一次gogs采坑之旅</title>
@@ -722,12 +722,12 @@
     <title>路</title>
     <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/3042827788.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script>
-        <div id="aplayer-OJIIoRyM" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
+        <div id="aplayer-negceuAJ" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
             <pre class="aplayer-lrc-content"></pre>
         </div>
         <script>
           var ap = new APlayer({
-            element: document.getElementById("aplayer-OJIIoRyM"),
+            element: document.getElementById("aplayer-negceuAJ"),
             narrow: false,
             autoplay: true,
             showlrc: false,
@@ -4270,194 +4270,6 @@ ExcelUtil --> RecordHandler</pre>
       </tags>
   </entry>
   <entry>
-    <title>笔记8-《程序员的数学》乘车费用问题与逻辑</title>
-    <url>/%E6%8A%80%E6%9C%AF/%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%AE%97%E6%B3%95/c7301e5b.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="第二章-逻辑真与假的二元世界"><a class="markdownIt-Anchor" href="#第二章-逻辑真与假的二元世界"></a> 第二章 逻辑–真与假的二元世界</h2>
-<span id="more"></span>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>为何逻辑如此重要</p>
-<ul class="lvl-2">
-<li class="lvl-4">逻辑是消除歧义的工具</li>
-<li class="lvl-4">致对逻辑持否定意见的读者</li>
-</ul>
-</li>
-<li class="lvl-2">
-<p>乘车费用问题–兼顾完整性和排他性</p>
-<ul class="lvl-2">
-<li class="lvl-4">车费规则、命题及其真假</li>
-<li class="lvl-4">有没有遗漏、有没有重复、注意边界值</li>
-</ul>
-</li>
-<li class="lvl-2">
-<p>使用 if 语句分解问题</p>
-<ul class="lvl-2">
-<li class="lvl-4">逻辑的基本是两个分支</li>
-</ul>
-</li>
-</ul>
-<h2 id="为何逻辑如此重要"><a class="markdownIt-Anchor" href="#为何逻辑如此重要"></a> 为何逻辑如此重要</h2>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>逻辑是消除歧义的工具</p>
-</li>
-<li class="lvl-2">
-<p>自然语言极易产生歧义，连「或者」都不止一个正确意义</p>
-<ul class="lvl-2">
-<li class="lvl-4">课前对话：按下紧急按钮或者水位高于危险水位时报警，「或者」是排他的吗</li>
-<li class="lvl-4">「他现在在大阪或者东京」，「或者」是排他的吗</li>
-</ul>
-</li>
-<li class="lvl-2">
-<p>规格说明书一般用自然语言描述，程序员必须走出歧义的迷宫</p>
-</li>
-<li class="lvl-2">
-<p>致对逻辑持否定意见的读者</p>
-<ul class="lvl-2">
-<li class="lvl-4">计算机不按感情运行，逻辑上有错的程序不会正确运行</li>
-<li class="lvl-4">「逻辑冰冷且机械死板」正因如此才有用</li>
-<li class="lvl-4">程序员站在人类和计算机的分界线上</li>
-</ul>
-</li>
-</ul>
-<h2 id="乘车费用问题兼顾完整性和排他性"><a class="markdownIt-Anchor" href="#乘车费用问题兼顾完整性和排他性"></a> 乘车费用问题–兼顾完整性和排他性</h2>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>费用规则 A：6 岁以上的乘客 100 元，不到 6 岁的乘客 0 元</p>
-</li>
-<li class="lvl-2">
-<p>13 岁的 Alice 车费 100 元，4 岁的 Bob 车费 0 元</p>
-</li>
-<li class="lvl-2">
-<p>6 岁的 Charlie 车费 100 元，因为「6 岁以上」包含 6 岁</p>
-</li>
-<li class="lvl-2">
-<p>有没有「遗漏」：不管针对哪个乘客，都能判定命题的真假</p>
-<ul class="lvl-2">
-<li class="lvl-4">规则 B「大于 6 岁 100 元 / 不到 6 岁 0 元」遗漏了正好 6 岁</li>
-</ul>
-</li>
-<li class="lvl-2">
-<p>有没有「重复」：要确认某位乘客是不是有两种费用标准</p>
-<ul class="lvl-2">
-<li class="lvl-4">规则 C「6 岁以上 100 元 / 6 岁以下 0 元」，6 岁时两种费用都适用</li>
-<li class="lvl-4">规则 D 多写一条「正好 6 岁 100 元」，重复但不矛盾</li>
-</ul>
-</li>
-<li class="lvl-2">
-<p>画一根数轴辅助思考，命题为真的年龄范围用 ⊙ 标记，为假的用 ○ 标记</p>
-</li>
-<li class="lvl-2">
-<p>注意边界值，0 岁和 6 岁是边界所在，错误往往出在边界值上</p>
-<table>
-<thead>
-<tr>
-<th>规则</th>
-<th>0~5 岁</th>
-<th>6 岁</th>
-<th>7 岁以上</th>
-<th>问题</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A 6 岁以上 / 不到 6 岁</td>
-<td>0 元</td>
-<td>100 元</td>
-<td>100 元</td>
-<td>无</td>
-</tr>
-<tr>
-<td>B 大于 6 岁 / 不到 6 岁</td>
-<td>0 元</td>
-<td>无</td>
-<td>100 元</td>
-<td>遗漏 6 岁</td>
-</tr>
-<tr>
-<td>C 6 岁以上 / 6 岁以下</td>
-<td>0 元</td>
-<td>100 元 / 0 元</td>
-<td>100 元</td>
-<td>重复 6 岁</td>
-</tr>
-</tbody>
-</table>
-</li>
-<li class="lvl-2">
-<p>兼顾完整性和排他性</p>
-<ul class="lvl-2">
-<li class="lvl-4">没有遗漏即完整性，没有重复即排他性</li>
-<li class="lvl-4">大问题分解成小问题时，常用的方法就是检查完整性和排他性</li>
-</ul>
-</li>
-</ul>
-<h2 id="命题及其真假"><a class="markdownIt-Anchor" href="#命题及其真假"></a> 命题及其真假</h2>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>能够判断对错的陈述句叫做<strong>命题</strong>，命题正确称为真，不正确称为假</p>
-<table>
-<thead>
-<tr>
-<th>命题</th>
-<th>真假</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Alice(13 岁) 的年龄在 6 岁以上</td>
-<td>真命题</td>
-</tr>
-<tr>
-<td>Bob(4 岁) 的年龄在 6 岁以上</td>
-<td>假命题</td>
-</tr>
-<tr>
-<td>Charlie(6 岁) 的年龄在 6 岁以上</td>
-<td>真命题</td>
-</tr>
-</tbody>
-</table>
-</li>
-<li class="lvl-2">
-<p>命题要么为 true 要么为 false，同时满足真和假的不能称为命题</p>
-</li>
-</ul>
-<figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="comment">#ruby</span></span><br><span class="line"><span class="comment"># 规则写成条件, 枚举年龄看有没有遗漏和重复</span></span><br><span class="line">rules = &#123;</span><br><span class="line">  <span class="string">&quot;A&quot;</span> =&gt; [[-&gt;(a)&#123; a &gt;= <span class="number">6</span> &#125;, <span class="number">100</span>], [-&gt;(a)&#123; a &lt; <span class="number">6</span> &#125;, <span class="number">0</span>]],</span><br><span class="line">  <span class="string">&quot;B&quot;</span> =&gt; [[-&gt;(a)&#123; a &gt; <span class="number">6</span> &#125;, <span class="number">100</span>],  [-&gt;(a)&#123; a &lt; <span class="number">6</span> &#125;, <span class="number">0</span>]],</span><br><span class="line">  <span class="string">&quot;C&quot;</span> =&gt; [[-&gt;(a)&#123; a &gt;= <span class="number">6</span> &#125;, <span class="number">100</span>], [-&gt;(a)&#123; a &lt;= <span class="number">6</span> &#125;, <span class="number">0</span>]],</span><br><span class="line">  <span class="string">&quot;D&quot;</span> =&gt; [[-&gt;(a)&#123; a &gt;= <span class="number">6</span> &#125;, <span class="number">100</span>], [-&gt;(a)&#123; a == <span class="number">6</span> &#125;, <span class="number">100</span>], [-&gt;(a)&#123; a &lt; <span class="number">6</span> &#125;, <span class="number">0</span>]]</span><br><span class="line">&#125;</span><br><span class="line">(<span class="number">0</span>..<span class="number">12</span>).each <span class="keyword">do</span> |<span class="params">age</span>|</span><br><span class="line">  rules.each <span class="keyword">do</span> |<span class="params">name, rs</span>|</span><br><span class="line">    hit = rs.select &#123; |<span class="params">c, _</span>| c.call(age) &#125;</span><br><span class="line">    <span class="keyword">next</span> <span class="keyword">if</span> hit.size == <span class="number">1</span></span><br><span class="line">    fee = hit.map &#123; |<span class="params">_, f</span>| f &#125;.uniq.sort</span><br><span class="line">    puts <span class="string">&quot;规则<span class="subst">#&#123;name&#125;</span> 年龄<span class="subst">#&#123;age&#125;</span>: <span class="subst">#&#123;hit.empty? ? <span class="string">&#x27;遗漏&#x27;</span> : <span class="string">&quot;重复 费用<span class="subst">#&#123;fee&#125;</span>&quot;</span>&#125;</span>&quot;</span></span><br><span class="line">  <span class="keyword">end</span></span><br><span class="line"><span class="keyword">end</span></span><br><span class="line"><span class="comment"># 规则B 年龄6: 遗漏</span></span><br><span class="line"><span class="comment"># 规则C 年龄6: 重复 费用[0, 100]</span></span><br><span class="line"><span class="comment"># 规则D 年龄6: 重复 费用[100]</span></span><br></pre></td></tr></table></figure>
-<h2 id="使用-if-语句分解问题"><a class="markdownIt-Anchor" href="#使用-if-语句分解问题"></a> 使用 if 语句分解问题</h2>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>把问题分解成命题为真和为假两部分</p>
-<ul class="lvl-2">
-<li class="lvl-4">显示年龄在 6 岁以上的乘客的费用：显示 100 元</li>
-<li class="lvl-4">显示年龄不到 6 岁的乘客的费用：显示 0 元</li>
-</ul>
-</li>
-<li class="lvl-2">
-<p>这种分解就是程序里的 if 语句</p>
-</li>
-</ul>
-<figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="comment">#ruby</span></span><br><span class="line"><span class="comment"># 查车费: 先判断 &quot;乘客的年龄在 6 岁以上&quot; 这个命题</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">fare</span>(<span class="params">age</span>)</span><br><span class="line">  <span class="keyword">if</span> age &gt;= <span class="number">6</span></span><br><span class="line">    <span class="number">100</span></span><br><span class="line">  <span class="keyword">else</span></span><br><span class="line">    <span class="number">0</span></span><br><span class="line">  <span class="keyword">end</span></span><br><span class="line"><span class="keyword">end</span></span><br><span class="line">[<span class="number">4</span>, <span class="number">6</span>, <span class="number">13</span>].each <span class="keyword">do</span> |<span class="params">age</span>|</span><br><span class="line">  puts <span class="string">&quot;年龄<span class="subst">#&#123;age&#125;</span>: 命题(&gt;=6)=<span class="subst">#&#123;age &gt;= <span class="number">6</span>&#125;</span> 车费<span class="subst">#&#123;fare(age)&#125;</span>元&quot;</span></span><br><span class="line"><span class="keyword">end</span></span><br><span class="line"><span class="comment"># 年龄4: 命题(&gt;=6)=false 车费0元</span></span><br><span class="line"><span class="comment"># 年龄6: 命题(&gt;=6)=true 车费100元</span></span><br><span class="line"><span class="comment"># 年龄13: 命题(&gt;=6)=true 车费100元</span></span><br></pre></td></tr></table></figure>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>逻辑的基本是两个分支</p>
-<ul class="lvl-2">
-<li class="lvl-4">熟练的程序员不用特意想完整性和排他性也能写出 if 语句</li>
-<li class="lvl-4">可要写几十条、几百条 if 语句，组合中稍出点错就产生 bug</li>
-<li class="lvl-4">逻辑从根本上说是对完整性和排他性的组合表达</li>
-</ul>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>数学与算法</category>
-      </categories>
-      <tags>
-        <tag>逻辑</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>笔记9-《程序员的数学》复杂命题与德摩根定律</title>
     <url>/%E6%8A%80%E6%9C%AF/%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%AE%97%E6%B3%95/6b8e04d1.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="建立复杂命题"><a class="markdownIt-Anchor" href="#建立复杂命题"></a> 建立复杂命题</h2>
@@ -4797,6 +4609,194 @@ ExcelUtil --> RecordHandler</pre>
 <p>代码验证</p>
 <figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="comment">#ruby</span></span><br><span class="line"><span class="comment"># 验证德摩根定律：两个式子在所有组合下都相等</span></span><br><span class="line">ok1 = ok2 = <span class="literal">true</span></span><br><span class="line">[<span class="literal">true</span>, <span class="literal">false</span>].each <span class="keyword">do</span> |<span class="params">a</span>|</span><br><span class="line">  [<span class="literal">true</span>, <span class="literal">false</span>].each <span class="keyword">do</span> |<span class="params">b</span>|</span><br><span class="line">    ok1 &amp;&amp;= ((!a) |<span class="params"></span>| (!b)) == !(a &amp;&amp; b)     <span class="comment"># (!A) || (!B) == !(A &amp;&amp; B)</span></span><br><span class="line">    ok2 &amp;&amp;= ((!a) &amp;&amp; (!b)) == !(a |<span class="params"></span>| b)     <span class="comment"># (!A) &amp;&amp; (!B) == !(A || B)</span></span><br><span class="line">  <span class="keyword">end</span></span><br><span class="line"><span class="keyword">end</span></span><br><span class="line">puts <span class="string">&quot;德摩根 1: <span class="subst">#&#123;ok1&#125;</span>&quot;</span>    <span class="comment"># 德摩根 1: true</span></span><br><span class="line">puts <span class="string">&quot;德摩根 2: <span class="subst">#&#123;ok2&#125;</span>&quot;</span>    <span class="comment"># 德摩根 2: true</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># 对偶性：&amp;&amp; 换 ||、每项取否定，得到的式子等于原式的否定</span></span><br><span class="line">dual = [<span class="literal">true</span>, <span class="literal">false</span>].all? &#123; |<span class="params">a</span>| [<span class="literal">true</span>, <span class="literal">false</span>].all? &#123; |<span class="params">b</span>| ((!a) |<span class="params"></span>| (!b)) == !(a &amp;&amp; b) &#125; &#125;</span><br><span class="line">puts <span class="string">&quot;对偶性成立: <span class="subst">#&#123;dual&#125;</span>&quot;</span>  <span class="comment"># 对偶性成立: true</span></span><br></pre></td></tr></table></figure>
 </li>
+</ul>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>数学与算法</category>
+      </categories>
+      <tags>
+        <tag>逻辑</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>笔记8-《程序员的数学》乘车费用问题与逻辑</title>
+    <url>/%E6%8A%80%E6%9C%AF/%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%AE%97%E6%B3%95/c7301e5b.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="第二章-逻辑真与假的二元世界"><a class="markdownIt-Anchor" href="#第二章-逻辑真与假的二元世界"></a> 第二章 逻辑–真与假的二元世界</h2>
+<span id="more"></span>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>为何逻辑如此重要</p>
+<ul class="lvl-2">
+<li class="lvl-4">逻辑是消除歧义的工具</li>
+<li class="lvl-4">致对逻辑持否定意见的读者</li>
+</ul>
+</li>
+<li class="lvl-2">
+<p>乘车费用问题–兼顾完整性和排他性</p>
+<ul class="lvl-2">
+<li class="lvl-4">车费规则、命题及其真假</li>
+<li class="lvl-4">有没有遗漏、有没有重复、注意边界值</li>
+</ul>
+</li>
+<li class="lvl-2">
+<p>使用 if 语句分解问题</p>
+<ul class="lvl-2">
+<li class="lvl-4">逻辑的基本是两个分支</li>
+</ul>
+</li>
+</ul>
+<h2 id="为何逻辑如此重要"><a class="markdownIt-Anchor" href="#为何逻辑如此重要"></a> 为何逻辑如此重要</h2>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>逻辑是消除歧义的工具</p>
+</li>
+<li class="lvl-2">
+<p>自然语言极易产生歧义，连「或者」都不止一个正确意义</p>
+<ul class="lvl-2">
+<li class="lvl-4">课前对话：按下紧急按钮或者水位高于危险水位时报警，「或者」是排他的吗</li>
+<li class="lvl-4">「他现在在大阪或者东京」，「或者」是排他的吗</li>
+</ul>
+</li>
+<li class="lvl-2">
+<p>规格说明书一般用自然语言描述，程序员必须走出歧义的迷宫</p>
+</li>
+<li class="lvl-2">
+<p>致对逻辑持否定意见的读者</p>
+<ul class="lvl-2">
+<li class="lvl-4">计算机不按感情运行，逻辑上有错的程序不会正确运行</li>
+<li class="lvl-4">「逻辑冰冷且机械死板」正因如此才有用</li>
+<li class="lvl-4">程序员站在人类和计算机的分界线上</li>
+</ul>
+</li>
+</ul>
+<h2 id="乘车费用问题兼顾完整性和排他性"><a class="markdownIt-Anchor" href="#乘车费用问题兼顾完整性和排他性"></a> 乘车费用问题–兼顾完整性和排他性</h2>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>费用规则 A：6 岁以上的乘客 100 元，不到 6 岁的乘客 0 元</p>
+</li>
+<li class="lvl-2">
+<p>13 岁的 Alice 车费 100 元，4 岁的 Bob 车费 0 元</p>
+</li>
+<li class="lvl-2">
+<p>6 岁的 Charlie 车费 100 元，因为「6 岁以上」包含 6 岁</p>
+</li>
+<li class="lvl-2">
+<p>有没有「遗漏」：不管针对哪个乘客，都能判定命题的真假</p>
+<ul class="lvl-2">
+<li class="lvl-4">规则 B「大于 6 岁 100 元 / 不到 6 岁 0 元」遗漏了正好 6 岁</li>
+</ul>
+</li>
+<li class="lvl-2">
+<p>有没有「重复」：要确认某位乘客是不是有两种费用标准</p>
+<ul class="lvl-2">
+<li class="lvl-4">规则 C「6 岁以上 100 元 / 6 岁以下 0 元」，6 岁时两种费用都适用</li>
+<li class="lvl-4">规则 D 多写一条「正好 6 岁 100 元」，重复但不矛盾</li>
+</ul>
+</li>
+<li class="lvl-2">
+<p>画一根数轴辅助思考，命题为真的年龄范围用 ⊙ 标记，为假的用 ○ 标记</p>
+</li>
+<li class="lvl-2">
+<p>注意边界值，0 岁和 6 岁是边界所在，错误往往出在边界值上</p>
+<table>
+<thead>
+<tr>
+<th>规则</th>
+<th>0~5 岁</th>
+<th>6 岁</th>
+<th>7 岁以上</th>
+<th>问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 6 岁以上 / 不到 6 岁</td>
+<td>0 元</td>
+<td>100 元</td>
+<td>100 元</td>
+<td>无</td>
+</tr>
+<tr>
+<td>B 大于 6 岁 / 不到 6 岁</td>
+<td>0 元</td>
+<td>无</td>
+<td>100 元</td>
+<td>遗漏 6 岁</td>
+</tr>
+<tr>
+<td>C 6 岁以上 / 6 岁以下</td>
+<td>0 元</td>
+<td>100 元 / 0 元</td>
+<td>100 元</td>
+<td>重复 6 岁</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="lvl-2">
+<p>兼顾完整性和排他性</p>
+<ul class="lvl-2">
+<li class="lvl-4">没有遗漏即完整性，没有重复即排他性</li>
+<li class="lvl-4">大问题分解成小问题时，常用的方法就是检查完整性和排他性</li>
+</ul>
+</li>
+</ul>
+<h2 id="命题及其真假"><a class="markdownIt-Anchor" href="#命题及其真假"></a> 命题及其真假</h2>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>能够判断对错的陈述句叫做<strong>命题</strong>，命题正确称为真，不正确称为假</p>
+<table>
+<thead>
+<tr>
+<th>命题</th>
+<th>真假</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alice(13 岁) 的年龄在 6 岁以上</td>
+<td>真命题</td>
+</tr>
+<tr>
+<td>Bob(4 岁) 的年龄在 6 岁以上</td>
+<td>假命题</td>
+</tr>
+<tr>
+<td>Charlie(6 岁) 的年龄在 6 岁以上</td>
+<td>真命题</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li class="lvl-2">
+<p>命题要么为 true 要么为 false，同时满足真和假的不能称为命题</p>
+</li>
+</ul>
+<figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="comment">#ruby</span></span><br><span class="line"><span class="comment"># 规则写成条件, 枚举年龄看有没有遗漏和重复</span></span><br><span class="line">rules = &#123;</span><br><span class="line">  <span class="string">&quot;A&quot;</span> =&gt; [[-&gt;(a)&#123; a &gt;= <span class="number">6</span> &#125;, <span class="number">100</span>], [-&gt;(a)&#123; a &lt; <span class="number">6</span> &#125;, <span class="number">0</span>]],</span><br><span class="line">  <span class="string">&quot;B&quot;</span> =&gt; [[-&gt;(a)&#123; a &gt; <span class="number">6</span> &#125;, <span class="number">100</span>],  [-&gt;(a)&#123; a &lt; <span class="number">6</span> &#125;, <span class="number">0</span>]],</span><br><span class="line">  <span class="string">&quot;C&quot;</span> =&gt; [[-&gt;(a)&#123; a &gt;= <span class="number">6</span> &#125;, <span class="number">100</span>], [-&gt;(a)&#123; a &lt;= <span class="number">6</span> &#125;, <span class="number">0</span>]],</span><br><span class="line">  <span class="string">&quot;D&quot;</span> =&gt; [[-&gt;(a)&#123; a &gt;= <span class="number">6</span> &#125;, <span class="number">100</span>], [-&gt;(a)&#123; a == <span class="number">6</span> &#125;, <span class="number">100</span>], [-&gt;(a)&#123; a &lt; <span class="number">6</span> &#125;, <span class="number">0</span>]]</span><br><span class="line">&#125;</span><br><span class="line">(<span class="number">0</span>..<span class="number">12</span>).each <span class="keyword">do</span> |<span class="params">age</span>|</span><br><span class="line">  rules.each <span class="keyword">do</span> |<span class="params">name, rs</span>|</span><br><span class="line">    hit = rs.select &#123; |<span class="params">c, _</span>| c.call(age) &#125;</span><br><span class="line">    <span class="keyword">next</span> <span class="keyword">if</span> hit.size == <span class="number">1</span></span><br><span class="line">    fee = hit.map &#123; |<span class="params">_, f</span>| f &#125;.uniq.sort</span><br><span class="line">    puts <span class="string">&quot;规则<span class="subst">#&#123;name&#125;</span> 年龄<span class="subst">#&#123;age&#125;</span>: <span class="subst">#&#123;hit.empty? ? <span class="string">&#x27;遗漏&#x27;</span> : <span class="string">&quot;重复 费用<span class="subst">#&#123;fee&#125;</span>&quot;</span>&#125;</span>&quot;</span></span><br><span class="line">  <span class="keyword">end</span></span><br><span class="line"><span class="keyword">end</span></span><br><span class="line"><span class="comment"># 规则B 年龄6: 遗漏</span></span><br><span class="line"><span class="comment"># 规则C 年龄6: 重复 费用[0, 100]</span></span><br><span class="line"><span class="comment"># 规则D 年龄6: 重复 费用[100]</span></span><br></pre></td></tr></table></figure>
+<h2 id="使用-if-语句分解问题"><a class="markdownIt-Anchor" href="#使用-if-语句分解问题"></a> 使用 if 语句分解问题</h2>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>把问题分解成命题为真和为假两部分</p>
+<ul class="lvl-2">
+<li class="lvl-4">显示年龄在 6 岁以上的乘客的费用：显示 100 元</li>
+<li class="lvl-4">显示年龄不到 6 岁的乘客的费用：显示 0 元</li>
+</ul>
+</li>
+<li class="lvl-2">
+<p>这种分解就是程序里的 if 语句</p>
+</li>
+</ul>
+<figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="comment">#ruby</span></span><br><span class="line"><span class="comment"># 查车费: 先判断 &quot;乘客的年龄在 6 岁以上&quot; 这个命题</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">fare</span>(<span class="params">age</span>)</span><br><span class="line">  <span class="keyword">if</span> age &gt;= <span class="number">6</span></span><br><span class="line">    <span class="number">100</span></span><br><span class="line">  <span class="keyword">else</span></span><br><span class="line">    <span class="number">0</span></span><br><span class="line">  <span class="keyword">end</span></span><br><span class="line"><span class="keyword">end</span></span><br><span class="line">[<span class="number">4</span>, <span class="number">6</span>, <span class="number">13</span>].each <span class="keyword">do</span> |<span class="params">age</span>|</span><br><span class="line">  puts <span class="string">&quot;年龄<span class="subst">#&#123;age&#125;</span>: 命题(&gt;=6)=<span class="subst">#&#123;age &gt;= <span class="number">6</span>&#125;</span> 车费<span class="subst">#&#123;fare(age)&#125;</span>元&quot;</span></span><br><span class="line"><span class="keyword">end</span></span><br><span class="line"><span class="comment"># 年龄4: 命题(&gt;=6)=false 车费0元</span></span><br><span class="line"><span class="comment"># 年龄6: 命题(&gt;=6)=true 车费100元</span></span><br><span class="line"><span class="comment"># 年龄13: 命题(&gt;=6)=true 车费100元</span></span><br></pre></td></tr></table></figure>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>逻辑的基本是两个分支</p>
+<ul class="lvl-2">
+<li class="lvl-4">熟练的程序员不用特意想完整性和排他性也能写出 if 语句</li>
+<li class="lvl-4">可要写几十条、几百条 if 语句，组合中稍出点错就产生 bug</li>
+<li class="lvl-4">逻辑从根本上说是对完整性和排他性的组合表达</li>
 </ul>
 </li>
 </ul>
@@ -5419,6 +5419,257 @@ ExcelUtil --> RecordHandler</pre>
       </tags>
   </entry>
   <entry>
+    <title>rust入门</title>
+    <url>/%E6%8A%80%E6%9C%AF/Rust/94fe59ce.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="cargo是什么"><a class="markdownIt-Anchor" href="#cargo是什么"></a> Cargo是什么？</h2>
+<p><code>Cargo</code>是rust的构建工具、包管理器；</p>
+<h3 id="crate是什么"><a class="markdownIt-Anchor" href="#crate是什么"></a> crate是什么？</h3>
+<p>  crate类似npm package或ruby gem，类似<code>依赖包</code>的意思；</p>
+<h2 id="rust和动态语言对比"><a class="markdownIt-Anchor" href="#rust和动态语言对比"></a> rust和动态语言对比</h2>
+<h2 id="rust库"><a class="markdownIt-Anchor" href="#rust库"></a> rust库</h2>
+<h3 id="std-io标准库"><a class="markdownIt-Anchor" href="#std-io标准库"></a> std io标准库</h3>
+<h3 id="let声明变量"><a class="markdownIt-Anchor" href="#let声明变量"></a> let声明变量</h3>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">let</span> <span class="variable">apples</span> = <span class="number">5</span>; <span class="comment">// 不可变</span></span><br><span class="line"><span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">bananas</span> = <span class="number">5</span>; <span class="comment">// 可变</span></span><br></pre></td></tr></table></figure>
+<h3 id="整型"><a class="markdownIt-Anchor" href="#整型"></a> 整型</h3>
+<table>
+<thead>
+<tr>
+<th>长度</th>
+<th>有符号</th>
+<th>无符号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8-bit</td>
+<td>i8</td>
+<td>U8</td>
+</tr>
+<tr>
+<td>16-bit</td>
+<td>i16</td>
+<td>u16</td>
+</tr>
+<tr>
+<td>32-bit</td>
+<td>i32</td>
+<td>u32</td>
+</tr>
+<tr>
+<td>64-bit</td>
+<td>i64</td>
+<td>U64</td>
+</tr>
+<tr>
+<td>128-bit</td>
+<td>i128</td>
+<td>u128</td>
+</tr>
+<tr>
+<td>arch（由CPU架构决定大小 x86为32位，x64为64位）</td>
+<td>isize</td>
+<td>Usize</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>数字字面值</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decimal(十进制)</td>
+<td>98_222</td>
+</tr>
+<tr>
+<td>Hex(十六进制)</td>
+<td>0xff</td>
+</tr>
+<tr>
+<td>Octal(八进制)</td>
+<td>0o77</td>
+</tr>
+<tr>
+<td>Binary(二进制)</td>
+<td>0b1111_0000</td>
+</tr>
+<tr>
+<td>Byte(单字节字符)(仅限于u8)</td>
+<td>b’A’</td>
+</tr>
+</tbody>
+</table>
+<h3 id="浮点型"><a class="markdownIt-Anchor" href="#浮点型"></a> 浮点型</h3>
+<p>Rust的浮点数类型是 <code>f32</code>和<code>f64</code>,分别占32位和64位，默认类型是<code>f64</code></p>
+<p>浮点数采用 IEEE-754 标准表示。<code>f32</code> 是单精度浮点数，<code>f64</code> 是双精度浮点数。</p>
+<h3 id="布尔型"><a class="markdownIt-Anchor" href="#布尔型"></a> 布尔型</h3>
+<p>Rust的布尔类型有两个值: <code>true</code>和<code>false</code>,使用 <code>bool</code>表示；</p>
+<h3 id="字符类型"><a class="markdownIt-Anchor" href="#字符类型"></a> 字符类型</h3>
+<p>Rust的 <code>char</code>类型是语言中原生的字符类型；使用 <code>''</code>声明字符类型，字符串使用 <code>&quot;&quot;</code>声明；</p>
+<h3 id="复合类型"><a class="markdownIt-Anchor" href="#复合类型"></a> 复合类型</h3>
+<p>Rust有两个原生复合类型: 元组（tuple）和数组 （array）</p>
+<h4 id="元组-tuple"><a class="markdownIt-Anchor" href="#元组-tuple"></a> 元组 Tuple</h4>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">x</span>: (<span class="type">i32</span>, <span class="type">f64</span>, <span class="type">u8</span>) = (<span class="number">500</span>, <span class="number">6.4</span>, <span class="number">1</span>);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">five_hundred</span> = x.<span class="number">0</span>;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">six_point_four</span> = x.<span class="number">1</span>;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">one</span> = x.<span class="number">2</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<h4 id="数组-array"><a class="markdownIt-Anchor" href="#数组-array"></a> 数组 Array</h4>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">let</span> <span class="variable">a</span>: [<span class="type">i32</span>; <span class="number">5</span>] = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];</span><br><span class="line"></span><br><span class="line"><span class="keyword">let</span> <span class="variable">first</span> = a[<span class="number">0</span>];</span><br><span class="line"><span class="keyword">let</span> <span class="variable">end</span> = a[<span class="number">4</span>];</span><br></pre></td></tr></table></figure>
+<h3 id="fn-main"><a class="markdownIt-Anchor" href="#fn-main"></a> fn、main</h3>
+<p><code>fn</code>用于声明函数，<code>main</code>函数为程序入口；</p>
+<p>在函数声明中，必须声明每个参数的类型。</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">	<span class="title function_ invoke__">print_labeled_measurement</span>(<span class="number">5</span>,<span class="string">&#x27;h&#x27;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">print_labeled_measurement</span>(value: <span class="type">i32</span>,unit_label: <span class="type">char</span>)&#123;</span><br><span class="line">  <span class="built_in">println!</span>(<span class="string">&quot;The measurement is: &#123;value&#125;&#123;unit_label&#125;&quot;</span>)</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">five</span>() <span class="punctuation">-&gt;</span> <span class="type">i32</span>&#123;</span><br><span class="line">  <span class="number">5</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>语句和表达式的区别,语句需要<code>;</code>修饰，表达式不需要。</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">x</span> = <span class="title function_ invoke__">plus_one</span>(<span class="number">5</span>); <span class="comment">//语句</span></span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;The value of x is: &#123;x&#125;&quot;</span>); <span class="comment">//语句</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">plus_one</span>(x: <span class="type">i32</span>) <span class="punctuation">-&gt;</span> <span class="type">i32</span> &#123;</span><br><span class="line">    x + <span class="number">1</span> <span class="comment">//表达式</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h5 id="练习-斐波那契数列"><a class="markdownIt-Anchor" href="#练习-斐波那契数列"></a> <strong>练习-斐波那契数列</strong></h5>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="title function_ invoke__">fibonacci</span>(<span class="number">22</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">fibonacci</span>(n: <span class="type">i32</span>) <span class="punctuation">-&gt;</span> <span class="type">i32</span> &#123;</span><br><span class="line">    <span class="keyword">match</span> n &#123;</span><br><span class="line">        <span class="number">0</span> =&gt; <span class="number">0</span>,</span><br><span class="line">        <span class="number">1</span> =&gt;<span class="number">1</span>,</span><br><span class="line">        <span class="number">2</span> =&gt; <span class="number">1</span>,</span><br><span class="line">        _ =&gt; <span class="title function_ invoke__">fibonacci</span>(n-<span class="number">1</span>) + <span class="title function_ invoke__">fibonacci</span>(n-<span class="number">2</span>),</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h3 id="注释"><a class="markdownIt-Anchor" href="#注释"></a> 注释</h3>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="comment">//这是第一行注释</span></span><br><span class="line"><span class="comment">//这是第二行注释</span></span><br><span class="line"><span class="comment">//这是第三行注释</span></span><br></pre></td></tr></table></figure>
+<h4 id="文档注释"><a class="markdownIt-Anchor" href="#文档注释"></a> 文档注释</h4>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="comment">///这是第一行注释</span></span><br><span class="line"><span class="comment">///这是第二行注释</span></span><br><span class="line"><span class="comment">///这是第三行注释</span></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="comment">//! #这是第一行注释</span></span><br><span class="line"><span class="comment">//!</span></span><br><span class="line"><span class="comment">//! ###这是第三行注释</span></span><br></pre></td></tr></table></figure>
+<h3 id="if表达式"><a class="markdownIt-Anchor" href="#if表达式"></a> if表达式</h3>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">  <span class="keyword">let</span> <span class="variable">number</span> = <span class="number">3</span>;</span><br><span class="line">  <span class="keyword">if</span> number &lt; <span class="number">3</span> &#123;</span><br><span class="line">    printlin!(<span class="string">&quot;Number is less than 3 &quot;</span>)</span><br><span class="line">  &#125;<span class="keyword">else</span>&#123;</span><br><span class="line">     printlin!(<span class="string">&quot;Number is greater than or equal to 3 &quot;</span>)</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<h4 id="在let语句中使用if-else"><a class="markdownIt-Anchor" href="#在let语句中使用if-else"></a> 在let语句中使用if else</h4>
+<p>提示: if else的分支类型要匹配，否则会提示编译错误</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">	<span class="keyword">let</span> <span class="variable">number</span> = <span class="number">3</span>;</span><br><span class="line">	<span class="keyword">let</span> <span class="variable">result</span> = <span class="keyword">if</span> number &gt;= <span class="number">3</span> &#123; <span class="number">10</span> &#125; <span class="keyword">else</span> &#123;<span class="number">0</span>&#125;;</span><br><span class="line">	<span class="built_in">println!</span>(<span class="string">&quot;The value of number is: &#123;result&#125;&quot;</span>)</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<h3 id="loop循环"><a class="markdownIt-Anchor" href="#loop循环"></a> loop循环</h3>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="keyword">mut  </span><span class="variable">count</span> = <span class="number">0</span>;</span><br><span class="line"></span><br><span class="line">    <span class="symbol">&#x27;counting_up</span>: <span class="keyword">loop</span> &#123;</span><br><span class="line">        <span class="built_in">println!</span>(<span class="string">&quot;count = &#123;count&#125;&quot;</span>);</span><br><span class="line">        <span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">remaining</span> = <span class="number">10</span>;</span><br><span class="line"></span><br><span class="line">        <span class="keyword">loop</span>&#123;</span><br><span class="line">            <span class="built_in">println!</span>(<span class="string">&quot;remaining = &#123;remaining&#125;&quot;</span>);</span><br><span class="line">            <span class="keyword">if</span> remaining == <span class="number">9</span> &#123;</span><br><span class="line">                <span class="keyword">break</span>;</span><br><span class="line">            &#125;</span><br><span class="line"></span><br><span class="line">            <span class="keyword">if</span> count == <span class="number">2</span>&#123;</span><br><span class="line">                <span class="keyword">break</span> <span class="symbol">&#x27;counting_up</span>;</span><br><span class="line">            &#125;</span><br><span class="line">            remaining -= <span class="number">1</span>;</span><br><span class="line">        &#125;</span><br><span class="line">        count += <span class="number">1</span>;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;End count = &#123;count&#125;&quot;</span>)</span><br><span class="line"></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<h3 id="while循环"><a class="markdownIt-Anchor" href="#while循环"></a> while循环</h3>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">	<span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">number</span> = <span class="number">3</span>;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">while</span> number != <span class="number">0</span> &#123;</span><br><span class="line">        <span class="built_in">println!</span>(<span class="string">&quot;&#123;number&#125;&quot;</span>);</span><br><span class="line">        number -= <span class="number">1</span>;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;End&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<h3 id="for循环"><a class="markdownIt-Anchor" href="#for循环"></a> for循环</h3>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">		<span class="keyword">let</span> <span class="variable">a</span> = [<span class="number">10</span>,<span class="number">20</span>,<span class="number">30</span>,<span class="number">40</span>,<span class="number">50</span>];</span><br><span class="line"></span><br><span class="line">    <span class="keyword">for</span> <span class="variable">element</span> <span class="keyword">in</span> a &#123;</span><br><span class="line">        <span class="built_in">println!</span>(<span class="string">&quot;the value is: &#123;element&#125;&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<h3 id="match-分支"><a class="markdownIt-Anchor" href="#match-分支"></a> match 分支</h3>
+<p>用于分支判断，类似其他语言的switch(condition){}</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">let</span> <span class="variable">guess</span>: <span class="type">u32</span> = <span class="keyword">match</span> guess.<span class="title function_ invoke__">trim</span>().<span class="title function_ invoke__">parse</span>() &#123;</span><br><span class="line">            <span class="title function_ invoke__">Ok</span>(num) =&gt; num,</span><br><span class="line">            <span class="title function_ invoke__">Err</span>(_) =&gt; <span class="keyword">continue</span>,</span><br><span class="line">        &#125;;</span><br></pre></td></tr></table></figure>
+<h3 id="const-常量"><a class="markdownIt-Anchor" href="#const-常量"></a> const 常量</h3>
+<p>常量和其他语言类似，约定大写+<code>_</code>命名</p>
+<h3 id="所有权ownership"><a class="markdownIt-Anchor" href="#所有权ownership"></a> 所有权(ownership)</h3>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>堆: 先进先出；</p>
+</li>
+<li class="lvl-2">
+<p>栈: 先进后出；</p>
+</li>
+</ul>
+<h4 id="所有权规则"><a class="markdownIt-Anchor" href="#所有权规则"></a> 所有权规则</h4>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>rust 中的每一个值都有一个 <code>owner</code>；</p>
+</li>
+<li class="lvl-2">
+<p>值在任一时刻有且只有一个<code>owner</code>；</p>
+</li>
+<li class="lvl-2">
+<p>当<code>owner</code>离开作用域，这个值将被丢弃；</p>
+</li>
+</ul>
+<h4 id="变量作用域"><a class="markdownIt-Anchor" href="#变量作用域"></a> 变量作用域</h4>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line">&#123;                      <span class="comment">// s 在这里无效，它尚未声明</span></span><br><span class="line">        <span class="keyword">let</span> <span class="variable">s</span> = <span class="string">&quot;hello&quot;</span>;   <span class="comment">// 从此处起，s 是有效的</span></span><br><span class="line">        <span class="comment">// 使用 s</span></span><br><span class="line"> &#125;                      <span class="comment">// 此作用域已结束，s 不再有效</span></span><br></pre></td></tr></table></figure>
+<h3 id="string-类型"><a class="markdownIt-Anchor" href="#string-类型"></a> String 类型</h3>
+<blockquote>
+<p>如果你在其他语言中听说过术语 <strong>浅拷贝</strong>（<em>shallow copy</em>）和 <strong>深拷贝</strong>（<em>deep copy</em>），那么拷贝指针、长度和容量而不拷贝数据可能听起来像浅拷贝。不过因为 Rust 同时使第一个变量无效了，这个操作被称为 <strong>移动</strong>（<em>move</em>），而不是叫做浅拷贝。上面的例子可以解读为 <code>s1</code> 被 <strong>移动</strong> 到了 <code>s2</code> 中。</p>
+</blockquote>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">let</span> <span class="variable">s1</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;hello&quot;</span>);</span><br><span class="line"><span class="keyword">let</span> <span class="variable">s2</span> = s1;</span><br><span class="line">  		<span class="comment">//-- value moved here</span></span><br><span class="line"><span class="built_in">println!</span>(<span class="string">&quot;&#123;s1&#125;&quot;</span>);</span><br><span class="line">				<span class="comment">//^^^^ value borrowed here after move</span></span><br></pre></td></tr></table></figure>
+<h3 id="copy类型"><a class="markdownIt-Anchor" href="#copy类型"></a> <code>Copy</code>类型</h3>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>所有整数类型，比如 <code>u32</code>。</p>
+</li>
+<li class="lvl-2">
+<p>布尔类型，<code>bool</code>，它的值是 <code>true</code> 和 <code>false</code>。</p>
+</li>
+<li class="lvl-2">
+<p>所有浮点数类型，比如 <code>f64</code>。</p>
+</li>
+<li class="lvl-2">
+<p>字符类型，<code>char</code>。</p>
+</li>
+<li class="lvl-2">
+<p>元组，当且仅当其包含的类型也都实现 <code>Copy</code> 的时候。比如，<code>(i32, i32)</code> 实现了 <code>Copy</code>，但 <code>(i32, String)</code> 就没有。</p>
+</li>
+</ul>
+<h3 id="引用references与借用"><a class="markdownIt-Anchor" href="#引用references与借用"></a> 引用（References）与借用</h3>
+<p><code>&amp;</code>语法让我们创建一个指向的引用，但并不拥有。</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">s1</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;hello&quot;</span>);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">len</span> = <span class="title function_ invoke__">calculate_length</span>(&amp;s1);</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;The length of &#x27;&#123;&#125;&#x27; is &#123;&#125;.&quot;</span>, s1, len);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">calculate_length</span>(s: &amp;<span class="type">String</span>) <span class="punctuation">-&gt;</span> <span class="type">usize</span> &#123;</span><br><span class="line">    s.<span class="title function_ invoke__">len</span>()</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p><code>&amp; mut</code> 可变引用，可修改应用的值；</p>
+<p>限制:</p>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>在任意给定时间，<strong>要么</strong> 只能有一个可变引用，<strong>要么</strong> 只能有多个不可变引用。</p>
+</li>
+<li class="lvl-2">
+<p>引用必须总是有效的。</p>
+</li>
+</ul>
+<p><strong>数据竞争</strong>（<em>data race</em>）类似于竞态条件，它可由这三个行为造成：</p>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>两个或更多指针同时访问同一数据。</p>
+</li>
+<li class="lvl-2">
+<p>至少有一个指针被用来写入数据。</p>
+</li>
+<li class="lvl-2">
+<p>没有同步数据访问的机制。</p>
+</li>
+</ul>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">s1</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;hello&quot;</span>);</span><br><span class="line">    <span class="title function_ invoke__">change</span>(&amp;<span class="keyword">mut</span> s1);</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;The length of &#x27;&#123;&#125;&#x27; is &#123;&#125;.&quot;</span>, s1, s1.<span class="title function_ invoke__">len</span>());</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">change</span>(s: &amp;<span class="keyword">mut</span> <span class="type">String</span>)&#123;</span><br><span class="line">    s.<span class="title function_ invoke__">push_str</span>(<span class="string">&quot;, world!!!!&quot;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h3 id="slice类型"><a class="markdownIt-Anchor" href="#slice类型"></a> Slice类型</h3>
+<blockquote>
+<p><em>slice</em> 允许你引用集合中一段连续的元素序列，而不用引用整个集合。slice 是一种引用，所以它没有所有权。</p>
+</blockquote>
+<p>先看一个需求：写一个函数，接受由空格分隔的字符串，返回第一个单词。如果没有找到空格，整个字符串就是一个单词，要全部返回。</p>
+<p>不用 slice 时的签名：</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">first_word</span>(s: &amp;<span class="type">String</span>) <span class="punctuation">-&gt;</span> ?</span><br></pre></td></tr></table></figure>
+<p>参数是 <code>&amp;String</code>，不需要所有权，这没问题。但返回值该是什么？没没有办法表示「字符串的一部分」。只能返回空格所在的字节下标：</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">first_word</span>(s: &amp;<span class="type">String</span>) <span class="punctuation">-&gt;</span> <span class="type">usize</span> &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">bytes</span> = s.<span class="title function_ invoke__">as_bytes</span>();</span><br><span class="line"></span><br><span class="line">    <span class="keyword">for</span> (i, &amp;item) <span class="keyword">in</span> bytes.<span class="title function_ invoke__">iter</span>().<span class="title function_ invoke__">enumerate</span>() &#123;</span><br><span class="line">        <span class="keyword">if</span> item == <span class="string">b&#x27; &#x27;</span> &#123;</span><br><span class="line">            <span class="keyword">return</span> i;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    s.<span class="title function_ invoke__">len</span>()</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p><code>as_bytes</code> 把 <code>String</code> 转成字节数组，<code>iter</code> 返回迭代器，<code>enumerate</code> 把每个元素包成「下标 + 元素引用」的元组 —— 用模式解构出来，比自己算下标方便。</p>
+<p>但返回下标很别扭，调用方还得自己再切片一次。slice 直接返回「一部分」：</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">first_word</span>(s: &amp;<span class="type">str</span>) <span class="punctuation">-&gt;</span> &amp;<span class="type">str</span> &#123;</span><br><span class="line">    <span class="keyword">for</span> (i, &amp;item) <span class="keyword">in</span> s.<span class="title function_ invoke__">as_bytes</span>().<span class="title function_ invoke__">iter</span>().<span class="title function_ invoke__">enumerate</span>() &#123;</span><br><span class="line">        <span class="keyword">if</span> item == <span class="string">b&#x27; &#x27;</span> &#123;</span><br><span class="line">            <span class="keyword">return</span> &amp;s[<span class="number">0</span>..i];</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    s</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>注意返回值的生命周期是<strong>省略</strong>的。编译器根据规则推断：</p>
+<ol>
+<li class="lvl-3">
+<p>只有一个输入生命周期参数时（<code>&amp;self</code> 除外），这个生命周期被赋给所有输出生命周期参数</p>
+</li>
+<li class="lvl-3">
+<p>方法有 <code>&amp;self</code> 时，输出生命周期等于 <code>self</code> 的生命周期</p>
+</li>
+</ol>
+<p>这里 <code>s: &amp;str</code> 有唯一输入生命周期，所以 <code>-&gt; &amp;str</code> 的生命周期就是 <code>s</code> 的。</p>
+<p>字符串切片和数组切片是同一套东西：</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">a</span> = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;a[<span class="number">1</span>..<span class="number">3</span>];   <span class="comment">// 包含 a[1] 和 a[2]，不含 a[3]</span></span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;:?&#125;&quot;</span>, slice);   <span class="comment">// [2, 3]</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>范围语法 <code>&amp;a[1..3]</code>：</p>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p><code>..</code> 是 <code>0..</code></p>
+</li>
+<li class="lvl-2">
+<p><code>..3</code> 是 <code>0..3</code></p>
+</li>
+<li class="lvl-2">
+<p><code>1..</code> 是 <code>1..len</code></p>
+</li>
+<li class="lvl-2">
+<p><code>1..3</code> 不含右端点</p>
+</li>
+</ul>
+<p>数组切片是编译期定长且连续存储，<strong>越界会 panic</strong>：</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">a</span> = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;a[<span class="number">1</span>..<span class="number">3</span>];</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;:?&#125;&quot;</span>, slice);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">a</span> = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;a[<span class="number">1</span>..<span class="number">6</span>];   <span class="comment">// panic：range end index 6 out of range for slice of length 5</span></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;:?&#125;&quot;</span>, slice);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>字符串切片的边界要落在字符边界上，否则 panic：</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">s</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;hello&quot;</span>);</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;s[<span class="number">0</span>..<span class="number">2</span>];   <span class="comment">// 正常</span></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;slice&#125;&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">s</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;你好&quot;</span>);</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;s[<span class="number">0</span>..<span class="number">1</span>];   <span class="comment">// panic：end byte index 1 is not a char boundary</span></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;slice&#125;&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>Rust</category>
+      </categories>
+      <tags>
+        <tag>rust</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>笔记12-《程序员的数学》奇偶校验与哥尼斯堡七桥</title>
     <url>/%E6%8A%80%E6%9C%AF/%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%AE%97%E6%B3%95/7a4e8f26.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="奇偶校验与哥尼斯堡七桥"><a class="markdownIt-Anchor" href="#奇偶校验与哥尼斯堡七桥"></a> 奇偶校验与哥尼斯堡七桥</h2>
@@ -5687,257 +5938,6 @@ ExcelUtil --> RecordHandler</pre>
       <tags>
         <tag>数学</tag>
         <tag>余数</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>rust入门</title>
-    <url>/%E6%8A%80%E6%9C%AF/Rust/94fe59ce.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="cargo是什么"><a class="markdownIt-Anchor" href="#cargo是什么"></a> Cargo是什么？</h2>
-<p><code>Cargo</code>是rust的构建工具、包管理器；</p>
-<h3 id="crate是什么"><a class="markdownIt-Anchor" href="#crate是什么"></a> crate是什么？</h3>
-<p>  crate类似npm package或ruby gem，类似<code>依赖包</code>的意思；</p>
-<h2 id="rust和动态语言对比"><a class="markdownIt-Anchor" href="#rust和动态语言对比"></a> rust和动态语言对比</h2>
-<h2 id="rust库"><a class="markdownIt-Anchor" href="#rust库"></a> rust库</h2>
-<h3 id="std-io标准库"><a class="markdownIt-Anchor" href="#std-io标准库"></a> std io标准库</h3>
-<h3 id="let声明变量"><a class="markdownIt-Anchor" href="#let声明变量"></a> let声明变量</h3>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">let</span> <span class="variable">apples</span> = <span class="number">5</span>; <span class="comment">// 不可变</span></span><br><span class="line"><span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">bananas</span> = <span class="number">5</span>; <span class="comment">// 可变</span></span><br></pre></td></tr></table></figure>
-<h3 id="整型"><a class="markdownIt-Anchor" href="#整型"></a> 整型</h3>
-<table>
-<thead>
-<tr>
-<th>长度</th>
-<th>有符号</th>
-<th>无符号</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>8-bit</td>
-<td>i8</td>
-<td>U8</td>
-</tr>
-<tr>
-<td>16-bit</td>
-<td>i16</td>
-<td>u16</td>
-</tr>
-<tr>
-<td>32-bit</td>
-<td>i32</td>
-<td>u32</td>
-</tr>
-<tr>
-<td>64-bit</td>
-<td>i64</td>
-<td>U64</td>
-</tr>
-<tr>
-<td>128-bit</td>
-<td>i128</td>
-<td>u128</td>
-</tr>
-<tr>
-<td>arch（由CPU架构决定大小 x86为32位，x64为64位）</td>
-<td>isize</td>
-<td>Usize</td>
-</tr>
-</tbody>
-</table>
-<table>
-<thead>
-<tr>
-<th>数字字面值</th>
-<th>例子</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Decimal(十进制)</td>
-<td>98_222</td>
-</tr>
-<tr>
-<td>Hex(十六进制)</td>
-<td>0xff</td>
-</tr>
-<tr>
-<td>Octal(八进制)</td>
-<td>0o77</td>
-</tr>
-<tr>
-<td>Binary(二进制)</td>
-<td>0b1111_0000</td>
-</tr>
-<tr>
-<td>Byte(单字节字符)(仅限于u8)</td>
-<td>b’A’</td>
-</tr>
-</tbody>
-</table>
-<h3 id="浮点型"><a class="markdownIt-Anchor" href="#浮点型"></a> 浮点型</h3>
-<p>Rust的浮点数类型是 <code>f32</code>和<code>f64</code>,分别占32位和64位，默认类型是<code>f64</code></p>
-<p>浮点数采用 IEEE-754 标准表示。<code>f32</code> 是单精度浮点数，<code>f64</code> 是双精度浮点数。</p>
-<h3 id="布尔型"><a class="markdownIt-Anchor" href="#布尔型"></a> 布尔型</h3>
-<p>Rust的布尔类型有两个值: <code>true</code>和<code>false</code>,使用 <code>bool</code>表示；</p>
-<h3 id="字符类型"><a class="markdownIt-Anchor" href="#字符类型"></a> 字符类型</h3>
-<p>Rust的 <code>char</code>类型是语言中原生的字符类型；使用 <code>''</code>声明字符类型，字符串使用 <code>&quot;&quot;</code>声明；</p>
-<h3 id="复合类型"><a class="markdownIt-Anchor" href="#复合类型"></a> 复合类型</h3>
-<p>Rust有两个原生复合类型: 元组（tuple）和数组 （array）</p>
-<h4 id="元组-tuple"><a class="markdownIt-Anchor" href="#元组-tuple"></a> 元组 Tuple</h4>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">x</span>: (<span class="type">i32</span>, <span class="type">f64</span>, <span class="type">u8</span>) = (<span class="number">500</span>, <span class="number">6.4</span>, <span class="number">1</span>);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">five_hundred</span> = x.<span class="number">0</span>;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">six_point_four</span> = x.<span class="number">1</span>;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">one</span> = x.<span class="number">2</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<h4 id="数组-array"><a class="markdownIt-Anchor" href="#数组-array"></a> 数组 Array</h4>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">let</span> <span class="variable">a</span>: [<span class="type">i32</span>; <span class="number">5</span>] = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];</span><br><span class="line"></span><br><span class="line"><span class="keyword">let</span> <span class="variable">first</span> = a[<span class="number">0</span>];</span><br><span class="line"><span class="keyword">let</span> <span class="variable">end</span> = a[<span class="number">4</span>];</span><br></pre></td></tr></table></figure>
-<h3 id="fn-main"><a class="markdownIt-Anchor" href="#fn-main"></a> fn、main</h3>
-<p><code>fn</code>用于声明函数，<code>main</code>函数为程序入口；</p>
-<p>在函数声明中，必须声明每个参数的类型。</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">	<span class="title function_ invoke__">print_labeled_measurement</span>(<span class="number">5</span>,<span class="string">&#x27;h&#x27;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">print_labeled_measurement</span>(value: <span class="type">i32</span>,unit_label: <span class="type">char</span>)&#123;</span><br><span class="line">  <span class="built_in">println!</span>(<span class="string">&quot;The measurement is: &#123;value&#125;&#123;unit_label&#125;&quot;</span>)</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">five</span>() <span class="punctuation">-&gt;</span> <span class="type">i32</span>&#123;</span><br><span class="line">  <span class="number">5</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p>语句和表达式的区别,语句需要<code>;</code>修饰，表达式不需要。</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">x</span> = <span class="title function_ invoke__">plus_one</span>(<span class="number">5</span>); <span class="comment">//语句</span></span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;The value of x is: &#123;x&#125;&quot;</span>); <span class="comment">//语句</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">plus_one</span>(x: <span class="type">i32</span>) <span class="punctuation">-&gt;</span> <span class="type">i32</span> &#123;</span><br><span class="line">    x + <span class="number">1</span> <span class="comment">//表达式</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<h5 id="练习-斐波那契数列"><a class="markdownIt-Anchor" href="#练习-斐波那契数列"></a> <strong>练习-斐波那契数列</strong></h5>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="title function_ invoke__">fibonacci</span>(<span class="number">22</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">fibonacci</span>(n: <span class="type">i32</span>) <span class="punctuation">-&gt;</span> <span class="type">i32</span> &#123;</span><br><span class="line">    <span class="keyword">match</span> n &#123;</span><br><span class="line">        <span class="number">0</span> =&gt; <span class="number">0</span>,</span><br><span class="line">        <span class="number">1</span> =&gt;<span class="number">1</span>,</span><br><span class="line">        <span class="number">2</span> =&gt; <span class="number">1</span>,</span><br><span class="line">        _ =&gt; <span class="title function_ invoke__">fibonacci</span>(n-<span class="number">1</span>) + <span class="title function_ invoke__">fibonacci</span>(n-<span class="number">2</span>),</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<h3 id="注释"><a class="markdownIt-Anchor" href="#注释"></a> 注释</h3>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="comment">//这是第一行注释</span></span><br><span class="line"><span class="comment">//这是第二行注释</span></span><br><span class="line"><span class="comment">//这是第三行注释</span></span><br></pre></td></tr></table></figure>
-<h4 id="文档注释"><a class="markdownIt-Anchor" href="#文档注释"></a> 文档注释</h4>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="comment">///这是第一行注释</span></span><br><span class="line"><span class="comment">///这是第二行注释</span></span><br><span class="line"><span class="comment">///这是第三行注释</span></span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="comment">//! #这是第一行注释</span></span><br><span class="line"><span class="comment">//!</span></span><br><span class="line"><span class="comment">//! ###这是第三行注释</span></span><br></pre></td></tr></table></figure>
-<h3 id="if表达式"><a class="markdownIt-Anchor" href="#if表达式"></a> if表达式</h3>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">  <span class="keyword">let</span> <span class="variable">number</span> = <span class="number">3</span>;</span><br><span class="line">  <span class="keyword">if</span> number &lt; <span class="number">3</span> &#123;</span><br><span class="line">    printlin!(<span class="string">&quot;Number is less than 3 &quot;</span>)</span><br><span class="line">  &#125;<span class="keyword">else</span>&#123;</span><br><span class="line">     printlin!(<span class="string">&quot;Number is greater than or equal to 3 &quot;</span>)</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<h4 id="在let语句中使用if-else"><a class="markdownIt-Anchor" href="#在let语句中使用if-else"></a> 在let语句中使用if else</h4>
-<p>提示: if else的分支类型要匹配，否则会提示编译错误</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">	<span class="keyword">let</span> <span class="variable">number</span> = <span class="number">3</span>;</span><br><span class="line">	<span class="keyword">let</span> <span class="variable">result</span> = <span class="keyword">if</span> number &gt;= <span class="number">3</span> &#123; <span class="number">10</span> &#125; <span class="keyword">else</span> &#123;<span class="number">0</span>&#125;;</span><br><span class="line">	<span class="built_in">println!</span>(<span class="string">&quot;The value of number is: &#123;result&#125;&quot;</span>)</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<h3 id="loop循环"><a class="markdownIt-Anchor" href="#loop循环"></a> loop循环</h3>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="keyword">mut  </span><span class="variable">count</span> = <span class="number">0</span>;</span><br><span class="line"></span><br><span class="line">    <span class="symbol">&#x27;counting_up</span>: <span class="keyword">loop</span> &#123;</span><br><span class="line">        <span class="built_in">println!</span>(<span class="string">&quot;count = &#123;count&#125;&quot;</span>);</span><br><span class="line">        <span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">remaining</span> = <span class="number">10</span>;</span><br><span class="line"></span><br><span class="line">        <span class="keyword">loop</span>&#123;</span><br><span class="line">            <span class="built_in">println!</span>(<span class="string">&quot;remaining = &#123;remaining&#125;&quot;</span>);</span><br><span class="line">            <span class="keyword">if</span> remaining == <span class="number">9</span> &#123;</span><br><span class="line">                <span class="keyword">break</span>;</span><br><span class="line">            &#125;</span><br><span class="line"></span><br><span class="line">            <span class="keyword">if</span> count == <span class="number">2</span>&#123;</span><br><span class="line">                <span class="keyword">break</span> <span class="symbol">&#x27;counting_up</span>;</span><br><span class="line">            &#125;</span><br><span class="line">            remaining -= <span class="number">1</span>;</span><br><span class="line">        &#125;</span><br><span class="line">        count += <span class="number">1</span>;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;End count = &#123;count&#125;&quot;</span>)</span><br><span class="line"></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<h3 id="while循环"><a class="markdownIt-Anchor" href="#while循环"></a> while循环</h3>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">	<span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">number</span> = <span class="number">3</span>;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">while</span> number != <span class="number">0</span> &#123;</span><br><span class="line">        <span class="built_in">println!</span>(<span class="string">&quot;&#123;number&#125;&quot;</span>);</span><br><span class="line">        number -= <span class="number">1</span>;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;End&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<h3 id="for循环"><a class="markdownIt-Anchor" href="#for循环"></a> for循环</h3>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>()&#123;</span><br><span class="line">		<span class="keyword">let</span> <span class="variable">a</span> = [<span class="number">10</span>,<span class="number">20</span>,<span class="number">30</span>,<span class="number">40</span>,<span class="number">50</span>];</span><br><span class="line"></span><br><span class="line">    <span class="keyword">for</span> <span class="variable">element</span> <span class="keyword">in</span> a &#123;</span><br><span class="line">        <span class="built_in">println!</span>(<span class="string">&quot;the value is: &#123;element&#125;&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<h3 id="match-分支"><a class="markdownIt-Anchor" href="#match-分支"></a> match 分支</h3>
-<p>用于分支判断，类似其他语言的switch(condition){}</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">let</span> <span class="variable">guess</span>: <span class="type">u32</span> = <span class="keyword">match</span> guess.<span class="title function_ invoke__">trim</span>().<span class="title function_ invoke__">parse</span>() &#123;</span><br><span class="line">            <span class="title function_ invoke__">Ok</span>(num) =&gt; num,</span><br><span class="line">            <span class="title function_ invoke__">Err</span>(_) =&gt; <span class="keyword">continue</span>,</span><br><span class="line">        &#125;;</span><br></pre></td></tr></table></figure>
-<h3 id="const-常量"><a class="markdownIt-Anchor" href="#const-常量"></a> const 常量</h3>
-<p>常量和其他语言类似，约定大写+<code>_</code>命名</p>
-<h3 id="所有权ownership"><a class="markdownIt-Anchor" href="#所有权ownership"></a> 所有权(ownership)</h3>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>堆: 先进先出；</p>
-</li>
-<li class="lvl-2">
-<p>栈: 先进后出；</p>
-</li>
-</ul>
-<h4 id="所有权规则"><a class="markdownIt-Anchor" href="#所有权规则"></a> 所有权规则</h4>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>rust 中的每一个值都有一个 <code>owner</code>；</p>
-</li>
-<li class="lvl-2">
-<p>值在任一时刻有且只有一个<code>owner</code>；</p>
-</li>
-<li class="lvl-2">
-<p>当<code>owner</code>离开作用域，这个值将被丢弃；</p>
-</li>
-</ul>
-<h4 id="变量作用域"><a class="markdownIt-Anchor" href="#变量作用域"></a> 变量作用域</h4>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line">&#123;                      <span class="comment">// s 在这里无效，它尚未声明</span></span><br><span class="line">        <span class="keyword">let</span> <span class="variable">s</span> = <span class="string">&quot;hello&quot;</span>;   <span class="comment">// 从此处起，s 是有效的</span></span><br><span class="line">        <span class="comment">// 使用 s</span></span><br><span class="line"> &#125;                      <span class="comment">// 此作用域已结束，s 不再有效</span></span><br></pre></td></tr></table></figure>
-<h3 id="string-类型"><a class="markdownIt-Anchor" href="#string-类型"></a> String 类型</h3>
-<blockquote>
-<p>如果你在其他语言中听说过术语 <strong>浅拷贝</strong>（<em>shallow copy</em>）和 <strong>深拷贝</strong>（<em>deep copy</em>），那么拷贝指针、长度和容量而不拷贝数据可能听起来像浅拷贝。不过因为 Rust 同时使第一个变量无效了，这个操作被称为 <strong>移动</strong>（<em>move</em>），而不是叫做浅拷贝。上面的例子可以解读为 <code>s1</code> 被 <strong>移动</strong> 到了 <code>s2</code> 中。</p>
-</blockquote>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">let</span> <span class="variable">s1</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;hello&quot;</span>);</span><br><span class="line"><span class="keyword">let</span> <span class="variable">s2</span> = s1;</span><br><span class="line">  		<span class="comment">//-- value moved here</span></span><br><span class="line"><span class="built_in">println!</span>(<span class="string">&quot;&#123;s1&#125;&quot;</span>);</span><br><span class="line">				<span class="comment">//^^^^ value borrowed here after move</span></span><br></pre></td></tr></table></figure>
-<h3 id="copy类型"><a class="markdownIt-Anchor" href="#copy类型"></a> <code>Copy</code>类型</h3>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>所有整数类型，比如 <code>u32</code>。</p>
-</li>
-<li class="lvl-2">
-<p>布尔类型，<code>bool</code>，它的值是 <code>true</code> 和 <code>false</code>。</p>
-</li>
-<li class="lvl-2">
-<p>所有浮点数类型，比如 <code>f64</code>。</p>
-</li>
-<li class="lvl-2">
-<p>字符类型，<code>char</code>。</p>
-</li>
-<li class="lvl-2">
-<p>元组，当且仅当其包含的类型也都实现 <code>Copy</code> 的时候。比如，<code>(i32, i32)</code> 实现了 <code>Copy</code>，但 <code>(i32, String)</code> 就没有。</p>
-</li>
-</ul>
-<h3 id="引用references与借用"><a class="markdownIt-Anchor" href="#引用references与借用"></a> 引用（References）与借用</h3>
-<p><code>&amp;</code>语法让我们创建一个指向的引用，但并不拥有。</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">s1</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;hello&quot;</span>);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">len</span> = <span class="title function_ invoke__">calculate_length</span>(&amp;s1);</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;The length of &#x27;&#123;&#125;&#x27; is &#123;&#125;.&quot;</span>, s1, len);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">calculate_length</span>(s: &amp;<span class="type">String</span>) <span class="punctuation">-&gt;</span> <span class="type">usize</span> &#123;</span><br><span class="line">    s.<span class="title function_ invoke__">len</span>()</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><code>&amp; mut</code> 可变引用，可修改应用的值；</p>
-<p>限制:</p>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>在任意给定时间，<strong>要么</strong> 只能有一个可变引用，<strong>要么</strong> 只能有多个不可变引用。</p>
-</li>
-<li class="lvl-2">
-<p>引用必须总是有效的。</p>
-</li>
-</ul>
-<p><strong>数据竞争</strong>（<em>data race</em>）类似于竞态条件，它可由这三个行为造成：</p>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>两个或更多指针同时访问同一数据。</p>
-</li>
-<li class="lvl-2">
-<p>至少有一个指针被用来写入数据。</p>
-</li>
-<li class="lvl-2">
-<p>没有同步数据访问的机制。</p>
-</li>
-</ul>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">s1</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;hello&quot;</span>);</span><br><span class="line">    <span class="title function_ invoke__">change</span>(&amp;<span class="keyword">mut</span> s1);</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;The length of &#x27;&#123;&#125;&#x27; is &#123;&#125;.&quot;</span>, s1, s1.<span class="title function_ invoke__">len</span>());</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">change</span>(s: &amp;<span class="keyword">mut</span> <span class="type">String</span>)&#123;</span><br><span class="line">    s.<span class="title function_ invoke__">push_str</span>(<span class="string">&quot;, world!!!!&quot;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<h3 id="slice类型"><a class="markdownIt-Anchor" href="#slice类型"></a> Slice类型</h3>
-<blockquote>
-<p><em>slice</em> 允许你引用集合中一段连续的元素序列，而不用引用整个集合。slice 是一种引用，所以它没有所有权。</p>
-</blockquote>
-<p>先看一个需求：写一个函数，接受由空格分隔的字符串，返回第一个单词。如果没有找到空格，整个字符串就是一个单词，要全部返回。</p>
-<p>不用 slice 时的签名：</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">first_word</span>(s: &amp;<span class="type">String</span>) <span class="punctuation">-&gt;</span> ?</span><br></pre></td></tr></table></figure>
-<p>参数是 <code>&amp;String</code>，不需要所有权，这没问题。但返回值该是什么？没没有办法表示「字符串的一部分」。只能返回空格所在的字节下标：</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">first_word</span>(s: &amp;<span class="type">String</span>) <span class="punctuation">-&gt;</span> <span class="type">usize</span> &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">bytes</span> = s.<span class="title function_ invoke__">as_bytes</span>();</span><br><span class="line"></span><br><span class="line">    <span class="keyword">for</span> (i, &amp;item) <span class="keyword">in</span> bytes.<span class="title function_ invoke__">iter</span>().<span class="title function_ invoke__">enumerate</span>() &#123;</span><br><span class="line">        <span class="keyword">if</span> item == <span class="string">b&#x27; &#x27;</span> &#123;</span><br><span class="line">            <span class="keyword">return</span> i;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    s.<span class="title function_ invoke__">len</span>()</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><code>as_bytes</code> 把 <code>String</code> 转成字节数组，<code>iter</code> 返回迭代器，<code>enumerate</code> 把每个元素包成「下标 + 元素引用」的元组 —— 用模式解构出来，比自己算下标方便。</p>
-<p>但返回下标很别扭，调用方还得自己再切片一次。slice 直接返回「一部分」：</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">first_word</span>(s: &amp;<span class="type">str</span>) <span class="punctuation">-&gt;</span> &amp;<span class="type">str</span> &#123;</span><br><span class="line">    <span class="keyword">for</span> (i, &amp;item) <span class="keyword">in</span> s.<span class="title function_ invoke__">as_bytes</span>().<span class="title function_ invoke__">iter</span>().<span class="title function_ invoke__">enumerate</span>() &#123;</span><br><span class="line">        <span class="keyword">if</span> item == <span class="string">b&#x27; &#x27;</span> &#123;</span><br><span class="line">            <span class="keyword">return</span> &amp;s[<span class="number">0</span>..i];</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    s</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p>注意返回值的生命周期是<strong>省略</strong>的。编译器根据规则推断：</p>
-<ol>
-<li class="lvl-3">
-<p>只有一个输入生命周期参数时（<code>&amp;self</code> 除外），这个生命周期被赋给所有输出生命周期参数</p>
-</li>
-<li class="lvl-3">
-<p>方法有 <code>&amp;self</code> 时，输出生命周期等于 <code>self</code> 的生命周期</p>
-</li>
-</ol>
-<p>这里 <code>s: &amp;str</code> 有唯一输入生命周期，所以 <code>-&gt; &amp;str</code> 的生命周期就是 <code>s</code> 的。</p>
-<p>字符串切片和数组切片是同一套东西：</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">a</span> = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;a[<span class="number">1</span>..<span class="number">3</span>];   <span class="comment">// 包含 a[1] 和 a[2]，不含 a[3]</span></span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;:?&#125;&quot;</span>, slice);   <span class="comment">// [2, 3]</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p>范围语法 <code>&amp;a[1..3]</code>：</p>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p><code>..</code> 是 <code>0..</code></p>
-</li>
-<li class="lvl-2">
-<p><code>..3</code> 是 <code>0..3</code></p>
-</li>
-<li class="lvl-2">
-<p><code>1..</code> 是 <code>1..len</code></p>
-</li>
-<li class="lvl-2">
-<p><code>1..3</code> 不含右端点</p>
-</li>
-</ul>
-<p>数组切片是编译期定长且连续存储，<strong>越界会 panic</strong>：</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">a</span> = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;a[<span class="number">1</span>..<span class="number">3</span>];</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;:?&#125;&quot;</span>, slice);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">a</span> = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;a[<span class="number">1</span>..<span class="number">6</span>];   <span class="comment">// panic：range end index 6 out of range for slice of length 5</span></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;:?&#125;&quot;</span>, slice);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p>字符串切片的边界要落在字符边界上，否则 panic：</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">s</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;hello&quot;</span>);</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;s[<span class="number">0</span>..<span class="number">2</span>];   <span class="comment">// 正常</span></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;slice&#125;&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">s</span> = <span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;你好&quot;</span>);</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">slice</span> = &amp;s[<span class="number">0</span>..<span class="number">1</span>];   <span class="comment">// panic：end byte index 1 is not a char boundary</span></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;&#123;slice&#125;&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>Rust</category>
-      </categories>
-      <tags>
-        <tag>rust</tag>
       </tags>
   </entry>
   <entry>
@@ -21090,464 +21090,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </categories>
   </entry>
   <entry>
-    <title>慢车 18：十一秒</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/66cb7b9f.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>陈渡把音量旋钮拧到第三格。</p>
-<p>他把左边那根音频线拔下来，插头还带着一点温。插孔里有一层黑灰，是磁带机常年通电留下的。桌上那杯水已经放凉，杯壁贴着一圈白印。他把杯子往外挪，给空出来的桌面铺上一张维修用的硬纸板。</p>
-<p>磁带机里先出来一段底噪。</p>
-<p>嘶……嘶……</p>
-<p>硬纸板是装电容的包装盒，印着「2200 微法／耐压 25V」。中间一道折痕把字断成两截。</p>
-<p>他看着转盘上的数字。计数器跳到七。</p>
-<p>他把速度降下来，按住暂停键，把录音笔推到一边。那十一秒已经被他拷进小录音笔，来回听了四十七遍。</p>
-<p>磁带机后面还接着一条线。线的外皮已经发硬，靠近接口的地方裂开一条缝，铜丝没有露出来。陈渡用指甲拨了拨，按回原位，再用黑胶布缠了两圈。</p>
-<p>前七遍，他只听见底噪。</p>
-<p>第八遍，他听见了远处的风。</p>
-<p>陈渡把磁带机推到桌角，腾出一块地方放工具。螺丝刀、尖嘴钳、镊子，三样东西按大小排开。刀柄上有一道旧裂口，握胶松了一圈，他用胶布缠了两道。</p>
-<p>胶布边沿起毛。他从抽屉里剪下一小截，贴在上面。</p>
-<p>第九遍，风下面有金属门碰撞的声音。</p>
-<p>第十遍，底噪右边多了一道很轻的哼声。</p>
-<p>电脑音箱里的女声又循环了一遍。</p>
-<p>第十一遍，他把录音笔的波形放大。</p>
-<p>那道声音从第八秒开始，到了第十一秒断开。</p>
-<p>升上去。</p>
-<p>十二赫兹。</p>
-<p>不，不止。</p>
-<p>落下来。</p>
-<p>陈渡把采样率降到四万八千赫兹，又升回去。</p>
-<p>楼上又响了一下。不是水管，是椅子腿拖过地面。他抬头看了一眼天花板，没动。</p>
-<p>那道哼声有两种波形。</p>
-<p>陈渡把声音关掉，只留波形。屏幕上的横线很细，像桌缝里的一根灰。他把时间轴拉回第七秒，在起点处标了一个红点。第十秒再标一个。两点之间的距离，鼠标读数是两点九九秒。</p>
-<p>一道平，像一根拉直的线。</p>
-<p>陈渡拉开磁带机底部的抽屉。抽屉里没有备用磁带，只有一本巴掌大的硬皮记录本，封面被螺丝刀划出几道白印。他把本子倒过来抖了两下，一枚生锈的垫片落进工具盒。</p>
-<p>另一道在下面，细，跟着第一道走。</p>
-<p>他打开采样信息。</p>
-<p>他把机器上的磁带倒回去，重新播放。</p>
-<p>第十一秒。</p>
-<p>四万八千赫兹。</p>
-<p>他把音量推上去。</p>
-<p>第一道声音从右边进来。</p>
-<p>单声道。</p>
-<p>手机屏幕还亮着。沈未没有再发消息。</p>
-<p>第二个声音在下面，低了六分贝左右。</p>
-<p>不是空白。</p>
-<p>十六位。</p>
-<p>他把耳机摘下来，换成录音笔的小喇叭。</p>
-<p>还是那两下。</p>
-<p>不是磁带机的原生规格。录音笔把磁带线路的信号转成了数字，又被采样、量化。那两点起伏经过一次转换，可能被削平，也可能被挤到了原来的频率下面。</p>
-<p>一声女声。</p>
-<p>再一声男声。</p>
-<p>他把处理软件关掉。</p>
-<p>男声更轻。</p>
-<p>陈渡把磁带机停了。</p>
-<p>他重新打开波形，把低切关掉。那两秒被女声压着，峰值贴在底线上，贴着铁皮背面那道旧划痕的走向。他把音量降下来，给磁带倒到第七秒，自己数着拍子。</p>
-<p>原始文件重新打开。</p>
-<p>屋里只剩转盘停住后的余响。</p>
-<p>他看了一眼桌面。那本记事本摊在左边，纸页上有折痕。右边是录音笔、耳机、螺丝刀和一只拆开的磁带机后盖。</p>
-<p>波形还在。</p>
-<p>他把磁带倒到零。</p>
-<p>重新播放。</p>
-<p>他翻到第四十七行。</p>
-<p>他把频率轴从二十赫兹拉到二十千赫兹。那两点几乎贴着横线，像沉在河底的沙。只要把增益往上推，它们就会出来。可增益每加三格，女声的底噪也跟着抬起来。</p>
-<p>这一次，他没有从头听。</p>
-<p>他等到第七秒，把录音笔的录音键按下去，又用另一根线接进磁带机的耳机孔。</p>
-<p>陈渡在界面上加了三个标记。</p>
-<p>四十三赫兹。</p>
-<p>一，二，三。</p>
-<p>七十八赫兹。</p>
-<p>「08.0」。</p>
-<p>他把波形放大到最大。</p>
-<p>那道女声在中间。</p>
-<p>「10.0」。</p>
-<p>那道男声在下面。</p>
-<p>他听第二遍。</p>
-<p>「11.0」。</p>
-<p>还是。</p>
-<p>第三遍。</p>
-<p>他把这三个数字写在硬纸板背面，又在「10.0」旁边画了一条短线。</p>
-<p>第八秒，女声进来。</p>
-<p>他把耳机戴上，把音量旋到第四格。</p>
-<p>底噪里，两个声音叠在一起。</p>
-<p>画完，他捏住铅笔，笔尖在纸面上停了两秒。</p>
-<p>叠音，是两段声音共用一条磁带，录在同一时间。磁带只能沿着一条轨迹走，后来的声音会盖住前面的声音。但盖住不等于抹掉。</p>
-<p>如果把频率分开，弱的还在。</p>
-<p>楼上的水管响了一声。</p>
-<p>陈渡把录音笔放在桌角，拆开后盖。</p>
-<p>里面的接口板很窄，左边是话筒输入，右边是磁带线路。他拿出一根细铜线，刮掉绝缘层，接上其中一个针脚。</p>
-<p>陈渡抬头看天花板。</p>
-<p>那一页记着更换元件的参数：日期，接线位置，阻值，还有一句没写完的话。「她哼的那句」下面压着半截被磁带标签盖住的纸边。陈渡用镊子挑开标签，露出下面一行小字：「07:12，跟不上。」</p>
-<p>「原声。」</p>
-<p>他对着空房间说了一声。</p>
-<p>他没跟着哼。</p>
-<p>水声持续了四秒，停了。随后，隔壁房间有人推椅子。椅脚擦过地面，声音穿过墙，又薄了一层。</p>
-<p>录音笔的红色指示灯亮着。</p>
-<p>他没有再说话，只把磁带机重新启动。</p>
-<p>他把铅笔放下，给「08—10_沈未.wav」单独建了一个文件夹。</p>
-<p>磁带转起来。</p>
-<p>女声先出现。</p>
-<p>文件夹命名后，屏幕上出现三个名称。</p>
-<p>男声贴着它的下沿。</p>
-<p>陈渡把磁带机的录音旋钮压下。</p>
-<p>「08—10_沈未」。</p>
-<p>第一次录音。</p>
-<p>第十秒，男声跟进来。</p>
-<p>他按停止，把录音笔接到电脑上。文件只有八秒。</p>
-<p>「10—11」。</p>
-<p>「再录。」</p>
-<p>第二次，他把磁带倒回七秒。</p>
-<p>「10—11_男声_提取」。</p>
-<p>这次录了九秒。</p>
-<p>打开文件，只剩底噪。</p>
-<p>他看着这三个名字，把第三个文件夹里的文件拖进第二个。提示框弹出，问是否保留原文件。</p>
-<p>陈渡盯着屏幕，把指针拖到波形最下面。</p>
-<p>两点之间，有一道几乎贴着横线的起伏。</p>
-<p>他点了「否」。</p>
-<p>第十二秒，磁带到头，转盘空转，发出连续的底噪。</p>
-<p>他把标签撕开。标签背面粘着一小段透明胶，胶上粘着半截黑色磁带。磁带边缘有剪口，编号只剩「B-1」。他把那截带子对着灯照，里面没有白色带基，只剩一层棕色氧化物。</p>
-<p>他把音量推到最大。</p>
-<p>耳机里传来一声很短的男声。</p>
-<p>删除完成后，第二个文件夹空了。</p>
-<p>很轻。</p>
-<p>像有人在门后清嗓子。</p>
-<p>陈渡又按了一次撤销。</p>
-<p>他把这一段截出来，另存为「7—9」。</p>
-<p>然后继续。</p>
-<p>文件回到原处。</p>
-<p>第十秒，男声出现。</p>
-<p>第十一秒，声音断掉。</p>
-<p>陈渡按下停止，重新倒带。倒到一半，他又停住，把耳机摘下一边，贴近磁带机外壳。外壳里有一层薄薄的灰，靠近变压器的地方带着焊锡受热后的味道。</p>
-<p>他重新把提取文件放进去，给文件夹命名为「2009.4.17」。</p>
-<p>第二段文件保存为「10—11」。</p>
-<p>两个文件。</p>
-<p>再点开属性。</p>
-<p>一个九秒。</p>
-<p>一个一秒。</p>
-<p>创建时间被系统写成今天。</p>
-<p>陈渡把「7—9」打开，把低频提升三格。</p>
-<p>耳机里的女声变粗，男声被推到前面。</p>
-<p>他看了一会儿，在旁边新建一个文本文件，把内容改回二〇〇九年四月十七日。</p>
-<p>那是沈未。</p>
-<p>他拿起棉签，擦过磁头。</p>
-<p>她在哼一句没有词的歌。</p>
-<p>保存。</p>
-<p>调子很短，升上去，又落下来。</p>
-<p>他拿出那盘贴着「2009.4.17」的空白磁带，放在旁边。两盘带子的直径差一毫米，轮毂缺口却相同。他把螺丝刀插进磁带机侧面的检修孔，拨开一只卡扣。里面掉出一片薄薄的塑料片，上面刻着「B-17」，旁边还留着一道胶痕。</p>
-<p>男声在第三拍跟了进去。</p>
-<p>桌角的粉笔滚了一下，碰到「男：2秒。被盖住。」那行字，停在数字「二」旁边。</p>
-<p>低一点。</p>
-<p>慢半拍。</p>
-<p>陈渡伸手把粉笔捡起来。</p>
-<p>然后停住。</p>
-<p>陈渡摘下耳机。</p>
-<p>粉笔头已经磨得很圆。他拿小刀削掉两毫米，放在磁带机旁。</p>
-<p>棉签头上有一小片褐色氧化物。</p>
-<p>他记得那是 2009 年。</p>
-<p>殡仪馆的储物间只有六平方米，靠墙三排铁架，中间摆一张木桌。机器架在桌上，电源线从墙上的插线板拉下来。沈未在隔壁。</p>
-<p>桌上的电话又响了一声。</p>
-<p>那天她值夜班。</p>
-<p>陈渡把磁带机带来，试一段新的拾音线。线接好后，机器能录下门外的脚步，却录不下他站在话筒前的哼声。</p>
-<p>不是沈未。</p>
-<p>他当时以为线路坏了。</p>
-<p>后来他把线拆下来，换了一个电容，又测了一遍。</p>
-<p>是自动售货机掉货的提示音。每周二晚上，楼下那台机器都会误触一次。陈渡没去管。</p>
-<p>沈未在隔壁哼歌。</p>
-<p>那是他第一次听见她哼。</p>
-<p>他没有立刻擦第二下。他把磁头盖重新扣好，倒回七秒，按下播放。第十秒，男声还在。他把棉签放在桌边，签头朝外。</p>
-<p>他把磁带机的带速从正常拨到慢放。</p>
-<p>他站在桌边，没有出声。</p>
-<p>她的声音穿过储物间的薄墙，落进磁带机。</p>
-<p>计数器一格一格往后退。</p>
-<p>然后他跟着哼了一句。</p>
-<p>只哼了半拍。</p>
-<p>他用镊子夹出塑料片，和那截磁带并排放在桌面上。塑料片背面粘着一点褐色纤维，长度不到一厘米。</p>
-<p>第十一秒的尾音被拉长。</p>
-<p>后面的声音留在磁带里，他自己当时没有听出来。</p>
-<p>陈渡把两个文件拖进同一轨。</p>
-<p>耳机里先是一阵很细的摩擦声。拖到第四秒时，尾音裂成两层：一层往上走，另一层留在下面。</p>
-<p>左边是「7—9」，右边是「10—11」。</p>
-<p>这次，沈未发来一张图片。</p>
-<p>波形叠在一起。</p>
-<p>陈渡按下停止，把播放键改成逐帧。</p>
-<p>女声从第八秒进入，男声从第十秒进入。</p>
-<p>他用音量旋钮一格一格地降。</p>
-<p>画面停在第十一秒。</p>
-<p>女声先下去。</p>
-<p>男声还在。</p>
-<p>他往前退一帧。</p>
-<p>他再降。</p>
-<p>男声也沉到边缘。</p>
-<p>男声的波形只露出半个峰。</p>
-<p>图片拍得很近，只有一只手和一块黑色封皮。封皮上的字被手掌遮住，只露出一个「B」和半个「1」。下方压着一张白纸，纸上有一栏表头，姓名、日期、材料编号，后面的格线被折痕截断。</p>
-<p>他把旋钮拧到底。</p>
-<p>只剩电流声。</p>
-<p>再退一帧。</p>
-<p>再拧回一格。</p>
-<p>男声重新出现。</p>
-<p>只剩底噪。</p>
-<p>陈渡把文件拉回起点，按空格键。</p>
-<p>磁带机里传出当年的底噪。</p>
-<p>他把这半帧复制出来，放大。</p>
-<p>陈渡打开手机里沈未发来的照片，把亮度调高。照片上的黑色记事本旁边有一支圆珠笔，笔帽有咬痕。桌面右下角的钢制包角上，留着一小片褐色纸屑。</p>
-<p>门外的脚步，远处水管里的水声，沈未在隔壁哼歌。</p>
-<p>他的声音在那下面。</p>
-<p>陈渡点开放大。</p>
-<p>两个频率标出来。</p>
-<p>不是空白。</p>
-<p>被盖住了。</p>
-<p>二百八十七赫兹。</p>
-<p>他把耳机摘下来，盯着屏幕上的波形。</p>
-<p>波形最下面那一条，几乎与横线重合。</p>
-<p>三百一十三赫兹。</p>
-<p>如果只听混音，听不见。</p>
-<p>如果只看磁带轨，也会以为那里没有东西。</p>
-<p>差二十六赫兹。</p>
-<p>但它在。</p>
-<p>纸张边缘有一块深色水渍。沈未的手指甲很短，无名指侧面沾着一点蓝墨水。</p>
-<p>他打开频谱。</p>
-<p>陈渡把机器的带速恢复。磁带退到第七秒，他重新播放。第十秒，男声进来。第十一秒，断开。</p>
-<p>峰值挤在女声的下方，集中在二百八十到三百二十赫兹之间。男声不在原来的位置。</p>
-<p>是被女声压下去的。</p>
-<p>他摘下一边耳机，把耳朵贴近机器外壳。</p>
-<p>陈渡把时间轴放大。</p>
-<p>第十秒，男声只有两个起伏。</p>
-<p>外壳里有磁头、放大器和供电变压器。声音经过线圈，再进入磁带。那两秒不可能由线路凭空长出来，除非当时就有一道电流被写进去。</p>
-<p>第十一秒，只剩一声很短的尾音。</p>
-<p>他用粉笔在桌角写：</p>
-<p>如果是底噪，频谱会散。</p>
-<p>他回：「拍全。」</p>
-<p>他把照片缩小，又放大。纸屑的位置和长度，与桌上的塑料片背面那点纤维相近。</p>
-<p>「男：2秒。被盖住。」</p>
-<p>写完，他把粉笔横放在数字旁边。</p>
-<p>如果是机械震动，峰值会跟着转盘周期重复。</p>
-<p>窗外的货车经过，车轮压过接缝，声音从窗框传进来。</p>
-<p>陈渡没有关窗。</p>
-<p>三百一十三赫兹没有重复。</p>
-<p>他把录音笔音量旋钮拧到第一格，重新听了一遍。</p>
-<p>这次，他把女声关掉。</p>
-<p>它只出现在第十秒。</p>
-<p>房间里只剩底噪。</p>
-<p>第八秒开始，男声单独浮出来。</p>
-<p>过了十几秒，图片撤回。</p>
-<p>陈渡打开磁带机的检修孔。里面没有别的拾音设备，只有原装磁头、改过的线路板和一个贴着黄色胶布的旧元件。胶布边缘写着「2K2」。</p>
-<p>很近。</p>
-<p>像他就站在磁带机旁边。</p>
-<p>他把灯凑近。</p>
-<p>第十一秒，那声音落下去。</p>
-<p>陈渡按下停止键。</p>
-<p>元件的一脚已经弯了。</p>
-<p>他又听第二遍。</p>
-<p>男声还是在那里。</p>
-<p>陈渡用镊子把它扶正，没有碰线路上的其他部分。</p>
-<p>第一遍，他以为听错了。</p>
-<p>沈未发来一句：「不能拍。」</p>
-<p>第二遍，他把波形和频谱同时打开。</p>
-<p>这时，手机屏幕又亮起来。</p>
-<p>频谱上有一段清楚的窄带，中心在三百一十赫兹。声音很弱，峰值比底噪高出十一个分贝。</p>
-<p>陈渡打开录音软件，把「08—10_沈未.wav」拖进时间轴。第十秒，沈未的哼声落下；他在第十秒前加了半拍空白，又把频率拉低。男声的位置只剩一段窄窄的起伏，和那截磁带的长度对不上。</p>
-<p>不是没有。</p>
-<p>沈未发了一张照片。</p>
-<p>是低。</p>
-<p>陈渡坐了一会儿，把电脑屏幕往自己这边拉。</p>
-<p>照片里是一本黑色记事本。封皮右下角磨起一块，露出里面的纸页。她只拍到桌面，照片边缘有半只白手套。</p>
-<p>桌角那本记事本被带得翻开一页。</p>
-<p>他看见自己的字。</p>
-<p>没有正文。</p>
-<p>陈渡把手机扣在桌上，拿起螺丝刀，把磁带机后盖上那颗一字螺丝重新拧了一遍。刀口已经磨亮，螺丝头多出一道竖向划痕。他用指甲刮了刮划痕，刮不掉。</p>
-<p>「录不进自己的声音，先看磁头。」</p>
-<p>下面是一行日期。</p>
-<p>陈渡放大图片。</p>
-<p>2009 年 4 月 17 日。</p>
-<p>那行字很淡，墨水已经洇开。</p>
-<p>白手套旁边放着一支圆珠笔，笔帽咬痕深浅不一。桌面右下角露出殡仪馆工作台的钢制包角。</p>
-<p>他翻回前面。</p>
-<p>那一页是殡仪馆的工作安排。沈未写得很整齐。日期、姓名、房间、处理时间，一行一行排下去。</p>
-<p>他截了图，退出相册。</p>
-<p>旁边没有人说话。</p>
-<p>陈渡盯着那页看了很久。</p>
-<p>他打开抽屉，找到一张旧收据。收据背面印着一家设备行的电话，号码中间缺了两位。他把它压在手机下面，没有拨。</p>
-<p>「照片里是当天那本？」</p>
-<p>他记得那天沈未就在隔壁。</p>
-<p>他记得她哼过一句。</p>
-<p>发送。</p>
-<p>他没有听她哼完。</p>
-<p>他也没有告诉她，机器录下了。</p>
-<p>他换了一盘磁带。按下播放，倒数到七秒。男声从耳机里出来时，磁带机右侧的灯闪了一下。</p>
-<p>沈未回：</p>
-<p>他把记事本合上。</p>
-<p>桌上的小录音笔跳到「00:00」。</p>
-<p>「本子还在，但不在我这里。」</p>
-<p>陈渡没有立刻再放。</p>
-<p>磁带机继续走带。转盘每转一圈，窗上的指示点便跳一下。</p>
-<p>他拿起那台苏式磁带机，把后盖重新扣好。四颗螺丝，三颗十字，一颗一字。那颗一字螺丝的刀口已经被他磨过，边缘发亮。</p>
-<p>陈渡看着这句话，手指停在屏幕上方。</p>
-<p>他用手动螺丝刀拧紧。</p>
-<p>一圈。</p>
-<p>「在哪？」</p>
-<p>两圈。</p>
-<p>第三圈时，螺丝滑了一下。</p>
-<p>这一次，回复隔了四十多秒。</p>
-<p>他停住，把刀口重新压进槽里。</p>
-<p>然后继续。</p>
-<p>「家属接待处把它当旧登记本用了。夹在待补材料里，编号 B-17。」</p>
-<p>沈未发来第三条消息：</p>
-<p>机器放回桌中央。</p>
-<p>他打开电源。</p>
-<p>陈渡记下编号。</p>
-<p>指示灯亮着。</p>
-<p>转盘没有转动。</p>
-<p>沈未又发来一句：</p>
-<p>陈渡把磁带装上，按下播放。</p>
-<p>底噪起来。</p>
-<p>「要开箱单才能查。」</p>
-<p>陈渡把录音笔贴近磁带机后盖，沿着外壳摸到一块凸起的塑料。抠开后盖，里面夹着一张折叠的纸。纸上是他的字，只有一行：</p>
-<p>他等数字跳到七。</p>
-<p>耳机里的女声出现。</p>
-<p>「登记表上是沈九斤。」</p>
-<p>他打字。</p>
-<p>他把音量推到第三格。</p>
-<p>男声在下面。</p>
-<p>「先查位置。」</p>
-<p>两次。</p>
-<p>都是两次。</p>
-<p>「不急。」</p>
-<p>陈渡把耳机摘下，放到桌上。</p>
-<p>他打开抽屉，找出一盘空白磁带。标签上写着「2009.4.17」。</p>
-<p>陈渡把手机放下，看向那盘贴有「2009.4.17」的空白磁带。</p>
-<p>标签已经发黄，边缘卷起来。</p>
-<p>陈渡看着那四个字，拇指停在屏幕上方。</p>
-<p>这是当年那盘磁带的编号。</p>
-<p>标签边缘卷起，露出下面一层旧标签。旧标签上有一道压痕，像有人写过一串号码，后来用透明胶盖住。</p>
-<p>他把空白盘放在机器旁边，没有装。</p>
-<p>手机在桌上亮了一下。</p>
-<p>他用指甲抠开透明胶的一角。</p>
-<p>陈渡看了一眼。</p>
-<p>沈未发来消息。</p>
-<p>底下露出「B-17」。</p>
-<p>「机器还在响？」</p>
-<p>他打字。</p>
-<p>三个字符。</p>
-<p>他没有问沈未。</p>
-<p>「她哼的那句：升上去。落下来。第二遍没跟。」</p>
-<p>「在。」</p>
-<p>停了几秒，又删掉。</p>
-<p>后面还有两个被磨掉的数字。</p>
-<p>重新打。</p>
-<p>「找到两秒。」</p>
-<p>陈渡把标签完全揭开。胶纸粘住纸面，撕开时带下一层纤维。</p>
-<p>发送。</p>
-<p>沈未没有马上回。</p>
-<p>底下是周隼的字。</p>
-<p>陈渡把磁带停在七秒的位置，又播放了一遍。</p>
-<p>第三个词打完时，手机震了一下。</p>
-<p>他先点开周隼的号码，听筒里传来两声空响，随后被挂断。再打，仍是忙音。</p>
-<p>「已回」。</p>
-<p>「什么两秒？」</p>
-<p>他打字。</p>
-<p>后面画了一道横线。</p>
-<p>「2009 年那两秒。」</p>
-<p>消息发出去后，他把手机扣在桌上。</p>
-<p>陈渡把磁带机后盖上的四颗螺丝重新检查了一遍。三颗十字螺丝没有滑痕。那颗一字螺丝的刀口被他磨过，边缘发亮，螺丝头多出一道竖向划痕。</p>
-<p>屏幕朝下。</p>
-<p>房间里只剩磁带机的底噪。</p>
-<p>不是今天留下的。</p>
-<p>过了十几秒，手机又震。</p>
-<p>桌上的磁带倒回七秒。</p>
-<p>陈渡翻过来。</p>
-<p>他把螺丝刀贴在划痕上，比了比角度。</p>
-<p>沈未说：「我那天哼的是哪一句？」</p>
-<p>他把纸条压到硬纸板下，又拿起那截「B-1」磁带，放到转盘上。带子转了半圈，计数器没有动。磁头落下，里面只有一声很轻的咔响。</p>
-<p>他没有回。</p>
-<p>门外过了一辆电动车。灯光从门缝扫进来，桌面上多了一条白线，很快退掉。</p>
-<p>他把录音倒到七秒，戴上耳机，等到女声出现。</p>
-<p>一句。</p>
-<p>陈渡打开手机通讯录，找到周隼的号码。</p>
-<p>升上去。</p>
-<p>落下来。</p>
-<p>号码下面，最后一次通话时间是四个月前。</p>
-<p>他播放到第十秒，把音量拧到第二格。男声在耳机里贴着女声的下方浮出来，短，闷，像隔着一层铁皮。</p>
-<p>他打字。</p>
-<p>「这句。」</p>
-<p>他按了拨号。</p>
-<p>停了停。</p>
-<p>「你哼了另一句。」</p>
-<p>听音响了两声，被按掉。</p>
-<p>发送。</p>
-<p>这次沈未回得很快。</p>
-<p>陈渡没有再拨。他点开短信，输入：</p>
-<p>「我不记得。」</p>
-<p>陈渡把手机放下。</p>
-<p>陈渡拿起铅笔，在硬纸板背面写下：</p>
-<p>「B-17 是哪本？」</p>
-<p>他盯着那行字。</p>
-<p>她不记得。</p>
-<p>发送。</p>
-<p>她记得那天有人在隔壁试机器。</p>
-<p>记得门外有人走过。</p>
-<p>陈渡拿起铅笔，在硬纸板背面添了一行：「B-1，与B-17不是同一盘。」</p>
-<p>屏幕上出现转圈标志。</p>
-<p>记得储物间的灯泡接触不良。</p>
-<p>不记得自己哼过一句。</p>
-<p>五秒后，沈未发来一条新消息。</p>
-<p>陈渡又听了一遍。</p>
-<p>「沈九斤——B-17。」</p>
-<p>男声在第十秒进来。</p>
-<p>「开箱单上写的不是编号。是人名。」</p>
-<p>低六分贝。</p>
-<p>他的手指停在播放键上，没有按下去。</p>
-<p>陈渡把手机横放在硬纸板旁。</p>
-<p>他想起自己当时站在话筒后面。</p>
-<p>没有唱。</p>
-<p>「谁？」</p>
-<p>只是跟着沈未的调子出了半声。</p>
-<p>那半声被录进去了。</p>
-<p>沈未没有立刻回答。</p>
-<p>写完，他又在下面添了一行：</p>
-<p>不是后来改机器以后。</p>
-<p>不是空白。</p>
-<p>阁楼上的钟响了一下。二十一点十五分。</p>
-<p>不是没有。</p>
-<p>陈渡把耳机重新戴上，把「10—11」文件拖到播放器。</p>
-<p>白手套的照片还停在手机里。陈渡把它关掉，重新打开，把亮度调到最低。</p>
-<p>这一次，他把频段的低切打开。</p>
-<p>两百六十赫兹。</p>
-<p>硬纸板背面，那三个标记还在。</p>
-<p>他将纸条翻到背面，纸角露出一个被裁掉一半的日期。剩下的数字是「04.17」。</p>
-<p>再听。</p>
-<p>男声清楚了一些。</p>
-<p>「1998.4.11。」</p>
-<p>「08.0」。</p>
-<p>他又关掉低切，把增益降低两格。</p>
-<p>男声还在。</p>
-<p>「10.0」。</p>
-<p>最后，他把原文件和处理后的文件同时播放。</p>
-<p>一边是底噪下的两点起伏。</p>
-<p>「11.0」。</p>
-<p>一边是被提起来以后露出的两个音节。</p>
-<p>陈渡没有唱。</p>
-<p>他拿起铅笔，在「11.0」后面添了半行字：</p>
-<p>他只在耳机里听。</p>
-<p>他看了看，把铅笔横放在两行字之间。</p>
-<p>第二遍。</p>
-<p>「B-17——」</p>
-<p>第三遍。</p>
-<p>两秒。</p>
-<p>后面的名字还空着。</p>
-<p>他将处理后的文件命名：</p>
-<p>「10—11_男声_提取.wav」</p>
-<p>又给另一段命名：</p>
-<p>「08—10_沈未.wav」</p>
-<p>文件名上的字打完，他把鼠标停在保存键上。</p>
-<p>窗外又一辆货车经过。</p>
-<p>车轮压过接缝。</p>
-<p>一下。</p>
-<p>两下。</p>
-<p>第三下时，电脑右下角的时钟跳到二十一点十四分。</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>小说·慢车</category>
-      </categories>
-  </entry>
-  <entry>
     <title>慢车 17：那年我十九</title>
     <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/cf841ded.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>电话那头响了十一秒。</p>
@@ -22132,6 +21674,464 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
 <p>是一个陌生号码。</p>
 <p>短信只有一行：</p>
 <p>「十二台不在厂里。问一个人：郑霖。」</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>小说·慢车</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>慢车 18：十一秒</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/66cb7b9f.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>陈渡把音量旋钮拧到第三格。</p>
+<p>他把左边那根音频线拔下来，插头还带着一点温。插孔里有一层黑灰，是磁带机常年通电留下的。桌上那杯水已经放凉，杯壁贴着一圈白印。他把杯子往外挪，给空出来的桌面铺上一张维修用的硬纸板。</p>
+<p>磁带机里先出来一段底噪。</p>
+<p>嘶……嘶……</p>
+<p>硬纸板是装电容的包装盒，印着「2200 微法／耐压 25V」。中间一道折痕把字断成两截。</p>
+<p>他看着转盘上的数字。计数器跳到七。</p>
+<p>他把速度降下来，按住暂停键，把录音笔推到一边。那十一秒已经被他拷进小录音笔，来回听了四十七遍。</p>
+<p>磁带机后面还接着一条线。线的外皮已经发硬，靠近接口的地方裂开一条缝，铜丝没有露出来。陈渡用指甲拨了拨，按回原位，再用黑胶布缠了两圈。</p>
+<p>前七遍，他只听见底噪。</p>
+<p>第八遍，他听见了远处的风。</p>
+<p>陈渡把磁带机推到桌角，腾出一块地方放工具。螺丝刀、尖嘴钳、镊子，三样东西按大小排开。刀柄上有一道旧裂口，握胶松了一圈，他用胶布缠了两道。</p>
+<p>胶布边沿起毛。他从抽屉里剪下一小截，贴在上面。</p>
+<p>第九遍，风下面有金属门碰撞的声音。</p>
+<p>第十遍，底噪右边多了一道很轻的哼声。</p>
+<p>电脑音箱里的女声又循环了一遍。</p>
+<p>第十一遍，他把录音笔的波形放大。</p>
+<p>那道声音从第八秒开始，到了第十一秒断开。</p>
+<p>升上去。</p>
+<p>十二赫兹。</p>
+<p>不，不止。</p>
+<p>落下来。</p>
+<p>陈渡把采样率降到四万八千赫兹，又升回去。</p>
+<p>楼上又响了一下。不是水管，是椅子腿拖过地面。他抬头看了一眼天花板，没动。</p>
+<p>那道哼声有两种波形。</p>
+<p>陈渡把声音关掉，只留波形。屏幕上的横线很细，像桌缝里的一根灰。他把时间轴拉回第七秒，在起点处标了一个红点。第十秒再标一个。两点之间的距离，鼠标读数是两点九九秒。</p>
+<p>一道平，像一根拉直的线。</p>
+<p>陈渡拉开磁带机底部的抽屉。抽屉里没有备用磁带，只有一本巴掌大的硬皮记录本，封面被螺丝刀划出几道白印。他把本子倒过来抖了两下，一枚生锈的垫片落进工具盒。</p>
+<p>另一道在下面，细，跟着第一道走。</p>
+<p>他打开采样信息。</p>
+<p>他把机器上的磁带倒回去，重新播放。</p>
+<p>第十一秒。</p>
+<p>四万八千赫兹。</p>
+<p>他把音量推上去。</p>
+<p>第一道声音从右边进来。</p>
+<p>单声道。</p>
+<p>手机屏幕还亮着。沈未没有再发消息。</p>
+<p>第二个声音在下面，低了六分贝左右。</p>
+<p>不是空白。</p>
+<p>十六位。</p>
+<p>他把耳机摘下来，换成录音笔的小喇叭。</p>
+<p>还是那两下。</p>
+<p>不是磁带机的原生规格。录音笔把磁带线路的信号转成了数字，又被采样、量化。那两点起伏经过一次转换，可能被削平，也可能被挤到了原来的频率下面。</p>
+<p>一声女声。</p>
+<p>再一声男声。</p>
+<p>他把处理软件关掉。</p>
+<p>男声更轻。</p>
+<p>陈渡把磁带机停了。</p>
+<p>他重新打开波形，把低切关掉。那两秒被女声压着，峰值贴在底线上，贴着铁皮背面那道旧划痕的走向。他把音量降下来，给磁带倒到第七秒，自己数着拍子。</p>
+<p>原始文件重新打开。</p>
+<p>屋里只剩转盘停住后的余响。</p>
+<p>他看了一眼桌面。那本记事本摊在左边，纸页上有折痕。右边是录音笔、耳机、螺丝刀和一只拆开的磁带机后盖。</p>
+<p>波形还在。</p>
+<p>他把磁带倒到零。</p>
+<p>重新播放。</p>
+<p>他翻到第四十七行。</p>
+<p>他把频率轴从二十赫兹拉到二十千赫兹。那两点几乎贴着横线，像沉在河底的沙。只要把增益往上推，它们就会出来。可增益每加三格，女声的底噪也跟着抬起来。</p>
+<p>这一次，他没有从头听。</p>
+<p>他等到第七秒，把录音笔的录音键按下去，又用另一根线接进磁带机的耳机孔。</p>
+<p>陈渡在界面上加了三个标记。</p>
+<p>四十三赫兹。</p>
+<p>一，二，三。</p>
+<p>七十八赫兹。</p>
+<p>「08.0」。</p>
+<p>他把波形放大到最大。</p>
+<p>那道女声在中间。</p>
+<p>「10.0」。</p>
+<p>那道男声在下面。</p>
+<p>他听第二遍。</p>
+<p>「11.0」。</p>
+<p>还是。</p>
+<p>第三遍。</p>
+<p>他把这三个数字写在硬纸板背面，又在「10.0」旁边画了一条短线。</p>
+<p>第八秒，女声进来。</p>
+<p>他把耳机戴上，把音量旋到第四格。</p>
+<p>底噪里，两个声音叠在一起。</p>
+<p>画完，他捏住铅笔，笔尖在纸面上停了两秒。</p>
+<p>叠音，是两段声音共用一条磁带，录在同一时间。磁带只能沿着一条轨迹走，后来的声音会盖住前面的声音。但盖住不等于抹掉。</p>
+<p>如果把频率分开，弱的还在。</p>
+<p>楼上的水管响了一声。</p>
+<p>陈渡把录音笔放在桌角，拆开后盖。</p>
+<p>里面的接口板很窄，左边是话筒输入，右边是磁带线路。他拿出一根细铜线，刮掉绝缘层，接上其中一个针脚。</p>
+<p>陈渡抬头看天花板。</p>
+<p>那一页记着更换元件的参数：日期，接线位置，阻值，还有一句没写完的话。「她哼的那句」下面压着半截被磁带标签盖住的纸边。陈渡用镊子挑开标签，露出下面一行小字：「07:12，跟不上。」</p>
+<p>「原声。」</p>
+<p>他对着空房间说了一声。</p>
+<p>他没跟着哼。</p>
+<p>水声持续了四秒，停了。随后，隔壁房间有人推椅子。椅脚擦过地面，声音穿过墙，又薄了一层。</p>
+<p>录音笔的红色指示灯亮着。</p>
+<p>他没有再说话，只把磁带机重新启动。</p>
+<p>他把铅笔放下，给「08—10_沈未.wav」单独建了一个文件夹。</p>
+<p>磁带转起来。</p>
+<p>女声先出现。</p>
+<p>文件夹命名后，屏幕上出现三个名称。</p>
+<p>男声贴着它的下沿。</p>
+<p>陈渡把磁带机的录音旋钮压下。</p>
+<p>「08—10_沈未」。</p>
+<p>第一次录音。</p>
+<p>第十秒，男声跟进来。</p>
+<p>他按停止，把录音笔接到电脑上。文件只有八秒。</p>
+<p>「10—11」。</p>
+<p>「再录。」</p>
+<p>第二次，他把磁带倒回七秒。</p>
+<p>「10—11_男声_提取」。</p>
+<p>这次录了九秒。</p>
+<p>打开文件，只剩底噪。</p>
+<p>他看着这三个名字，把第三个文件夹里的文件拖进第二个。提示框弹出，问是否保留原文件。</p>
+<p>陈渡盯着屏幕，把指针拖到波形最下面。</p>
+<p>两点之间，有一道几乎贴着横线的起伏。</p>
+<p>他点了「否」。</p>
+<p>第十二秒，磁带到头，转盘空转，发出连续的底噪。</p>
+<p>他把标签撕开。标签背面粘着一小段透明胶，胶上粘着半截黑色磁带。磁带边缘有剪口，编号只剩「B-1」。他把那截带子对着灯照，里面没有白色带基，只剩一层棕色氧化物。</p>
+<p>他把音量推到最大。</p>
+<p>耳机里传来一声很短的男声。</p>
+<p>删除完成后，第二个文件夹空了。</p>
+<p>很轻。</p>
+<p>像有人在门后清嗓子。</p>
+<p>陈渡又按了一次撤销。</p>
+<p>他把这一段截出来，另存为「7—9」。</p>
+<p>然后继续。</p>
+<p>文件回到原处。</p>
+<p>第十秒，男声出现。</p>
+<p>第十一秒，声音断掉。</p>
+<p>陈渡按下停止，重新倒带。倒到一半，他又停住，把耳机摘下一边，贴近磁带机外壳。外壳里有一层薄薄的灰，靠近变压器的地方带着焊锡受热后的味道。</p>
+<p>他重新把提取文件放进去，给文件夹命名为「2009.4.17」。</p>
+<p>第二段文件保存为「10—11」。</p>
+<p>两个文件。</p>
+<p>再点开属性。</p>
+<p>一个九秒。</p>
+<p>一个一秒。</p>
+<p>创建时间被系统写成今天。</p>
+<p>陈渡把「7—9」打开，把低频提升三格。</p>
+<p>耳机里的女声变粗，男声被推到前面。</p>
+<p>他看了一会儿，在旁边新建一个文本文件，把内容改回二〇〇九年四月十七日。</p>
+<p>那是沈未。</p>
+<p>他拿起棉签，擦过磁头。</p>
+<p>她在哼一句没有词的歌。</p>
+<p>保存。</p>
+<p>调子很短，升上去，又落下来。</p>
+<p>他拿出那盘贴着「2009.4.17」的空白磁带，放在旁边。两盘带子的直径差一毫米，轮毂缺口却相同。他把螺丝刀插进磁带机侧面的检修孔，拨开一只卡扣。里面掉出一片薄薄的塑料片，上面刻着「B-17」，旁边还留着一道胶痕。</p>
+<p>男声在第三拍跟了进去。</p>
+<p>桌角的粉笔滚了一下，碰到「男：2秒。被盖住。」那行字，停在数字「二」旁边。</p>
+<p>低一点。</p>
+<p>慢半拍。</p>
+<p>陈渡伸手把粉笔捡起来。</p>
+<p>然后停住。</p>
+<p>陈渡摘下耳机。</p>
+<p>粉笔头已经磨得很圆。他拿小刀削掉两毫米，放在磁带机旁。</p>
+<p>棉签头上有一小片褐色氧化物。</p>
+<p>他记得那是 2009 年。</p>
+<p>殡仪馆的储物间只有六平方米，靠墙三排铁架，中间摆一张木桌。机器架在桌上，电源线从墙上的插线板拉下来。沈未在隔壁。</p>
+<p>桌上的电话又响了一声。</p>
+<p>那天她值夜班。</p>
+<p>陈渡把磁带机带来，试一段新的拾音线。线接好后，机器能录下门外的脚步，却录不下他站在话筒前的哼声。</p>
+<p>不是沈未。</p>
+<p>他当时以为线路坏了。</p>
+<p>后来他把线拆下来，换了一个电容，又测了一遍。</p>
+<p>是自动售货机掉货的提示音。每周二晚上，楼下那台机器都会误触一次。陈渡没去管。</p>
+<p>沈未在隔壁哼歌。</p>
+<p>那是他第一次听见她哼。</p>
+<p>他没有立刻擦第二下。他把磁头盖重新扣好，倒回七秒，按下播放。第十秒，男声还在。他把棉签放在桌边，签头朝外。</p>
+<p>他把磁带机的带速从正常拨到慢放。</p>
+<p>他站在桌边，没有出声。</p>
+<p>她的声音穿过储物间的薄墙，落进磁带机。</p>
+<p>计数器一格一格往后退。</p>
+<p>然后他跟着哼了一句。</p>
+<p>只哼了半拍。</p>
+<p>他用镊子夹出塑料片，和那截磁带并排放在桌面上。塑料片背面粘着一点褐色纤维，长度不到一厘米。</p>
+<p>第十一秒的尾音被拉长。</p>
+<p>后面的声音留在磁带里，他自己当时没有听出来。</p>
+<p>陈渡把两个文件拖进同一轨。</p>
+<p>耳机里先是一阵很细的摩擦声。拖到第四秒时，尾音裂成两层：一层往上走，另一层留在下面。</p>
+<p>左边是「7—9」，右边是「10—11」。</p>
+<p>这次，沈未发来一张图片。</p>
+<p>波形叠在一起。</p>
+<p>陈渡按下停止，把播放键改成逐帧。</p>
+<p>女声从第八秒进入，男声从第十秒进入。</p>
+<p>他用音量旋钮一格一格地降。</p>
+<p>画面停在第十一秒。</p>
+<p>女声先下去。</p>
+<p>男声还在。</p>
+<p>他往前退一帧。</p>
+<p>他再降。</p>
+<p>男声也沉到边缘。</p>
+<p>男声的波形只露出半个峰。</p>
+<p>图片拍得很近，只有一只手和一块黑色封皮。封皮上的字被手掌遮住，只露出一个「B」和半个「1」。下方压着一张白纸，纸上有一栏表头，姓名、日期、材料编号，后面的格线被折痕截断。</p>
+<p>他把旋钮拧到底。</p>
+<p>只剩电流声。</p>
+<p>再退一帧。</p>
+<p>再拧回一格。</p>
+<p>男声重新出现。</p>
+<p>只剩底噪。</p>
+<p>陈渡把文件拉回起点，按空格键。</p>
+<p>磁带机里传出当年的底噪。</p>
+<p>他把这半帧复制出来，放大。</p>
+<p>陈渡打开手机里沈未发来的照片，把亮度调高。照片上的黑色记事本旁边有一支圆珠笔，笔帽有咬痕。桌面右下角的钢制包角上，留着一小片褐色纸屑。</p>
+<p>门外的脚步，远处水管里的水声，沈未在隔壁哼歌。</p>
+<p>他的声音在那下面。</p>
+<p>陈渡点开放大。</p>
+<p>两个频率标出来。</p>
+<p>不是空白。</p>
+<p>被盖住了。</p>
+<p>二百八十七赫兹。</p>
+<p>他把耳机摘下来，盯着屏幕上的波形。</p>
+<p>波形最下面那一条，几乎与横线重合。</p>
+<p>三百一十三赫兹。</p>
+<p>如果只听混音，听不见。</p>
+<p>如果只看磁带轨，也会以为那里没有东西。</p>
+<p>差二十六赫兹。</p>
+<p>但它在。</p>
+<p>纸张边缘有一块深色水渍。沈未的手指甲很短，无名指侧面沾着一点蓝墨水。</p>
+<p>他打开频谱。</p>
+<p>陈渡把机器的带速恢复。磁带退到第七秒，他重新播放。第十秒，男声进来。第十一秒，断开。</p>
+<p>峰值挤在女声的下方，集中在二百八十到三百二十赫兹之间。男声不在原来的位置。</p>
+<p>是被女声压下去的。</p>
+<p>他摘下一边耳机，把耳朵贴近机器外壳。</p>
+<p>陈渡把时间轴放大。</p>
+<p>第十秒，男声只有两个起伏。</p>
+<p>外壳里有磁头、放大器和供电变压器。声音经过线圈，再进入磁带。那两秒不可能由线路凭空长出来，除非当时就有一道电流被写进去。</p>
+<p>第十一秒，只剩一声很短的尾音。</p>
+<p>他用粉笔在桌角写：</p>
+<p>如果是底噪，频谱会散。</p>
+<p>他回：「拍全。」</p>
+<p>他把照片缩小，又放大。纸屑的位置和长度，与桌上的塑料片背面那点纤维相近。</p>
+<p>「男：2秒。被盖住。」</p>
+<p>写完，他把粉笔横放在数字旁边。</p>
+<p>如果是机械震动，峰值会跟着转盘周期重复。</p>
+<p>窗外的货车经过，车轮压过接缝，声音从窗框传进来。</p>
+<p>陈渡没有关窗。</p>
+<p>三百一十三赫兹没有重复。</p>
+<p>他把录音笔音量旋钮拧到第一格，重新听了一遍。</p>
+<p>这次，他把女声关掉。</p>
+<p>它只出现在第十秒。</p>
+<p>房间里只剩底噪。</p>
+<p>第八秒开始，男声单独浮出来。</p>
+<p>过了十几秒，图片撤回。</p>
+<p>陈渡打开磁带机的检修孔。里面没有别的拾音设备，只有原装磁头、改过的线路板和一个贴着黄色胶布的旧元件。胶布边缘写着「2K2」。</p>
+<p>很近。</p>
+<p>像他就站在磁带机旁边。</p>
+<p>他把灯凑近。</p>
+<p>第十一秒，那声音落下去。</p>
+<p>陈渡按下停止键。</p>
+<p>元件的一脚已经弯了。</p>
+<p>他又听第二遍。</p>
+<p>男声还是在那里。</p>
+<p>陈渡用镊子把它扶正，没有碰线路上的其他部分。</p>
+<p>第一遍，他以为听错了。</p>
+<p>沈未发来一句：「不能拍。」</p>
+<p>第二遍，他把波形和频谱同时打开。</p>
+<p>这时，手机屏幕又亮起来。</p>
+<p>频谱上有一段清楚的窄带，中心在三百一十赫兹。声音很弱，峰值比底噪高出十一个分贝。</p>
+<p>陈渡打开录音软件，把「08—10_沈未.wav」拖进时间轴。第十秒，沈未的哼声落下；他在第十秒前加了半拍空白，又把频率拉低。男声的位置只剩一段窄窄的起伏，和那截磁带的长度对不上。</p>
+<p>不是没有。</p>
+<p>沈未发了一张照片。</p>
+<p>是低。</p>
+<p>陈渡坐了一会儿，把电脑屏幕往自己这边拉。</p>
+<p>照片里是一本黑色记事本。封皮右下角磨起一块，露出里面的纸页。她只拍到桌面，照片边缘有半只白手套。</p>
+<p>桌角那本记事本被带得翻开一页。</p>
+<p>他看见自己的字。</p>
+<p>没有正文。</p>
+<p>陈渡把手机扣在桌上，拿起螺丝刀，把磁带机后盖上那颗一字螺丝重新拧了一遍。刀口已经磨亮，螺丝头多出一道竖向划痕。他用指甲刮了刮划痕，刮不掉。</p>
+<p>「录不进自己的声音，先看磁头。」</p>
+<p>下面是一行日期。</p>
+<p>陈渡放大图片。</p>
+<p>2009 年 4 月 17 日。</p>
+<p>那行字很淡，墨水已经洇开。</p>
+<p>白手套旁边放着一支圆珠笔，笔帽咬痕深浅不一。桌面右下角露出殡仪馆工作台的钢制包角。</p>
+<p>他翻回前面。</p>
+<p>那一页是殡仪馆的工作安排。沈未写得很整齐。日期、姓名、房间、处理时间，一行一行排下去。</p>
+<p>他截了图，退出相册。</p>
+<p>旁边没有人说话。</p>
+<p>陈渡盯着那页看了很久。</p>
+<p>他打开抽屉，找到一张旧收据。收据背面印着一家设备行的电话，号码中间缺了两位。他把它压在手机下面，没有拨。</p>
+<p>「照片里是当天那本？」</p>
+<p>他记得那天沈未就在隔壁。</p>
+<p>他记得她哼过一句。</p>
+<p>发送。</p>
+<p>他没有听她哼完。</p>
+<p>他也没有告诉她，机器录下了。</p>
+<p>他换了一盘磁带。按下播放，倒数到七秒。男声从耳机里出来时，磁带机右侧的灯闪了一下。</p>
+<p>沈未回：</p>
+<p>他把记事本合上。</p>
+<p>桌上的小录音笔跳到「00:00」。</p>
+<p>「本子还在，但不在我这里。」</p>
+<p>陈渡没有立刻再放。</p>
+<p>磁带机继续走带。转盘每转一圈，窗上的指示点便跳一下。</p>
+<p>他拿起那台苏式磁带机，把后盖重新扣好。四颗螺丝，三颗十字，一颗一字。那颗一字螺丝的刀口已经被他磨过，边缘发亮。</p>
+<p>陈渡看着这句话，手指停在屏幕上方。</p>
+<p>他用手动螺丝刀拧紧。</p>
+<p>一圈。</p>
+<p>「在哪？」</p>
+<p>两圈。</p>
+<p>第三圈时，螺丝滑了一下。</p>
+<p>这一次，回复隔了四十多秒。</p>
+<p>他停住，把刀口重新压进槽里。</p>
+<p>然后继续。</p>
+<p>「家属接待处把它当旧登记本用了。夹在待补材料里，编号 B-17。」</p>
+<p>沈未发来第三条消息：</p>
+<p>机器放回桌中央。</p>
+<p>他打开电源。</p>
+<p>陈渡记下编号。</p>
+<p>指示灯亮着。</p>
+<p>转盘没有转动。</p>
+<p>沈未又发来一句：</p>
+<p>陈渡把磁带装上，按下播放。</p>
+<p>底噪起来。</p>
+<p>「要开箱单才能查。」</p>
+<p>陈渡把录音笔贴近磁带机后盖，沿着外壳摸到一块凸起的塑料。抠开后盖，里面夹着一张折叠的纸。纸上是他的字，只有一行：</p>
+<p>他等数字跳到七。</p>
+<p>耳机里的女声出现。</p>
+<p>「登记表上是沈九斤。」</p>
+<p>他打字。</p>
+<p>他把音量推到第三格。</p>
+<p>男声在下面。</p>
+<p>「先查位置。」</p>
+<p>两次。</p>
+<p>都是两次。</p>
+<p>「不急。」</p>
+<p>陈渡把耳机摘下，放到桌上。</p>
+<p>他打开抽屉，找出一盘空白磁带。标签上写着「2009.4.17」。</p>
+<p>陈渡把手机放下，看向那盘贴有「2009.4.17」的空白磁带。</p>
+<p>标签已经发黄，边缘卷起来。</p>
+<p>陈渡看着那四个字，拇指停在屏幕上方。</p>
+<p>这是当年那盘磁带的编号。</p>
+<p>标签边缘卷起，露出下面一层旧标签。旧标签上有一道压痕，像有人写过一串号码，后来用透明胶盖住。</p>
+<p>他把空白盘放在机器旁边，没有装。</p>
+<p>手机在桌上亮了一下。</p>
+<p>他用指甲抠开透明胶的一角。</p>
+<p>陈渡看了一眼。</p>
+<p>沈未发来消息。</p>
+<p>底下露出「B-17」。</p>
+<p>「机器还在响？」</p>
+<p>他打字。</p>
+<p>三个字符。</p>
+<p>他没有问沈未。</p>
+<p>「她哼的那句：升上去。落下来。第二遍没跟。」</p>
+<p>「在。」</p>
+<p>停了几秒，又删掉。</p>
+<p>后面还有两个被磨掉的数字。</p>
+<p>重新打。</p>
+<p>「找到两秒。」</p>
+<p>陈渡把标签完全揭开。胶纸粘住纸面，撕开时带下一层纤维。</p>
+<p>发送。</p>
+<p>沈未没有马上回。</p>
+<p>底下是周隼的字。</p>
+<p>陈渡把磁带停在七秒的位置，又播放了一遍。</p>
+<p>第三个词打完时，手机震了一下。</p>
+<p>他先点开周隼的号码，听筒里传来两声空响，随后被挂断。再打，仍是忙音。</p>
+<p>「已回」。</p>
+<p>「什么两秒？」</p>
+<p>他打字。</p>
+<p>后面画了一道横线。</p>
+<p>「2009 年那两秒。」</p>
+<p>消息发出去后，他把手机扣在桌上。</p>
+<p>陈渡把磁带机后盖上的四颗螺丝重新检查了一遍。三颗十字螺丝没有滑痕。那颗一字螺丝的刀口被他磨过，边缘发亮，螺丝头多出一道竖向划痕。</p>
+<p>屏幕朝下。</p>
+<p>房间里只剩磁带机的底噪。</p>
+<p>不是今天留下的。</p>
+<p>过了十几秒，手机又震。</p>
+<p>桌上的磁带倒回七秒。</p>
+<p>陈渡翻过来。</p>
+<p>他把螺丝刀贴在划痕上，比了比角度。</p>
+<p>沈未说：「我那天哼的是哪一句？」</p>
+<p>他把纸条压到硬纸板下，又拿起那截「B-1」磁带，放到转盘上。带子转了半圈，计数器没有动。磁头落下，里面只有一声很轻的咔响。</p>
+<p>他没有回。</p>
+<p>门外过了一辆电动车。灯光从门缝扫进来，桌面上多了一条白线，很快退掉。</p>
+<p>他把录音倒到七秒，戴上耳机，等到女声出现。</p>
+<p>一句。</p>
+<p>陈渡打开手机通讯录，找到周隼的号码。</p>
+<p>升上去。</p>
+<p>落下来。</p>
+<p>号码下面，最后一次通话时间是四个月前。</p>
+<p>他播放到第十秒，把音量拧到第二格。男声在耳机里贴着女声的下方浮出来，短，闷，像隔着一层铁皮。</p>
+<p>他打字。</p>
+<p>「这句。」</p>
+<p>他按了拨号。</p>
+<p>停了停。</p>
+<p>「你哼了另一句。」</p>
+<p>听音响了两声，被按掉。</p>
+<p>发送。</p>
+<p>这次沈未回得很快。</p>
+<p>陈渡没有再拨。他点开短信，输入：</p>
+<p>「我不记得。」</p>
+<p>陈渡把手机放下。</p>
+<p>陈渡拿起铅笔，在硬纸板背面写下：</p>
+<p>「B-17 是哪本？」</p>
+<p>他盯着那行字。</p>
+<p>她不记得。</p>
+<p>发送。</p>
+<p>她记得那天有人在隔壁试机器。</p>
+<p>记得门外有人走过。</p>
+<p>陈渡拿起铅笔，在硬纸板背面添了一行：「B-1，与B-17不是同一盘。」</p>
+<p>屏幕上出现转圈标志。</p>
+<p>记得储物间的灯泡接触不良。</p>
+<p>不记得自己哼过一句。</p>
+<p>五秒后，沈未发来一条新消息。</p>
+<p>陈渡又听了一遍。</p>
+<p>「沈九斤——B-17。」</p>
+<p>男声在第十秒进来。</p>
+<p>「开箱单上写的不是编号。是人名。」</p>
+<p>低六分贝。</p>
+<p>他的手指停在播放键上，没有按下去。</p>
+<p>陈渡把手机横放在硬纸板旁。</p>
+<p>他想起自己当时站在话筒后面。</p>
+<p>没有唱。</p>
+<p>「谁？」</p>
+<p>只是跟着沈未的调子出了半声。</p>
+<p>那半声被录进去了。</p>
+<p>沈未没有立刻回答。</p>
+<p>写完，他又在下面添了一行：</p>
+<p>不是后来改机器以后。</p>
+<p>不是空白。</p>
+<p>阁楼上的钟响了一下。二十一点十五分。</p>
+<p>不是没有。</p>
+<p>陈渡把耳机重新戴上，把「10—11」文件拖到播放器。</p>
+<p>白手套的照片还停在手机里。陈渡把它关掉，重新打开，把亮度调到最低。</p>
+<p>这一次，他把频段的低切打开。</p>
+<p>两百六十赫兹。</p>
+<p>硬纸板背面，那三个标记还在。</p>
+<p>他将纸条翻到背面，纸角露出一个被裁掉一半的日期。剩下的数字是「04.17」。</p>
+<p>再听。</p>
+<p>男声清楚了一些。</p>
+<p>「1998.4.11。」</p>
+<p>「08.0」。</p>
+<p>他又关掉低切，把增益降低两格。</p>
+<p>男声还在。</p>
+<p>「10.0」。</p>
+<p>最后，他把原文件和处理后的文件同时播放。</p>
+<p>一边是底噪下的两点起伏。</p>
+<p>「11.0」。</p>
+<p>一边是被提起来以后露出的两个音节。</p>
+<p>陈渡没有唱。</p>
+<p>他拿起铅笔，在「11.0」后面添了半行字：</p>
+<p>他只在耳机里听。</p>
+<p>他看了看，把铅笔横放在两行字之间。</p>
+<p>第二遍。</p>
+<p>「B-17——」</p>
+<p>第三遍。</p>
+<p>两秒。</p>
+<p>后面的名字还空着。</p>
+<p>他将处理后的文件命名：</p>
+<p>「10—11_男声_提取.wav」</p>
+<p>又给另一段命名：</p>
+<p>「08—10_沈未.wav」</p>
+<p>文件名上的字打完，他把鼠标停在保存键上。</p>
+<p>窗外又一辆货车经过。</p>
+<p>车轮压过接缝。</p>
+<p>一下。</p>
+<p>两下。</p>
+<p>第三下时，电脑右下角的时钟跳到二十一点十四分。</p>
 ]]></content>
       <categories>
         <category>创作</category>
@@ -25025,6 +25025,391 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </categories>
   </entry>
   <entry>
+    <title>慢车 25：婚礼</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/c9c828fa.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>宴会厅的落地灯亮着，灯罩边缘垂下一圈金穗，正对陈渡的贝斯。</p>
+<p>司仪把卡片翻到背面，扫了一眼，抬起话筒：「下面有请双方父母。新郎父亲先来。」</p>
+<p>那把琴靠在音箱边，电线盘在地上。他俯身插好插头，拨了一下 E 弦。音箱里传出一声闷响，低频震得地毯边缘发颤。</p>
+<p>新郎父亲坐在第一排。他穿一件深灰夹克，袖口磨得发亮。他先看了看儿子，再看新娘。司仪把话筒递给他，他没接，手在桌下摸了一下裤袋。</p>
+<p>林岫站在舞台侧面，怀里抱着两轨录音机。机身用胶带缠着防风毛衣，话筒朝下，线缠在手腕上。</p>
+<p>「我不太会说。」</p>
+<p>「先别录。」陈渡说。</p>
+<p>「您准备了一句话。」司仪说。</p>
+<p>「还没开。」</p>
+<p>「准备了。」</p>
+<p>「等司仪喊交换戒指。」</p>
+<p>台下有人笑。他也笑，仍没接话筒。</p>
+<p>「为什么？」</p>
+<p>「话筒给您。」司仪把话筒往前递。</p>
+<p>「太早。」</p>
+<p>新郎父亲这才接过来。他握住话筒，又像握不住似的换了只手。金属网罩里的底噪轻轻响着。</p>
+<p>林岫把话筒放低，录音机的红灯没亮。她看了一眼前厅，电子屏上放着新郎新娘的名字，字每隔十几秒变一次颜色。</p>
+<p>「今天……」</p>
+<p>「你紧张？」</p>
+<p>他停了三秒。</p>
+<p>「贝斯比这个准。」</p>
+<p>「你们两个，以后有事情就互相说。别等对方猜。」</p>
+<p>陈渡拍了拍琴身。三个旋钮拧到同样的位置，弦距比标准低了半毫米。这把琴上周才换过弦，声音偏亮。</p>
+<p>掌声起来。他把话筒交还，走回座位。</p>
+<p>「你以前在婚礼上弹过？」林岫问。</p>
+<p>新娘母亲坐在第五排。她上台时把一只红包递给司仪。司仪摆手。</p>
+<p>「十九岁。」</p>
+<p>「今天不收这个。」</p>
+<p>「十九岁以后呢？」</p>
+<p>「不是给您的。」新娘母亲说，「是给孩子的。」</p>
+<p>「婚礼不常来。」</p>
+<p>她把红包放到司仪手里，转身便往台下走。司仪低头看了一眼，没有拆。</p>
+<p>前厅传来椅腿拖地的声音。服务员推门，门轴响了两声。宴会厅里的人开始落座。</p>
+<p>「这位妈妈有准备。」</p>
+<p>林岫把录音机塞进帆布包。她今天穿一件灰外套，鞋底沾着宴会厅门口的红地毯毛屑。</p>
+<p>「准备什么？」有人问。</p>
+<p>「三句话在什么位置？」陈渡问。</p>
+<p>「红包。」</p>
+<p>「交换戒指前。」</p>
+<p>笑声起来。司仪把红包交给舞台边的工作人员，拉链响过一声，袋口封上了。</p>
+<p>「前多久？」</p>
+<p>陈渡重新拨了一下低音弦。刚才闷住的四根弦松开，震动从琴桥传到地板。他把手掌贴在音箱边框，震停了。</p>
+<p>「四分钟，也可能七分钟。」</p>
+<p>舞台右侧的落地扇转过来。叶片擦过防护罩，发出规律的沙沙声。它吹动了新娘垂在肩后的头纱。头纱越过她肩膀，碰到新郎的袖口。</p>
+<p>「音乐停了以后？」</p>
+<p>新郎抬了抬胳膊。头纱停住。</p>
+<p>「不全是。新郎试过两次话筒，第一回没插好。」</p>
+<p>司仪说：「请双方父母到台前合照。」</p>
+<p>「第二回呢？」</p>
+<p>两边的椅子挪动。第一排有人把手机举过肩膀。摄影师蹲在花门下面，引导他们把手放在新人肩上。</p>
+<p>「第二回有底噪。十二赫兹的交流声。附近日光灯管没换。」</p>
+<p>「都看镜头。」摄影师说。</p>
+<p>陈渡抬头看了看天花板。宴会厅右边有六组暖光灯，左边三组。靠后门的两排灯管亮度不匀，其中一根闪了两下。</p>
+<p>新郎母亲站得稍远。她把外套领子往上拉了拉。司仪走过去，替她扶正肩上的披巾。</p>
+<p>「那根会跟着话筒底噪走。」</p>
+<p>「您站近一点，不然拍不到。」</p>
+<p>「我知道。」林岫说，「这段我要留着。」</p>
+<p>「拍不到就拍。」她说。</p>
+<p>「可以。」</p>
+<p>摄影师按下快门。机顶的小灯闪了两次。</p>
+<p>主持人在前厅试音。话筒撞到杯壁，碰出三声短响。陈渡把贝斯音量压低两格。</p>
+<p>司仪看了看台上的六个人，拍了拍手：「好，家人先别下去。我们趁这个时间，问两位一个问题。」</p>
+<p>门又开了。几个男人走进来，领口别着花。新郎穿深色西装，胸前的手花占了半个衣襟。他拿起话筒，先看屏幕，再看新娘。</p>
+<p>他从卡片后面抽出一张纸。</p>
+<p>「能听见吗？」</p>
+<p>「不是刚才那些情话。很简单。」</p>
+<p>宴会厅里有人答：「能听见。」</p>
+<p>台下安静下来。</p>
+<p>「再试一次。」</p>
+<p>「你们第一次见对方，觉得对方哪里不像自己想的那样？」</p>
+<p>「能——」</p>
+<p>新娘看着新郎。新郎低头整理袖扣。</p>
+<p>话筒突然啸叫起来。声音从两米高的音箱压下来，刺得人耳朵发疼。新郎把话筒拿远，宴会厅安静了两秒。</p>
+<p>「我以为他话很多。」新娘说。</p>
+<p>陈渡按了贝斯的弦。</p>
+<p>新郎抬头：「我以为她不会喝白酒。」</p>
+<p>音箱里的啸叫停了。</p>
+<p>「谁说的？」司仪问。</p>
+<p>司仪从侧门进来，手里拿着卡片。卡片上贴着两列名字，他走到台边，用指甲压住其中一行。</p>
+<p>「她前两次相亲，都喝白酒。」</p>
+<p>「新郎今天带了十八位伴郎，十八位伴娘。新娘那边二十位。都坐好了吗？」</p>
+<p>台下有人叫：「白酒也有假的。」</p>
+<p>有人喊：「好了。」</p>
+<p>新娘接过话：「第三次见面，他给我倒了一杯水。」</p>
+<p>「好。我们先不急着让两位说情话。」司仪看了看表，「有些话放在嘴上轻，放进日子里就重。」</p>
+<p>「我当时以为他嫌我不会喝。」</p>
+<p>陈渡盯着林岫的包。</p>
+<p>「不是。」新郎说，「我以为你不能喝酒。」</p>
+<p>包上的拉链没合严，录音机露出一角红灯。还没亮。</p>
+<p>司仪看着他们：「那到底为什么倒水？」</p>
+<p>司仪让司仪先退到一边，乐队开始演奏。钢琴在前面，架子鼓在右侧，陈渡坐在阴影里。他把拇指搭在品格上，等鼓手给出四拍。</p>
+<p>新郎说：「服务员倒了酒，她端起来又放下。我以为她不想喝。」</p>
+<p>前奏很俗。</p>
+<p>「所以你换成了水。」</p>
+<p>四小节后，主唱走到话筒前。男声从音箱里出来，唱的是《婚礼进行曲》的改编版。有人在桌边鼓掌，掌声被音乐切碎。</p>
+<p>「嗯。」</p>
+<p>林岫打开包，录音机仍在她手里。她没有开机。</p>
+<p>台下又有人笑。司仪低头看卡片。</p>
+<p>「你不录？」陈渡问。</p>
+<p>「还有一个。」</p>
+<p>「没到。」</p>
+<p>新娘的视线落到舞台边。</p>
+<p>「已经开始了。」</p>
+<p>陈渡顺着她的目光看过去。伴娘站在音箱后面，粉色裙摆被落地扇吹得贴住小腿。她一只手扶着音箱，另一只手放在裙袋上。</p>
+<p>「我问的是你。」</p>
+<p>司仪说：「伴娘今天也辛苦了。戒指交到你手里的时候，你在想什么？」</p>
+<p>「我也不录。」</p>
+<p>伴娘抬起头。</p>
+<p>「为什么？」</p>
+<p>「我在想它沉不沉。」</p>
+<p>「太早。」</p>
+<p>「沉吗？」</p>
+<p>司仪拿着卡片走到台中央。新郎新娘站在花门下面。新娘手里拿着一束白花，花茎缠着白绸。</p>
+<p>「有一点。」伴娘说，「比我想的沉。」</p>
+<p>「接下来，我们请新郎和新娘，走到大家中间。」</p>
+<p>司仪问：「为什么？」</p>
+<p>鼓点停了。</p>
+<p>「因为它一直在我手里。」</p>
+<p>陈渡的右手还搭在弦上，掌根出了汗。他用衣角擦了一下，食指压下去，琴弦只发出极轻的颤音。</p>
+<p>台下没人立刻接话。落地扇转过一圈，防护罩里的风擦出一声细响。</p>
+<p>新郎先走了两步。他右手伸向新娘，伸到一半，改为替她扶了一下衣领。</p>
+<p>伴娘又说：「不对。可能不是重。是我怕掉了，一直攥着。」</p>
+<p>「谢谢你。」新娘说。</p>
+<p>司仪把卡片往桌上一放：「这个答案留着。」</p>
+<p>「不用。」</p>
+<p>陈渡用拇指拨了一下 E 弦。毛刺刮过指腹，留下一道浅白的痕。</p>
+<p>司仪说：「新郎，你今天准备了什么？」</p>
+<p>伴娘从音箱后面走出来。她走到台边，把手从裙袋里抽出来。掌心里有一道红色压痕。</p>
+<p>「戒指。」</p>
+<p>「给你。」司仪把首饰盒推给她。</p>
+<p>「戒指不一定要现在说。还有别的吗？」</p>
+<p>伴娘拿起戒指。黑色绒布凹下去一块。她没有立刻交出去，先用拇指擦了擦钻石边缘。</p>
+<p>新郎看了看桌上的人。二十八桌，坐得很满。靠门口有人把手机竖起来。</p>
+<p>「有一粒灰。」她说。</p>
+<p>「我不太会说。」</p>
+<p>台下有人凑近看。</p>
+<p>「今天很多人都不太会说。说得少，不是没有。说一句就行。」</p>
+<p>伴娘擦完，把戒指放回盒子中央。戒托仍有点歪。她调了两次，才让它立稳。</p>
+<p>新郎拿起话筒。话筒暂时没接稳，碰到胸前的花，发出一下闷响。</p>
+<p>「刚才不是说要还吗？」司仪说。</p>
+<p>「我今天……」</p>
+<p>「还了才算。」</p>
+<p>台下有人笑。</p>
+<p>司仪笑了一声：「现在算还了。」</p>
+<p>他停住，把话筒往下压了两厘米。</p>
+<p>林岫把录音机的电平旋钮拨回去一格。屏幕上原本跳动的数字停在四十七。她看了一眼时间，按下暂停键。</p>
+<p>「我今天很高兴。」</p>
+<p>「录到多少？」陈渡问。</p>
+<p>掌声起来。</p>
+<p>「两分十九秒。」</p>
+<p>林岫的拇指停在录音键上，没有按。</p>
+<p>「中间停过？」</p>
+<p>司仪接过话：「新娘呢？新娘今天准备了什么？」</p>
+<p>「没有。」</p>
+<p>新娘把花交给旁边的伴娘。</p>
+<p>「刚才鼓手掉拍。」</p>
+<p>伴娘接得很稳。她穿浅粉色裙子，胸前别着白花，手里多了一只透明的首饰盒。</p>
+<p>「也录了。」</p>
+<p>「一句真心话。」新娘说。</p>
+<p>「观众笑声呢？」</p>
+<p>「那就等婚戒交换完再说。」司仪说，「这是今天的规矩。先把戒指交到该去的地方。」</p>
+<p>「都在。」</p>
+<p>陈渡听见自己的贝斯线里有一丝杂音。</p>
+<p>陈渡看了眼她怀里的机器：「不剪？」</p>
+<p>不是音箱的底噪。</p>
+<p>「不剪。」</p>
+<p>他把音量旋钮向左转了半格，杂音还在。右手食指在品格上滑了一下，碰到一根细小的毛刺。</p>
+<p>鼓手从侧幕探出半张脸。他朝陈渡招手。</p>
+<p>林岫看向他的手。</p>
+<p>「陈哥，借个扳手。」</p>
+<p>「弦毛了？」</p>
+<p>「做什么？」</p>
+<p>「琴的。」</p>
+<p>「固定话筒杆。刚才晃了。」</p>
+<p>「要不要换？」</p>
+<p>「螺丝松了？」</p>
+<p>「来不及。」</p>
+<p>「底座松。刚才第二遍压下来，杆子往左偏了半厘米。」</p>
+<p>司仪招手，伴娘走到新娘身边。</p>
+<p>陈渡从琴盒侧袋取出一把六角扳手，起身过去。话筒杆的底座压在舞台边沿，下面垫着一块折叠毛巾。他蹲下，用扳手顺时针拧了一圈。</p>
+<p>首饰盒打开。灯光照到里面，一枚钻戒竖在黑色绒布上。戒托很窄，钻石不高，转动时闪出断续的白点。</p>
+<p>「这颗不用动。」鼓手指着另一颗，「那颗动了会滑牙。」</p>
+<p>陈渡看了一眼。</p>
+<p>陈渡松开手，摸了一下顶部的螺帽。螺纹里卡着一小片黑色胶屑。</p>
+<p>只一眼。</p>
+<p>「这里卡住了。」</p>
+<p>他的左手按在品格上，拇指压住了 E 弦。指腹停了不到半秒，又松开。</p>
+<p>「什么？」</p>
+<p>贝斯发出一个错音。</p>
+<p>「胶。」</p>
+<p>不是跑调。</p>
+<p>他用指甲挑出来，扔进垃圾桶。话筒杆不再往左偏。鼓手伸手推了一下，杆身回正。</p>
+<p>那个音比该落的位置高了半拍，短促地撞在宴会厅后墙上，又被音箱推回来。</p>
+<p>「行。」</p>
+<p>第二排有人抬头。</p>
+<p>陈渡把扳手收回去。鼓手看了一眼他琴盒里的备用弦。</p>
+<p>林岫也听见了。她看陈渡的手，没有问。</p>
+<p>「你真不换？」</p>
+<p>司仪说：「新娘有话要说。」</p>
+<p>「弹完换。」</p>
+<p>新娘从伴娘手里拿起话筒。</p>
+<p>「那根再断呢？」</p>
+<p>「我今天……」</p>
+<p>「断了再换。」</p>
+<p>她低头看花门上的绸带。</p>
+<p>鼓手笑了一声，转身回架子后面。陈渡听见他用节拍器敲了两下。摆臂还是往左偏。他又敲了三下，停住。</p>
+<p>「我有话，但怕说不好。」</p>
+<p>陈渡在贝斯旁坐下，把琴架上的旋钮松开一点。刚才为了压住话筒啸叫，他把高音切得太狠。现在再拧回去，舞台音量会高一截。</p>
+<p>「说不好也没关系。今天的人都不打分。」</p>
+<p>他没动。</p>
+<p>台下有人笑。</p>
+<p>司仪开始请伴郎和伴娘说话。十八个人排成一排，话筒只够递给最前面的四个。第一个说新郎大学时打呼。第二个说新娘吃辣能吃第三层。第三个还没说完，司仪就把话筒收了。</p>
+<p>新娘笑了一下，把话筒举高。</p>
+<p>「到时间。」司仪说，「我们还有最后一项。」</p>
+<p>「这枚戒指，是我的外婆给我的。」</p>
+<p>他翻开卡片后面。</p>
+<p>司仪说：「她刚才说，戒指是她外婆给她的。」</p>
+<p>「请今天到场的所有工作人员，到台上来。」</p>
+<p>新娘说：「她让我自己决定什么时候戴。」</p>
+<p>乐队这边有人停下了手里的动作。陈渡身旁，钢琴手抬起头。</p>
+<p>「很好。那你今天决定了吗？」</p>
+<p>「工作人员？」鼓手问。</p>
+<p>「还没有。」</p>
+<p>司仪说：「摄影师、灯光、音响，还有乐队老师。都上来合张影。」</p>
+<p>「新郎，你现在有什么想说的吗？」</p>
+<p>钢琴手没动。陈渡也没动。</p>
+<p>新郎站在那里，手里的话筒垂在身侧。他盯着首饰盒。</p>
+<p>司仪看下来：「音响老师呢？」</p>
+<p>「我第一次见它的时候，她说这是她算命得来的。」</p>
+<p>鼓手指了指陈渡，又指了指自己。</p>
+<p>台下更静了。</p>
+<p>「他管贝斯，我管鼓。」</p>
+<p>「她说是算命先生给的。让她一直戴着，碰到对的人就摘下来。」</p>
+<p>「那都算。」</p>
+<p>司仪看向新娘：「今天摘吗？」</p>
+<p>鼓手把鼓槌放下。陈渡把 E 弦上的手移开，没从琴凳上起身。</p>
+<p>新娘没有回答。</p>
+<p>司仪又说：「新郎也要有伴郎。新娘那边二十位都到了？」</p>
+<p>新郎把手伸向首饰盒。伴娘把盒子递给他。戒指从黑色绒布上被拿起，灯光沿戒托滑过去。</p>
+<p>台下有人喊：「到了！」</p>
+<p>他的手指夹住戒指。</p>
+<p>「那新郎这边十八位，少一个啊。」</p>
+<p>「我不太信算命。」新郎说。</p>
+<p>没人接话。</p>
+<p>「那你现在信什么？」司仪问。</p>
+<p>司仪朝第一排看：「你们这边谁还没上台？」</p>
+<p>「我信她今天愿意站在这里。」</p>
+<p>有人指向靠通道的位置：「老周在那儿。」</p>
+<p>掌声起来。</p>
+<p>一个五十多岁的男人从桌边站起来。他穿着深色夹克，头发贴在额头上，手里拿着一把拆开的万用表。</p>
+<p>陈渡没有看他。他盯着贝斯的弦。E 弦毛刺在灯下发白，像一根停住的针。</p>
+<p>「老周是修音响的？」司仪问。</p>
+<p>他用指甲刮了一下。</p>
+<p>「不是。他修东西的。」</p>
+<p>毛刺没有断。</p>
+<p>男人走到台边，把万用表合上。</p>
+<p>婚礼进行曲重新响起来。</p>
+<p>「我的表坏了。」</p>
+<p>钢琴先起，鼓手跟进。陈渡在第四拍落下。E 弦响过以后，他用中指和无名指压住它，声音变闷。</p>
+<p>司仪说：「今天不修东西。」</p>
+<p>乐队演奏到一半，新娘忽然侧过身，对伴娘说：「这个你先帮我拿着。」</p>
+<p>「我知道。」男人说，「我来合照。」</p>
+<p>伴娘摊开手。</p>
+<p>陈渡认得他。几个月前，这人在县城里找过他，手里拿着一只从婚庆车队拿回来的无线麦。接收机主板上有一道焊裂。</p>
+<p>新郎把戒指放进她掌心。</p>
+<p>男人站到最后一排。司仪数人数，数到四十八，抬手让摄影师拍。</p>
+<p>「等会儿再给你。」他说。</p>
+<p>快门闪了三次。</p>
+<p>「好。」伴娘合拢手指，「我先拿着。」</p>
+<p>拍完，男人没有马上走。他弯腰拾起舞台边一只掉落的电池，放到桌上。</p>
+<p>林岫按下了录音键。</p>
+<p>「你哪个队的？」他问陈渡。</p>
+<p>红灯亮着。</p>
+<p>「临时。」</p>
+<p>陈渡看见林岫的嘴唇动了一下。</p>
+<p>「今天多少钱？」</p>
+<p>「多少？」她低声问。</p>
+<p>「半天。」</p>
+<p>「不到四十秒。」</p>
+<p>「给不给盒饭？」</p>
+<p>「后面还有多少？」</p>
+<p>「给。」</p>
+<p>「三句。」</p>
+<p>男人点点头，把万用表塞进夹克内侧。他又问鼓手：「刚才那个底座，你用了多少垫的？」</p>
+<p>「三句什么？」</p>
+<p>「一条毛巾。」</p>
+<p>「不知道。」</p>
+<p>「不够。明天会滑。」</p>
+<p>林岫把话筒朝台前移了半尺。录音电平在机器的小屏上跳到六十一，又落回五十三。</p>
+<p>他从口袋里摸出一小块灰色橡胶片，递过去。</p>
+<p>「她不会剪。」陈渡说。</p>
+<p>「垫这个。三角孔朝里。」</p>
+<p>「当然。」</p>
+<p>鼓手接过来，捏了一下厚度。</p>
+<p>「你也不许剪。」</p>
+<p>「行。」</p>
+<p>「原声。」</p>
+<p>司仪在台中央重新拿起话筒：「好，下面是新人交换誓言。新郎先——」</p>
+<p>伴娘把首饰盒合上，夹在臂弯里。戒指还在她手里。她站得离陈渡不远，手背上的筋随着音乐动。</p>
+<p>音响控制台旁忽然响了一下短促的电流声。</p>
+<p>新郎在另一边说话。司仪让他讲第一次见新娘的事。</p>
+<p>不是啸叫。也不是底噪。</p>
+<p>「在一家修手机的店。」新郎说。</p>
+<p>那声音从话筒线插头与插座之间挤出来，脆得像薄铁片被折了一次。</p>
+<p>台下有人起哄。</p>
+<p>陈渡回头看控制台。</p>
+<p>「她来修手机，我修不了。手机拿走了，人没走。」</p>
+<p>插头松了半圈。负责调音的人正弯腰捡手机，没扶住。</p>
+<p>笑声更大。</p>
+<p>陈渡走过去，把插头重新压紧，再用另一只手扳住话筒杆。电流声停了。</p>
+<p>陈渡把贝斯音量又压低一格。</p>
+<p>他回到琴边时，司仪已经念完誓词。</p>
+<p>他看着伴娘的手。</p>
+<p>「我是否愿意……」</p>
+<p>那枚戒指被她握在掌心。戒托抵着生命线，钻石朝外。她每跟着音乐晃一下，钻石就在指缝间闪一次。</p>
+<p>新娘握着话筒，没有立刻重复。</p>
+<p>他想起林岫在火车上说过的那三句话。</p>
+<p>话筒里传出很轻的一声呼吸。</p>
+<p>第一句是新娘说的。</p>
+<p>林岫的手停在机器上方。她没有按录音。屏幕上的时间仍停在两分十九秒。</p>
+<p>第二句是伴娘说的。</p>
+<p>司仪等着。</p>
+<p>第三句来自算命先生。</p>
+<p>台下有人挪动椅子。椅脚在地毯上磨出一声短响。</p>
+<p>林岫没有告诉他原话。她只说三句都短。她还说，录下的时候，宴会厅里没人注意她。</p>
+<p>新娘把话筒抬高了一点。</p>
+<p>当时陈渡问她，戒指在哪一句。</p>
+<p>「我愿意。」</p>
+<p>林岫说：「不在三句里。」</p>
+<p>他没再问。</p>
+<p>现在那枚戒指就在十几米外。</p>
+<p>陈渡的右手在品格上滑了一下。E 弦发出闷响，音高又偏了。</p>
+<p>鼓手从侧面看他。</p>
+<p>「你弦有问题。」</p>
+<p>「有点毛。」</p>
+<p>「换一根？」</p>
+<p>「下首换。」</p>
+<p>「再偏就真难听了。」</p>
+<p>「能用就行。」</p>
+<p>林岫举起录音机看了一眼时间。她没有笑。</p>
+<p>司仪让伴娘也说两句。伴娘把首饰盒放到旁边的桌上，手掌合着戒指。</p>
+<p>「你说两句。」司仪说。</p>
+<p>「说什么？」</p>
+<p>「说新郎新娘。」</p>
+<p>伴娘想了几秒。</p>
+<p>「他们两个都是慢热的人。」</p>
+<p>台下有人问：「有多慢？」</p>
+<p>「认识一年才吃饭。」</p>
+<p>笑声响起。</p>
+<p>「吃了几次？」</p>
+<p>「三次。」</p>
+<p>伴娘说完，低头看了一眼手心。她把手收回去，放到裙袋上。</p>
+<p>司仪看着她：「你手里还有东西吧？」</p>
+<p>伴娘没动。</p>
+<p>「刚才新郎把戒指给你了。」司仪说，「你是不是该还回去了？」</p>
+<p>「马上。」</p>
+<p>「现在吧。仪式还没结束。」</p>
+<p>伴娘走到新郎面前。首饰盒重新打开，她把手伸进去。</p>
+<p>戒指落在黑色绒布上，发出很轻的一声。</p>
+<p>全场的人都听见了。</p>
+<p>只有陈渡的位置离舞台近。</p>
+<p>那声音只有指甲盖大小，碰在盒壁上，却被贝斯的低频托住，送到他耳朵里。</p>
+<p>他想起林岫说过，三句话之后，戒指换了一个人保管。</p>
+<p>不是戒指说了话。</p>
+<p>是人把它交出去。</p>
+<p>司仪开始让新人宣读誓言。</p>
+<p>陈渡重新看向琴弦。毛刺还在。E 弦每振一次，亮点便在灯下抖一下。</p>
+<p>「戒指交换完毕。」司仪说，「现在请新郎说几句。」</p>
+<p>新郎拿起话筒。</p>
+<p>这一次话筒接得很稳。没有碰花，没有底噪。</p>
+<p>「我这辈子最不会的事——」</p>
+<p>台下有人低声聊天。杯子碰到碟子，盘子边缘响了两声。</p>
+<p>「就是说‘我以后会怎样’。」</p>
+<p>陈渡的左手压住了四根弦。</p>
+<p>琴弦全部闷住。</p>
+<p>宴会厅里的音乐还在继续。鼓手抬手落下，脚踩得踏板一沉。陈渡的右手悬在弦上，没有再拨。</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>小说·慢车</category>
+      </categories>
+  </entry>
+  <entry>
     <title>慢车 24：不是没有，是被盖住</title>
     <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/8848aace.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>林岫把监听音量拧到七。</p>
@@ -25639,391 +26024,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
 <p>他摘下耳机。</p>
 <p>「唱了二十年了。」陈渡说。</p>
 <p>「我以为我很高。」</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>小说·慢车</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>慢车 25：婚礼</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/c9c828fa.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>宴会厅的落地灯亮着，灯罩边缘垂下一圈金穗，正对陈渡的贝斯。</p>
-<p>司仪把卡片翻到背面，扫了一眼，抬起话筒：「下面有请双方父母。新郎父亲先来。」</p>
-<p>那把琴靠在音箱边，电线盘在地上。他俯身插好插头，拨了一下 E 弦。音箱里传出一声闷响，低频震得地毯边缘发颤。</p>
-<p>新郎父亲坐在第一排。他穿一件深灰夹克，袖口磨得发亮。他先看了看儿子，再看新娘。司仪把话筒递给他，他没接，手在桌下摸了一下裤袋。</p>
-<p>林岫站在舞台侧面，怀里抱着两轨录音机。机身用胶带缠着防风毛衣，话筒朝下，线缠在手腕上。</p>
-<p>「我不太会说。」</p>
-<p>「先别录。」陈渡说。</p>
-<p>「您准备了一句话。」司仪说。</p>
-<p>「还没开。」</p>
-<p>「准备了。」</p>
-<p>「等司仪喊交换戒指。」</p>
-<p>台下有人笑。他也笑，仍没接话筒。</p>
-<p>「为什么？」</p>
-<p>「话筒给您。」司仪把话筒往前递。</p>
-<p>「太早。」</p>
-<p>新郎父亲这才接过来。他握住话筒，又像握不住似的换了只手。金属网罩里的底噪轻轻响着。</p>
-<p>林岫把话筒放低，录音机的红灯没亮。她看了一眼前厅，电子屏上放着新郎新娘的名字，字每隔十几秒变一次颜色。</p>
-<p>「今天……」</p>
-<p>「你紧张？」</p>
-<p>他停了三秒。</p>
-<p>「贝斯比这个准。」</p>
-<p>「你们两个，以后有事情就互相说。别等对方猜。」</p>
-<p>陈渡拍了拍琴身。三个旋钮拧到同样的位置，弦距比标准低了半毫米。这把琴上周才换过弦，声音偏亮。</p>
-<p>掌声起来。他把话筒交还，走回座位。</p>
-<p>「你以前在婚礼上弹过？」林岫问。</p>
-<p>新娘母亲坐在第五排。她上台时把一只红包递给司仪。司仪摆手。</p>
-<p>「十九岁。」</p>
-<p>「今天不收这个。」</p>
-<p>「十九岁以后呢？」</p>
-<p>「不是给您的。」新娘母亲说，「是给孩子的。」</p>
-<p>「婚礼不常来。」</p>
-<p>她把红包放到司仪手里，转身便往台下走。司仪低头看了一眼，没有拆。</p>
-<p>前厅传来椅腿拖地的声音。服务员推门，门轴响了两声。宴会厅里的人开始落座。</p>
-<p>「这位妈妈有准备。」</p>
-<p>林岫把录音机塞进帆布包。她今天穿一件灰外套，鞋底沾着宴会厅门口的红地毯毛屑。</p>
-<p>「准备什么？」有人问。</p>
-<p>「三句话在什么位置？」陈渡问。</p>
-<p>「红包。」</p>
-<p>「交换戒指前。」</p>
-<p>笑声起来。司仪把红包交给舞台边的工作人员，拉链响过一声，袋口封上了。</p>
-<p>「前多久？」</p>
-<p>陈渡重新拨了一下低音弦。刚才闷住的四根弦松开，震动从琴桥传到地板。他把手掌贴在音箱边框，震停了。</p>
-<p>「四分钟，也可能七分钟。」</p>
-<p>舞台右侧的落地扇转过来。叶片擦过防护罩，发出规律的沙沙声。它吹动了新娘垂在肩后的头纱。头纱越过她肩膀，碰到新郎的袖口。</p>
-<p>「音乐停了以后？」</p>
-<p>新郎抬了抬胳膊。头纱停住。</p>
-<p>「不全是。新郎试过两次话筒，第一回没插好。」</p>
-<p>司仪说：「请双方父母到台前合照。」</p>
-<p>「第二回呢？」</p>
-<p>两边的椅子挪动。第一排有人把手机举过肩膀。摄影师蹲在花门下面，引导他们把手放在新人肩上。</p>
-<p>「第二回有底噪。十二赫兹的交流声。附近日光灯管没换。」</p>
-<p>「都看镜头。」摄影师说。</p>
-<p>陈渡抬头看了看天花板。宴会厅右边有六组暖光灯，左边三组。靠后门的两排灯管亮度不匀，其中一根闪了两下。</p>
-<p>新郎母亲站得稍远。她把外套领子往上拉了拉。司仪走过去，替她扶正肩上的披巾。</p>
-<p>「那根会跟着话筒底噪走。」</p>
-<p>「您站近一点，不然拍不到。」</p>
-<p>「我知道。」林岫说，「这段我要留着。」</p>
-<p>「拍不到就拍。」她说。</p>
-<p>「可以。」</p>
-<p>摄影师按下快门。机顶的小灯闪了两次。</p>
-<p>主持人在前厅试音。话筒撞到杯壁，碰出三声短响。陈渡把贝斯音量压低两格。</p>
-<p>司仪看了看台上的六个人，拍了拍手：「好，家人先别下去。我们趁这个时间，问两位一个问题。」</p>
-<p>门又开了。几个男人走进来，领口别着花。新郎穿深色西装，胸前的手花占了半个衣襟。他拿起话筒，先看屏幕，再看新娘。</p>
-<p>他从卡片后面抽出一张纸。</p>
-<p>「能听见吗？」</p>
-<p>「不是刚才那些情话。很简单。」</p>
-<p>宴会厅里有人答：「能听见。」</p>
-<p>台下安静下来。</p>
-<p>「再试一次。」</p>
-<p>「你们第一次见对方，觉得对方哪里不像自己想的那样？」</p>
-<p>「能——」</p>
-<p>新娘看着新郎。新郎低头整理袖扣。</p>
-<p>话筒突然啸叫起来。声音从两米高的音箱压下来，刺得人耳朵发疼。新郎把话筒拿远，宴会厅安静了两秒。</p>
-<p>「我以为他话很多。」新娘说。</p>
-<p>陈渡按了贝斯的弦。</p>
-<p>新郎抬头：「我以为她不会喝白酒。」</p>
-<p>音箱里的啸叫停了。</p>
-<p>「谁说的？」司仪问。</p>
-<p>司仪从侧门进来，手里拿着卡片。卡片上贴着两列名字，他走到台边，用指甲压住其中一行。</p>
-<p>「她前两次相亲，都喝白酒。」</p>
-<p>「新郎今天带了十八位伴郎，十八位伴娘。新娘那边二十位。都坐好了吗？」</p>
-<p>台下有人叫：「白酒也有假的。」</p>
-<p>有人喊：「好了。」</p>
-<p>新娘接过话：「第三次见面，他给我倒了一杯水。」</p>
-<p>「好。我们先不急着让两位说情话。」司仪看了看表，「有些话放在嘴上轻，放进日子里就重。」</p>
-<p>「我当时以为他嫌我不会喝。」</p>
-<p>陈渡盯着林岫的包。</p>
-<p>「不是。」新郎说，「我以为你不能喝酒。」</p>
-<p>包上的拉链没合严，录音机露出一角红灯。还没亮。</p>
-<p>司仪看着他们：「那到底为什么倒水？」</p>
-<p>司仪让司仪先退到一边，乐队开始演奏。钢琴在前面，架子鼓在右侧，陈渡坐在阴影里。他把拇指搭在品格上，等鼓手给出四拍。</p>
-<p>新郎说：「服务员倒了酒，她端起来又放下。我以为她不想喝。」</p>
-<p>前奏很俗。</p>
-<p>「所以你换成了水。」</p>
-<p>四小节后，主唱走到话筒前。男声从音箱里出来，唱的是《婚礼进行曲》的改编版。有人在桌边鼓掌，掌声被音乐切碎。</p>
-<p>「嗯。」</p>
-<p>林岫打开包，录音机仍在她手里。她没有开机。</p>
-<p>台下又有人笑。司仪低头看卡片。</p>
-<p>「你不录？」陈渡问。</p>
-<p>「还有一个。」</p>
-<p>「没到。」</p>
-<p>新娘的视线落到舞台边。</p>
-<p>「已经开始了。」</p>
-<p>陈渡顺着她的目光看过去。伴娘站在音箱后面，粉色裙摆被落地扇吹得贴住小腿。她一只手扶着音箱，另一只手放在裙袋上。</p>
-<p>「我问的是你。」</p>
-<p>司仪说：「伴娘今天也辛苦了。戒指交到你手里的时候，你在想什么？」</p>
-<p>「我也不录。」</p>
-<p>伴娘抬起头。</p>
-<p>「为什么？」</p>
-<p>「我在想它沉不沉。」</p>
-<p>「太早。」</p>
-<p>「沉吗？」</p>
-<p>司仪拿着卡片走到台中央。新郎新娘站在花门下面。新娘手里拿着一束白花，花茎缠着白绸。</p>
-<p>「有一点。」伴娘说，「比我想的沉。」</p>
-<p>「接下来，我们请新郎和新娘，走到大家中间。」</p>
-<p>司仪问：「为什么？」</p>
-<p>鼓点停了。</p>
-<p>「因为它一直在我手里。」</p>
-<p>陈渡的右手还搭在弦上，掌根出了汗。他用衣角擦了一下，食指压下去，琴弦只发出极轻的颤音。</p>
-<p>台下没人立刻接话。落地扇转过一圈，防护罩里的风擦出一声细响。</p>
-<p>新郎先走了两步。他右手伸向新娘，伸到一半，改为替她扶了一下衣领。</p>
-<p>伴娘又说：「不对。可能不是重。是我怕掉了，一直攥着。」</p>
-<p>「谢谢你。」新娘说。</p>
-<p>司仪把卡片往桌上一放：「这个答案留着。」</p>
-<p>「不用。」</p>
-<p>陈渡用拇指拨了一下 E 弦。毛刺刮过指腹，留下一道浅白的痕。</p>
-<p>司仪说：「新郎，你今天准备了什么？」</p>
-<p>伴娘从音箱后面走出来。她走到台边，把手从裙袋里抽出来。掌心里有一道红色压痕。</p>
-<p>「戒指。」</p>
-<p>「给你。」司仪把首饰盒推给她。</p>
-<p>「戒指不一定要现在说。还有别的吗？」</p>
-<p>伴娘拿起戒指。黑色绒布凹下去一块。她没有立刻交出去，先用拇指擦了擦钻石边缘。</p>
-<p>新郎看了看桌上的人。二十八桌，坐得很满。靠门口有人把手机竖起来。</p>
-<p>「有一粒灰。」她说。</p>
-<p>「我不太会说。」</p>
-<p>台下有人凑近看。</p>
-<p>「今天很多人都不太会说。说得少，不是没有。说一句就行。」</p>
-<p>伴娘擦完，把戒指放回盒子中央。戒托仍有点歪。她调了两次，才让它立稳。</p>
-<p>新郎拿起话筒。话筒暂时没接稳，碰到胸前的花，发出一下闷响。</p>
-<p>「刚才不是说要还吗？」司仪说。</p>
-<p>「我今天……」</p>
-<p>「还了才算。」</p>
-<p>台下有人笑。</p>
-<p>司仪笑了一声：「现在算还了。」</p>
-<p>他停住，把话筒往下压了两厘米。</p>
-<p>林岫把录音机的电平旋钮拨回去一格。屏幕上原本跳动的数字停在四十七。她看了一眼时间，按下暂停键。</p>
-<p>「我今天很高兴。」</p>
-<p>「录到多少？」陈渡问。</p>
-<p>掌声起来。</p>
-<p>「两分十九秒。」</p>
-<p>林岫的拇指停在录音键上，没有按。</p>
-<p>「中间停过？」</p>
-<p>司仪接过话：「新娘呢？新娘今天准备了什么？」</p>
-<p>「没有。」</p>
-<p>新娘把花交给旁边的伴娘。</p>
-<p>「刚才鼓手掉拍。」</p>
-<p>伴娘接得很稳。她穿浅粉色裙子，胸前别着白花，手里多了一只透明的首饰盒。</p>
-<p>「也录了。」</p>
-<p>「一句真心话。」新娘说。</p>
-<p>「观众笑声呢？」</p>
-<p>「那就等婚戒交换完再说。」司仪说，「这是今天的规矩。先把戒指交到该去的地方。」</p>
-<p>「都在。」</p>
-<p>陈渡听见自己的贝斯线里有一丝杂音。</p>
-<p>陈渡看了眼她怀里的机器：「不剪？」</p>
-<p>不是音箱的底噪。</p>
-<p>「不剪。」</p>
-<p>他把音量旋钮向左转了半格，杂音还在。右手食指在品格上滑了一下，碰到一根细小的毛刺。</p>
-<p>鼓手从侧幕探出半张脸。他朝陈渡招手。</p>
-<p>林岫看向他的手。</p>
-<p>「陈哥，借个扳手。」</p>
-<p>「弦毛了？」</p>
-<p>「做什么？」</p>
-<p>「琴的。」</p>
-<p>「固定话筒杆。刚才晃了。」</p>
-<p>「要不要换？」</p>
-<p>「螺丝松了？」</p>
-<p>「来不及。」</p>
-<p>「底座松。刚才第二遍压下来，杆子往左偏了半厘米。」</p>
-<p>司仪招手，伴娘走到新娘身边。</p>
-<p>陈渡从琴盒侧袋取出一把六角扳手，起身过去。话筒杆的底座压在舞台边沿，下面垫着一块折叠毛巾。他蹲下，用扳手顺时针拧了一圈。</p>
-<p>首饰盒打开。灯光照到里面，一枚钻戒竖在黑色绒布上。戒托很窄，钻石不高，转动时闪出断续的白点。</p>
-<p>「这颗不用动。」鼓手指着另一颗，「那颗动了会滑牙。」</p>
-<p>陈渡看了一眼。</p>
-<p>陈渡松开手，摸了一下顶部的螺帽。螺纹里卡着一小片黑色胶屑。</p>
-<p>只一眼。</p>
-<p>「这里卡住了。」</p>
-<p>他的左手按在品格上，拇指压住了 E 弦。指腹停了不到半秒，又松开。</p>
-<p>「什么？」</p>
-<p>贝斯发出一个错音。</p>
-<p>「胶。」</p>
-<p>不是跑调。</p>
-<p>他用指甲挑出来，扔进垃圾桶。话筒杆不再往左偏。鼓手伸手推了一下，杆身回正。</p>
-<p>那个音比该落的位置高了半拍，短促地撞在宴会厅后墙上，又被音箱推回来。</p>
-<p>「行。」</p>
-<p>第二排有人抬头。</p>
-<p>陈渡把扳手收回去。鼓手看了一眼他琴盒里的备用弦。</p>
-<p>林岫也听见了。她看陈渡的手，没有问。</p>
-<p>「你真不换？」</p>
-<p>司仪说：「新娘有话要说。」</p>
-<p>「弹完换。」</p>
-<p>新娘从伴娘手里拿起话筒。</p>
-<p>「那根再断呢？」</p>
-<p>「我今天……」</p>
-<p>「断了再换。」</p>
-<p>她低头看花门上的绸带。</p>
-<p>鼓手笑了一声，转身回架子后面。陈渡听见他用节拍器敲了两下。摆臂还是往左偏。他又敲了三下，停住。</p>
-<p>「我有话，但怕说不好。」</p>
-<p>陈渡在贝斯旁坐下，把琴架上的旋钮松开一点。刚才为了压住话筒啸叫，他把高音切得太狠。现在再拧回去，舞台音量会高一截。</p>
-<p>「说不好也没关系。今天的人都不打分。」</p>
-<p>他没动。</p>
-<p>台下有人笑。</p>
-<p>司仪开始请伴郎和伴娘说话。十八个人排成一排，话筒只够递给最前面的四个。第一个说新郎大学时打呼。第二个说新娘吃辣能吃第三层。第三个还没说完，司仪就把话筒收了。</p>
-<p>新娘笑了一下，把话筒举高。</p>
-<p>「到时间。」司仪说，「我们还有最后一项。」</p>
-<p>「这枚戒指，是我的外婆给我的。」</p>
-<p>他翻开卡片后面。</p>
-<p>司仪说：「她刚才说，戒指是她外婆给她的。」</p>
-<p>「请今天到场的所有工作人员，到台上来。」</p>
-<p>新娘说：「她让我自己决定什么时候戴。」</p>
-<p>乐队这边有人停下了手里的动作。陈渡身旁，钢琴手抬起头。</p>
-<p>「很好。那你今天决定了吗？」</p>
-<p>「工作人员？」鼓手问。</p>
-<p>「还没有。」</p>
-<p>司仪说：「摄影师、灯光、音响，还有乐队老师。都上来合张影。」</p>
-<p>「新郎，你现在有什么想说的吗？」</p>
-<p>钢琴手没动。陈渡也没动。</p>
-<p>新郎站在那里，手里的话筒垂在身侧。他盯着首饰盒。</p>
-<p>司仪看下来：「音响老师呢？」</p>
-<p>「我第一次见它的时候，她说这是她算命得来的。」</p>
-<p>鼓手指了指陈渡，又指了指自己。</p>
-<p>台下更静了。</p>
-<p>「他管贝斯，我管鼓。」</p>
-<p>「她说是算命先生给的。让她一直戴着，碰到对的人就摘下来。」</p>
-<p>「那都算。」</p>
-<p>司仪看向新娘：「今天摘吗？」</p>
-<p>鼓手把鼓槌放下。陈渡把 E 弦上的手移开，没从琴凳上起身。</p>
-<p>新娘没有回答。</p>
-<p>司仪又说：「新郎也要有伴郎。新娘那边二十位都到了？」</p>
-<p>新郎把手伸向首饰盒。伴娘把盒子递给他。戒指从黑色绒布上被拿起，灯光沿戒托滑过去。</p>
-<p>台下有人喊：「到了！」</p>
-<p>他的手指夹住戒指。</p>
-<p>「那新郎这边十八位，少一个啊。」</p>
-<p>「我不太信算命。」新郎说。</p>
-<p>没人接话。</p>
-<p>「那你现在信什么？」司仪问。</p>
-<p>司仪朝第一排看：「你们这边谁还没上台？」</p>
-<p>「我信她今天愿意站在这里。」</p>
-<p>有人指向靠通道的位置：「老周在那儿。」</p>
-<p>掌声起来。</p>
-<p>一个五十多岁的男人从桌边站起来。他穿着深色夹克，头发贴在额头上，手里拿着一把拆开的万用表。</p>
-<p>陈渡没有看他。他盯着贝斯的弦。E 弦毛刺在灯下发白，像一根停住的针。</p>
-<p>「老周是修音响的？」司仪问。</p>
-<p>他用指甲刮了一下。</p>
-<p>「不是。他修东西的。」</p>
-<p>毛刺没有断。</p>
-<p>男人走到台边，把万用表合上。</p>
-<p>婚礼进行曲重新响起来。</p>
-<p>「我的表坏了。」</p>
-<p>钢琴先起，鼓手跟进。陈渡在第四拍落下。E 弦响过以后，他用中指和无名指压住它，声音变闷。</p>
-<p>司仪说：「今天不修东西。」</p>
-<p>乐队演奏到一半，新娘忽然侧过身，对伴娘说：「这个你先帮我拿着。」</p>
-<p>「我知道。」男人说，「我来合照。」</p>
-<p>伴娘摊开手。</p>
-<p>陈渡认得他。几个月前，这人在县城里找过他，手里拿着一只从婚庆车队拿回来的无线麦。接收机主板上有一道焊裂。</p>
-<p>新郎把戒指放进她掌心。</p>
-<p>男人站到最后一排。司仪数人数，数到四十八，抬手让摄影师拍。</p>
-<p>「等会儿再给你。」他说。</p>
-<p>快门闪了三次。</p>
-<p>「好。」伴娘合拢手指，「我先拿着。」</p>
-<p>拍完，男人没有马上走。他弯腰拾起舞台边一只掉落的电池，放到桌上。</p>
-<p>林岫按下了录音键。</p>
-<p>「你哪个队的？」他问陈渡。</p>
-<p>红灯亮着。</p>
-<p>「临时。」</p>
-<p>陈渡看见林岫的嘴唇动了一下。</p>
-<p>「今天多少钱？」</p>
-<p>「多少？」她低声问。</p>
-<p>「半天。」</p>
-<p>「不到四十秒。」</p>
-<p>「给不给盒饭？」</p>
-<p>「后面还有多少？」</p>
-<p>「给。」</p>
-<p>「三句。」</p>
-<p>男人点点头，把万用表塞进夹克内侧。他又问鼓手：「刚才那个底座，你用了多少垫的？」</p>
-<p>「三句什么？」</p>
-<p>「一条毛巾。」</p>
-<p>「不知道。」</p>
-<p>「不够。明天会滑。」</p>
-<p>林岫把话筒朝台前移了半尺。录音电平在机器的小屏上跳到六十一，又落回五十三。</p>
-<p>他从口袋里摸出一小块灰色橡胶片，递过去。</p>
-<p>「她不会剪。」陈渡说。</p>
-<p>「垫这个。三角孔朝里。」</p>
-<p>「当然。」</p>
-<p>鼓手接过来，捏了一下厚度。</p>
-<p>「你也不许剪。」</p>
-<p>「行。」</p>
-<p>「原声。」</p>
-<p>司仪在台中央重新拿起话筒：「好，下面是新人交换誓言。新郎先——」</p>
-<p>伴娘把首饰盒合上，夹在臂弯里。戒指还在她手里。她站得离陈渡不远，手背上的筋随着音乐动。</p>
-<p>音响控制台旁忽然响了一下短促的电流声。</p>
-<p>新郎在另一边说话。司仪让他讲第一次见新娘的事。</p>
-<p>不是啸叫。也不是底噪。</p>
-<p>「在一家修手机的店。」新郎说。</p>
-<p>那声音从话筒线插头与插座之间挤出来，脆得像薄铁片被折了一次。</p>
-<p>台下有人起哄。</p>
-<p>陈渡回头看控制台。</p>
-<p>「她来修手机，我修不了。手机拿走了，人没走。」</p>
-<p>插头松了半圈。负责调音的人正弯腰捡手机，没扶住。</p>
-<p>笑声更大。</p>
-<p>陈渡走过去，把插头重新压紧，再用另一只手扳住话筒杆。电流声停了。</p>
-<p>陈渡把贝斯音量又压低一格。</p>
-<p>他回到琴边时，司仪已经念完誓词。</p>
-<p>他看着伴娘的手。</p>
-<p>「我是否愿意……」</p>
-<p>那枚戒指被她握在掌心。戒托抵着生命线，钻石朝外。她每跟着音乐晃一下，钻石就在指缝间闪一次。</p>
-<p>新娘握着话筒，没有立刻重复。</p>
-<p>他想起林岫在火车上说过的那三句话。</p>
-<p>话筒里传出很轻的一声呼吸。</p>
-<p>第一句是新娘说的。</p>
-<p>林岫的手停在机器上方。她没有按录音。屏幕上的时间仍停在两分十九秒。</p>
-<p>第二句是伴娘说的。</p>
-<p>司仪等着。</p>
-<p>第三句来自算命先生。</p>
-<p>台下有人挪动椅子。椅脚在地毯上磨出一声短响。</p>
-<p>林岫没有告诉他原话。她只说三句都短。她还说，录下的时候，宴会厅里没人注意她。</p>
-<p>新娘把话筒抬高了一点。</p>
-<p>当时陈渡问她，戒指在哪一句。</p>
-<p>「我愿意。」</p>
-<p>林岫说：「不在三句里。」</p>
-<p>他没再问。</p>
-<p>现在那枚戒指就在十几米外。</p>
-<p>陈渡的右手在品格上滑了一下。E 弦发出闷响，音高又偏了。</p>
-<p>鼓手从侧面看他。</p>
-<p>「你弦有问题。」</p>
-<p>「有点毛。」</p>
-<p>「换一根？」</p>
-<p>「下首换。」</p>
-<p>「再偏就真难听了。」</p>
-<p>「能用就行。」</p>
-<p>林岫举起录音机看了一眼时间。她没有笑。</p>
-<p>司仪让伴娘也说两句。伴娘把首饰盒放到旁边的桌上，手掌合着戒指。</p>
-<p>「你说两句。」司仪说。</p>
-<p>「说什么？」</p>
-<p>「说新郎新娘。」</p>
-<p>伴娘想了几秒。</p>
-<p>「他们两个都是慢热的人。」</p>
-<p>台下有人问：「有多慢？」</p>
-<p>「认识一年才吃饭。」</p>
-<p>笑声响起。</p>
-<p>「吃了几次？」</p>
-<p>「三次。」</p>
-<p>伴娘说完，低头看了一眼手心。她把手收回去，放到裙袋上。</p>
-<p>司仪看着她：「你手里还有东西吧？」</p>
-<p>伴娘没动。</p>
-<p>「刚才新郎把戒指给你了。」司仪说，「你是不是该还回去了？」</p>
-<p>「马上。」</p>
-<p>「现在吧。仪式还没结束。」</p>
-<p>伴娘走到新郎面前。首饰盒重新打开，她把手伸进去。</p>
-<p>戒指落在黑色绒布上，发出很轻的一声。</p>
-<p>全场的人都听见了。</p>
-<p>只有陈渡的位置离舞台近。</p>
-<p>那声音只有指甲盖大小，碰在盒壁上，却被贝斯的低频托住，送到他耳朵里。</p>
-<p>他想起林岫说过，三句话之后，戒指换了一个人保管。</p>
-<p>不是戒指说了话。</p>
-<p>是人把它交出去。</p>
-<p>司仪开始让新人宣读誓言。</p>
-<p>陈渡重新看向琴弦。毛刺还在。E 弦每振一次，亮点便在灯下抖一下。</p>
-<p>「戒指交换完毕。」司仪说，「现在请新郎说几句。」</p>
-<p>新郎拿起话筒。</p>
-<p>这一次话筒接得很稳。没有碰花，没有底噪。</p>
-<p>「我这辈子最不会的事——」</p>
-<p>台下有人低声聊天。杯子碰到碟子，盘子边缘响了两声。</p>
-<p>「就是说‘我以后会怎样’。」</p>
-<p>陈渡的左手压住了四根弦。</p>
-<p>琴弦全部闷住。</p>
-<p>宴会厅里的音乐还在继续。鼓手抬手落下，脚踩得踏板一沉。陈渡的右手悬在弦上，没有再拨。</p>
 ]]></content>
       <categories>
         <category>创作</category>
@@ -30572,424 +30572,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </categories>
   </entry>
   <entry>
-    <title>慢车 34：沈未的一小时（视角例外 3/3）</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/62130b3.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>「他还说了一句。」</p>
-<p>沈未把记事本翻回前面几页，又合上。纸角有旧机油留下的黑印。她用指腹擦了一下，黑印没动，纸却起了一点毛。</p>
-<p>「机器能改，人不能改。」</p>
-<p>「这是五岁时记的。」</p>
-<p>殡仪馆的日光灯管在头顶嗡响。陈渡没有接话。他坐在办公室靠门的折叠椅上，手里捏着一枚十字螺丝。螺丝边沿有一道新刮痕，是刚才拆门锁时留下的。</p>
-<p>「你爸还说过另一句话。」</p>
-<p>「你爸把机器送来的第二天，我父亲叫我去仓库陪他。」</p>
-<p>「嗯。」</p>
-<p>「仓库在哪儿？」</p>
-<p>「你不想知道？」</p>
-<p>「后面。那排停锅炉的旧车间。」</p>
-<p>「你想说，会说。」</p>
-<p>沈未把杯子往旁边挪，给记事本让出位置。</p>
-<p>「你每次都这样。」</p>
-<p>「仓库里有一台电焊机，一只砂轮机，还有两排铁架。架子上放着坏喇叭、拆开的调音台、一箱没有标签的电容。」</p>
-<p>陈渡把螺丝放到桌角。螺丝滚了半圈，停在一条旧胶带旁边。</p>
-<p>沈未从抽屉里拿出一只搪瓷杯。杯底有一圈茶垢。她拧开暖水瓶，先给陈渡倒一半，再给自己倒半杯。两杯都只有半满。</p>
-<p>「117 放在哪？」</p>
-<p>「2003 年冬天，你爸送来一台录音机。」</p>
-<p>沈未走到门边，又把门掩上一半。她没有看陈渡，目光落在桌角那枚滑丝的十字螺丝上。</p>
-<p>「最下层。用一块布盖着。」</p>
-<p>「布什么颜色？」</p>
-<p>「修好的？」</p>
-<p>「灰蓝。边上有块补丁。」</p>
-<p>「他说修好了。」</p>
-<p>沈未停了停。</p>
-<p>「哪一台？」</p>
-<p>「苏式的。编号最后三位，117。」</p>
-<p>「你当时碰过机器？」</p>
-<p>陈渡把双手平放在膝盖上，压着裤子的接缝。墙上的钟走到四点二十七分，秒针每跳一格，都会发出一声很细的响。</p>
-<p>「没有。我父亲不让。」</p>
-<p>「为什么？」</p>
-<p>「那时候我五岁。」</p>
-<p>「里面有电容。」</p>
-<p>「我知道。」</p>
-<p>沈未拉过工具柜旁的小凳子。凳脚有一处没拧紧，她用鞋尖抵住，坐下。</p>
-<p>「你不知道。」</p>
-<p>「那天你爸带了万用表，还有一个黑色帆布包。包很重，搭扣上有锈。里面全是螺丝，大的小的，排在一块白布上。」</p>
-<p>她把记事本拿出来，翻到靠后的位置。纸上没有字，只有蓝笔画的几条横线。2003 年 12 月 18 日，下面写着「录音机一台」。</p>
-<p>「你父亲最后一回来，是 2003 年 12 月 18 日。下午两点二十六分。」</p>
-<p>「带回去的？」</p>
-<p>「我父亲是电机修理厂的钳工。你父亲跟他一起修过设备。」</p>
-<p>「带回去的。少了几颗。」</p>
-<p>「我听过。」</p>
-<p>陈渡把螺丝放回桌角。</p>
-<p>「你只听过一半。」</p>
-<p>「少了三颗。」</p>
-<p>沈未把本子合上。</p>
-<p>「那天你父亲来得很早。他把录音机放在我父亲工作台上，先擦外壳，再检查电源线。线皮发硬，他换了新的。机器底部两颗螺丝松了，他重新拧紧。」</p>
-<p>「你怎么知道？」</p>
-<p>「他说这个你留着？」</p>
-<p>「桌上四颗。你刚才拆门锁，手里两颗。现在桌上两颗，袋子装过一颗。」</p>
-<p>「他说，这个你留着，将来给一个人。」</p>
-<p>陈渡的手指从裤缝上移开。</p>
-<p>「你带走三颗。其中一颗是10微法，另一颗是4.7微法。」</p>
-<p>沈未看着他。</p>
-<p>「第三颗呢？」</p>
-<p>「我问给谁。」</p>
-<p>「掉了。在仓库门口。我父亲找了半天，没找到。」</p>
-<p>她用拇指擦掉虎口的黑粉。那道浅疤跟着弯了一下。</p>
-<p>「他怎么说？」</p>
-<p>陈渡看着她的鞋。鞋底那点白灰沾在橡胶纹里。</p>
-<p>「他说，给那个听得见自己、但不敢唱的人。」</p>
-<p>「谁掉的？」</p>
-<p>墙上挂钟的秒针跳过两格。</p>
-<p>「不知道。那天只有你爸，我父亲，还有我。」</p>
-<p>陈渡端起杯子，喝了一口。水已经凉了，杯底茶垢的味道贴在舌根。</p>
-<p>沈未摊开右手。掌心靠近虎口的位置有一道浅疤。</p>
-<p>「我五岁，不知道他说的不是你。我以为他说的是以后来的人。我妈死在殡仪馆，我常在这里等她下班。有人来送设备，我就坐在旁边听。」</p>
-<p>「我父亲让我去拿白布。我从门口往回走，机器底下有一点亮光。我没碰。等我回来，那颗电容已经不在了。」</p>
-<p>「听了多少？」</p>
-<p>「你爸看见了吗？」</p>
-<p>「不知道。没数过。」</p>
-<p>「看见了。他没找。」</p>
-<p>她拿走陈渡手里的杯子，又添了一点水。暖水瓶里只剩半瓶，水柱落进杯底，发出很短的响声。</p>
-<p>陈渡拿起暖水瓶，把剩下的小半瓶倒进她的杯子。</p>
-<p>「后来我做了这行。」</p>
-<p>「四年。」</p>
-<p>「我爸说过什么？」</p>
-<p>「三号厅后面有个储物间。坏掉的变压器、旧喇叭、没来取的衣服都放里面。那天他抱着一台十二伏变压器进来，问我借六号扳手。我给他找了七号，说六号被周隼拿走了。他没要。」</p>
-<p>「他说，东西自己走的。」</p>
-<p>「你知道。」</p>
-<p>沈未低头喝了一口。</p>
-<p>「你告诉过我。」</p>
-<p>「我那时以为他说的是耗子。」</p>
-<p>「我没告诉你全部。」</p>
-<p>桌下的排风扇转了一圈，叶片刮过外壳。墙上的钟走过四点四十四分。</p>
-<p>陈渡从背包侧袋取出螺丝刀，把门锁面板翻过来，刮掉接点上的氧化物。</p>
-<p>「你爸不是第一次送东西来。」</p>
-<p>「我爸修这台机器时，用的电容值一直是固定的？」</p>
-<p>「我没见。他不让小孩进工作台。」</p>
-<p>「他来过六次。录音机、两只音箱、一个十二伏变压器，还有一箱电容。」</p>
-<p>「1998 年之后，他每年冬天来一次。有时东西修好了，有时没有。他说留给我，等一个人。」</p>
-<p>沈未用指甲在纸箱大小上比了一下。</p>
-<p>「哪一年开始不来了？」</p>
-<p>「2003 年。」</p>
-<p>「箱子里是六只电容，还有一张清单。上面写着日期、数量、用途。最后一行是『拿回一只』。」</p>
-<p>「写的是我爸的字？」</p>
-<p>陈渡低头看桌面。桌面上有一道圆珠笔划过的弧线，蓝墨已经褪成灰。沈未用指甲沿着那道弧线刮了一下。</p>
-<p>陈渡把背包肩带从肩上卸下来一半。肩带扣碰着桌沿，发出金属声。</p>
-<p>「是。」</p>
-<p>「我问他为什么不给那个人。他说，那个人还不到时候。」</p>
-<p>「六只。拿回一只。剩下五只。」</p>
-<p>「我那时候没问。」</p>
-<p>陈渡停下螺丝刀。</p>
-<p>「现在问？」</p>
-<p>「仓库那只呢？」</p>
-<p>「我后来回旧车间看过。铁架已经拆了，地上只有水泥块。」</p>
-<p>沈未把记事本翻到最后一页。</p>
-<p>「清单还在？」</p>
-<p>「在。」</p>
-<p>「我十九岁那年在整理旧物，找到这台机器的维修记录。里面有改装项目，不是你写的，是另一个人的字。」</p>
-<p>「哪儿？」</p>
-<p>沈未拉开抽屉，从最下面取出一只透明文件袋。袋口封条发黄，里面装着一张对折的纸和两枚生锈的螺母。</p>
-<p>「殡仪馆搬过两次办公室。别的都能扔，这个我没扔。」</p>
-<p>「什么改装？」</p>
-<p>「输入线路。录音机的拾音线路中间加了一块板，用来隔离本机振荡。普通磁带机没有这个。装在磁头前面的拾音线路上。」</p>
-<p>陈渡放下螺丝刀，伸手去拿。沈未的手还压着袋口。</p>
-<p>「先说清楚。」</p>
-<p>「他修完变压器，蹲在门边接线盒上。红灯亮了一次，又灭。他说是负载没断，问我能不能晚十分钟再送。我跟值班员说了。那十分钟，他一直蹲在那里，膝盖压着工具包。」</p>
-<p>她翻过那一页。后一页夹着一张复写纸，边缘起了毛。</p>
-<p>「你爸说，机器能改，人不能改。」</p>
-<p>「这不是我爸的遗物。是周隼昨天放在我这里的。」</p>
-<p>陈渡的手停在桌面上。</p>
-<p>「他什么时候来的？」</p>
-<p>「昨晚七点四十。值班室的人打电话，说有人找陈渡。」</p>
-<p>陈渡看见纸上有两行铅笔字。第一行是日期。第二行是父亲惯用的记法：故障现象，修了什么，用了几个小时。</p>
-<p>「他怎么知道你在这里？」</p>
-<p>「1998 年 4 月 11 日。录音机。换了一只电容。对方说录不进自己的声音。没听懂。换回原样。」</p>
-<p>「他没找我。他问殡仪馆哪个修遗体整容师。我接了电话。」</p>
-<p>陈渡没有碰那张纸。</p>
-<p>「他说周隼找陈渡，你接了电话。」</p>
-<p>「这是你父亲写的。」</p>
-<p>「我不知道陈渡在哪儿。他说不用找，让我转交东西。我让他进门，他把袋子放在值班室，登记完就走了。」</p>
-<p>「清单为什么会在他手里？」</p>
-<p>「我父亲写的。1998 年，那张纸就在他的工具箱里。你爸写下的故障，他抄了一份。」</p>
-<p>沈未松开文件袋，把纸翻过来。背面还有一行。</p>
-<p>「他只说了一句。」</p>
-<p>「这一行才是你爸当时说的。」</p>
-<p>沈未将门把手向下压到底。门锁没有扣上，舌头缩在铁框里。</p>
-<p>「什么？」</p>
-<p>她念得很慢。</p>
-<p>「东西都有它来的地方。」</p>
-<p>「改线的人说，机器已经给他留好位置了。他说，别的声音都能进去，只有他进不去。」</p>
-<p>陈渡把文件袋拿过来。封条边缘卷起一道细口，里面两张螺母互相碰着，发出很轻的脆响。他没有拆封。</p>
-<p>「他怎么知道你会把东西给我？」</p>
-<p>「没说。」</p>
-<p>「你爸。录音机的主人。」</p>
-<p>「后来呢？」</p>
-<p>「他提着一个旧工具包。包侧面的皮开裂，露出里面的木柄。我认得那种工具包。」</p>
-<p>「你爸去找周隼。」</p>
-<p>陈渡拿起暖水瓶，发现已经空了，把瓶盖拧回去。</p>
-<p>「什么木柄？」</p>
-<p>沈未把纸折回去。</p>
-<p>「换电容用的。柄上有一道刀刻的斜线。我五岁那年在你爸的工具包里见过。」</p>
-<p>「周隼提来时也是那样。他们修了两个月。第一次没有把电容换回原样，机器能录进人声。后来你爸又说不行，让周隼改回去。」</p>
-<p>「清单上写过那把斜线吗？」</p>
-<p>「没有。」</p>
-<p>「周隼说的？」</p>
-<p>「修完以后，他去告别厅外等家属。他儿子从外地回来，签字时手一直抖。他站在玻璃窗后面，手里提着一个牛皮纸袋，袋口折了两次，用黑胶布缠住。」</p>
-<p>「你怎么认得？」</p>
-<p>「周隼也不知道。他只记设备。」</p>
-<p>「木头不会认字。」</p>
-<p>陈渡看着折痕。纸面已经起毛。</p>
-<p>「你爸为什么送给你？」</p>
-<p>「我认的是那道刻痕。工具包放在你爸帆布袋的侧袋里，露出一截。周隼提来时也是那样。」</p>
-<p>沈未合上记事本。</p>
-<p>陈渡把文件袋翻到背面。透明塑料被磨花，右下角粘着一小片黑色胶布。他抠起胶布，下面露出一行圆珠笔字。</p>
-<p>「117—5」。</p>
-<p>「他说过我的名字？」</p>
-<p>「你爸写的？」</p>
-<p>「没有。」</p>
-<p>「谁写的？」</p>
-<p>「周隼。」</p>
-<p>沈未伸手指了指那行字。</p>
-<p>「他修东西都记。哪年换的线，用了几个小时，机器响不响，他都记。」</p>
-<p>「我昨晚看见，问他。他说『写东西的人回来了』。」</p>
-<p>她把文件袋放回桌面，胶布朝上。</p>
-<p>「他说清单上少的那颗电容，不在箱子里。」</p>
-<p>「里面是什么？」</p>
-<p>「在哪儿？」</p>
-<p>「他说你已经有机器了。他也知道机器交给你了。」</p>
-<p>「在你身上。」</p>
-<p>「我没听见。」</p>
-<p>「那时候你还不到一岁。」</p>
-<p>沈未指了指桌面。</p>
-<p>「他说你今天拆过门锁。有一颗电容滚进了工具袋，带回铺子。他替你收着。」</p>
-<p>陈渡的手移到那枚螺丝旁。他把螺丝捏起来，又放下。金属碰木头，只有一声轻响。</p>
-<p>「多少微法？」</p>
-<p>「十微法。」</p>
-<p>「他怎么知道？」</p>
-<p>「他说，鼓包。」</p>
-<p>陈渡从左口袋翻出一枚螺丝、一小截绝缘胶布和两粒塑料齿轮，再从右口袋摸出一张折过的维修单。</p>
-<p>「后来你爸还是送来了。」</p>
-<p>单子背面写着一串电容值。前五项都划了勾。第六项是「10μF」，后面没有勾。</p>
-<p>「你爸留过设备单。」</p>
-<p>「修完以后留。」</p>
-<p>「每次都留？」</p>
-<p>「每次。」</p>
-<p>「不知道。他没打开。我问是不是机器，他说是给一个人的。」</p>
-<p>「你收到的是他修好的。」</p>
-<p>「为什么？」</p>
-<p>「我问过是谁修的。」</p>
-<p>「周隼。」</p>
-<p>「周隼既然有电容，为什么不一起送来？」</p>
-<p>沈未摇头。</p>
-<p>「他说那颗要当面给。」</p>
-<p>「周隼只改过一次。后来每次寄回来，都是你父亲自己动手。」</p>
-<p>「什么时候？」</p>
-<p>陈渡手指微微收紧。</p>
-<p>「你回铺子的时候。」</p>
-<p>「他为什么不让我知道？」</p>
-<p>陈渡看了一眼墙上的钟。四点四十七分。</p>
-<p>「他没说。你问过吗？」</p>
-<p>他把背包里的磁带机取出来。外壳比两只手掌合起来大一点，黑色烤漆掉了三处。侧面贴着白色标签，最后三位印着117。提手上缠着一圈旧胶布，中间磨穿了一截。</p>
-<p>「没有。」</p>
-<p>他把电源线放到桌上，线皮在接口处裂了一道细缝。</p>
-<p>「你十五岁离开家，后来在乐队、写歌、跟车、修设备。你一年回不了几次。他要给你，你接。你要问，他就修。」</p>
-<p>「可以通电吗？」</p>
-<p>她停了一下。走廊里的灯管响了一声，门缝里的白光照到她鞋尖。</p>
-<p>沈未看了一眼那道缝。</p>
-<p>「你和他一样。」</p>
-<p>「哪里一样？」</p>
-<p>「东西送到面前，先修。先通电。能用就行。」</p>
-<p>「你刚才不是说先通电？」</p>
-<p>陈渡没有反驳。</p>
-<p>「线换过。」</p>
-<p>墙上的钟走到四点四十三分。门外有人敲了两下门，没等回应便推开。值班员站在门口，手里捏着一张登记表。</p>
-<p>陈渡从背包夹层取出一卷黑色胶布，用牙咬开。胶布很黏，拉出一声细响。</p>
-<p>「沈老师，三号厅的家属到了。」</p>
-<p>沈未起身，把办公室角落的排插拖过来。排插上有三个插位，其中一个烧黑。她把坏的那个拆掉，露出两颗松动的铜片。</p>
-<p>「我知道了。」</p>
-<p>「别插那边。」</p>
-<p>「要 delaying 吗？」</p>
-<p>「知道。」</p>
-<p>沈未看了陈渡一眼。</p>
-<p>陈渡将磁带机放在桌面左侧。电源线绕两圈，再把插头按进完好的插位。排插的指示灯亮了一下，机器内部先传来继电器吸合的闷响。</p>
-<p>「让他等十分钟。」</p>
-<p>一百二十赫兹……一百八十……二百……</p>
-<p>「后来他去了仓库，把纸袋交给一个修录音机的人。那人提旧工具包，包侧面露出一截木柄。交接时他只说了一句：『东西自己会找到听得见的人。』」</p>
-<p>值班员关上门。</p>
-<p>底噪从喇叭里出来，夹着很轻的电流声，不是新机器该有的。</p>
-<p>沈未拿出乳胶手套，先套左手，再套右手，把手指一根根压平。</p>
-<p>「你要在这里待多久？」</p>
-<p>「有杂音。」</p>
-<p>「不知道。」</p>
-<p>「变压器在负载。」</p>
-<p>「周隼昨天来过电话。」</p>
-<p>「要修吗？」</p>
-<p>「先听。」</p>
-<p>「他说你去了他的铺子。」</p>
-<p>陈渡按下录音键。磁带盘转起来，左边供带轮先慢半拍。指示灯亮着，磁头在空白磁带上压下一道看不见的记录。</p>
-<p>「嗯。」</p>
-<p>他对着机器说：「一，二，三，四。」</p>
-<p>「他说什么？」</p>
-<p>没有唱。</p>
-<p>「让我别告诉你。」</p>
-<p>磁带继续转。秒针走完一圈，他按下停止键，把磁带倒回去，再按播放。</p>
-<p>底噪先出来。接着是继电器的咔声，磁带机外壳轻轻震动，还有沈未刚才碰到杯沿的叮声。</p>
-<p>陈渡弯腰拿起背包，肩带上的旧裂口重新露出来。文件袋在侧袋里硌着木板，发出一声脆响。</p>
-<p>没有刚才那四个数。</p>
-<p>她摘下左手手套，重新套了一遍。</p>
-<p>「他手里有账本吗？」</p>
-<p>「没有。」</p>
-<p>「你父亲的呢？」</p>
-<p>「在殡仪馆。」</p>
-<p>「录进去没有？」</p>
-<p>「录进环境了。」</p>
-<p>「先查线路。」</p>
-<p>「你没再试？」</p>
-<p>「是。」</p>
-<p>「在哪儿？」</p>
-<p>陈渡把磁带机翻过来。后盖有四颗螺丝，型号不一样。两颗十字，一颗一字，一颗被平口刀刮过，边缘留着新痕。</p>
-<p>「里面这颗快滑丝了。」沈未递来一把镊子。</p>
-<p>他用一字螺丝刀压住刮痕，慢慢转了半圈。盖板没松，螺丝却发出发涩的摩擦声。</p>
-<p>「能拧，就是费刀。」</p>
-<p>「你爸也是。」</p>
-<p>「还能用？」</p>
-<p>「你知道。」</p>
-<p>「你什么时候知道那是他最后一面？」</p>
-<p>陈渡抬手指了指自己的背包。包靠着桌腿，肩带上有一道旧裂口。</p>
-<p>沈未走到门边，手压住门把手。办公室的灯照着她半边脸，另外半边留在背光处。</p>
-<p>「我花了一小时，才记下那句话。」</p>
-<p>「你昨天走以后，我把盖板打开过。右下角那颗螺帽上有划痕。」</p>
-<p>「你爸把机器放下，说完那句话。我问给谁。他说了另一句。后来他走了。我在本子上写一遍，划掉，再写一遍。那年我不会写完整的字，只会把音记下来。」</p>
-<p>「打开了为什么不装回去？」</p>
-<p>她转过身。</p>
-<p>「线不够长。我没碰里面，只把盖板盖上。」</p>
-<p>「后来我学会写字，又照着记忆写了很多遍。每遍都不一样。」</p>
-<p>「现在是第几遍？」</p>
-<p>「第一百二十七遍。」</p>
-<p>陈渡把背包拉到膝上，拉开拉链。里面是一本蓝灰色账本，封皮磨白，右上角写着「维修记录」。</p>
-<p>「入口到变压器，四十三厘米。出口那截拖出来二十六厘米。」</p>
-<p>沈未拉开右侧第二个抽屉。里面是一把软尺、一卷棉线和两把手术剪。</p>
-<p>「你昨天量过。」</p>
-<p>「因为我今天第一次听你承认，你不知道他为什么送机器给你。」</p>
-<p>陈渡抽出软尺，摊在桌边。尺面印着厘米数，中间有一块洗不掉的褐色印子。</p>
-<p>「躺着量，站着量，肩宽和腿长。有时差一厘米，要改衣服。」</p>
-<p>「身体也会差。会肿，会有变化。所以要量两次。」</p>
-<p>「第二天。殡仪馆送来一张工作单，姓名栏写着陈九斤，修复项目那一栏空着。」</p>
-<p>「我什么时候抄的？」</p>
-<p>「二十七岁。」</p>
-<p>「线路量两次。通电一次。」</p>
-<p>「原件还在吗？」</p>
-<p>「在我家。」</p>
-<p>陈渡拔下电源，把后盖上的四颗螺丝逐一卸下。第一颗两圈，第二颗三圈，第三颗滑丝。他用镊子夹住螺帽，向上提了半厘米，再把螺丝从孔里抽出来。第四颗拧到一半，线皮裂口张开，露出一股发热的焦味。</p>
-<p>「变压器以前接过别的负载。」</p>
-<p>「焦味在电源线，不在变压器。」</p>
-<p>「换线能行？」</p>
-<p>「能行。二十分钟。」</p>
-<p>「那台机器呢？」</p>
-<p>「先看里面。」</p>
-<p>后盖卸下后，桌面落下一小片黑漆。陈渡用螺丝刀尖挑起一根固定线。线从左侧输入端子绕过磁头，接到底部一块绿色小板。板上有三只电容、一枚电阻和一段裸露铜箔。</p>
-<p>铜箔上焊着一块指甲盖大小的黑色元件。两个引脚一长一短，焊点已经发乌。</p>
-<p>「它和别的不一样。」</p>
-<p>「多了一层。」</p>
-<p>「做什么用？」</p>
-<p>「隔离本机的振荡。」</p>
-<p>「录不进自己的声音，是它造成的？」</p>
-<p>沈未从门边的挂钩上取下一张折过的表格，递到陈渡面前。纸边已经发黄，日期栏盖着一个蓝章。</p>
-<p>「不一定。」</p>
-<p>陈渡拿出万用表，拨到电阻档。两根表笔碰到元件两端，数字跳了一下，停在六百八十欧左右。</p>
-<p>「电容鼓包没有。」</p>
-<p>「鼓包的那颗，在周隼那里。」</p>
-<p>「换回去就不鼓了？」</p>
-<p>「先测。」</p>
-<p>他打开工具袋里的小螺丝盒。里面少了一个位置，剩下的电容按数值分装在透明塑料袋里。</p>
-<p>沈未拿起写着「4.7μF」的一袋，隔着袋子看了一眼。</p>
-<p>「这颗没鼓。」</p>
-<p>「新的，去年买的。」</p>
-<p>「鼓包的是什么？」</p>
-<p>「十微法。耐压二十五伏。用了十五年。」</p>
-<p>「鼓包就会录不进自己？」</p>
-<p>「不会。先测，再换。」</p>
-<p>「换了就会进去？」</p>
-<p>「不保证。」</p>
-<p>陈渡把万用表拨到电容档。黑表笔接一个测试点，红表笔换到另一个。屏幕上的数字缓慢上升，停在四百六十二 nanofarad。</p>
-<p>他换了一个方向。</p>
-<p>「四百六十一。」</p>
-<p>「背面有他的字。」</p>
-<p>「标的是多少？」</p>
-<p>「四百七十纳法。」</p>
-<p>「差九纳法。」</p>
-<p>「在范围内。」</p>
-<p>沈未把记事本拉近，在空白处写下「462」和「461」。</p>
-<p>「用得着记？」</p>
-<p>「要用。」</p>
-<p>「用在哪？」</p>
-<p>「报告。修机器也要写报告？」</p>
-<p>「不写以后找不到。」</p>
-<p>他将机器重新拼好，后盖没有装回。电源线接上新换的短线，黑胶布缠过裂口，绕了四圈。</p>
-<p>陈渡再次通电。</p>
-<p>继电器响。底噪比刚才低了一点。磁带盘转动时，供带轮的轴向左偏了不到一毫米。他用笔尖在那处做了记号。</p>
-<p>「能开机，不算修好。」</p>
-<p>「算能用。」</p>
-<p>「你要走？」</p>
-<p>「先送周隼。」</p>
-<p>「那颗电容？」</p>
-<p>「还有这颗。」</p>
-<p>陈渡接过来。表格背面写着三行字，最后一行是：「12V变压器，空载正常，带载不启。已换整流桥。」下面还有一道被划掉的补充。</p>
-<p>陈渡把黑元件夹进小塑料袋，翻出记号笔，写下「117-3」。</p>
-<p>「为什么是三？」</p>
-<p>「输入板上第一颗可拆的。鼓包那颗另有编号。」</p>
-<p>「你以前编过？」</p>
-<p>「上周。」</p>
-<p>「多久？」</p>
-<p>「四天。」</p>
-<p>她拿起桌上的文件袋。</p>
-<p>「周隼说的东西，你信？」</p>
-<p>「先测。」</p>
-<p>「他要是骗你呢？」</p>
-<p>「再测。」</p>
-<p>陈渡把磁带机装进背包。机器底部的电池扣擦着金属架，发出一声脆响。文件袋没有放进去。</p>
-<p>沈未把它递过来。</p>
-<p>「一起给他。」</p>
-<p>陈渡先看封条。刚才压平的地方又翘了起来。</p>
-<p>「清单是你的。」</p>
-<p>「你拿着。」</p>
-<p>「我不收你的东西。」</p>
-<p>划线下面，能辨出几个字：「纸袋未交。」</p>
-<p>「这不是我的。」</p>
-<p>「周隼的。」</p>
-<p>「那你更该拿。」</p>
-<p>陈渡看着袋里的两枚螺母。</p>
-<p>「周隼为什么不让别人转交？」</p>
-<p>沈未低头扣自己的袖口。</p>
-<p>「他说，只给听录音的人。」</p>
-<p>「你听见了？」</p>
-<p>「听见机器响。」</p>
-<p>「我呢？」</p>
-<p>「你一直在外面。」</p>
-<p>陈渡把文件袋塞进背包侧袋，胶布上的「117-5」朝外。</p>
-<p>门外传来两下敲门声。</p>
-<p>「沈老师，三号厅催了。」</p>
-<p>沈未站起来，把记事本压在文件袋原来的位置。她戴好的手套还没摘，右手虎口沾着一小片黑粉。</p>
-<p>「周隼如果问起那颗电容呢？」</p>
-<p>「让他先测。」</p>
-<p>「如果他说已经鼓了？」</p>
-<p>「换。」</p>
-<p>「如果不换？」</p>
-<p>陈渡拉好背包拉链，肩带上的旧裂口被压回原处。</p>
-<p>「我拆。」</p>
-<p>沈未走到门边，把手放在门把上。</p>
-<p>「他说，你从二十二岁开始，一直没唱过。」</p>
-<p>陈渡抬起背包，停在门把另一侧。</p>
-<p>沈未把门拉开一条缝。走廊灯照进来，切过她的鞋尖。</p>
-<p>「他还说，周隼那里有一张十九岁的照片。」</p>
-<p>走廊里的灯比办公室里亮。白光从门缝照进来，切过她脚边一小块地面。</p>
-<p>「后来我才知道，他说的机器，不是你手里那一台。」</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>小说·慢车</category>
-      </categories>
-  </entry>
-  <entry>
     <title>慢车 35：上路</title>
     <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/208e8a43.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>第一台机器还在响。</p>
@@ -31588,6 +31170,424 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
 <p>「第 001 号，2026 年 X 月 X 日，某县城早市。」</p>
 <p>他看了一眼后面的空格。</p>
 <p>「设备：两轨机、117 号。地点、日期，回去补。」</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>小说·慢车</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>慢车 34：沈未的一小时（视角例外 3/3）</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/62130b3.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>「他还说了一句。」</p>
+<p>沈未把记事本翻回前面几页，又合上。纸角有旧机油留下的黑印。她用指腹擦了一下，黑印没动，纸却起了一点毛。</p>
+<p>「机器能改，人不能改。」</p>
+<p>「这是五岁时记的。」</p>
+<p>殡仪馆的日光灯管在头顶嗡响。陈渡没有接话。他坐在办公室靠门的折叠椅上，手里捏着一枚十字螺丝。螺丝边沿有一道新刮痕，是刚才拆门锁时留下的。</p>
+<p>「你爸还说过另一句话。」</p>
+<p>「你爸把机器送来的第二天，我父亲叫我去仓库陪他。」</p>
+<p>「嗯。」</p>
+<p>「仓库在哪儿？」</p>
+<p>「你不想知道？」</p>
+<p>「后面。那排停锅炉的旧车间。」</p>
+<p>「你想说，会说。」</p>
+<p>沈未把杯子往旁边挪，给记事本让出位置。</p>
+<p>「你每次都这样。」</p>
+<p>「仓库里有一台电焊机，一只砂轮机，还有两排铁架。架子上放着坏喇叭、拆开的调音台、一箱没有标签的电容。」</p>
+<p>陈渡把螺丝放到桌角。螺丝滚了半圈，停在一条旧胶带旁边。</p>
+<p>沈未从抽屉里拿出一只搪瓷杯。杯底有一圈茶垢。她拧开暖水瓶，先给陈渡倒一半，再给自己倒半杯。两杯都只有半满。</p>
+<p>「117 放在哪？」</p>
+<p>「2003 年冬天，你爸送来一台录音机。」</p>
+<p>沈未走到门边，又把门掩上一半。她没有看陈渡，目光落在桌角那枚滑丝的十字螺丝上。</p>
+<p>「最下层。用一块布盖着。」</p>
+<p>「布什么颜色？」</p>
+<p>「修好的？」</p>
+<p>「灰蓝。边上有块补丁。」</p>
+<p>「他说修好了。」</p>
+<p>沈未停了停。</p>
+<p>「哪一台？」</p>
+<p>「苏式的。编号最后三位，117。」</p>
+<p>「你当时碰过机器？」</p>
+<p>陈渡把双手平放在膝盖上，压着裤子的接缝。墙上的钟走到四点二十七分，秒针每跳一格，都会发出一声很细的响。</p>
+<p>「没有。我父亲不让。」</p>
+<p>「为什么？」</p>
+<p>「那时候我五岁。」</p>
+<p>「里面有电容。」</p>
+<p>「我知道。」</p>
+<p>沈未拉过工具柜旁的小凳子。凳脚有一处没拧紧，她用鞋尖抵住，坐下。</p>
+<p>「你不知道。」</p>
+<p>「那天你爸带了万用表，还有一个黑色帆布包。包很重，搭扣上有锈。里面全是螺丝，大的小的，排在一块白布上。」</p>
+<p>她把记事本拿出来，翻到靠后的位置。纸上没有字，只有蓝笔画的几条横线。2003 年 12 月 18 日，下面写着「录音机一台」。</p>
+<p>「你父亲最后一回来，是 2003 年 12 月 18 日。下午两点二十六分。」</p>
+<p>「带回去的？」</p>
+<p>「我父亲是电机修理厂的钳工。你父亲跟他一起修过设备。」</p>
+<p>「带回去的。少了几颗。」</p>
+<p>「我听过。」</p>
+<p>陈渡把螺丝放回桌角。</p>
+<p>「你只听过一半。」</p>
+<p>「少了三颗。」</p>
+<p>沈未把本子合上。</p>
+<p>「那天你父亲来得很早。他把录音机放在我父亲工作台上，先擦外壳，再检查电源线。线皮发硬，他换了新的。机器底部两颗螺丝松了，他重新拧紧。」</p>
+<p>「你怎么知道？」</p>
+<p>「他说这个你留着？」</p>
+<p>「桌上四颗。你刚才拆门锁，手里两颗。现在桌上两颗，袋子装过一颗。」</p>
+<p>「他说，这个你留着，将来给一个人。」</p>
+<p>陈渡的手指从裤缝上移开。</p>
+<p>「你带走三颗。其中一颗是10微法，另一颗是4.7微法。」</p>
+<p>沈未看着他。</p>
+<p>「第三颗呢？」</p>
+<p>「我问给谁。」</p>
+<p>「掉了。在仓库门口。我父亲找了半天，没找到。」</p>
+<p>她用拇指擦掉虎口的黑粉。那道浅疤跟着弯了一下。</p>
+<p>「他怎么说？」</p>
+<p>陈渡看着她的鞋。鞋底那点白灰沾在橡胶纹里。</p>
+<p>「他说，给那个听得见自己、但不敢唱的人。」</p>
+<p>「谁掉的？」</p>
+<p>墙上挂钟的秒针跳过两格。</p>
+<p>「不知道。那天只有你爸，我父亲，还有我。」</p>
+<p>陈渡端起杯子，喝了一口。水已经凉了，杯底茶垢的味道贴在舌根。</p>
+<p>沈未摊开右手。掌心靠近虎口的位置有一道浅疤。</p>
+<p>「我五岁，不知道他说的不是你。我以为他说的是以后来的人。我妈死在殡仪馆，我常在这里等她下班。有人来送设备，我就坐在旁边听。」</p>
+<p>「我父亲让我去拿白布。我从门口往回走，机器底下有一点亮光。我没碰。等我回来，那颗电容已经不在了。」</p>
+<p>「听了多少？」</p>
+<p>「你爸看见了吗？」</p>
+<p>「不知道。没数过。」</p>
+<p>「看见了。他没找。」</p>
+<p>她拿走陈渡手里的杯子，又添了一点水。暖水瓶里只剩半瓶，水柱落进杯底，发出很短的响声。</p>
+<p>陈渡拿起暖水瓶，把剩下的小半瓶倒进她的杯子。</p>
+<p>「后来我做了这行。」</p>
+<p>「四年。」</p>
+<p>「我爸说过什么？」</p>
+<p>「三号厅后面有个储物间。坏掉的变压器、旧喇叭、没来取的衣服都放里面。那天他抱着一台十二伏变压器进来，问我借六号扳手。我给他找了七号，说六号被周隼拿走了。他没要。」</p>
+<p>「他说，东西自己走的。」</p>
+<p>「你知道。」</p>
+<p>沈未低头喝了一口。</p>
+<p>「你告诉过我。」</p>
+<p>「我那时以为他说的是耗子。」</p>
+<p>「我没告诉你全部。」</p>
+<p>桌下的排风扇转了一圈，叶片刮过外壳。墙上的钟走过四点四十四分。</p>
+<p>陈渡从背包侧袋取出螺丝刀，把门锁面板翻过来，刮掉接点上的氧化物。</p>
+<p>「你爸不是第一次送东西来。」</p>
+<p>「我爸修这台机器时，用的电容值一直是固定的？」</p>
+<p>「我没见。他不让小孩进工作台。」</p>
+<p>「他来过六次。录音机、两只音箱、一个十二伏变压器，还有一箱电容。」</p>
+<p>「1998 年之后，他每年冬天来一次。有时东西修好了，有时没有。他说留给我，等一个人。」</p>
+<p>沈未用指甲在纸箱大小上比了一下。</p>
+<p>「哪一年开始不来了？」</p>
+<p>「2003 年。」</p>
+<p>「箱子里是六只电容，还有一张清单。上面写着日期、数量、用途。最后一行是『拿回一只』。」</p>
+<p>「写的是我爸的字？」</p>
+<p>陈渡低头看桌面。桌面上有一道圆珠笔划过的弧线，蓝墨已经褪成灰。沈未用指甲沿着那道弧线刮了一下。</p>
+<p>陈渡把背包肩带从肩上卸下来一半。肩带扣碰着桌沿，发出金属声。</p>
+<p>「是。」</p>
+<p>「我问他为什么不给那个人。他说，那个人还不到时候。」</p>
+<p>「六只。拿回一只。剩下五只。」</p>
+<p>「我那时候没问。」</p>
+<p>陈渡停下螺丝刀。</p>
+<p>「现在问？」</p>
+<p>「仓库那只呢？」</p>
+<p>「我后来回旧车间看过。铁架已经拆了，地上只有水泥块。」</p>
+<p>沈未把记事本翻到最后一页。</p>
+<p>「清单还在？」</p>
+<p>「在。」</p>
+<p>「我十九岁那年在整理旧物，找到这台机器的维修记录。里面有改装项目，不是你写的，是另一个人的字。」</p>
+<p>「哪儿？」</p>
+<p>沈未拉开抽屉，从最下面取出一只透明文件袋。袋口封条发黄，里面装着一张对折的纸和两枚生锈的螺母。</p>
+<p>「殡仪馆搬过两次办公室。别的都能扔，这个我没扔。」</p>
+<p>「什么改装？」</p>
+<p>「输入线路。录音机的拾音线路中间加了一块板，用来隔离本机振荡。普通磁带机没有这个。装在磁头前面的拾音线路上。」</p>
+<p>陈渡放下螺丝刀，伸手去拿。沈未的手还压着袋口。</p>
+<p>「先说清楚。」</p>
+<p>「他修完变压器，蹲在门边接线盒上。红灯亮了一次，又灭。他说是负载没断，问我能不能晚十分钟再送。我跟值班员说了。那十分钟，他一直蹲在那里，膝盖压着工具包。」</p>
+<p>她翻过那一页。后一页夹着一张复写纸，边缘起了毛。</p>
+<p>「你爸说，机器能改，人不能改。」</p>
+<p>「这不是我爸的遗物。是周隼昨天放在我这里的。」</p>
+<p>陈渡的手停在桌面上。</p>
+<p>「他什么时候来的？」</p>
+<p>「昨晚七点四十。值班室的人打电话，说有人找陈渡。」</p>
+<p>陈渡看见纸上有两行铅笔字。第一行是日期。第二行是父亲惯用的记法：故障现象，修了什么，用了几个小时。</p>
+<p>「他怎么知道你在这里？」</p>
+<p>「1998 年 4 月 11 日。录音机。换了一只电容。对方说录不进自己的声音。没听懂。换回原样。」</p>
+<p>「他没找我。他问殡仪馆哪个修遗体整容师。我接了电话。」</p>
+<p>陈渡没有碰那张纸。</p>
+<p>「他说周隼找陈渡，你接了电话。」</p>
+<p>「这是你父亲写的。」</p>
+<p>「我不知道陈渡在哪儿。他说不用找，让我转交东西。我让他进门，他把袋子放在值班室，登记完就走了。」</p>
+<p>「清单为什么会在他手里？」</p>
+<p>「我父亲写的。1998 年，那张纸就在他的工具箱里。你爸写下的故障，他抄了一份。」</p>
+<p>沈未松开文件袋，把纸翻过来。背面还有一行。</p>
+<p>「他只说了一句。」</p>
+<p>「这一行才是你爸当时说的。」</p>
+<p>沈未将门把手向下压到底。门锁没有扣上，舌头缩在铁框里。</p>
+<p>「什么？」</p>
+<p>她念得很慢。</p>
+<p>「东西都有它来的地方。」</p>
+<p>「改线的人说，机器已经给他留好位置了。他说，别的声音都能进去，只有他进不去。」</p>
+<p>陈渡把文件袋拿过来。封条边缘卷起一道细口，里面两张螺母互相碰着，发出很轻的脆响。他没有拆封。</p>
+<p>「他怎么知道你会把东西给我？」</p>
+<p>「没说。」</p>
+<p>「你爸。录音机的主人。」</p>
+<p>「后来呢？」</p>
+<p>「他提着一个旧工具包。包侧面的皮开裂，露出里面的木柄。我认得那种工具包。」</p>
+<p>「你爸去找周隼。」</p>
+<p>陈渡拿起暖水瓶，发现已经空了，把瓶盖拧回去。</p>
+<p>「什么木柄？」</p>
+<p>沈未把纸折回去。</p>
+<p>「换电容用的。柄上有一道刀刻的斜线。我五岁那年在你爸的工具包里见过。」</p>
+<p>「周隼提来时也是那样。他们修了两个月。第一次没有把电容换回原样，机器能录进人声。后来你爸又说不行，让周隼改回去。」</p>
+<p>「清单上写过那把斜线吗？」</p>
+<p>「没有。」</p>
+<p>「周隼说的？」</p>
+<p>「修完以后，他去告别厅外等家属。他儿子从外地回来，签字时手一直抖。他站在玻璃窗后面，手里提着一个牛皮纸袋，袋口折了两次，用黑胶布缠住。」</p>
+<p>「你怎么认得？」</p>
+<p>「周隼也不知道。他只记设备。」</p>
+<p>「木头不会认字。」</p>
+<p>陈渡看着折痕。纸面已经起毛。</p>
+<p>「你爸为什么送给你？」</p>
+<p>「我认的是那道刻痕。工具包放在你爸帆布袋的侧袋里，露出一截。周隼提来时也是那样。」</p>
+<p>沈未合上记事本。</p>
+<p>陈渡把文件袋翻到背面。透明塑料被磨花，右下角粘着一小片黑色胶布。他抠起胶布，下面露出一行圆珠笔字。</p>
+<p>「117—5」。</p>
+<p>「他说过我的名字？」</p>
+<p>「你爸写的？」</p>
+<p>「没有。」</p>
+<p>「谁写的？」</p>
+<p>「周隼。」</p>
+<p>沈未伸手指了指那行字。</p>
+<p>「他修东西都记。哪年换的线，用了几个小时，机器响不响，他都记。」</p>
+<p>「我昨晚看见，问他。他说『写东西的人回来了』。」</p>
+<p>她把文件袋放回桌面，胶布朝上。</p>
+<p>「他说清单上少的那颗电容，不在箱子里。」</p>
+<p>「里面是什么？」</p>
+<p>「在哪儿？」</p>
+<p>「他说你已经有机器了。他也知道机器交给你了。」</p>
+<p>「在你身上。」</p>
+<p>「我没听见。」</p>
+<p>「那时候你还不到一岁。」</p>
+<p>沈未指了指桌面。</p>
+<p>「他说你今天拆过门锁。有一颗电容滚进了工具袋，带回铺子。他替你收着。」</p>
+<p>陈渡的手移到那枚螺丝旁。他把螺丝捏起来，又放下。金属碰木头，只有一声轻响。</p>
+<p>「多少微法？」</p>
+<p>「十微法。」</p>
+<p>「他怎么知道？」</p>
+<p>「他说，鼓包。」</p>
+<p>陈渡从左口袋翻出一枚螺丝、一小截绝缘胶布和两粒塑料齿轮，再从右口袋摸出一张折过的维修单。</p>
+<p>「后来你爸还是送来了。」</p>
+<p>单子背面写着一串电容值。前五项都划了勾。第六项是「10μF」，后面没有勾。</p>
+<p>「你爸留过设备单。」</p>
+<p>「修完以后留。」</p>
+<p>「每次都留？」</p>
+<p>「每次。」</p>
+<p>「不知道。他没打开。我问是不是机器，他说是给一个人的。」</p>
+<p>「你收到的是他修好的。」</p>
+<p>「为什么？」</p>
+<p>「我问过是谁修的。」</p>
+<p>「周隼。」</p>
+<p>「周隼既然有电容，为什么不一起送来？」</p>
+<p>沈未摇头。</p>
+<p>「他说那颗要当面给。」</p>
+<p>「周隼只改过一次。后来每次寄回来，都是你父亲自己动手。」</p>
+<p>「什么时候？」</p>
+<p>陈渡手指微微收紧。</p>
+<p>「你回铺子的时候。」</p>
+<p>「他为什么不让我知道？」</p>
+<p>陈渡看了一眼墙上的钟。四点四十七分。</p>
+<p>「他没说。你问过吗？」</p>
+<p>他把背包里的磁带机取出来。外壳比两只手掌合起来大一点，黑色烤漆掉了三处。侧面贴着白色标签，最后三位印着117。提手上缠着一圈旧胶布，中间磨穿了一截。</p>
+<p>「没有。」</p>
+<p>他把电源线放到桌上，线皮在接口处裂了一道细缝。</p>
+<p>「你十五岁离开家，后来在乐队、写歌、跟车、修设备。你一年回不了几次。他要给你，你接。你要问，他就修。」</p>
+<p>「可以通电吗？」</p>
+<p>她停了一下。走廊里的灯管响了一声，门缝里的白光照到她鞋尖。</p>
+<p>沈未看了一眼那道缝。</p>
+<p>「你和他一样。」</p>
+<p>「哪里一样？」</p>
+<p>「东西送到面前，先修。先通电。能用就行。」</p>
+<p>「你刚才不是说先通电？」</p>
+<p>陈渡没有反驳。</p>
+<p>「线换过。」</p>
+<p>墙上的钟走到四点四十三分。门外有人敲了两下门，没等回应便推开。值班员站在门口，手里捏着一张登记表。</p>
+<p>陈渡从背包夹层取出一卷黑色胶布，用牙咬开。胶布很黏，拉出一声细响。</p>
+<p>「沈老师，三号厅的家属到了。」</p>
+<p>沈未起身，把办公室角落的排插拖过来。排插上有三个插位，其中一个烧黑。她把坏的那个拆掉，露出两颗松动的铜片。</p>
+<p>「我知道了。」</p>
+<p>「别插那边。」</p>
+<p>「要 delaying 吗？」</p>
+<p>「知道。」</p>
+<p>沈未看了陈渡一眼。</p>
+<p>陈渡将磁带机放在桌面左侧。电源线绕两圈，再把插头按进完好的插位。排插的指示灯亮了一下，机器内部先传来继电器吸合的闷响。</p>
+<p>「让他等十分钟。」</p>
+<p>一百二十赫兹……一百八十……二百……</p>
+<p>「后来他去了仓库，把纸袋交给一个修录音机的人。那人提旧工具包，包侧面露出一截木柄。交接时他只说了一句：『东西自己会找到听得见的人。』」</p>
+<p>值班员关上门。</p>
+<p>底噪从喇叭里出来，夹着很轻的电流声，不是新机器该有的。</p>
+<p>沈未拿出乳胶手套，先套左手，再套右手，把手指一根根压平。</p>
+<p>「你要在这里待多久？」</p>
+<p>「有杂音。」</p>
+<p>「不知道。」</p>
+<p>「变压器在负载。」</p>
+<p>「周隼昨天来过电话。」</p>
+<p>「要修吗？」</p>
+<p>「先听。」</p>
+<p>「他说你去了他的铺子。」</p>
+<p>陈渡按下录音键。磁带盘转起来，左边供带轮先慢半拍。指示灯亮着，磁头在空白磁带上压下一道看不见的记录。</p>
+<p>「嗯。」</p>
+<p>他对着机器说：「一，二，三，四。」</p>
+<p>「他说什么？」</p>
+<p>没有唱。</p>
+<p>「让我别告诉你。」</p>
+<p>磁带继续转。秒针走完一圈，他按下停止键，把磁带倒回去，再按播放。</p>
+<p>底噪先出来。接着是继电器的咔声，磁带机外壳轻轻震动，还有沈未刚才碰到杯沿的叮声。</p>
+<p>陈渡弯腰拿起背包，肩带上的旧裂口重新露出来。文件袋在侧袋里硌着木板，发出一声脆响。</p>
+<p>没有刚才那四个数。</p>
+<p>她摘下左手手套，重新套了一遍。</p>
+<p>「他手里有账本吗？」</p>
+<p>「没有。」</p>
+<p>「你父亲的呢？」</p>
+<p>「在殡仪馆。」</p>
+<p>「录进去没有？」</p>
+<p>「录进环境了。」</p>
+<p>「先查线路。」</p>
+<p>「你没再试？」</p>
+<p>「是。」</p>
+<p>「在哪儿？」</p>
+<p>陈渡把磁带机翻过来。后盖有四颗螺丝，型号不一样。两颗十字，一颗一字，一颗被平口刀刮过，边缘留着新痕。</p>
+<p>「里面这颗快滑丝了。」沈未递来一把镊子。</p>
+<p>他用一字螺丝刀压住刮痕，慢慢转了半圈。盖板没松，螺丝却发出发涩的摩擦声。</p>
+<p>「能拧，就是费刀。」</p>
+<p>「你爸也是。」</p>
+<p>「还能用？」</p>
+<p>「你知道。」</p>
+<p>「你什么时候知道那是他最后一面？」</p>
+<p>陈渡抬手指了指自己的背包。包靠着桌腿，肩带上有一道旧裂口。</p>
+<p>沈未走到门边，手压住门把手。办公室的灯照着她半边脸，另外半边留在背光处。</p>
+<p>「我花了一小时，才记下那句话。」</p>
+<p>「你昨天走以后，我把盖板打开过。右下角那颗螺帽上有划痕。」</p>
+<p>「你爸把机器放下，说完那句话。我问给谁。他说了另一句。后来他走了。我在本子上写一遍，划掉，再写一遍。那年我不会写完整的字，只会把音记下来。」</p>
+<p>「打开了为什么不装回去？」</p>
+<p>她转过身。</p>
+<p>「线不够长。我没碰里面，只把盖板盖上。」</p>
+<p>「后来我学会写字，又照着记忆写了很多遍。每遍都不一样。」</p>
+<p>「现在是第几遍？」</p>
+<p>「第一百二十七遍。」</p>
+<p>陈渡把背包拉到膝上，拉开拉链。里面是一本蓝灰色账本，封皮磨白，右上角写着「维修记录」。</p>
+<p>「入口到变压器，四十三厘米。出口那截拖出来二十六厘米。」</p>
+<p>沈未拉开右侧第二个抽屉。里面是一把软尺、一卷棉线和两把手术剪。</p>
+<p>「你昨天量过。」</p>
+<p>「因为我今天第一次听你承认，你不知道他为什么送机器给你。」</p>
+<p>陈渡抽出软尺，摊在桌边。尺面印着厘米数，中间有一块洗不掉的褐色印子。</p>
+<p>「躺着量，站着量，肩宽和腿长。有时差一厘米，要改衣服。」</p>
+<p>「身体也会差。会肿，会有变化。所以要量两次。」</p>
+<p>「第二天。殡仪馆送来一张工作单，姓名栏写着陈九斤，修复项目那一栏空着。」</p>
+<p>「我什么时候抄的？」</p>
+<p>「二十七岁。」</p>
+<p>「线路量两次。通电一次。」</p>
+<p>「原件还在吗？」</p>
+<p>「在我家。」</p>
+<p>陈渡拔下电源，把后盖上的四颗螺丝逐一卸下。第一颗两圈，第二颗三圈，第三颗滑丝。他用镊子夹住螺帽，向上提了半厘米，再把螺丝从孔里抽出来。第四颗拧到一半，线皮裂口张开，露出一股发热的焦味。</p>
+<p>「变压器以前接过别的负载。」</p>
+<p>「焦味在电源线，不在变压器。」</p>
+<p>「换线能行？」</p>
+<p>「能行。二十分钟。」</p>
+<p>「那台机器呢？」</p>
+<p>「先看里面。」</p>
+<p>后盖卸下后，桌面落下一小片黑漆。陈渡用螺丝刀尖挑起一根固定线。线从左侧输入端子绕过磁头，接到底部一块绿色小板。板上有三只电容、一枚电阻和一段裸露铜箔。</p>
+<p>铜箔上焊着一块指甲盖大小的黑色元件。两个引脚一长一短，焊点已经发乌。</p>
+<p>「它和别的不一样。」</p>
+<p>「多了一层。」</p>
+<p>「做什么用？」</p>
+<p>「隔离本机的振荡。」</p>
+<p>「录不进自己的声音，是它造成的？」</p>
+<p>沈未从门边的挂钩上取下一张折过的表格，递到陈渡面前。纸边已经发黄，日期栏盖着一个蓝章。</p>
+<p>「不一定。」</p>
+<p>陈渡拿出万用表，拨到电阻档。两根表笔碰到元件两端，数字跳了一下，停在六百八十欧左右。</p>
+<p>「电容鼓包没有。」</p>
+<p>「鼓包的那颗，在周隼那里。」</p>
+<p>「换回去就不鼓了？」</p>
+<p>「先测。」</p>
+<p>他打开工具袋里的小螺丝盒。里面少了一个位置，剩下的电容按数值分装在透明塑料袋里。</p>
+<p>沈未拿起写着「4.7μF」的一袋，隔着袋子看了一眼。</p>
+<p>「这颗没鼓。」</p>
+<p>「新的，去年买的。」</p>
+<p>「鼓包的是什么？」</p>
+<p>「十微法。耐压二十五伏。用了十五年。」</p>
+<p>「鼓包就会录不进自己？」</p>
+<p>「不会。先测，再换。」</p>
+<p>「换了就会进去？」</p>
+<p>「不保证。」</p>
+<p>陈渡把万用表拨到电容档。黑表笔接一个测试点，红表笔换到另一个。屏幕上的数字缓慢上升，停在四百六十二 nanofarad。</p>
+<p>他换了一个方向。</p>
+<p>「四百六十一。」</p>
+<p>「背面有他的字。」</p>
+<p>「标的是多少？」</p>
+<p>「四百七十纳法。」</p>
+<p>「差九纳法。」</p>
+<p>「在范围内。」</p>
+<p>沈未把记事本拉近，在空白处写下「462」和「461」。</p>
+<p>「用得着记？」</p>
+<p>「要用。」</p>
+<p>「用在哪？」</p>
+<p>「报告。修机器也要写报告？」</p>
+<p>「不写以后找不到。」</p>
+<p>他将机器重新拼好，后盖没有装回。电源线接上新换的短线，黑胶布缠过裂口，绕了四圈。</p>
+<p>陈渡再次通电。</p>
+<p>继电器响。底噪比刚才低了一点。磁带盘转动时，供带轮的轴向左偏了不到一毫米。他用笔尖在那处做了记号。</p>
+<p>「能开机，不算修好。」</p>
+<p>「算能用。」</p>
+<p>「你要走？」</p>
+<p>「先送周隼。」</p>
+<p>「那颗电容？」</p>
+<p>「还有这颗。」</p>
+<p>陈渡接过来。表格背面写着三行字，最后一行是：「12V变压器，空载正常，带载不启。已换整流桥。」下面还有一道被划掉的补充。</p>
+<p>陈渡把黑元件夹进小塑料袋，翻出记号笔，写下「117-3」。</p>
+<p>「为什么是三？」</p>
+<p>「输入板上第一颗可拆的。鼓包那颗另有编号。」</p>
+<p>「你以前编过？」</p>
+<p>「上周。」</p>
+<p>「多久？」</p>
+<p>「四天。」</p>
+<p>她拿起桌上的文件袋。</p>
+<p>「周隼说的东西，你信？」</p>
+<p>「先测。」</p>
+<p>「他要是骗你呢？」</p>
+<p>「再测。」</p>
+<p>陈渡把磁带机装进背包。机器底部的电池扣擦着金属架，发出一声脆响。文件袋没有放进去。</p>
+<p>沈未把它递过来。</p>
+<p>「一起给他。」</p>
+<p>陈渡先看封条。刚才压平的地方又翘了起来。</p>
+<p>「清单是你的。」</p>
+<p>「你拿着。」</p>
+<p>「我不收你的东西。」</p>
+<p>划线下面，能辨出几个字：「纸袋未交。」</p>
+<p>「这不是我的。」</p>
+<p>「周隼的。」</p>
+<p>「那你更该拿。」</p>
+<p>陈渡看着袋里的两枚螺母。</p>
+<p>「周隼为什么不让别人转交？」</p>
+<p>沈未低头扣自己的袖口。</p>
+<p>「他说，只给听录音的人。」</p>
+<p>「你听见了？」</p>
+<p>「听见机器响。」</p>
+<p>「我呢？」</p>
+<p>「你一直在外面。」</p>
+<p>陈渡把文件袋塞进背包侧袋，胶布上的「117-5」朝外。</p>
+<p>门外传来两下敲门声。</p>
+<p>「沈老师，三号厅催了。」</p>
+<p>沈未站起来，把记事本压在文件袋原来的位置。她戴好的手套还没摘，右手虎口沾着一小片黑粉。</p>
+<p>「周隼如果问起那颗电容呢？」</p>
+<p>「让他先测。」</p>
+<p>「如果他说已经鼓了？」</p>
+<p>「换。」</p>
+<p>「如果不换？」</p>
+<p>陈渡拉好背包拉链，肩带上的旧裂口被压回原处。</p>
+<p>「我拆。」</p>
+<p>沈未走到门边，把手放在门把上。</p>
+<p>「他说，你从二十二岁开始，一直没唱过。」</p>
+<p>陈渡抬起背包，停在门把另一侧。</p>
+<p>沈未把门拉开一条缝。走廊灯照进来，切过她的鞋尖。</p>
+<p>「他还说，周隼那里有一张十九岁的照片。」</p>
+<p>走廊里的灯比办公室里亮。白光从门缝照进来，切过她脚边一小块地面。</p>
+<p>「后来我才知道，他说的机器，不是你手里那一台。」</p>
 ]]></content>
       <categories>
         <category>创作</category>
@@ -45370,6 +45370,44 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
   </entry>
   <entry>
+    <title>Hacker News变慢意味着技术信息价值正在重排</title>
+    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/3caba03f.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="速度下降只是表象讨论权正在重新分配"><a class="markdownIt-Anchor" href="#速度下降只是表象讨论权正在重新分配"></a> 速度下降只是表象，讨论权正在重新分配</h2>
+<p>Hacker News 变慢，可能只是服务器和网络的一次波动。更值得关注的是，开发者的注意力开始从“抢到最新消息”转向“判断哪条消息值得讨论”。</p>
+<p>12 月 16 日 09:02，一位用户发帖描述近期浏览 HN 时出现明显延迟。他还怀疑 AI 工具和抓取程序增加了站点负担。这条讨论获得了 175 Points 和 96 条评论。</p>
+<blockquote>
+<p>这组数字至少证明一件事：读者仍在认真讨论 HN 变慢，争议没有停在“是不是我本地网络出了问题”。</p>
+</blockquote>
+<p>我最初也倾向于把它理解成性能问题。页面加载慢、接口响应慢、数据库承压，这些都能解释几天的卡顿。可讨论展开后，我看到另一个更难验证的问题：提交速度、评论速度和信息抵达速度，原先可能共用同一套注意力机制。</p>
+<p>今天的技术内容生成得太快。AI 可以批量整理摘要、翻译帖子、聚合同类新闻。一个链接在进入讨论区之前，可能已经被多个客户端读取、摘要和转发。原始信息的抵达速度因此提高，人的阅读速度却没有同步变化。</p>
+<p>这会让 HN 显得更拥挤。首页里的每一条都更新得很快，开发者却未必能多理解一个问题。速度指标可能继续增长，讨论深度却由另一套规则决定。</p>
+<h2 id="抢得快已经不够评论质量决定信息价值"><a class="markdownIt-Anchor" href="#抢得快已经不够评论质量决定信息价值"></a> 抢得快已经不够，评论质量决定信息价值</h2>
+<p>在 HN 上，先看到不等于先理解。<span class="hl">提交者争夺的是几分钟内的曝光，评论者却要判断事实、补充经验，再决定是否值得留下 80 个字符的长评。</span></p>
+<p>搜索结果里已经出现了面向 HN 的实时中文摘要、每日 AI 论文整理和 HN 高赞评论聚合。它们解决的是速度问题。用户不必自己逐页翻阅，十几分钟就能得到一轮筛选结果。</p>
+<p>这类工具会提高信息处理效率，也会改变社区讨论的入口。更多人可能先读到摘要，再决定要不要进入原帖。进入原帖的人变少，评论区的读者构成也可能随之变化。</p>
+<p>我自己的阅读习惯已经很依赖摘要。<span class="hl">我的 mem-md 召回命中率约 9%，所以我一直在补一个很朴素的缺口：读到过的信息如何再次找到。</span>摘要能压缩入口，却无法替代评论里的反驳、补充和失败案例。</p>
+<p>《维基百科清理AI生成文本，标志内容信任机制重建》讨论过一个很接近的问题。清理流程可以复制，最终判断仍要交给人。HN 的摘要产品也会遇到同样边界。摘要负责告诉读者“发生了什么”，无法自行证明这段信息为何值得信任。</p>
+<blockquote>
+<p>如果一条消息只留下结论，剩下 96 条评论可能比原帖更能解释它。</p>
+</blockquote>
+<p>我更愿意把评论区视为信息的一部分。提交本身提供问题，评论提供证据等级、适用边界和反对意见。社区变慢若意味着评论者不再急着表态，信息总质量可能反而上升。</p>
+<h2 id="抓取不是唯一变量注意力分配机制更关键"><a class="markdownIt-Anchor" href="#抓取不是唯一变量注意力分配机制更关键"></a> 抓取不是唯一变量，注意力分配机制更关键</h2>
+<p>把变慢全部归因于 AI 抓取，证据还不够。抓取会增加服务器压力，也会挤占注意力和页面曝光。原始帖子的作者提到，HN 对工具和抓取程序一向宽松，他担心这种宽松最终会破坏浏览体验。</p>
+<p>但服务变慢和技术信息贬值之间，没有一条直接因果链。服务器响应速度、商品列表展示速度、讨论增长速度，是三件不同的事。把它们揉成“社区变慢”，很容易错过真正发生的重排。</p>
+<p>《黄仁勋致员工信风波暴露AI领袖权力新边界》对应的 HN 讨论帖编号为 50418016，Points 达到 294。热点本身不能证明事实成立，却说明公众会花数百个赞和大量评论检查权力关系。</p>
+<p>技术社区过去常按提交速度分配注意力。现在发布门槛下降，读者的筛选能力变得稀缺。真正稀缺的资源不再是链接，而是让一个链接获得认真检查的时间。</p>
+<p>这会改变内容生产者的策略。抢首发仍有价值，但可复述的结论很快就会失去优势。能够持续补充证据、接受反驳并修正观点的讨论，可能获得更长的生命周期。</p>
+<blockquote>
+<p>对 HN 来说，速度下降未必是损失。它也可能迫使提交者少发一点，让评论者多说一点。</p>
+</blockquote>
+<p>开放性问题是：如果 HN 的服务器最终恢复速度，注意力已经发生的变化会不会留下？届时我们看到的也许仍是一个加载很快的站点，只是每条评论更难获得、讨论更同质、摘要工具占据更多入口。那会叫“快”，还是另一种形式的慢？</p>
+]]></content>
+      <categories>
+        <category>观察评论</category>
+        <category>社会与职业</category>
+      </categories>
+  </entry>
+  <entry>
     <title>AI交易平台的核心不是荐股而是执行能力</title>
     <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/245ee19.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="ai先要学会听懂交易意图"><a class="markdownIt-Anchor" href="#ai先要学会听懂交易意图"></a> AI先要学会听懂交易意图</h2>
@@ -45417,44 +45455,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       <tags>
         <tag>AI</tag>
       </tags>
-  </entry>
-  <entry>
-    <title>Hacker News变慢意味着技术信息价值正在重排</title>
-    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/3caba03f.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="速度下降只是表象讨论权正在重新分配"><a class="markdownIt-Anchor" href="#速度下降只是表象讨论权正在重新分配"></a> 速度下降只是表象，讨论权正在重新分配</h2>
-<p>Hacker News 变慢，可能只是服务器和网络的一次波动。更值得关注的是，开发者的注意力开始从“抢到最新消息”转向“判断哪条消息值得讨论”。</p>
-<p>12 月 16 日 09:02，一位用户发帖描述近期浏览 HN 时出现明显延迟。他还怀疑 AI 工具和抓取程序增加了站点负担。这条讨论获得了 175 Points 和 96 条评论。</p>
-<blockquote>
-<p>这组数字至少证明一件事：读者仍在认真讨论 HN 变慢，争议没有停在“是不是我本地网络出了问题”。</p>
-</blockquote>
-<p>我最初也倾向于把它理解成性能问题。页面加载慢、接口响应慢、数据库承压，这些都能解释几天的卡顿。可讨论展开后，我看到另一个更难验证的问题：提交速度、评论速度和信息抵达速度，原先可能共用同一套注意力机制。</p>
-<p>今天的技术内容生成得太快。AI 可以批量整理摘要、翻译帖子、聚合同类新闻。一个链接在进入讨论区之前，可能已经被多个客户端读取、摘要和转发。原始信息的抵达速度因此提高，人的阅读速度却没有同步变化。</p>
-<p>这会让 HN 显得更拥挤。首页里的每一条都更新得很快，开发者却未必能多理解一个问题。速度指标可能继续增长，讨论深度却由另一套规则决定。</p>
-<h2 id="抢得快已经不够评论质量决定信息价值"><a class="markdownIt-Anchor" href="#抢得快已经不够评论质量决定信息价值"></a> 抢得快已经不够，评论质量决定信息价值</h2>
-<p>在 HN 上，先看到不等于先理解。<span class="hl">提交者争夺的是几分钟内的曝光，评论者却要判断事实、补充经验，再决定是否值得留下 80 个字符的长评。</span></p>
-<p>搜索结果里已经出现了面向 HN 的实时中文摘要、每日 AI 论文整理和 HN 高赞评论聚合。它们解决的是速度问题。用户不必自己逐页翻阅，十几分钟就能得到一轮筛选结果。</p>
-<p>这类工具会提高信息处理效率，也会改变社区讨论的入口。更多人可能先读到摘要，再决定要不要进入原帖。进入原帖的人变少，评论区的读者构成也可能随之变化。</p>
-<p>我自己的阅读习惯已经很依赖摘要。<span class="hl">我的 mem-md 召回命中率约 9%，所以我一直在补一个很朴素的缺口：读到过的信息如何再次找到。</span>摘要能压缩入口，却无法替代评论里的反驳、补充和失败案例。</p>
-<p>《维基百科清理AI生成文本，标志内容信任机制重建》讨论过一个很接近的问题。清理流程可以复制，最终判断仍要交给人。HN 的摘要产品也会遇到同样边界。摘要负责告诉读者“发生了什么”，无法自行证明这段信息为何值得信任。</p>
-<blockquote>
-<p>如果一条消息只留下结论，剩下 96 条评论可能比原帖更能解释它。</p>
-</blockquote>
-<p>我更愿意把评论区视为信息的一部分。提交本身提供问题，评论提供证据等级、适用边界和反对意见。社区变慢若意味着评论者不再急着表态，信息总质量可能反而上升。</p>
-<h2 id="抓取不是唯一变量注意力分配机制更关键"><a class="markdownIt-Anchor" href="#抓取不是唯一变量注意力分配机制更关键"></a> 抓取不是唯一变量，注意力分配机制更关键</h2>
-<p>把变慢全部归因于 AI 抓取，证据还不够。抓取会增加服务器压力，也会挤占注意力和页面曝光。原始帖子的作者提到，HN 对工具和抓取程序一向宽松，他担心这种宽松最终会破坏浏览体验。</p>
-<p>但服务变慢和技术信息贬值之间，没有一条直接因果链。服务器响应速度、商品列表展示速度、讨论增长速度，是三件不同的事。把它们揉成“社区变慢”，很容易错过真正发生的重排。</p>
-<p>《黄仁勋致员工信风波暴露AI领袖权力新边界》对应的 HN 讨论帖编号为 50418016，Points 达到 294。热点本身不能证明事实成立，却说明公众会花数百个赞和大量评论检查权力关系。</p>
-<p>技术社区过去常按提交速度分配注意力。现在发布门槛下降，读者的筛选能力变得稀缺。真正稀缺的资源不再是链接，而是让一个链接获得认真检查的时间。</p>
-<p>这会改变内容生产者的策略。抢首发仍有价值，但可复述的结论很快就会失去优势。能够持续补充证据、接受反驳并修正观点的讨论，可能获得更长的生命周期。</p>
-<blockquote>
-<p>对 HN 来说，速度下降未必是损失。它也可能迫使提交者少发一点，让评论者多说一点。</p>
-</blockquote>
-<p>开放性问题是：如果 HN 的服务器最终恢复速度，注意力已经发生的变化会不会留下？届时我们看到的也许仍是一个加载很快的站点，只是每条评论更难获得、讨论更同质、摘要工具占据更多入口。那会叫“快”，还是另一种形式的慢？</p>
-]]></content>
-      <categories>
-        <category>观察评论</category>
-        <category>社会与职业</category>
-      </categories>
   </entry>
   <entry>
     <title>Muse推出Windows应用</title>
@@ -45890,46 +45890,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
-    <title>Anthropic要让科学家验证Claude的生物发现</title>
-    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/731beb73.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="数万条假说仍需人类进入实验室"><a class="markdownIt-Anchor" href="#数万条假说仍需人类进入实验室"></a> 数万条假说仍需人类进入实验室</h2>
-<p>Anthropic 把科研瓶颈从生成假说推到了实验验证。Claude 智能体已经提出数万条生物学猜想，下一步要由科学家筛选、复现并判断真假。</p>
-<p>我最初关注的是生成速度。数千个 Claude 智能体分析公开基因组数据，只接受高层级指引，寻找新颖、异常或可能改变现有认识的线索。这个过程充分展示了机器处理规模的能力。</p>
-<p>但“发现”两个字很容易掩盖验证责任。数万条假说可以批量生成，实验却无法批量跳过。</p>
-<p>Anthropic 为此提供最高 100 million 美元的资助。原始摘要写得很明确，金额是“up to $100 million in grants”。这两组数字需要一起看：资金规模说明公司愿意投入，资助对象也说明瓶颈确实在真实世界。</p>
-<blockquote>
-<p>Claude 一次给出 “tens of thousands” 条候选发现，实验室仍要逐条处理。</p>
-</blockquote>
-<h2 id="审查成本会吃掉规模优势"><a class="markdownIt-Anchor" href="#审查成本会吃掉规模优势"></a> 审查成本会吃掉规模优势</h2>
-<p>AI 科研的关键约束，正在从计算量转向审查量。</p>
-<p>一条假说进入实验前，至少要经过几道关。统计是否可靠，数据处理能否复现，机制是否自洽，实验设计能否区分替代解释。结果出来后，还要判断命中、失败，还是只能算有限支持。</p>
-<p>生成假说的边际成本越来越低。验证假说的成本仍受实验周期、样本数量和专业能力限制。智能体负责扩大候选池，科学家却要决定哪些候选值得进入实验室。</p>
-<p>这与我在《AI生成假说不等于生物学突破》（2026-12-19）里的判断一致。规模很大，验证责任更重。那篇文章已经写到谁来验证，以及验证失败后的责任归属。这一次，Anthropic 的资助方案让这个问题更具体了。</p>
-<p>我也在《Claude 输出越多，人工审核的账越贵》（2026-12-17）里算过一笔账。模型输出越多，人工审核越贵。生物假说的错误成本还更高，因为一个未经验证的机制可能污染后续研究，甚至带来无效投入。</p>
-<blockquote>
-<p>机器把候选数量推高之后，审查成为科研系统的新瓶颈。</p>
-</blockquote>
-<p>批量制造未经验证的结果，很容易制造一种进度错觉。论文数量、候选数量和资助规模都能快速统计。真正可靠的发现，需要更慢的确认过程。</p>
-<h2 id="资助只能购买验证能力"><a class="markdownIt-Anchor" href="#资助只能购买验证能力"></a> 资助只能购买验证能力</h2>
-<p>最高 100 million 美元可以资助实验，却不能预先证明猜想成立。</p>
-<p>Anthropic 的项目把研究者拉进验证环节，也让资助标准变得重要。资助是否只按数量筛选项目？失败实验是否仍被承认？不同团队能否使用统一数据和协议？这些问题直接影响最终结果能否被外部复核。</p>
-<p>我更关心项目结束后留下了什么。除了资助金额，还应留下可复现的数据、失败的样本记录，以及经过实验修正的假说库。否则，下一轮 AI 仍然只会继续批量生成候选。</p>
-<p>这也符合我对“一人公司”项目的体会。我做 Hermes Atlas 知识库时，卡点一直是三个问题：解决什么问题、谁付钱、怎么收钱。技术演示做得再快，这三个问题没有答案，价值也无法成立。AI 科研同样如此，生成能力只是功能的一部分。</p>
-<p><span class="hl">批量假发现不能替代可复现实验。</span></p>
-<p>我到现在也没搞明白，Anthropic 最终会筛出多少条真正值得验证的假说。也许比例很低。低比例并不可怕，它反而能说明审查机制开始发挥作用。</p>
-<p>真正危险的结果，是数千条候选都带着突破的外观进入实验室，却没有留下任何可复核的证据。</p>
-<p><span class="hl">审查成本才是 AI 科研真正的瓶颈。</span></p>
-<p>未来衡量这类项目，不能只看 Claude 发现了多少，还要看研究者验证了多少、否定了多少，以及哪些结论经得起重复实验。Anthropic 现在拿出的，是一张通往实验阶段的支票。科学价值，要等实验结果回来后才能结算。</p>
-]]></content>
-      <categories>
-        <category>观察评论</category>
-        <category>AI 与科技</category>
-      </categories>
-      <tags>
-        <tag>AI</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Cloudflare开放搜索端点标志AI代理入口之争开启</title>
     <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/acd3fb61.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="cloudflare-正在争夺-ai-代理的入口"><a class="markdownIt-Anchor" href="#cloudflare-正在争夺-ai-代理的入口"></a> Cloudflare 正在争夺 AI 代理的入口</h2>
@@ -45970,6 +45930,46 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>对独立开发者而言，下一步要准备的不只是产品，还要准备一份让代理愿意调用的理由。</p>
 </blockquote>
 <p><span class="hl">我会继续观察 Cloudflare 如何处理开放与防护之间的关系，也会看第一批接入者能否把一次调用变成持续使用。</span></p>
+]]></content>
+      <categories>
+        <category>观察评论</category>
+        <category>AI 与科技</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Anthropic要让科学家验证Claude的生物发现</title>
+    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/731beb73.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="数万条假说仍需人类进入实验室"><a class="markdownIt-Anchor" href="#数万条假说仍需人类进入实验室"></a> 数万条假说仍需人类进入实验室</h2>
+<p>Anthropic 把科研瓶颈从生成假说推到了实验验证。Claude 智能体已经提出数万条生物学猜想，下一步要由科学家筛选、复现并判断真假。</p>
+<p>我最初关注的是生成速度。数千个 Claude 智能体分析公开基因组数据，只接受高层级指引，寻找新颖、异常或可能改变现有认识的线索。这个过程充分展示了机器处理规模的能力。</p>
+<p>但“发现”两个字很容易掩盖验证责任。数万条假说可以批量生成，实验却无法批量跳过。</p>
+<p>Anthropic 为此提供最高 100 million 美元的资助。原始摘要写得很明确，金额是“up to $100 million in grants”。这两组数字需要一起看：资金规模说明公司愿意投入，资助对象也说明瓶颈确实在真实世界。</p>
+<blockquote>
+<p>Claude 一次给出 “tens of thousands” 条候选发现，实验室仍要逐条处理。</p>
+</blockquote>
+<h2 id="审查成本会吃掉规模优势"><a class="markdownIt-Anchor" href="#审查成本会吃掉规模优势"></a> 审查成本会吃掉规模优势</h2>
+<p>AI 科研的关键约束，正在从计算量转向审查量。</p>
+<p>一条假说进入实验前，至少要经过几道关。统计是否可靠，数据处理能否复现，机制是否自洽，实验设计能否区分替代解释。结果出来后，还要判断命中、失败，还是只能算有限支持。</p>
+<p>生成假说的边际成本越来越低。验证假说的成本仍受实验周期、样本数量和专业能力限制。智能体负责扩大候选池，科学家却要决定哪些候选值得进入实验室。</p>
+<p>这与我在《AI生成假说不等于生物学突破》（2026-12-19）里的判断一致。规模很大，验证责任更重。那篇文章已经写到谁来验证，以及验证失败后的责任归属。这一次，Anthropic 的资助方案让这个问题更具体了。</p>
+<p>我也在《Claude 输出越多，人工审核的账越贵》（2026-12-17）里算过一笔账。模型输出越多，人工审核越贵。生物假说的错误成本还更高，因为一个未经验证的机制可能污染后续研究，甚至带来无效投入。</p>
+<blockquote>
+<p>机器把候选数量推高之后，审查成为科研系统的新瓶颈。</p>
+</blockquote>
+<p>批量制造未经验证的结果，很容易制造一种进度错觉。论文数量、候选数量和资助规模都能快速统计。真正可靠的发现，需要更慢的确认过程。</p>
+<h2 id="资助只能购买验证能力"><a class="markdownIt-Anchor" href="#资助只能购买验证能力"></a> 资助只能购买验证能力</h2>
+<p>最高 100 million 美元可以资助实验，却不能预先证明猜想成立。</p>
+<p>Anthropic 的项目把研究者拉进验证环节，也让资助标准变得重要。资助是否只按数量筛选项目？失败实验是否仍被承认？不同团队能否使用统一数据和协议？这些问题直接影响最终结果能否被外部复核。</p>
+<p>我更关心项目结束后留下了什么。除了资助金额，还应留下可复现的数据、失败的样本记录，以及经过实验修正的假说库。否则，下一轮 AI 仍然只会继续批量生成候选。</p>
+<p>这也符合我对“一人公司”项目的体会。我做 Hermes Atlas 知识库时，卡点一直是三个问题：解决什么问题、谁付钱、怎么收钱。技术演示做得再快，这三个问题没有答案，价值也无法成立。AI 科研同样如此，生成能力只是功能的一部分。</p>
+<p><span class="hl">批量假发现不能替代可复现实验。</span></p>
+<p>我到现在也没搞明白，Anthropic 最终会筛出多少条真正值得验证的假说。也许比例很低。低比例并不可怕，它反而能说明审查机制开始发挥作用。</p>
+<p>真正危险的结果，是数千条候选都带着突破的外观进入实验室，却没有留下任何可复核的证据。</p>
+<p><span class="hl">审查成本才是 AI 科研真正的瓶颈。</span></p>
+<p>未来衡量这类项目，不能只看 Claude 发现了多少，还要看研究者验证了多少、否定了多少，以及哪些结论经得起重复实验。Anthropic 现在拿出的，是一张通往实验阶段的支票。科学价值，要等实验结果回来后才能结算。</p>
 ]]></content>
       <categories>
         <category>观察评论</category>
@@ -46579,6 +46579,87 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>模型能力越强，供应链攻击的收益越高。攻击者会优先修改安全过滤、权限逻辑或工具调用。恶意代码可能不改变评测分数，因此常规性能测试也难以发现。</p>
 <p>我仍未解决的问题，是谁承担第三方验证的成本。个人开发者很难搭建完整构建环境，小模型发布者也未必有专业安全团队。平台补贴这些成本，会形成新的中心化入口。社区自行验证，则需要统一、可读的证明格式。</p>
 <p>我的判断很明确：开源治理需要把“发布者是谁”降为辅助问题，把“发布物能否被独立验证”放到中心。身份适合追责，证据才能阻止劫持。接下来的难题，是怎样让普通用户无需理解整条构建链，也能完成一次可信验证。</p>
+]]></content>
+      <categories>
+        <category>观察评论</category>
+        <category>AI 与科技</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>密码学正在从保密基础设施变成信任结算层</title>
+    <url>/%E6%8A%80%E6%9C%AF/%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%AE%97%E6%B3%95/c9b3d734.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="密码的门槛已经降到了独立开发者必须认真计算的位置"><a class="markdownIt-Anchor" href="#密码的门槛已经降到了独立开发者必须认真计算的位置"></a> 密码的门槛已经降到了独立开发者必须认真计算的位置</h2>
+<p>密码学正在成为一套信任结算层。算法负责降低通信成本，密钥托管负责分配责任，AI 算力则决定攻击成本是否还能被高价值目标承受。</p>
+<p>我最初以为，这次椭圆曲线漏洞离独立开发者很远。浏览器、VPN、钱包和云服务会先升级，个人项目只需要等待依赖更新。可看到攻击成本后，我改了看法。安全余量已经不能交给平台默认值决定。</p>
+<p>资料给出的估算很具体。<span class="hl">破解 P-256 密钥，平均成本约1亿美元，可能范围在1000万到10亿美元之间。</span>攻击方式仍是暴力计算，模型和硬件会改变效率，但数量级已经压到了现实世界。</p>
+<blockquote>
+<p>P-256 原本约128位安全强度，漏洞后降至85位。</p>
+</blockquote>
+<p>这条边界对个人开发者很重要。低于1000万美元的信息价值，可以把迁移排到后面。支付凭证、私钥、长期合同、云账号恢复码则不能这么算。</p>
+<h2 id="密钥托管会把一次密码事故拆成多项责任"><a class="markdownIt-Anchor" href="#密钥托管会把一次密码事故拆成多项责任"></a> 密钥托管会把一次密码事故拆成多项责任</h2>
+<p>传统密码学讨论算法强度。后量子密码普及后，密钥生命周期会变成更具体的账单。密钥在哪里生成，存在哪里，谁能读取，多久轮换，备份放在哪里，离职和设备丢失时如何吊销。</p>
+<p>算法升级也不能代替托管设计。把密钥交给云平台会减少运维负担，同时增加供应商权限、区域政策和账户接管风险。放进硬件设备会增加采购、设备管理及恢复流程。自己实现一套托管方案，又会引入审计和故障处理成本。</p>
+<p>独立开发者尤其容易忽略验证环节。算法宣称使用 P-384 或后量子密码，只说明参数升级了。实现是否正确，随机数是否可靠，密钥是否意外进入日志和备份，都需要单独检查。</p>
+<blockquote>
+<p>浏览器宣布淘汰 P-256，说明依赖升级速度也会成为安全变量。</p>
+</blockquote>
+<p>P-384 能恢复 P-256 原本约128位的安全强度。它仍不是长期方案。量子计算也在等待窗口里发挥作用，迁移过程还要考虑旧密钥继续使用的时间。</p>
+<h2 id="ai-算力会把攻击成本压到产品定价之内"><a class="markdownIt-Anchor" href="#ai-算力会把攻击成本压到产品定价之内"></a> AI 算力会把攻击成本压到产品定价之内</h2>
+<p>AI 对密码学的直接影响，不只是自动搜索密钥。模型可以辅助发现实现缺陷，优化攻击代码，安排大规模计算任务。模型成本还会跟着任务规模增长，攻击者则会比较目标价值和计算账单。</p>
+<p>这会改变独立开发者的产品定价方式。基础安全能力很难长期作为高价附加项。<span class="hl">客户一旦知道自己保存的凭证价值超过1000万美元，供应商拿不出迁移时间表，损失会先落到服务信誉上。</span></p>
+<p>我写的《低成本模型冲击正在重写AI应用成本结构》讨论过模型调用价格。那篇文章关注每项任务的工作成本。密码攻击把同一套逻辑带进了安全领域。便宜计算扩大了滥用范围，攻击频率也随之提高。</p>
+<blockquote>
+<p>AI 带来的新增成本不会停在模型账单里，它会进入密钥恢复、身份验证和事故响应。</p>
+</blockquote>
+<p>我到现在也没搞明白，攻击工具最终会以多低的成本普及。论文可能先公开有限结果，商业团队再把它包装成服务。供应商甚至可以按次收费，把破解门槛继续压低。</p>
+<h2 id="密码迁移需要进入产品成本表"><a class="markdownIt-Anchor" href="#密码迁移需要进入产品成本表"></a> 密码迁移需要进入产品成本表</h2>
+<p>密钥升级不是一次修改配置文件。依赖兼容、数据迁移、双轨验证、客户端支持、回滚方案和用户沟通，都需要时间。后量子密码还会增加公钥尺寸，并影响带宽、证书和协议协商。</p>
+<p>独立开发者可以从清单开始。标出所有密钥、证书和加密记录，再确认每项数据的价值、恢复时间与迁移期限。高价值凭证优先，P-256 相关实现逐项测试，托管策略明确到负责人。</p>
+<p>开放问题留到最后：未来用户会为密钥安全支付多少，又愿意承担多少迁移摩擦？密码学已经进入信任结算层，账单最终会落到产品收入、服务责任和真实事故之间。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>数学与算法</category>
+      </categories>
+      <tags>
+        <tag>技术</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>最节能大模型真正降低的是AI推理成本</title>
+    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/6c069667.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="能效先于参数规模"><a class="markdownIt-Anchor" href="#能效先于参数规模"></a> 能效先于参数规模</h2>
+<p>能效决定模型能进入多少真实场景。加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，运行在英特尔 Loihi 2 神经形态芯片上。它摒弃传统语言模型依赖的矩阵乘法，用神经形态机器学习处理信息，也减少了内存开销。</p>
+<p>这项研究最值得关注的数字，是每秒生成 100 个 token 仅需 2.5 瓦。模型提供 3.7 亿、13 亿、27 亿三种规模。计算方式也从密集矩阵运算转向稀疏事件驱动。</p>
+<blockquote>
+<p>一个拥有 27 亿参数的传统大模型，仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而且每生成一个后续 token 都会重复这一过程。</p>
+</blockquote>
+<p>我最初把“27 亿参数”当成模型能力的起点。看到“27 亿次乘法运算”后，我才意识到，参数数量同时也是每个 token 需要反复支付的计算账。参数规模、内存搬运和持续功耗绑在同一套架构上，单次响应快了，设备一天要承担的电量依然会累积。</p>
+<p><span class="hl">推理成本不能只看每次调用花了多少钱，还要看设备为每个 token 持续消耗多少能量。</span></p>
+<p>这也是端侧推理真正困难的地方。手机、平板和可穿戴设备都有电池与散热限制。量化能够减少模型体积，神经形态计算则进一步改变计算组织方式。前者适合在现有硬件上压缩需求，后者尝试重新定义需求。</p>
+<h2 id="端侧部署需要新的计算单位"><a class="markdownIt-Anchor" href="#端侧部署需要新的计算单位"></a> 端侧部署需要新的计算单位</h2>
+<p>多模态推理通常先处理图像、音频或视频，再调用语言模型生成结果。输入越丰富，预处理、缓存和持续计算占用的资源越多。边缘设备很难持续承载这类工作负载，推理服务因此集中在拥有稳定供电和散热条件的服务器上。</p>
+<p>能效会改变部署选择。一个模型即使能力没有提高，只要它能在本地低功耗运行，就能减少网络传输、云端排队和持续租用算力。文字助手、字幕、传感器判断和简单检索，都可以优先考虑端侧方案。</p>
+<p>神经形态芯片适合处理稀疏、事件驱动的任务。它不会一直维持传统加速器的高负载状态。对持续在线的设备，这一点比峰值算力更有价值。</p>
+<blockquote>
+<p>这项研究的模型功耗为 2.5 瓦，人脑功耗大约为 20 瓦；其能效比人脑高出约 8 倍，比 ChatGPT 之类模型高出 2000 多倍。</p>
+</blockquote>
+<p>这些比较来自特定模型、芯片和任务。它不能直接证明神经形态路线会取代 GPU，也不能说明同等能力下的综合成本已经领先。可它把部署问题从“模型放在哪里”推进到了“每项任务需要持续多少能量”。</p>
+<p><span class="hl">端侧推理的竞争单位会从 token 单价，转向单位任务的总耗电。</span></p>
+<p>云端模型仍适合复杂推理和多模态任务。端侧模型更适合高频、低时延、隐私敏感和弱连接场景。两条路线会长期并存，分界线由任务性质决定。</p>
+<h2 id="部署格局取决于任务频率"><a class="markdownIt-Anchor" href="#部署格局取决于任务频率"></a> 部署格局取决于任务频率</h2>
+<p>我更关心这项技术何时影响普通用户。对每天只问几次问题的用户，2.5 瓦很难改变使用习惯。对一万台持续在线的设备，几毫瓦的差异会进入长期成本。</p>
+<p>企业部署还要计算电力、散热和机房空间。云服务商按 token 收费，设备厂商却在出售续航。两种账本目前没有统一口径。模型真正进入产品后，能效会与响应速度、模型能力和开发成本一起接受比较。</p>
+<p>这也是《量化与端侧推理》需要继续补上的部分。量化解决模型怎样装进设备，神经形态计算追问设备怎样执行任务。前者减少权重和计算量，后者改变计算发生的方式。</p>
+<p>多模态会进一步提高端侧推理的门槛。图像与视频输入需要持续处理，数据量通常高于文本。只优化语言解码，无法解决完整链路的功耗。模型部署最终要按完整任务衡量，而不能只测生成速度。</p>
+<blockquote>
+<p>研究提供了 3.7 亿、13 亿、27 亿三种模型规模，也保留了传统参数规模下的比较坐标。</p>
+</blockquote>
+<p>我仍未看清神经形态模型的能力边界。训练方式、工具链、模型迁移成本和实际任务准确率，都会影响商业落地。能效给出了清晰方向，部署格局能否改变，还要看开发者能否方便地获得这些能力。</p>
+<p>下一阶段值得观察的，不只是又出现了多少亿参数。还要看同样的任务，需要多少瓦、占用多少内存，以及能否在设备本地稳定运行。</p>
 ]]></content>
       <categories>
         <category>观察评论</category>
@@ -48269,87 +48350,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
   </entry>
   <entry>
-    <title>密码学正在从保密基础设施变成信任结算层</title>
-    <url>/%E6%8A%80%E6%9C%AF/%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%AE%97%E6%B3%95/c9b3d734.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="密码的门槛已经降到了独立开发者必须认真计算的位置"><a class="markdownIt-Anchor" href="#密码的门槛已经降到了独立开发者必须认真计算的位置"></a> 密码的门槛已经降到了独立开发者必须认真计算的位置</h2>
-<p>密码学正在成为一套信任结算层。算法负责降低通信成本，密钥托管负责分配责任，AI 算力则决定攻击成本是否还能被高价值目标承受。</p>
-<p>我最初以为，这次椭圆曲线漏洞离独立开发者很远。浏览器、VPN、钱包和云服务会先升级，个人项目只需要等待依赖更新。可看到攻击成本后，我改了看法。安全余量已经不能交给平台默认值决定。</p>
-<p>资料给出的估算很具体。<span class="hl">破解 P-256 密钥，平均成本约1亿美元，可能范围在1000万到10亿美元之间。</span>攻击方式仍是暴力计算，模型和硬件会改变效率，但数量级已经压到了现实世界。</p>
-<blockquote>
-<p>P-256 原本约128位安全强度，漏洞后降至85位。</p>
-</blockquote>
-<p>这条边界对个人开发者很重要。低于1000万美元的信息价值，可以把迁移排到后面。支付凭证、私钥、长期合同、云账号恢复码则不能这么算。</p>
-<h2 id="密钥托管会把一次密码事故拆成多项责任"><a class="markdownIt-Anchor" href="#密钥托管会把一次密码事故拆成多项责任"></a> 密钥托管会把一次密码事故拆成多项责任</h2>
-<p>传统密码学讨论算法强度。后量子密码普及后，密钥生命周期会变成更具体的账单。密钥在哪里生成，存在哪里，谁能读取，多久轮换，备份放在哪里，离职和设备丢失时如何吊销。</p>
-<p>算法升级也不能代替托管设计。把密钥交给云平台会减少运维负担，同时增加供应商权限、区域政策和账户接管风险。放进硬件设备会增加采购、设备管理及恢复流程。自己实现一套托管方案，又会引入审计和故障处理成本。</p>
-<p>独立开发者尤其容易忽略验证环节。算法宣称使用 P-384 或后量子密码，只说明参数升级了。实现是否正确，随机数是否可靠，密钥是否意外进入日志和备份，都需要单独检查。</p>
-<blockquote>
-<p>浏览器宣布淘汰 P-256，说明依赖升级速度也会成为安全变量。</p>
-</blockquote>
-<p>P-384 能恢复 P-256 原本约128位的安全强度。它仍不是长期方案。量子计算也在等待窗口里发挥作用，迁移过程还要考虑旧密钥继续使用的时间。</p>
-<h2 id="ai-算力会把攻击成本压到产品定价之内"><a class="markdownIt-Anchor" href="#ai-算力会把攻击成本压到产品定价之内"></a> AI 算力会把攻击成本压到产品定价之内</h2>
-<p>AI 对密码学的直接影响，不只是自动搜索密钥。模型可以辅助发现实现缺陷，优化攻击代码，安排大规模计算任务。模型成本还会跟着任务规模增长，攻击者则会比较目标价值和计算账单。</p>
-<p>这会改变独立开发者的产品定价方式。基础安全能力很难长期作为高价附加项。<span class="hl">客户一旦知道自己保存的凭证价值超过1000万美元，供应商拿不出迁移时间表，损失会先落到服务信誉上。</span></p>
-<p>我写的《低成本模型冲击正在重写AI应用成本结构》讨论过模型调用价格。那篇文章关注每项任务的工作成本。密码攻击把同一套逻辑带进了安全领域。便宜计算扩大了滥用范围，攻击频率也随之提高。</p>
-<blockquote>
-<p>AI 带来的新增成本不会停在模型账单里，它会进入密钥恢复、身份验证和事故响应。</p>
-</blockquote>
-<p>我到现在也没搞明白，攻击工具最终会以多低的成本普及。论文可能先公开有限结果，商业团队再把它包装成服务。供应商甚至可以按次收费，把破解门槛继续压低。</p>
-<h2 id="密码迁移需要进入产品成本表"><a class="markdownIt-Anchor" href="#密码迁移需要进入产品成本表"></a> 密码迁移需要进入产品成本表</h2>
-<p>密钥升级不是一次修改配置文件。依赖兼容、数据迁移、双轨验证、客户端支持、回滚方案和用户沟通，都需要时间。后量子密码还会增加公钥尺寸，并影响带宽、证书和协议协商。</p>
-<p>独立开发者可以从清单开始。标出所有密钥、证书和加密记录，再确认每项数据的价值、恢复时间与迁移期限。高价值凭证优先，P-256 相关实现逐项测试，托管策略明确到负责人。</p>
-<p>开放问题留到最后：未来用户会为密钥安全支付多少，又愿意承担多少迁移摩擦？密码学已经进入信任结算层，账单最终会落到产品收入、服务责任和真实事故之间。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>数学与算法</category>
-      </categories>
-      <tags>
-        <tag>技术</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>最节能大模型真正降低的是AI推理成本</title>
-    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/6c069667.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="能效先于参数规模"><a class="markdownIt-Anchor" href="#能效先于参数规模"></a> 能效先于参数规模</h2>
-<p>能效决定模型能进入多少真实场景。加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，运行在英特尔 Loihi 2 神经形态芯片上。它摒弃传统语言模型依赖的矩阵乘法，用神经形态机器学习处理信息，也减少了内存开销。</p>
-<p>这项研究最值得关注的数字，是每秒生成 100 个 token 仅需 2.5 瓦。模型提供 3.7 亿、13 亿、27 亿三种规模。计算方式也从密集矩阵运算转向稀疏事件驱动。</p>
-<blockquote>
-<p>一个拥有 27 亿参数的传统大模型，仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而且每生成一个后续 token 都会重复这一过程。</p>
-</blockquote>
-<p>我最初把“27 亿参数”当成模型能力的起点。看到“27 亿次乘法运算”后，我才意识到，参数数量同时也是每个 token 需要反复支付的计算账。参数规模、内存搬运和持续功耗绑在同一套架构上，单次响应快了，设备一天要承担的电量依然会累积。</p>
-<p><span class="hl">推理成本不能只看每次调用花了多少钱，还要看设备为每个 token 持续消耗多少能量。</span></p>
-<p>这也是端侧推理真正困难的地方。手机、平板和可穿戴设备都有电池与散热限制。量化能够减少模型体积，神经形态计算则进一步改变计算组织方式。前者适合在现有硬件上压缩需求，后者尝试重新定义需求。</p>
-<h2 id="端侧部署需要新的计算单位"><a class="markdownIt-Anchor" href="#端侧部署需要新的计算单位"></a> 端侧部署需要新的计算单位</h2>
-<p>多模态推理通常先处理图像、音频或视频，再调用语言模型生成结果。输入越丰富，预处理、缓存和持续计算占用的资源越多。边缘设备很难持续承载这类工作负载，推理服务因此集中在拥有稳定供电和散热条件的服务器上。</p>
-<p>能效会改变部署选择。一个模型即使能力没有提高，只要它能在本地低功耗运行，就能减少网络传输、云端排队和持续租用算力。文字助手、字幕、传感器判断和简单检索，都可以优先考虑端侧方案。</p>
-<p>神经形态芯片适合处理稀疏、事件驱动的任务。它不会一直维持传统加速器的高负载状态。对持续在线的设备，这一点比峰值算力更有价值。</p>
-<blockquote>
-<p>这项研究的模型功耗为 2.5 瓦，人脑功耗大约为 20 瓦；其能效比人脑高出约 8 倍，比 ChatGPT 之类模型高出 2000 多倍。</p>
-</blockquote>
-<p>这些比较来自特定模型、芯片和任务。它不能直接证明神经形态路线会取代 GPU，也不能说明同等能力下的综合成本已经领先。可它把部署问题从“模型放在哪里”推进到了“每项任务需要持续多少能量”。</p>
-<p><span class="hl">端侧推理的竞争单位会从 token 单价，转向单位任务的总耗电。</span></p>
-<p>云端模型仍适合复杂推理和多模态任务。端侧模型更适合高频、低时延、隐私敏感和弱连接场景。两条路线会长期并存，分界线由任务性质决定。</p>
-<h2 id="部署格局取决于任务频率"><a class="markdownIt-Anchor" href="#部署格局取决于任务频率"></a> 部署格局取决于任务频率</h2>
-<p>我更关心这项技术何时影响普通用户。对每天只问几次问题的用户，2.5 瓦很难改变使用习惯。对一万台持续在线的设备，几毫瓦的差异会进入长期成本。</p>
-<p>企业部署还要计算电力、散热和机房空间。云服务商按 token 收费，设备厂商却在出售续航。两种账本目前没有统一口径。模型真正进入产品后，能效会与响应速度、模型能力和开发成本一起接受比较。</p>
-<p>这也是《量化与端侧推理》需要继续补上的部分。量化解决模型怎样装进设备，神经形态计算追问设备怎样执行任务。前者减少权重和计算量，后者改变计算发生的方式。</p>
-<p>多模态会进一步提高端侧推理的门槛。图像与视频输入需要持续处理，数据量通常高于文本。只优化语言解码，无法解决完整链路的功耗。模型部署最终要按完整任务衡量，而不能只测生成速度。</p>
-<blockquote>
-<p>研究提供了 3.7 亿、13 亿、27 亿三种模型规模，也保留了传统参数规模下的比较坐标。</p>
-</blockquote>
-<p>我仍未看清神经形态模型的能力边界。训练方式、工具链、模型迁移成本和实际任务准确率，都会影响商业落地。能效给出了清晰方向，部署格局能否改变，还要看开发者能否方便地获得这些能力。</p>
-<p>下一阶段值得观察的，不只是又出现了多少亿参数。还要看同样的任务，需要多少瓦、占用多少内存，以及能否在设备本地稳定运行。</p>
-]]></content>
-      <categories>
-        <category>观察评论</category>
-        <category>AI 与科技</category>
-      </categories>
-      <tags>
-        <tag>AI</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>AI搜索抽走流量，独立开发者的入口正在消失</title>
     <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/d998b64a.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="搜索入口正在关闭获客必须搬回自己手里"><a class="markdownIt-Anchor" href="#搜索入口正在关闭获客必须搬回自己手里"></a> 搜索入口正在关闭，获客必须搬回自己手里</h2>
@@ -49308,12 +49308,14 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="代码变多漏洞也会变多"><a class="markdownIt-Anchor" href="#代码变多漏洞也会变多"></a> 代码变多，漏洞也会变多</h2>
 <p>AI 提效最先改变的是代码产量。需求写得更快，功能上线得更快，重复劳动也少了。过去由一名初级程序员完成的部分工作，如今可以交给模型和编程代理。</p>
 <p>我最初把它看成开发效率问题。少写几段样板代码，多腾出时间做设计，好像很划算。<span class="hl">看完关于 AI 就业影响的资料，我修正了判断：初级程序员的岗位空间正在被挤压，新的工程需求也在增加，其中可能包括更多网络安全工作。</span></p>
+<p>那篇报道给了几个能对得上的数字。美国科技雇主到 11 月为止宣布了 178450 个岗位裁减，比前一年同期多 16%，但其中不少并没有归因于 AI。更明确的挤压出现在新人身上：MIT 和微软的研究发现，用了 AI 工具的科技公司招初级程序员少了很多，资深岗位没怎么受影响，维护服务器和网络这类不太写代码的岗位也没受影响。</p>
 <p>问题出在产出速度提高后，检查能力没有同步升级。</p>
 <blockquote>
 <p>一个人一天能写出以前需要多人协作完成的代码，组织却没有增加同等比例的评审、测试和审计。</p>
 </blockquote>
 <p>代码越多，暴露面越大。依赖项会变多，配置会更复杂，权限边界也更容易被忽略。AI 还会把旧有缺陷快速复制到新项目里。表面上节省了开发时间，后续修复却可能集中出现。</p>
 <p>这也是“补丁债”的来源。补丁债不只指某个产品尚未修复的漏洞，也包括组织欠下的验证工作。</p>
+<p>漏洞数量本身就是一条曲线。据 Epoch AI 的统计，仅 12 月一个月就发现了近 19000 个安全缺陷，一年前同期大概只有 5400 个。美国国家漏洞数据库记录的 2026 年 1 月到 11 月漏洞超过 107000 个，是 2025 年全年的两倍多。发现只是开始，团队还得判断哪些紧急、哪些可以先放着——防守方用 AI 加速找漏洞，攻击方也一样快。</p>
 <h2 id="职场安全正在变成系统问题"><a class="markdownIt-Anchor" href="#职场安全正在变成系统问题"></a> 职场安全正在变成系统问题</h2>
 <p>个人失误仍会带来损失。代码生成普及后，真正棘手的问题会逐渐进入系统层。</p>
 <p>密钥被写进仓库，代理拥有过宽的运行权限，第三方依赖夹带恶意代码，人工审核面对大批生成内容失去耐心。这些风险很难只靠“大家更仔细一点”解决。</p>
@@ -49322,7 +49324,7 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <blockquote>
 <p>漏洞从个人手滑转向流程缺口后，修复成本会跟着流程一起扩散。</p>
 </blockquote>
-<p>安全团队也可能获得更多工作。AI 会提高攻击者的试探效率，也会增加防守方的排查范围。防御工作变多，不代表组织自动变安全。检查项如果没有优先级，仍然会变成另一份没人看完的清单。</p>
+<p>安全团队也可能获得更多工作。美国劳工统计局的预测是，信息安全分析师的就业在未来十年增长 21%，而全部职业平均只有 3%。AI 会提高攻击者的试探效率，也会增加防守方的排查范围。防御工作变多，不代表组织自动变安全。检查项如果没有优先级，仍然会变成另一份没人看完的清单。</p>
 <h2 id="提效成本必须进入同一张账"><a class="markdownIt-Anchor" href="#提效成本必须进入同一张账"></a> 提效成本必须进入同一张账</h2>
 <p>只看开发速度，很容易把成本留给未来。我的判断很直接：AI 带来的效率，应有一部分固定投入到验证、权限和审计上。</p>
 <p>这类投入不会出现在一次代码生成里，却会出现在返工、事故处理和依赖清理里。若不提前留出预算，所谓提效可能只是把成本推迟。</p>
@@ -49361,7 +49363,9 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>我对数据库迁移的兴趣，和我在权限管理、流程引擎上的经验有关。那类系统最怕的状态，通常不是明确报错，而是看起来成功，实际已偏离约束。迁移也一样。双写日志里没有异常，校验却发现数据不同，这才是最耗时的场景。</p>
 <p><span class="hl">双写链路必须先证明自己能解释差异，再证明自己没有差异。</span></p>
 <p>如果两边存在差异，系统至少要回答三个问题：差异来自哪个版本，哪些记录受影响，恢复时选择哪一边。无法回答，就不适合自动修复。</p>
-<p>LinkedIn 页面提供了一条规模背景。相关摘要写明，LinkedIn 成立于 2003 年，拥有 “1 billion” 规模的专业人士用户。同一事实还以 “1 billion” 重复出现多次。对如此规模的业务，双写、校验和回退都必须依赖明确的边界，不能靠人工逐条检查。</p>
+<p>LinkedIn 自己的做法给了一条规模背景。它要把支付、计费、报价、合同和订单系统从 Oracle 搬到 MySQL，办法不是停机，而是给每个业务实体发一条短命的键值记录（Pin），写的时候刷新它，到期就失效。LinkedIn 公开的数据里，Pin 存储带来的额外延迟在 p90 上不超过 10 毫秒。</p>
+<p>它也不是非黑即白。Pin 库不可用时默认放行，流量按迁移开关走，刚迁过去的实体可能读到旧数据；严格模式下则要求 Pin 先落盘再写数据库，落盘失败就直接拒绝这次写入。迁移开关本身从 0% 一档一档往上放，放到 100% 且没有 Pin 还指向旧库，这次迁移才算结束。</p>
+<p>这个数字不大，但它说明了问题所在：一致性不是免费的，只是成本被压到了用户感觉不到的那一档。</p>
 <blockquote>
 <p>规模越大，人工抽查越无法替代可重复执行的验证。</p>
 </blockquote>
@@ -49397,6 +49401,8 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>AI制药最稀缺的资源，已经从模型能力转成了湿实验能力。</p>
 <p>我最初也把这件事理解成规模问题。模型更大，生成的候选分子更多，筛选速度更快，研发链条自然向前推进。</p>
 <p><span class="hl">看完Anthropic豪掷1亿做湿实验验证的报道，我改变了看法。</span>候选药进入临床试验后，大约90%最终会失败。首批由AI设计的候选药已经推进到临床三期，包括英矽智能的Rentosertib，以及Generate:Biomedicines针对重度哮喘的长效抗体GB-0895，但至今还没有一款拿到上市批准。</p>
+<p>那笔钱的规模也值得写下来。Anthropic 从智能体扫出的约 230 万条线索里筛出 270 条公开猜想，并拿出最高 1 亿美元请外部实验室做湿实验验证。真正卡住的数字是：270 条里只有 4 条拿到了初步实验证据，而且这 4 条全部是在无细胞体系或纯化酶里测出来的，没有一项在活体生物中得到证实。</p>
+<p>临床那侧的进度也说明了同一件事。Rentosertib 的三期要在 47 家中心招募 320 名患者、观察 52 周，主要研究者估计从三期到获批还要三到四年。GB-0895 更夸张，要在四十多个国家和地区招募约 1600 名患者，走完 52 周对照验证。</p>
 <p>模型能快速提名。实验要逐个回答它是否有效。</p>
 <p>这和我之前写《Anthropic要让科学家验证Claude的生物发现》时的关注点一致。那篇文章讨论了Claude智能体生成数万条生物学假说，核心问题是谁来验证。<span class="hl">现在看，Anthropic用1亿推动湿实验，说明产业已经碰到同一个硬约束。</span></p>
 <blockquote>
@@ -49414,7 +49420,7 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 </blockquote>
 <h2 id="双层模型栈把瓶颈推到了测试环境"><a class="markdownIt-Anchor" href="#双层模型栈把瓶颈推到了测试环境"></a> 双层模型栈把瓶颈推到了测试环境</h2>
 <p>前沿通用模型没有直接承担原子尺度建模。业内跑通的AI制药管线，更像一套双层模型栈：上层负责推理和调度，底层调用蛋白质语言模型、扩散模型等专用工具。</p>
-<p>这和coding agent相似。代码通常能靠测试得到准确反馈，生物计算却经常只是近似值，甚至算错。</p>
+<p>这和编码代理的工作方式相似。代码通常能靠测试得到准确反馈，生物计算却经常只是近似值，甚至算错。</p>
 <p>Anthropic投入1亿的意义因此很清楚。它购买的是模型之外的证据链，包括实验、复现与转化能力。这些环节直接决定候选物能否从计算结果走到上市批准。</p>
 <p>这里最容易被忽略的，是失败信息也能成为资产。一次脱靶、一次递送失败，会改变下一轮分子设计。可这些信息必须先通过湿实验获得。</p>
 <p>我更关心这笔投入怎样组织。1亿若集中用于重复验证已知候选物，可能只能改善局部效率。若用来建设可复用的实验平台、数据标准和失败样本库，价值会延伸到更多管线。</p>
@@ -49436,10 +49442,12 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
     <url>/AI/21a0fa63.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="模型能力只决定交付上限意图工程决定交付成本"><a class="markdownIt-Anchor" href="#模型能力只决定交付上限意图工程决定交付成本"></a> 模型能力只决定交付上限，意图工程决定交付成本</h2>
 <p>企业级 Agent 的成本，集中在三件事：任务拆解、权限验证、结果检查。</p>
+<p>InfoQ 的年度特刊里有一组对照：2026 年落地了 5 场技术大会，200 多家企业和机构带来 400 多位演讲嘉宾的分享，最后结集成 35 篇演讲实录。有团队把 AI Coding 的贡献率做到 90% 以上，需求交付周期却只缩短了约 10%。</p>
 <p>我最初把这些问题看成模型能力的附属品。模型能理解需求、调用工具、生成结果，剩下交给工程团队补齐就行。后来做 Hermes Agent，我慢慢发现，很多任务根本没走到“模型不够聪明”那一步。</p>
 <p>系统已经知道用户想做什么，却不知道怎样拆成可执行、可验证的步骤。</p>
 <p>《办公 Agent 的终局不是模型，而是意图工程》写于 2026 年 11 月 20 日。那时我的判断很直接：任务拆解决定 Agent 能否开工。</p>
 <p>现在看，这个判断还要补上一句：任务拆解、权限验证与结果检查，共同决定 Agent 的交付成本。</p>
+<p>那批演讲实录把企业要补齐的能力归成四件事：可约束、可观测、可规模化、可算账。我原先只想到第一件。</p>
 <blockquote>
 <p>一句“整理项目周报”，背后至少有资料查找、内容筛选、结果核对等不同步骤。</p>
 </blockquote>
