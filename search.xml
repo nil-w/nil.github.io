@@ -722,12 +722,12 @@
     <title>路</title>
     <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/3042827788.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script>
-        <div id="aplayer-livGPttd" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
+        <div id="aplayer-SzAduMOM" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
             <pre class="aplayer-lrc-content"></pre>
         </div>
         <script>
           var ap = new APlayer({
-            element: document.getElementById("aplayer-livGPttd"),
+            element: document.getElementById("aplayer-SzAduMOM"),
             narrow: false,
             autoplay: true,
             showlrc: false,
@@ -2231,6 +2231,118 @@
       </tags>
   </entry>
   <entry>
+    <title>1. 低代码</title>
+    <url>/%E6%8A%80%E6%9C%AF/%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%A0%94%E5%8F%91%E7%AE%A1%E7%90%86/2967963195.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>代码技术路线，整体功能介绍。</p>
+<span id="more"></span>
+<h2 id="0技术路线"><a class="markdownIt-Anchor" href="#0技术路线"></a> 0.技术路线</h2>
+<table>
+<thead>
+<tr>
+<th>服务端</th>
+<th>前端</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Java</td>
+<td>react</td>
+</tr>
+<tr>
+<td>springboot</td>
+<td>ant-design</td>
+</tr>
+<tr>
+<td>shenyu</td>
+<td>formily</td>
+</tr>
+<tr>
+<td>redis</td>
+<td>Form-render</td>
+</tr>
+<tr>
+<td>mysql</td>
+<td>Designable</td>
+</tr>
+<tr>
+<td>magic-api</td>
+<td></td>
+</tr>
+<tr>
+<td>dataway</td>
+<td></td>
+</tr>
+<tr>
+<td>es(全文检索)</td>
+<td></td>
+</tr>
+<tr>
+<td>flowable</td>
+<td></td>
+</tr>
+<tr>
+<td>Paddle</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="1功能"><a class="markdownIt-Anchor" href="#1功能"></a> 1.功能</h2>
+<table>
+<thead>
+<tr>
+<th>名称</th>
+<th>描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>系统权限</td>
+<td>用户管理、菜单管理、角色管理、权限管理、系统字典…</td>
+</tr>
+<tr>
+<td>组织机构</td>
+<td>行政区域、机构、部门、职位、人员…</td>
+</tr>
+<tr>
+<td>流程引擎</td>
+<td>流程设计器、表单、按钮、流程事务、流程监控、钉钉通知…</td>
+</tr>
+<tr>
+<td>开发者工具</td>
+<td>数据库维护、代码生成、数据源、模板管理、任务调度、git提交…</td>
+</tr>
+<tr>
+<td>页面设计器</td>
+<td>api接口维护、业务逻辑编辑、中后台页面拖拽设计…待开发（流程页面拖拽设计、小程序页面拖拽设计、前台页面拖拽设计）</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2介绍"><a class="markdownIt-Anchor" href="#2介绍"></a> 2.介绍</h2>
+<h5 id="系统"><a class="markdownIt-Anchor" href="#系统"></a> 系统</h5>
+<p><img src="/images/image-20240109101551889.png" alt="image-20240109101551889" /></p>
+<p><img src="/images/image-20240109101856167.png" alt="image-20240109101856167" /></p>
+<h4 id="工作流"><a class="markdownIt-Anchor" href="#工作流"></a> 工作流</h4>
+<p><img src="/images/image-20240109102001046.png" alt="image-20240109102001046" /></p>
+<p><img src="/images/image-20240109102023589.png" alt="image-20240109102023589" /></p>
+<h4 id="开发者"><a class="markdownIt-Anchor" href="#开发者"></a> 开发者</h4>
+<p><img src="/images/image-20240109102152348.png" alt="image-20240109102152348" /></p>
+<h4 id="页面设计"><a class="markdownIt-Anchor" href="#页面设计"></a> 页面设计</h4>
+<p><img src="/images/image-20240109101322427.png" alt="image-20240109101322427" /></p>
+<p><img src="/images/image-20240109101351478.png" alt="image-20240109101351478" /></p>
+<p><img src="/images/image-20240109102332963.png" alt="image-20240109102332963" /></p>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>架构与研发管理</category>
+      </categories>
+      <tags>
+        <tag>低代码</tag>
+        <tag>权限管理</tag>
+        <tag>流程引擎</tag>
+        <tag>组织管理</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>gitlab &amp; OKR 进行项目管理 </title>
     <url>/%E6%8A%80%E6%9C%AF/%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%A0%94%E5%8F%91%E7%AE%A1%E7%90%86/2050102104.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
@@ -2442,118 +2554,6 @@ section 运维阶段
       </categories>
       <tags>
         <tag>项目管理</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>1. 低代码</title>
-    <url>/%E6%8A%80%E6%9C%AF/%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%A0%94%E5%8F%91%E7%AE%A1%E7%90%86/2967963195.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>代码技术路线，整体功能介绍。</p>
-<span id="more"></span>
-<h2 id="0技术路线"><a class="markdownIt-Anchor" href="#0技术路线"></a> 0.技术路线</h2>
-<table>
-<thead>
-<tr>
-<th>服务端</th>
-<th>前端</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Java</td>
-<td>react</td>
-</tr>
-<tr>
-<td>springboot</td>
-<td>ant-design</td>
-</tr>
-<tr>
-<td>shenyu</td>
-<td>formily</td>
-</tr>
-<tr>
-<td>redis</td>
-<td>Form-render</td>
-</tr>
-<tr>
-<td>mysql</td>
-<td>Designable</td>
-</tr>
-<tr>
-<td>magic-api</td>
-<td></td>
-</tr>
-<tr>
-<td>dataway</td>
-<td></td>
-</tr>
-<tr>
-<td>es(全文检索)</td>
-<td></td>
-</tr>
-<tr>
-<td>flowable</td>
-<td></td>
-</tr>
-<tr>
-<td>Paddle</td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<h2 id="1功能"><a class="markdownIt-Anchor" href="#1功能"></a> 1.功能</h2>
-<table>
-<thead>
-<tr>
-<th>名称</th>
-<th>描述</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>系统权限</td>
-<td>用户管理、菜单管理、角色管理、权限管理、系统字典…</td>
-</tr>
-<tr>
-<td>组织机构</td>
-<td>行政区域、机构、部门、职位、人员…</td>
-</tr>
-<tr>
-<td>流程引擎</td>
-<td>流程设计器、表单、按钮、流程事务、流程监控、钉钉通知…</td>
-</tr>
-<tr>
-<td>开发者工具</td>
-<td>数据库维护、代码生成、数据源、模板管理、任务调度、git提交…</td>
-</tr>
-<tr>
-<td>页面设计器</td>
-<td>api接口维护、业务逻辑编辑、中后台页面拖拽设计…待开发（流程页面拖拽设计、小程序页面拖拽设计、前台页面拖拽设计）</td>
-</tr>
-</tbody>
-</table>
-<h2 id="2介绍"><a class="markdownIt-Anchor" href="#2介绍"></a> 2.介绍</h2>
-<h5 id="系统"><a class="markdownIt-Anchor" href="#系统"></a> 系统</h5>
-<p><img src="/images/image-20240109101551889.png" alt="image-20240109101551889" /></p>
-<p><img src="/images/image-20240109101856167.png" alt="image-20240109101856167" /></p>
-<h4 id="工作流"><a class="markdownIt-Anchor" href="#工作流"></a> 工作流</h4>
-<p><img src="/images/image-20240109102001046.png" alt="image-20240109102001046" /></p>
-<p><img src="/images/image-20240109102023589.png" alt="image-20240109102023589" /></p>
-<h4 id="开发者"><a class="markdownIt-Anchor" href="#开发者"></a> 开发者</h4>
-<p><img src="/images/image-20240109102152348.png" alt="image-20240109102152348" /></p>
-<h4 id="页面设计"><a class="markdownIt-Anchor" href="#页面设计"></a> 页面设计</h4>
-<p><img src="/images/image-20240109101322427.png" alt="image-20240109101322427" /></p>
-<p><img src="/images/image-20240109101351478.png" alt="image-20240109101351478" /></p>
-<p><img src="/images/image-20240109102332963.png" alt="image-20240109102332963" /></p>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>架构与研发管理</category>
-      </categories>
-      <tags>
-        <tag>低代码</tag>
-        <tag>权限管理</tag>
-        <tag>流程引擎</tag>
-        <tag>组织管理</tag>
       </tags>
   </entry>
   <entry>
@@ -2879,92 +2879,6 @@ ExcelUtil --> RecordHandler</pre>
       </tags>
   </entry>
   <entry>
-    <title>麻辣炒虾尾 🦞</title>
-    <url>/%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/9ddcf808.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>我媳妇、儿子最喜欢的菜之一</p>
-<span id="more"></span>
-<h2 id="食材"><a class="markdownIt-Anchor" href="#食材"></a> 食材</h2>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>小龙虾（冻虾尾）</p>
-</li>
-<li class="lvl-2">
-<p>大葱</p>
-</li>
-<li class="lvl-2">
-<p>姜</p>
-</li>
-<li class="lvl-2">
-<p>蒜</p>
-</li>
-<li class="lvl-2">
-<p>八角</p>
-</li>
-<li class="lvl-2">
-<p>花椒</p>
-</li>
-<li class="lvl-2">
-<p>干辣椒</p>
-</li>
-<li class="lvl-2">
-<p>啤酒</p>
-</li>
-</ul>
-<h2 id="调味料"><a class="markdownIt-Anchor" href="#调味料"></a> 调味料</h2>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>花生油 30ml</p>
-</li>
-<li class="lvl-2">
-<p>郫县豆瓣酱 10ml</p>
-</li>
-<li class="lvl-2">
-<p>盐 5g</p>
-</li>
-<li class="lvl-2">
-<p>味精 5g</p>
-</li>
-<li class="lvl-2">
-<p>鸡精 5g</p>
-</li>
-<li class="lvl-2">
-<p>生抽 5g</p>
-</li>
-<li class="lvl-2">
-<p>蚝油 5ml</p>
-</li>
-</ul>
-<h2 id="操作"><a class="markdownIt-Anchor" href="#操作"></a> 操作</h2>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>清水清洗小龙虾（冻虾尾），起锅烧油炸4分钟；</p>
-</li>
-<li class="lvl-2">
-<p>放入蒜末翻炒，再放入大葱、姜片、豆瓣酱；</p>
-</li>
-<li class="lvl-2">
-<p>放入八角、花椒、干辣椒，继续翻炒；</p>
-</li>
-<li class="lvl-2">
-<p>放入盐、味精、鸡精、生抽、蚝油调味；</p>
-</li>
-<li class="lvl-2">
-<p>炒香后加入2罐啤酒，煮20分钟；</p>
-</li>
-<li class="lvl-2">
-<p>最后收汁后即可盛出食用；</p>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>生活</category>
-        <category>生活随笔</category>
-      </categories>
-      <tags>
-        <tag>美食</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>炝锅面</title>
     <url>/%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/b2113df8.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>河南大多地方以面食为主，炝锅面又是最经典的面食之一。</p>
@@ -3045,6 +2959,92 @@ ExcelUtil --> RecordHandler</pre>
 </li>
 <li class="lvl-2">
 <p>出锅前放入少许香油，味道更佳；</p>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>生活</category>
+        <category>生活随笔</category>
+      </categories>
+      <tags>
+        <tag>美食</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>麻辣炒虾尾 🦞</title>
+    <url>/%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/9ddcf808.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>我媳妇、儿子最喜欢的菜之一</p>
+<span id="more"></span>
+<h2 id="食材"><a class="markdownIt-Anchor" href="#食材"></a> 食材</h2>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>小龙虾（冻虾尾）</p>
+</li>
+<li class="lvl-2">
+<p>大葱</p>
+</li>
+<li class="lvl-2">
+<p>姜</p>
+</li>
+<li class="lvl-2">
+<p>蒜</p>
+</li>
+<li class="lvl-2">
+<p>八角</p>
+</li>
+<li class="lvl-2">
+<p>花椒</p>
+</li>
+<li class="lvl-2">
+<p>干辣椒</p>
+</li>
+<li class="lvl-2">
+<p>啤酒</p>
+</li>
+</ul>
+<h2 id="调味料"><a class="markdownIt-Anchor" href="#调味料"></a> 调味料</h2>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>花生油 30ml</p>
+</li>
+<li class="lvl-2">
+<p>郫县豆瓣酱 10ml</p>
+</li>
+<li class="lvl-2">
+<p>盐 5g</p>
+</li>
+<li class="lvl-2">
+<p>味精 5g</p>
+</li>
+<li class="lvl-2">
+<p>鸡精 5g</p>
+</li>
+<li class="lvl-2">
+<p>生抽 5g</p>
+</li>
+<li class="lvl-2">
+<p>蚝油 5ml</p>
+</li>
+</ul>
+<h2 id="操作"><a class="markdownIt-Anchor" href="#操作"></a> 操作</h2>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>清水清洗小龙虾（冻虾尾），起锅烧油炸4分钟；</p>
+</li>
+<li class="lvl-2">
+<p>放入蒜末翻炒，再放入大葱、姜片、豆瓣酱；</p>
+</li>
+<li class="lvl-2">
+<p>放入八角、花椒、干辣椒，继续翻炒；</p>
+</li>
+<li class="lvl-2">
+<p>放入盐、味精、鸡精、生抽、蚝油调味；</p>
+</li>
+<li class="lvl-2">
+<p>炒香后加入2罐啤酒，煮20分钟；</p>
+</li>
+<li class="lvl-2">
+<p>最后收汁后即可盛出食用；</p>
 </li>
 </ul>
 ]]></content>
@@ -5960,6 +5960,29 @@ ExcelUtil --> RecordHandler</pre>
       </tags>
   </entry>
   <entry>
+    <title>rust-枚举与模式匹配</title>
+    <url>/%E6%8A%80%E6%9C%AF/Rust/7d69317e.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="枚举"><a class="markdownIt-Anchor" href="#枚举"></a> 枚举</h2>
+<blockquote>
+<p>结构体给予你将字段和数据聚合在一起的方法，像 <code>Rectangle</code> 结构体有 <code>width</code> 和 <code>height</code> 两个字段。而枚举给予你一个途径去声明某个值是一个集合中的一员。比如，我们想让 <code>Rectangle</code> 是一些形状的集合，包含 <code>Circle</code> 和 <code>Triangle</code> 。为了做到这个，Rust 提供了枚举类型。</p>
+</blockquote>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">enum</span> <span class="title class_">IpAddrKind</span> &#123;</span><br><span class="line">    <span class="title function_ invoke__">V4</span>(<span class="type">u8</span>,<span class="type">u8</span>,<span class="type">u8</span>,<span class="type">u8</span>),</span><br><span class="line">    <span class="title function_ invoke__">V6</span>(<span class="type">String</span>),</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">enum</span> <span class="title class_">Message</span>&#123;</span><br><span class="line">    Quit,</span><br><span class="line">    Move&#123;x: <span class="type">i32</span>,y:<span class="type">i32</span>&#125;,</span><br><span class="line">    <span class="title function_ invoke__">Write</span>(<span class="type">String</span>),</span><br><span class="line">    <span class="title function_ invoke__">ChangeColor</span>(<span class="type">i32</span>,<span class="type">i32</span>,<span class="type">i32</span>),</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">impl</span> <span class="title class_">Message</span>&#123;</span><br><span class="line">    <span class="keyword">fn</span> <span class="title function_">call</span>(&amp;<span class="keyword">self</span>)&#123;</span><br><span class="line">        <span class="built_in">println!</span>(<span class="string">&quot;self is &#123;:?&#125;&quot;</span>,&amp;<span class="keyword">self</span>)</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;Hello, world!&quot;</span>);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">four</span> = IpAddrKind::<span class="title function_ invoke__">V4</span>(<span class="number">127</span>,<span class="number">0</span>,<span class="number">0</span>,<span class="number">1</span>);</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">six</span> = IpAddrKind::<span class="title function_ invoke__">V6</span>(<span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;::1&quot;</span>));</span><br><span class="line"></span><br><span class="line">    dbg!(&amp;four);</span><br><span class="line">    dbg!(&amp;six);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">m</span> = Message::Move &#123; x: <span class="number">1</span>, y: <span class="number">2</span> &#125;;</span><br><span class="line">    m.<span class="title function_ invoke__">call</span>();</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h2 id="match匹配模式"><a class="markdownIt-Anchor" href="#match匹配模式"></a> match匹配模式</h2>
+<h2 id="option枚举"><a class="markdownIt-Anchor" href="#option枚举"></a> Option枚举</h2>
+<blockquote>
+<p><code>Option</code> 是标准库定义的另一个枚举。<code>Option</code> 类型应用广泛因为它编码了一个非常普遍的场景，即一个值要么有值要么没值。</p>
+</blockquote>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">enum</span> <span class="title class_">Coin</span>&#123;</span><br><span class="line">    Penny,</span><br><span class="line">    Nickel,</span><br><span class="line">    Dime,</span><br><span class="line">    Quarter,</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;Hello, world!&quot;</span>);</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">v</span> = <span class="title function_ invoke__">value_in_cents</span>(Coin::Quarter);</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;value_in_cents(coin) = &#123;&#125;&quot;</span>, v);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">value_in_cents</span>(coin: Coin) <span class="punctuation">-&gt;</span> <span class="type">u32</span> &#123;</span><br><span class="line">    <span class="keyword">match</span> coin &#123;</span><br><span class="line">        Coin::Penny =&gt; <span class="number">1</span>,</span><br><span class="line">        Coin::Nickel =&gt; <span class="number">5</span>,</span><br><span class="line">        Coin::Dime =&gt; <span class="number">10</span>,</span><br><span class="line">        Coin::Quarter =&gt; <span class="number">25</span>,</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>Rust</category>
+      </categories>
+      <tags>
+        <tag>rust</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>rust-结构定义和实例化</title>
     <url>/%E6%8A%80%E6%9C%AF/Rust/e0d5ed17.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="结构定义"><a class="markdownIt-Anchor" href="#结构定义"></a> 结构定义</h2>
@@ -5979,29 +6002,6 @@ ExcelUtil --> RecordHandler</pre>
 </li>
 </ul>
 <figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">struct</span> <span class="title class_">User</span> &#123;</span><br><span class="line">    active: <span class="type">bool</span>,</span><br><span class="line">    username: <span class="type">String</span>,</span><br><span class="line">    email: <span class="type">String</span>,</span><br><span class="line">    sign_in_count: <span class="type">u64</span>,</span><br><span class="line">&#125;</span><br><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">struct</span> <span class="title class_">Color</span>(<span class="type">i32</span>,<span class="type">i32</span>,<span class="type">i32</span>);</span><br><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">struct</span> <span class="title class_">Point</span>(<span class="type">i32</span>,<span class="type">i32</span>, <span class="type">i32</span>);</span><br><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">struct</span> <span class="title class_">AlwaysEqual</span>;</span><br><span class="line"></span><br><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">struct</span> <span class="title class_">Square</span>(<span class="type">u32</span>,<span class="type">u32</span>);</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;Hello, world!&quot;</span>);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">user</span> =  <span class="title function_ invoke__">build_user</span>(<span class="string">&quot;dong33@163.com&quot;</span>,<span class="string">&quot;dong33&quot;</span>);</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;user is &#123;:?&#125;&quot;</span>,user);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="keyword">mut </span><span class="variable">user1</span> = User&#123;</span><br><span class="line">        active: <span class="literal">true</span>,</span><br><span class="line">        username: user.username,</span><br><span class="line">        email: user.email,</span><br><span class="line">        sign_in_count: <span class="number">1</span>,</span><br><span class="line">    &#125;;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;user1 is &#123;:?&#125;&quot;</span>,user1);</span><br><span class="line">    dbg!(user1);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">black</span> = <span class="title function_ invoke__">Color</span>(<span class="number">0</span>,<span class="number">0</span>,<span class="number">0</span>);</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;black is &#123;:?&#125;&quot;</span>,black);</span><br><span class="line">    dbg!(black);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">origin</span> = <span class="title function_ invoke__">Point</span>(<span class="number">0</span>,<span class="number">0</span>,<span class="number">0</span>);</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;origin is &#123;:?&#125;&quot;</span>,origin);</span><br><span class="line">    dbg!(origin);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">subject</span> = AlwaysEqual;</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;subject is &#123;:?&#125;&quot;</span>,subject);</span><br><span class="line">    dbg!(subject);</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">width</span> = <span class="number">30</span>;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">height</span> = <span class="number">50</span>;</span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot; area is &#123;&#125;&quot;</span>,<span class="title function_ invoke__">area</span>(width, height));</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">rect</span> = <span class="title function_ invoke__">Square</span>(<span class="number">30</span>,<span class="number">50</span>);</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;rect is &#123;:?&#125;&quot;</span>,rect);</span><br><span class="line">    dbg!(&amp;rect);</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;square area is &#123;&#125;&quot;</span>,<span class="title function_ invoke__">area_square</span>(&amp;rect));</span><br><span class="line"></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">build_user</span>(email: &amp;<span class="type">str</span>,username: &amp;<span class="type">str</span>) <span class="punctuation">-&gt;</span> User &#123;</span><br><span class="line">    User &#123;</span><br><span class="line">        active: <span class="literal">true</span>,</span><br><span class="line">        username: <span class="type">String</span>::<span class="title function_ invoke__">from</span>(username),</span><br><span class="line">        email: <span class="type">String</span>::<span class="title function_ invoke__">from</span>(email),</span><br><span class="line">        sign_in_count: <span class="number">1</span>,</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">area</span>(width: <span class="type">u32</span>,height: <span class="type">u32</span>) <span class="punctuation">-&gt;</span> <span class="type">u32</span>&#123;</span><br><span class="line">    width * height</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">area_square</span>(square: &amp;Square) <span class="punctuation">-&gt;</span> <span class="type">u32</span>&#123;</span><br><span class="line">    square.<span class="number">0</span> * square.<span class="number">1</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>Rust</category>
-      </categories>
-      <tags>
-        <tag>rust</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>rust-枚举与模式匹配</title>
-    <url>/%E6%8A%80%E6%9C%AF/Rust/7d69317e.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="枚举"><a class="markdownIt-Anchor" href="#枚举"></a> 枚举</h2>
-<blockquote>
-<p>结构体给予你将字段和数据聚合在一起的方法，像 <code>Rectangle</code> 结构体有 <code>width</code> 和 <code>height</code> 两个字段。而枚举给予你一个途径去声明某个值是一个集合中的一员。比如，我们想让 <code>Rectangle</code> 是一些形状的集合，包含 <code>Circle</code> 和 <code>Triangle</code> 。为了做到这个，Rust 提供了枚举类型。</p>
-</blockquote>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">enum</span> <span class="title class_">IpAddrKind</span> &#123;</span><br><span class="line">    <span class="title function_ invoke__">V4</span>(<span class="type">u8</span>,<span class="type">u8</span>,<span class="type">u8</span>,<span class="type">u8</span>),</span><br><span class="line">    <span class="title function_ invoke__">V6</span>(<span class="type">String</span>),</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">enum</span> <span class="title class_">Message</span>&#123;</span><br><span class="line">    Quit,</span><br><span class="line">    Move&#123;x: <span class="type">i32</span>,y:<span class="type">i32</span>&#125;,</span><br><span class="line">    <span class="title function_ invoke__">Write</span>(<span class="type">String</span>),</span><br><span class="line">    <span class="title function_ invoke__">ChangeColor</span>(<span class="type">i32</span>,<span class="type">i32</span>,<span class="type">i32</span>),</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">impl</span> <span class="title class_">Message</span>&#123;</span><br><span class="line">    <span class="keyword">fn</span> <span class="title function_">call</span>(&amp;<span class="keyword">self</span>)&#123;</span><br><span class="line">        <span class="built_in">println!</span>(<span class="string">&quot;self is &#123;:?&#125;&quot;</span>,&amp;<span class="keyword">self</span>)</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;Hello, world!&quot;</span>);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">four</span> = IpAddrKind::<span class="title function_ invoke__">V4</span>(<span class="number">127</span>,<span class="number">0</span>,<span class="number">0</span>,<span class="number">1</span>);</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">six</span> = IpAddrKind::<span class="title function_ invoke__">V6</span>(<span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;::1&quot;</span>));</span><br><span class="line"></span><br><span class="line">    dbg!(&amp;four);</span><br><span class="line">    dbg!(&amp;six);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">let</span> <span class="variable">m</span> = Message::Move &#123; x: <span class="number">1</span>, y: <span class="number">2</span> &#125;;</span><br><span class="line">    m.<span class="title function_ invoke__">call</span>();</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<h2 id="match匹配模式"><a class="markdownIt-Anchor" href="#match匹配模式"></a> match匹配模式</h2>
-<h2 id="option枚举"><a class="markdownIt-Anchor" href="#option枚举"></a> Option枚举</h2>
-<blockquote>
-<p><code>Option</code> 是标准库定义的另一个枚举。<code>Option</code> 类型应用广泛因为它编码了一个非常普遍的场景，即一个值要么有值要么没值。</p>
-</blockquote>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="meta">#[derive(Debug)]</span></span><br><span class="line"><span class="keyword">enum</span> <span class="title class_">Coin</span>&#123;</span><br><span class="line">    Penny,</span><br><span class="line">    Nickel,</span><br><span class="line">    Dime,</span><br><span class="line">    Quarter,</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;Hello, world!&quot;</span>);</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">v</span> = <span class="title function_ invoke__">value_in_cents</span>(Coin::Quarter);</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;value_in_cents(coin) = &#123;&#125;&quot;</span>, v);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">value_in_cents</span>(coin: Coin) <span class="punctuation">-&gt;</span> <span class="type">u32</span> &#123;</span><br><span class="line">    <span class="keyword">match</span> coin &#123;</span><br><span class="line">        Coin::Penny =&gt; <span class="number">1</span>,</span><br><span class="line">        Coin::Nickel =&gt; <span class="number">5</span>,</span><br><span class="line">        Coin::Dime =&gt; <span class="number">10</span>,</span><br><span class="line">        Coin::Quarter =&gt; <span class="number">25</span>,</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -6202,70 +6202,6 @@ ExcelUtil --> RecordHandler</pre>
       </tags>
   </entry>
   <entry>
-    <title>rust-智能指针</title>
-    <url>/%E6%8A%80%E6%9C%AF/Rust/92f6c3d8.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="智能指针"><a class="markdownIt-Anchor" href="#智能指针"></a> 智能指针</h2>
-<blockquote>
-<p>最直接的智能指针是 box，类型写作 <code>Box&lt;T&gt;</code>。<em>Box</em> 让你把数据存在堆上而不是栈上，留在栈上的只是指向堆数据的指针。</p>
-</blockquote>
-<h2 id="box-做什么用"><a class="markdownIt-Anchor" href="#box-做什么用"></a> Box 做什么用</h2>
-<p>除了把数据放堆上以外没有性能开销，但也没有额外能力。最常用于这几种情况：</p>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>有一个<strong>编译期无法确定大小</strong>的类型，却要在需要确切大小的上下文里用它</p>
-</li>
-<li class="lvl-2">
-<p>有一大块数据，想转移所有权但确保数据<strong>不会被复制</strong></p>
-</li>
-<li class="lvl-2">
-<p>想拥有一个值，只关心它实现了某个 trait，而不关心具体是哪个类型</p>
-</li>
-</ul>
-<p>第一种情况下面会演示。第二种情况下，转移一大块数据的所有权可能要很久，因为数据在栈上被来回复制。把大数据放进 box，栈上只复制小小的指针数据，数据本身留在堆上一个地方。第三种情况叫 <strong>trait object</strong>。</p>
-<h2 id="把数据存在堆上"><a class="markdownIt-Anchor" href="#把数据存在堆上"></a> 把数据存在堆上</h2>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">b</span> = <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="number">5</span>);</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;b = &#123;b&#125;&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><code>b</code> 是一个 <code>Box</code>，指向堆上的值 <code>5</code>。访问 box 里的数据跟数据在栈上时一样。跟任何拥有的值一样，box 出作用域时被释放 —— 栈上的 box 和它指向的堆数据都会被回收。</p>
-<p>单把一个值放堆上没什么用，大多数情况下 <code>i32</code> 放在栈上更合适。</p>
-<h2 id="用-box-支持递归类型"><a class="markdownIt-Anchor" href="#用-box-支持递归类型"></a> 用 Box 支持递归类型</h2>
-<p><strong>递归类型</strong>的值可以包含同类型的另一个值。递归类型有问题是因为 Rust 需要在编译期知道一个类型占多少空间 —— 但递归类型的嵌套理论上可以无限继续，Rust 算不出需要多少空间。因为 box 的大小是已知的，插入一个 box 就能打破递归。</p>
-<p>以 cons list 为例。cons list 是函数式语言里常见的数据类型：</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">enum</span> <span class="title class_">List</span> &#123;</span><br><span class="line">    <span class="title function_ invoke__">Cons</span>(<span class="type">i32</span>, List),</span><br><span class="line">    Nil,</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p>这段代码还编译不过，因为 <code>List</code> 类型大小未知：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">error[E0072]: recursive type `List` has infinite size</span><br><span class="line"> --&gt; src/main.rs:2:1</span><br><span class="line">  |</span><br><span class="line">2 | enum List &#123;</span><br><span class="line">  | ^^^^^^^^^</span><br><span class="line">3 |     Cons(i32, List),</span><br><span class="line">  |               ---- recursive without indirection</span><br><span class="line">  |</span><br><span class="line">help: insert some indirection (e.g., a `Box`, `Rc`, or `&amp;`) to break the cycle</span><br><span class="line">  |</span><br><span class="line">3 |     Cons(i32, Box&lt;List&gt;),</span><br><span class="line">  |               ++++    +</span><br></pre></td></tr></table></figure>
-<p>错误说这个类型「有无限大小」。<code>List</code> 的一个变体直接递归地持有另一个自己，Rust 算不出存储一个 <code>List</code> 值需要多少空间。</p>
-<h3 id="间接层"><a class="markdownIt-Anchor" href="#间接层"></a> 间接层</h3>
-<p>编译器建议的<strong>间接层</strong>（indirection）意思是：不直接存储值，而是存一个指向它的指针。</p>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">enum</span> <span class="title class_">List</span> &#123;</span><br><span class="line">    <span class="title function_ invoke__">Cons</span>(<span class="type">i32</span>, <span class="type">Box</span>&lt;List&gt;),</span><br><span class="line">    Nil,</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">use</span> List::&#123;Cons, Nil&#125;;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">list</span> = <span class="title function_ invoke__">Cons</span>(<span class="number">1</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="title function_ invoke__">Cons</span>(<span class="number">2</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="title function_ invoke__">Cons</span>(<span class="number">3</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(Nil))))));</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><code>Cons</code> 变体需要 <code>i32</code> 的空间加上 box 指针数据的空间。<code>Nil</code> 变体不存任何值，占的栈空间比 <code>Cons</code> 少。现在我们知道任何 <code>List</code> 值都占 <code>i32</code> 的大小加上一个 box 指针的大小 —— 递归链被打断，编译器能算出尺寸。</p>
-<p><code>Cons</code> 变体不再直接持有另一个 <code>List</code> 值，<code>Box&lt;T&gt;</code> 指向堆上的下一个 <code>List</code> 值。</p>
-<h3 id="用-box-写一个实际的链表"><a class="markdownIt-Anchor" href="#用-box-写一个实际的链表"></a> 用 Box 写一个实际的链表</h3>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">enum</span> <span class="title class_">List</span> &#123;</span><br><span class="line">    <span class="title function_ invoke__">Cons</span>(<span class="type">i32</span>, <span class="type">Box</span>&lt;List&gt;),</span><br><span class="line">    Nil,</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">use</span> List::&#123;Cons, Nil&#125;;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">list</span> = <span class="title function_ invoke__">Cons</span>(<span class="number">1</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="title function_ invoke__">Cons</span>(<span class="number">2</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="title function_ invoke__">Cons</span>(<span class="number">3</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(Nil))))));</span><br><span class="line">    <span class="keyword">match</span> list &#123;</span><br><span class="line">        <span class="title function_ invoke__">Cons</span>(first, rest) =&gt; &#123;</span><br><span class="line">            <span class="built_in">println!</span>(<span class="string">&quot;first = &#123;first&#125;&quot;</span>);</span><br><span class="line">            <span class="keyword">match</span> *rest &#123;</span><br><span class="line">                <span class="title function_ invoke__">Cons</span>(first, rest) =&gt; &#123;</span><br><span class="line">                    <span class="built_in">println!</span>(<span class="string">&quot;second = &#123;first&#125;&quot;</span>);</span><br><span class="line">                    <span class="keyword">match</span> *rest &#123;</span><br><span class="line">                        <span class="title function_ invoke__">Cons</span>(first, rest) =&gt; &#123;</span><br><span class="line">                            <span class="built_in">println!</span>(<span class="string">&quot;third = &#123;first&#125;&quot;</span>);</span><br><span class="line">                            <span class="keyword">match</span> *rest &#123;</span><br><span class="line">                                Nil =&gt; <span class="built_in">println!</span>(<span class="string">&quot;end of list&quot;</span>),</span><br><span class="line">                                _ =&gt; <span class="built_in">unreachable!</span>(),</span><br><span class="line">                            &#125;</span><br><span class="line">                        &#125;</span><br><span class="line">                        Nil =&gt; <span class="built_in">println!</span>(<span class="string">&quot;end of list&quot;</span>),</span><br><span class="line">                    &#125;</span><br><span class="line">                &#125;</span><br><span class="line">                Nil =&gt; <span class="built_in">println!</span>(<span class="string">&quot;end of list&quot;</span>),</span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line">        Nil =&gt; <span class="built_in">println!</span>(<span class="string">&quot;empty list&quot;</span>),</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p>输出：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">first = 1</span><br><span class="line">second = 2</span><br><span class="line">third = 3</span><br><span class="line">end of list</span><br></pre></td></tr></table></figure>
-<p>写这种嵌套的 <code>match</code> 很啰嗦，但目前只能这样 —— 后面会看到 <code>impl Trait</code> 怎么改善它。</p>
-<h2 id="box-提供的两个-trait"><a class="markdownIt-Anchor" href="#box-提供的两个-trait"></a> Box 提供的两个 trait</h2>
-<p>Box 只提供间接层和堆分配，没有别的特殊能力，也<strong>没有其他智能指针那种性能开销</strong>。所以在只需要间接层的地方（比如这个 cons list）它很有用。</p>
-<p>但 <code>Box&lt;T&gt;</code> 之所以是智能指针，是因为它实现了两个 trait：</p>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p><strong><code>Deref</code></strong> —— 让 <code>Box&lt;T&gt;</code> 能像引用一样使用</p>
-</li>
-<li class="lvl-2">
-<p><strong><code>Drop</code></strong> —— <code>Box&lt;T&gt;</code> 出作用域时，堆上的数据也会被清理</p>
-</li>
-</ul>
-<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">use</span> std::ops::Deref;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">hello</span>(name: &amp;<span class="type">str</span>) &#123;</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;Hello, &#123;name&#125;!&quot;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">b</span> = <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;Rust&quot;</span>));</span><br><span class="line">    <span class="title function_ invoke__">hello</span>(&amp;b);       <span class="comment">// &amp;Box&lt;String&gt; 自动 deref 成 &amp;String</span></span><br><span class="line">    <span class="title function_ invoke__">hello</span>(&amp;*b);      <span class="comment">// 显式解引用</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><code>Deref</code> 的强制转换让 <code>&amp;Box&lt;String&gt;</code> 能传给要 <code>&amp;str</code> 的地方 —— 编译器自动加了一层 <code>*b</code>。这两个 trait 对后面其他智能指针的功能都很重要。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>Rust</category>
-      </categories>
-      <tags>
-        <tag>rust</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>rust-泛型与Trait</title>
     <url>/%E6%8A%80%E6%9C%AF/Rust/a1e05b74.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="泛型与-trait"><a class="markdownIt-Anchor" href="#泛型与-trait"></a> 泛型与 Trait</h2>
@@ -6343,6 +6279,70 @@ ExcelUtil --> RecordHandler</pre>
 <p>所有这些分析都发生在编译期，不影响运行时性能</p>
 </li>
 </ul>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>Rust</category>
+      </categories>
+      <tags>
+        <tag>rust</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>rust-智能指针</title>
+    <url>/%E6%8A%80%E6%9C%AF/Rust/92f6c3d8.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="智能指针"><a class="markdownIt-Anchor" href="#智能指针"></a> 智能指针</h2>
+<blockquote>
+<p>最直接的智能指针是 box，类型写作 <code>Box&lt;T&gt;</code>。<em>Box</em> 让你把数据存在堆上而不是栈上，留在栈上的只是指向堆数据的指针。</p>
+</blockquote>
+<h2 id="box-做什么用"><a class="markdownIt-Anchor" href="#box-做什么用"></a> Box 做什么用</h2>
+<p>除了把数据放堆上以外没有性能开销，但也没有额外能力。最常用于这几种情况：</p>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>有一个<strong>编译期无法确定大小</strong>的类型，却要在需要确切大小的上下文里用它</p>
+</li>
+<li class="lvl-2">
+<p>有一大块数据，想转移所有权但确保数据<strong>不会被复制</strong></p>
+</li>
+<li class="lvl-2">
+<p>想拥有一个值，只关心它实现了某个 trait，而不关心具体是哪个类型</p>
+</li>
+</ul>
+<p>第一种情况下面会演示。第二种情况下，转移一大块数据的所有权可能要很久，因为数据在栈上被来回复制。把大数据放进 box，栈上只复制小小的指针数据，数据本身留在堆上一个地方。第三种情况叫 <strong>trait object</strong>。</p>
+<h2 id="把数据存在堆上"><a class="markdownIt-Anchor" href="#把数据存在堆上"></a> 把数据存在堆上</h2>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">b</span> = <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="number">5</span>);</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;b = &#123;b&#125;&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p><code>b</code> 是一个 <code>Box</code>，指向堆上的值 <code>5</code>。访问 box 里的数据跟数据在栈上时一样。跟任何拥有的值一样，box 出作用域时被释放 —— 栈上的 box 和它指向的堆数据都会被回收。</p>
+<p>单把一个值放堆上没什么用，大多数情况下 <code>i32</code> 放在栈上更合适。</p>
+<h2 id="用-box-支持递归类型"><a class="markdownIt-Anchor" href="#用-box-支持递归类型"></a> 用 Box 支持递归类型</h2>
+<p><strong>递归类型</strong>的值可以包含同类型的另一个值。递归类型有问题是因为 Rust 需要在编译期知道一个类型占多少空间 —— 但递归类型的嵌套理论上可以无限继续，Rust 算不出需要多少空间。因为 box 的大小是已知的，插入一个 box 就能打破递归。</p>
+<p>以 cons list 为例。cons list 是函数式语言里常见的数据类型：</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">enum</span> <span class="title class_">List</span> &#123;</span><br><span class="line">    <span class="title function_ invoke__">Cons</span>(<span class="type">i32</span>, List),</span><br><span class="line">    Nil,</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>这段代码还编译不过，因为 <code>List</code> 类型大小未知：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">error[E0072]: recursive type `List` has infinite size</span><br><span class="line"> --&gt; src/main.rs:2:1</span><br><span class="line">  |</span><br><span class="line">2 | enum List &#123;</span><br><span class="line">  | ^^^^^^^^^</span><br><span class="line">3 |     Cons(i32, List),</span><br><span class="line">  |               ---- recursive without indirection</span><br><span class="line">  |</span><br><span class="line">help: insert some indirection (e.g., a `Box`, `Rc`, or `&amp;`) to break the cycle</span><br><span class="line">  |</span><br><span class="line">3 |     Cons(i32, Box&lt;List&gt;),</span><br><span class="line">  |               ++++    +</span><br></pre></td></tr></table></figure>
+<p>错误说这个类型「有无限大小」。<code>List</code> 的一个变体直接递归地持有另一个自己，Rust 算不出存储一个 <code>List</code> 值需要多少空间。</p>
+<h3 id="间接层"><a class="markdownIt-Anchor" href="#间接层"></a> 间接层</h3>
+<p>编译器建议的<strong>间接层</strong>（indirection）意思是：不直接存储值，而是存一个指向它的指针。</p>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">enum</span> <span class="title class_">List</span> &#123;</span><br><span class="line">    <span class="title function_ invoke__">Cons</span>(<span class="type">i32</span>, <span class="type">Box</span>&lt;List&gt;),</span><br><span class="line">    Nil,</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">use</span> List::&#123;Cons, Nil&#125;;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">list</span> = <span class="title function_ invoke__">Cons</span>(<span class="number">1</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="title function_ invoke__">Cons</span>(<span class="number">2</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="title function_ invoke__">Cons</span>(<span class="number">3</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(Nil))))));</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p><code>Cons</code> 变体需要 <code>i32</code> 的空间加上 box 指针数据的空间。<code>Nil</code> 变体不存任何值，占的栈空间比 <code>Cons</code> 少。现在我们知道任何 <code>List</code> 值都占 <code>i32</code> 的大小加上一个 box 指针的大小 —— 递归链被打断，编译器能算出尺寸。</p>
+<p><code>Cons</code> 变体不再直接持有另一个 <code>List</code> 值，<code>Box&lt;T&gt;</code> 指向堆上的下一个 <code>List</code> 值。</p>
+<h3 id="用-box-写一个实际的链表"><a class="markdownIt-Anchor" href="#用-box-写一个实际的链表"></a> 用 Box 写一个实际的链表</h3>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">enum</span> <span class="title class_">List</span> &#123;</span><br><span class="line">    <span class="title function_ invoke__">Cons</span>(<span class="type">i32</span>, <span class="type">Box</span>&lt;List&gt;),</span><br><span class="line">    Nil,</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">use</span> List::&#123;Cons, Nil&#125;;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">list</span> = <span class="title function_ invoke__">Cons</span>(<span class="number">1</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="title function_ invoke__">Cons</span>(<span class="number">2</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="title function_ invoke__">Cons</span>(<span class="number">3</span>, <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(Nil))))));</span><br><span class="line">    <span class="keyword">match</span> list &#123;</span><br><span class="line">        <span class="title function_ invoke__">Cons</span>(first, rest) =&gt; &#123;</span><br><span class="line">            <span class="built_in">println!</span>(<span class="string">&quot;first = &#123;first&#125;&quot;</span>);</span><br><span class="line">            <span class="keyword">match</span> *rest &#123;</span><br><span class="line">                <span class="title function_ invoke__">Cons</span>(first, rest) =&gt; &#123;</span><br><span class="line">                    <span class="built_in">println!</span>(<span class="string">&quot;second = &#123;first&#125;&quot;</span>);</span><br><span class="line">                    <span class="keyword">match</span> *rest &#123;</span><br><span class="line">                        <span class="title function_ invoke__">Cons</span>(first, rest) =&gt; &#123;</span><br><span class="line">                            <span class="built_in">println!</span>(<span class="string">&quot;third = &#123;first&#125;&quot;</span>);</span><br><span class="line">                            <span class="keyword">match</span> *rest &#123;</span><br><span class="line">                                Nil =&gt; <span class="built_in">println!</span>(<span class="string">&quot;end of list&quot;</span>),</span><br><span class="line">                                _ =&gt; <span class="built_in">unreachable!</span>(),</span><br><span class="line">                            &#125;</span><br><span class="line">                        &#125;</span><br><span class="line">                        Nil =&gt; <span class="built_in">println!</span>(<span class="string">&quot;end of list&quot;</span>),</span><br><span class="line">                    &#125;</span><br><span class="line">                &#125;</span><br><span class="line">                Nil =&gt; <span class="built_in">println!</span>(<span class="string">&quot;end of list&quot;</span>),</span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line">        Nil =&gt; <span class="built_in">println!</span>(<span class="string">&quot;empty list&quot;</span>),</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>输出：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">first = 1</span><br><span class="line">second = 2</span><br><span class="line">third = 3</span><br><span class="line">end of list</span><br></pre></td></tr></table></figure>
+<p>写这种嵌套的 <code>match</code> 很啰嗦，但目前只能这样 —— 后面会看到 <code>impl Trait</code> 怎么改善它。</p>
+<h2 id="box-提供的两个-trait"><a class="markdownIt-Anchor" href="#box-提供的两个-trait"></a> Box 提供的两个 trait</h2>
+<p>Box 只提供间接层和堆分配，没有别的特殊能力，也<strong>没有其他智能指针那种性能开销</strong>。所以在只需要间接层的地方（比如这个 cons list）它很有用。</p>
+<p>但 <code>Box&lt;T&gt;</code> 之所以是智能指针，是因为它实现了两个 trait：</p>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p><strong><code>Deref</code></strong> —— 让 <code>Box&lt;T&gt;</code> 能像引用一样使用</p>
+</li>
+<li class="lvl-2">
+<p><strong><code>Drop</code></strong> —— <code>Box&lt;T&gt;</code> 出作用域时，堆上的数据也会被清理</p>
+</li>
+</ul>
+<figure class="highlight rust"><table><tr><td class="code"><pre><span class="line"><span class="keyword">use</span> std::ops::Deref;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">hello</span>(name: &amp;<span class="type">str</span>) &#123;</span><br><span class="line">    <span class="built_in">println!</span>(<span class="string">&quot;Hello, &#123;name&#125;!&quot;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">fn</span> <span class="title function_">main</span>() &#123;</span><br><span class="line">    <span class="keyword">let</span> <span class="variable">b</span> = <span class="type">Box</span>::<span class="title function_ invoke__">new</span>(<span class="type">String</span>::<span class="title function_ invoke__">from</span>(<span class="string">&quot;Rust&quot;</span>));</span><br><span class="line">    <span class="title function_ invoke__">hello</span>(&amp;b);       <span class="comment">// &amp;Box&lt;String&gt; 自动 deref 成 &amp;String</span></span><br><span class="line">    <span class="title function_ invoke__">hello</span>(&amp;*b);      <span class="comment">// 显式解引用</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p><code>Deref</code> 的强制转换让 <code>&amp;Box&lt;String&gt;</code> 能传给要 <code>&amp;str</code> 的地方 —— 编译器自动加了一层 <code>*b</code>。这两个 trait 对后面其他智能指针的功能都很重要。</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -30572,424 +30572,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </categories>
   </entry>
   <entry>
-    <title>慢车 34：沈未的一小时（视角例外 3/3）</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/62130b3.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>「他还说了一句。」</p>
-<p>沈未把记事本翻回前面几页，又合上。纸角有旧机油留下的黑印。她用指腹擦了一下，黑印没动，纸却起了一点毛。</p>
-<p>「机器能改，人不能改。」</p>
-<p>「这是五岁时记的。」</p>
-<p>殡仪馆的日光灯管在头顶嗡响。陈渡没有接话。他坐在办公室靠门的折叠椅上，手里捏着一枚十字螺丝。螺丝边沿有一道新刮痕，是刚才拆门锁时留下的。</p>
-<p>「你爸还说过另一句话。」</p>
-<p>「你爸把机器送来的第二天，我父亲叫我去仓库陪他。」</p>
-<p>「嗯。」</p>
-<p>「仓库在哪儿？」</p>
-<p>「你不想知道？」</p>
-<p>「后面。那排停锅炉的旧车间。」</p>
-<p>「你想说，会说。」</p>
-<p>沈未把杯子往旁边挪，给记事本让出位置。</p>
-<p>「你每次都这样。」</p>
-<p>「仓库里有一台电焊机，一只砂轮机，还有两排铁架。架子上放着坏喇叭、拆开的调音台、一箱没有标签的电容。」</p>
-<p>陈渡把螺丝放到桌角。螺丝滚了半圈，停在一条旧胶带旁边。</p>
-<p>沈未从抽屉里拿出一只搪瓷杯。杯底有一圈茶垢。她拧开暖水瓶，先给陈渡倒一半，再给自己倒半杯。两杯都只有半满。</p>
-<p>「117 放在哪？」</p>
-<p>「2003 年冬天，你爸送来一台录音机。」</p>
-<p>沈未走到门边，又把门掩上一半。她没有看陈渡，目光落在桌角那枚滑丝的十字螺丝上。</p>
-<p>「最下层。用一块布盖着。」</p>
-<p>「布什么颜色？」</p>
-<p>「修好的？」</p>
-<p>「灰蓝。边上有块补丁。」</p>
-<p>「他说修好了。」</p>
-<p>沈未停了停。</p>
-<p>「哪一台？」</p>
-<p>「苏式的。编号最后三位，117。」</p>
-<p>「你当时碰过机器？」</p>
-<p>陈渡把双手平放在膝盖上，压着裤子的接缝。墙上的钟走到四点二十七分，秒针每跳一格，都会发出一声很细的响。</p>
-<p>「没有。我父亲不让。」</p>
-<p>「为什么？」</p>
-<p>「那时候我五岁。」</p>
-<p>「里面有电容。」</p>
-<p>「我知道。」</p>
-<p>沈未拉过工具柜旁的小凳子。凳脚有一处没拧紧，她用鞋尖抵住，坐下。</p>
-<p>「你不知道。」</p>
-<p>「那天你爸带了万用表，还有一个黑色帆布包。包很重，搭扣上有锈。里面全是螺丝，大的小的，排在一块白布上。」</p>
-<p>她把记事本拿出来，翻到靠后的位置。纸上没有字，只有蓝笔画的几条横线。2003 年 12 月 18 日，下面写着「录音机一台」。</p>
-<p>「你父亲最后一回来，是 2003 年 12 月 18 日。下午两点二十六分。」</p>
-<p>「带回去的？」</p>
-<p>「我父亲是电机修理厂的钳工。你父亲跟他一起修过设备。」</p>
-<p>「带回去的。少了几颗。」</p>
-<p>「我听过。」</p>
-<p>陈渡把螺丝放回桌角。</p>
-<p>「你只听过一半。」</p>
-<p>「少了三颗。」</p>
-<p>沈未把本子合上。</p>
-<p>「那天你父亲来得很早。他把录音机放在我父亲工作台上，先擦外壳，再检查电源线。线皮发硬，他换了新的。机器底部两颗螺丝松了，他重新拧紧。」</p>
-<p>「你怎么知道？」</p>
-<p>「他说这个你留着？」</p>
-<p>「桌上四颗。你刚才拆门锁，手里两颗。现在桌上两颗，袋子装过一颗。」</p>
-<p>「他说，这个你留着，将来给一个人。」</p>
-<p>陈渡的手指从裤缝上移开。</p>
-<p>「你带走三颗。其中一颗是10微法，另一颗是4.7微法。」</p>
-<p>沈未看着他。</p>
-<p>「第三颗呢？」</p>
-<p>「我问给谁。」</p>
-<p>「掉了。在仓库门口。我父亲找了半天，没找到。」</p>
-<p>她用拇指擦掉虎口的黑粉。那道浅疤跟着弯了一下。</p>
-<p>「他怎么说？」</p>
-<p>陈渡看着她的鞋。鞋底那点白灰沾在橡胶纹里。</p>
-<p>「他说，给那个听得见自己、但不敢唱的人。」</p>
-<p>「谁掉的？」</p>
-<p>墙上挂钟的秒针跳过两格。</p>
-<p>「不知道。那天只有你爸，我父亲，还有我。」</p>
-<p>陈渡端起杯子，喝了一口。水已经凉了，杯底茶垢的味道贴在舌根。</p>
-<p>沈未摊开右手。掌心靠近虎口的位置有一道浅疤。</p>
-<p>「我五岁，不知道他说的不是你。我以为他说的是以后来的人。我妈死在殡仪馆，我常在这里等她下班。有人来送设备，我就坐在旁边听。」</p>
-<p>「我父亲让我去拿白布。我从门口往回走，机器底下有一点亮光。我没碰。等我回来，那颗电容已经不在了。」</p>
-<p>「听了多少？」</p>
-<p>「你爸看见了吗？」</p>
-<p>「不知道。没数过。」</p>
-<p>「看见了。他没找。」</p>
-<p>她拿走陈渡手里的杯子，又添了一点水。暖水瓶里只剩半瓶，水柱落进杯底，发出很短的响声。</p>
-<p>陈渡拿起暖水瓶，把剩下的小半瓶倒进她的杯子。</p>
-<p>「后来我做了这行。」</p>
-<p>「四年。」</p>
-<p>「我爸说过什么？」</p>
-<p>「三号厅后面有个储物间。坏掉的变压器、旧喇叭、没来取的衣服都放里面。那天他抱着一台十二伏变压器进来，问我借六号扳手。我给他找了七号，说六号被周隼拿走了。他没要。」</p>
-<p>「他说，东西自己走的。」</p>
-<p>「你知道。」</p>
-<p>沈未低头喝了一口。</p>
-<p>「你告诉过我。」</p>
-<p>「我那时以为他说的是耗子。」</p>
-<p>「我没告诉你全部。」</p>
-<p>桌下的排风扇转了一圈，叶片刮过外壳。墙上的钟走过四点四十四分。</p>
-<p>陈渡从背包侧袋取出螺丝刀，把门锁面板翻过来，刮掉接点上的氧化物。</p>
-<p>「你爸不是第一次送东西来。」</p>
-<p>「我爸修这台机器时，用的电容值一直是固定的？」</p>
-<p>「我没见。他不让小孩进工作台。」</p>
-<p>「他来过六次。录音机、两只音箱、一个十二伏变压器，还有一箱电容。」</p>
-<p>「1998 年之后，他每年冬天来一次。有时东西修好了，有时没有。他说留给我，等一个人。」</p>
-<p>沈未用指甲在纸箱大小上比了一下。</p>
-<p>「哪一年开始不来了？」</p>
-<p>「2003 年。」</p>
-<p>「箱子里是六只电容，还有一张清单。上面写着日期、数量、用途。最后一行是『拿回一只』。」</p>
-<p>「写的是我爸的字？」</p>
-<p>陈渡低头看桌面。桌面上有一道圆珠笔划过的弧线，蓝墨已经褪成灰。沈未用指甲沿着那道弧线刮了一下。</p>
-<p>陈渡把背包肩带从肩上卸下来一半。肩带扣碰着桌沿，发出金属声。</p>
-<p>「是。」</p>
-<p>「我问他为什么不给那个人。他说，那个人还不到时候。」</p>
-<p>「六只。拿回一只。剩下五只。」</p>
-<p>「我那时候没问。」</p>
-<p>陈渡停下螺丝刀。</p>
-<p>「现在问？」</p>
-<p>「仓库那只呢？」</p>
-<p>「我后来回旧车间看过。铁架已经拆了，地上只有水泥块。」</p>
-<p>沈未把记事本翻到最后一页。</p>
-<p>「清单还在？」</p>
-<p>「在。」</p>
-<p>「我十九岁那年在整理旧物，找到这台机器的维修记录。里面有改装项目，不是你写的，是另一个人的字。」</p>
-<p>「哪儿？」</p>
-<p>沈未拉开抽屉，从最下面取出一只透明文件袋。袋口封条发黄，里面装着一张对折的纸和两枚生锈的螺母。</p>
-<p>「殡仪馆搬过两次办公室。别的都能扔，这个我没扔。」</p>
-<p>「什么改装？」</p>
-<p>「输入线路。录音机的拾音线路中间加了一块板，用来隔离本机振荡。普通磁带机没有这个。装在磁头前面的拾音线路上。」</p>
-<p>陈渡放下螺丝刀，伸手去拿。沈未的手还压着袋口。</p>
-<p>「先说清楚。」</p>
-<p>「他修完变压器，蹲在门边接线盒上。红灯亮了一次，又灭。他说是负载没断，问我能不能晚十分钟再送。我跟值班员说了。那十分钟，他一直蹲在那里，膝盖压着工具包。」</p>
-<p>她翻过那一页。后一页夹着一张复写纸，边缘起了毛。</p>
-<p>「你爸说，机器能改，人不能改。」</p>
-<p>「这不是我爸的遗物。是周隼昨天放在我这里的。」</p>
-<p>陈渡的手停在桌面上。</p>
-<p>「他什么时候来的？」</p>
-<p>「昨晚七点四十。值班室的人打电话，说有人找陈渡。」</p>
-<p>陈渡看见纸上有两行铅笔字。第一行是日期。第二行是父亲惯用的记法：故障现象，修了什么，用了几个小时。</p>
-<p>「他怎么知道你在这里？」</p>
-<p>「1998 年 4 月 11 日。录音机。换了一只电容。对方说录不进自己的声音。没听懂。换回原样。」</p>
-<p>「他没找我。他问殡仪馆哪个修遗体整容师。我接了电话。」</p>
-<p>陈渡没有碰那张纸。</p>
-<p>「他说周隼找陈渡，你接了电话。」</p>
-<p>「这是你父亲写的。」</p>
-<p>「我不知道陈渡在哪儿。他说不用找，让我转交东西。我让他进门，他把袋子放在值班室，登记完就走了。」</p>
-<p>「清单为什么会在他手里？」</p>
-<p>「我父亲写的。1998 年，那张纸就在他的工具箱里。你爸写下的故障，他抄了一份。」</p>
-<p>沈未松开文件袋，把纸翻过来。背面还有一行。</p>
-<p>「他只说了一句。」</p>
-<p>「这一行才是你爸当时说的。」</p>
-<p>沈未将门把手向下压到底。门锁没有扣上，舌头缩在铁框里。</p>
-<p>「什么？」</p>
-<p>她念得很慢。</p>
-<p>「东西都有它来的地方。」</p>
-<p>「改线的人说，机器已经给他留好位置了。他说，别的声音都能进去，只有他进不去。」</p>
-<p>陈渡把文件袋拿过来。封条边缘卷起一道细口，里面两张螺母互相碰着，发出很轻的脆响。他没有拆封。</p>
-<p>「他怎么知道你会把东西给我？」</p>
-<p>「没说。」</p>
-<p>「你爸。录音机的主人。」</p>
-<p>「后来呢？」</p>
-<p>「他提着一个旧工具包。包侧面的皮开裂，露出里面的木柄。我认得那种工具包。」</p>
-<p>「你爸去找周隼。」</p>
-<p>陈渡拿起暖水瓶，发现已经空了，把瓶盖拧回去。</p>
-<p>「什么木柄？」</p>
-<p>沈未把纸折回去。</p>
-<p>「换电容用的。柄上有一道刀刻的斜线。我五岁那年在你爸的工具包里见过。」</p>
-<p>「周隼提来时也是那样。他们修了两个月。第一次没有把电容换回原样，机器能录进人声。后来你爸又说不行，让周隼改回去。」</p>
-<p>「清单上写过那把斜线吗？」</p>
-<p>「没有。」</p>
-<p>「周隼说的？」</p>
-<p>「修完以后，他去告别厅外等家属。他儿子从外地回来，签字时手一直抖。他站在玻璃窗后面，手里提着一个牛皮纸袋，袋口折了两次，用黑胶布缠住。」</p>
-<p>「你怎么认得？」</p>
-<p>「周隼也不知道。他只记设备。」</p>
-<p>「木头不会认字。」</p>
-<p>陈渡看着折痕。纸面已经起毛。</p>
-<p>「你爸为什么送给你？」</p>
-<p>「我认的是那道刻痕。工具包放在你爸帆布袋的侧袋里，露出一截。周隼提来时也是那样。」</p>
-<p>沈未合上记事本。</p>
-<p>陈渡把文件袋翻到背面。透明塑料被磨花，右下角粘着一小片黑色胶布。他抠起胶布，下面露出一行圆珠笔字。</p>
-<p>「117—5」。</p>
-<p>「他说过我的名字？」</p>
-<p>「你爸写的？」</p>
-<p>「没有。」</p>
-<p>「谁写的？」</p>
-<p>「周隼。」</p>
-<p>沈未伸手指了指那行字。</p>
-<p>「他修东西都记。哪年换的线，用了几个小时，机器响不响，他都记。」</p>
-<p>「我昨晚看见，问他。他说『写东西的人回来了』。」</p>
-<p>她把文件袋放回桌面，胶布朝上。</p>
-<p>「他说清单上少的那颗电容，不在箱子里。」</p>
-<p>「里面是什么？」</p>
-<p>「在哪儿？」</p>
-<p>「他说你已经有机器了。他也知道机器交给你了。」</p>
-<p>「在你身上。」</p>
-<p>「我没听见。」</p>
-<p>「那时候你还不到一岁。」</p>
-<p>沈未指了指桌面。</p>
-<p>「他说你今天拆过门锁。有一颗电容滚进了工具袋，带回铺子。他替你收着。」</p>
-<p>陈渡的手移到那枚螺丝旁。他把螺丝捏起来，又放下。金属碰木头，只有一声轻响。</p>
-<p>「多少微法？」</p>
-<p>「十微法。」</p>
-<p>「他怎么知道？」</p>
-<p>「他说，鼓包。」</p>
-<p>陈渡从左口袋翻出一枚螺丝、一小截绝缘胶布和两粒塑料齿轮，再从右口袋摸出一张折过的维修单。</p>
-<p>「后来你爸还是送来了。」</p>
-<p>单子背面写着一串电容值。前五项都划了勾。第六项是「10μF」，后面没有勾。</p>
-<p>「你爸留过设备单。」</p>
-<p>「修完以后留。」</p>
-<p>「每次都留？」</p>
-<p>「每次。」</p>
-<p>「不知道。他没打开。我问是不是机器，他说是给一个人的。」</p>
-<p>「你收到的是他修好的。」</p>
-<p>「为什么？」</p>
-<p>「我问过是谁修的。」</p>
-<p>「周隼。」</p>
-<p>「周隼既然有电容，为什么不一起送来？」</p>
-<p>沈未摇头。</p>
-<p>「他说那颗要当面给。」</p>
-<p>「周隼只改过一次。后来每次寄回来，都是你父亲自己动手。」</p>
-<p>「什么时候？」</p>
-<p>陈渡手指微微收紧。</p>
-<p>「你回铺子的时候。」</p>
-<p>「他为什么不让我知道？」</p>
-<p>陈渡看了一眼墙上的钟。四点四十七分。</p>
-<p>「他没说。你问过吗？」</p>
-<p>他把背包里的磁带机取出来。外壳比两只手掌合起来大一点，黑色烤漆掉了三处。侧面贴着白色标签，最后三位印着117。提手上缠着一圈旧胶布，中间磨穿了一截。</p>
-<p>「没有。」</p>
-<p>他把电源线放到桌上，线皮在接口处裂了一道细缝。</p>
-<p>「你十五岁离开家，后来在乐队、写歌、跟车、修设备。你一年回不了几次。他要给你，你接。你要问，他就修。」</p>
-<p>「可以通电吗？」</p>
-<p>她停了一下。走廊里的灯管响了一声，门缝里的白光照到她鞋尖。</p>
-<p>沈未看了一眼那道缝。</p>
-<p>「你和他一样。」</p>
-<p>「哪里一样？」</p>
-<p>「东西送到面前，先修。先通电。能用就行。」</p>
-<p>「你刚才不是说先通电？」</p>
-<p>陈渡没有反驳。</p>
-<p>「线换过。」</p>
-<p>墙上的钟走到四点四十三分。门外有人敲了两下门，没等回应便推开。值班员站在门口，手里捏着一张登记表。</p>
-<p>陈渡从背包夹层取出一卷黑色胶布，用牙咬开。胶布很黏，拉出一声细响。</p>
-<p>「沈老师，三号厅的家属到了。」</p>
-<p>沈未起身，把办公室角落的排插拖过来。排插上有三个插位，其中一个烧黑。她把坏的那个拆掉，露出两颗松动的铜片。</p>
-<p>「我知道了。」</p>
-<p>「别插那边。」</p>
-<p>「要 delaying 吗？」</p>
-<p>「知道。」</p>
-<p>沈未看了陈渡一眼。</p>
-<p>陈渡将磁带机放在桌面左侧。电源线绕两圈，再把插头按进完好的插位。排插的指示灯亮了一下，机器内部先传来继电器吸合的闷响。</p>
-<p>「让他等十分钟。」</p>
-<p>一百二十赫兹……一百八十……二百……</p>
-<p>「后来他去了仓库，把纸袋交给一个修录音机的人。那人提旧工具包，包侧面露出一截木柄。交接时他只说了一句：『东西自己会找到听得见的人。』」</p>
-<p>值班员关上门。</p>
-<p>底噪从喇叭里出来，夹着很轻的电流声，不是新机器该有的。</p>
-<p>沈未拿出乳胶手套，先套左手，再套右手，把手指一根根压平。</p>
-<p>「你要在这里待多久？」</p>
-<p>「有杂音。」</p>
-<p>「不知道。」</p>
-<p>「变压器在负载。」</p>
-<p>「周隼昨天来过电话。」</p>
-<p>「要修吗？」</p>
-<p>「先听。」</p>
-<p>「他说你去了他的铺子。」</p>
-<p>陈渡按下录音键。磁带盘转起来，左边供带轮先慢半拍。指示灯亮着，磁头在空白磁带上压下一道看不见的记录。</p>
-<p>「嗯。」</p>
-<p>他对着机器说：「一，二，三，四。」</p>
-<p>「他说什么？」</p>
-<p>没有唱。</p>
-<p>「让我别告诉你。」</p>
-<p>磁带继续转。秒针走完一圈，他按下停止键，把磁带倒回去，再按播放。</p>
-<p>底噪先出来。接着是继电器的咔声，磁带机外壳轻轻震动，还有沈未刚才碰到杯沿的叮声。</p>
-<p>陈渡弯腰拿起背包，肩带上的旧裂口重新露出来。文件袋在侧袋里硌着木板，发出一声脆响。</p>
-<p>没有刚才那四个数。</p>
-<p>她摘下左手手套，重新套了一遍。</p>
-<p>「他手里有账本吗？」</p>
-<p>「没有。」</p>
-<p>「你父亲的呢？」</p>
-<p>「在殡仪馆。」</p>
-<p>「录进去没有？」</p>
-<p>「录进环境了。」</p>
-<p>「先查线路。」</p>
-<p>「你没再试？」</p>
-<p>「是。」</p>
-<p>「在哪儿？」</p>
-<p>陈渡把磁带机翻过来。后盖有四颗螺丝，型号不一样。两颗十字，一颗一字，一颗被平口刀刮过，边缘留着新痕。</p>
-<p>「里面这颗快滑丝了。」沈未递来一把镊子。</p>
-<p>他用一字螺丝刀压住刮痕，慢慢转了半圈。盖板没松，螺丝却发出发涩的摩擦声。</p>
-<p>「能拧，就是费刀。」</p>
-<p>「你爸也是。」</p>
-<p>「还能用？」</p>
-<p>「你知道。」</p>
-<p>「你什么时候知道那是他最后一面？」</p>
-<p>陈渡抬手指了指自己的背包。包靠着桌腿，肩带上有一道旧裂口。</p>
-<p>沈未走到门边，手压住门把手。办公室的灯照着她半边脸，另外半边留在背光处。</p>
-<p>「我花了一小时，才记下那句话。」</p>
-<p>「你昨天走以后，我把盖板打开过。右下角那颗螺帽上有划痕。」</p>
-<p>「你爸把机器放下，说完那句话。我问给谁。他说了另一句。后来他走了。我在本子上写一遍，划掉，再写一遍。那年我不会写完整的字，只会把音记下来。」</p>
-<p>「打开了为什么不装回去？」</p>
-<p>她转过身。</p>
-<p>「线不够长。我没碰里面，只把盖板盖上。」</p>
-<p>「后来我学会写字，又照着记忆写了很多遍。每遍都不一样。」</p>
-<p>「现在是第几遍？」</p>
-<p>「第一百二十七遍。」</p>
-<p>陈渡把背包拉到膝上，拉开拉链。里面是一本蓝灰色账本，封皮磨白，右上角写着「维修记录」。</p>
-<p>「入口到变压器，四十三厘米。出口那截拖出来二十六厘米。」</p>
-<p>沈未拉开右侧第二个抽屉。里面是一把软尺、一卷棉线和两把手术剪。</p>
-<p>「你昨天量过。」</p>
-<p>「因为我今天第一次听你承认，你不知道他为什么送机器给你。」</p>
-<p>陈渡抽出软尺，摊在桌边。尺面印着厘米数，中间有一块洗不掉的褐色印子。</p>
-<p>「躺着量，站着量，肩宽和腿长。有时差一厘米，要改衣服。」</p>
-<p>「身体也会差。会肿，会有变化。所以要量两次。」</p>
-<p>「第二天。殡仪馆送来一张工作单，姓名栏写着陈九斤，修复项目那一栏空着。」</p>
-<p>「我什么时候抄的？」</p>
-<p>「二十七岁。」</p>
-<p>「线路量两次。通电一次。」</p>
-<p>「原件还在吗？」</p>
-<p>「在我家。」</p>
-<p>陈渡拔下电源，把后盖上的四颗螺丝逐一卸下。第一颗两圈，第二颗三圈，第三颗滑丝。他用镊子夹住螺帽，向上提了半厘米，再把螺丝从孔里抽出来。第四颗拧到一半，线皮裂口张开，露出一股发热的焦味。</p>
-<p>「变压器以前接过别的负载。」</p>
-<p>「焦味在电源线，不在变压器。」</p>
-<p>「换线能行？」</p>
-<p>「能行。二十分钟。」</p>
-<p>「那台机器呢？」</p>
-<p>「先看里面。」</p>
-<p>后盖卸下后，桌面落下一小片黑漆。陈渡用螺丝刀尖挑起一根固定线。线从左侧输入端子绕过磁头，接到底部一块绿色小板。板上有三只电容、一枚电阻和一段裸露铜箔。</p>
-<p>铜箔上焊着一块指甲盖大小的黑色元件。两个引脚一长一短，焊点已经发乌。</p>
-<p>「它和别的不一样。」</p>
-<p>「多了一层。」</p>
-<p>「做什么用？」</p>
-<p>「隔离本机的振荡。」</p>
-<p>「录不进自己的声音，是它造成的？」</p>
-<p>沈未从门边的挂钩上取下一张折过的表格，递到陈渡面前。纸边已经发黄，日期栏盖着一个蓝章。</p>
-<p>「不一定。」</p>
-<p>陈渡拿出万用表，拨到电阻档。两根表笔碰到元件两端，数字跳了一下，停在六百八十欧左右。</p>
-<p>「电容鼓包没有。」</p>
-<p>「鼓包的那颗，在周隼那里。」</p>
-<p>「换回去就不鼓了？」</p>
-<p>「先测。」</p>
-<p>他打开工具袋里的小螺丝盒。里面少了一个位置，剩下的电容按数值分装在透明塑料袋里。</p>
-<p>沈未拿起写着「4.7μF」的一袋，隔着袋子看了一眼。</p>
-<p>「这颗没鼓。」</p>
-<p>「新的，去年买的。」</p>
-<p>「鼓包的是什么？」</p>
-<p>「十微法。耐压二十五伏。用了十五年。」</p>
-<p>「鼓包就会录不进自己？」</p>
-<p>「不会。先测，再换。」</p>
-<p>「换了就会进去？」</p>
-<p>「不保证。」</p>
-<p>陈渡把万用表拨到电容档。黑表笔接一个测试点，红表笔换到另一个。屏幕上的数字缓慢上升，停在四百六十二 nanofarad。</p>
-<p>他换了一个方向。</p>
-<p>「四百六十一。」</p>
-<p>「背面有他的字。」</p>
-<p>「标的是多少？」</p>
-<p>「四百七十纳法。」</p>
-<p>「差九纳法。」</p>
-<p>「在范围内。」</p>
-<p>沈未把记事本拉近，在空白处写下「462」和「461」。</p>
-<p>「用得着记？」</p>
-<p>「要用。」</p>
-<p>「用在哪？」</p>
-<p>「报告。修机器也要写报告？」</p>
-<p>「不写以后找不到。」</p>
-<p>他将机器重新拼好，后盖没有装回。电源线接上新换的短线，黑胶布缠过裂口，绕了四圈。</p>
-<p>陈渡再次通电。</p>
-<p>继电器响。底噪比刚才低了一点。磁带盘转动时，供带轮的轴向左偏了不到一毫米。他用笔尖在那处做了记号。</p>
-<p>「能开机，不算修好。」</p>
-<p>「算能用。」</p>
-<p>「你要走？」</p>
-<p>「先送周隼。」</p>
-<p>「那颗电容？」</p>
-<p>「还有这颗。」</p>
-<p>陈渡接过来。表格背面写着三行字，最后一行是：「12V变压器，空载正常，带载不启。已换整流桥。」下面还有一道被划掉的补充。</p>
-<p>陈渡把黑元件夹进小塑料袋，翻出记号笔，写下「117-3」。</p>
-<p>「为什么是三？」</p>
-<p>「输入板上第一颗可拆的。鼓包那颗另有编号。」</p>
-<p>「你以前编过？」</p>
-<p>「上周。」</p>
-<p>「多久？」</p>
-<p>「四天。」</p>
-<p>她拿起桌上的文件袋。</p>
-<p>「周隼说的东西，你信？」</p>
-<p>「先测。」</p>
-<p>「他要是骗你呢？」</p>
-<p>「再测。」</p>
-<p>陈渡把磁带机装进背包。机器底部的电池扣擦着金属架，发出一声脆响。文件袋没有放进去。</p>
-<p>沈未把它递过来。</p>
-<p>「一起给他。」</p>
-<p>陈渡先看封条。刚才压平的地方又翘了起来。</p>
-<p>「清单是你的。」</p>
-<p>「你拿着。」</p>
-<p>「我不收你的东西。」</p>
-<p>划线下面，能辨出几个字：「纸袋未交。」</p>
-<p>「这不是我的。」</p>
-<p>「周隼的。」</p>
-<p>「那你更该拿。」</p>
-<p>陈渡看着袋里的两枚螺母。</p>
-<p>「周隼为什么不让别人转交？」</p>
-<p>沈未低头扣自己的袖口。</p>
-<p>「他说，只给听录音的人。」</p>
-<p>「你听见了？」</p>
-<p>「听见机器响。」</p>
-<p>「我呢？」</p>
-<p>「你一直在外面。」</p>
-<p>陈渡把文件袋塞进背包侧袋，胶布上的「117-5」朝外。</p>
-<p>门外传来两下敲门声。</p>
-<p>「沈老师，三号厅催了。」</p>
-<p>沈未站起来，把记事本压在文件袋原来的位置。她戴好的手套还没摘，右手虎口沾着一小片黑粉。</p>
-<p>「周隼如果问起那颗电容呢？」</p>
-<p>「让他先测。」</p>
-<p>「如果他说已经鼓了？」</p>
-<p>「换。」</p>
-<p>「如果不换？」</p>
-<p>陈渡拉好背包拉链，肩带上的旧裂口被压回原处。</p>
-<p>「我拆。」</p>
-<p>沈未走到门边，把手放在门把上。</p>
-<p>「他说，你从二十二岁开始，一直没唱过。」</p>
-<p>陈渡抬起背包，停在门把另一侧。</p>
-<p>沈未把门拉开一条缝。走廊灯照进来，切过她的鞋尖。</p>
-<p>「他还说，周隼那里有一张十九岁的照片。」</p>
-<p>走廊里的灯比办公室里亮。白光从门缝照进来，切过她脚边一小块地面。</p>
-<p>「后来我才知道，他说的机器，不是你手里那一台。」</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>小说·慢车</category>
-      </categories>
-  </entry>
-  <entry>
     <title>慢车 35：上路</title>
     <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/208e8a43.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>第一台机器还在响。</p>
@@ -32339,6 +31921,424 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
 <p>林岫合上拉链。</p>
 <p>「第一条订单先从火车站开始。」</p>
 <p>她从文件袋里抽出一张空白采集单，放在桌上。采集员编号一栏已经印好：</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>小说·慢车</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>慢车 34：沈未的一小时（视角例外 3/3）</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/62130b3.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>「他还说了一句。」</p>
+<p>沈未把记事本翻回前面几页，又合上。纸角有旧机油留下的黑印。她用指腹擦了一下，黑印没动，纸却起了一点毛。</p>
+<p>「机器能改，人不能改。」</p>
+<p>「这是五岁时记的。」</p>
+<p>殡仪馆的日光灯管在头顶嗡响。陈渡没有接话。他坐在办公室靠门的折叠椅上，手里捏着一枚十字螺丝。螺丝边沿有一道新刮痕，是刚才拆门锁时留下的。</p>
+<p>「你爸还说过另一句话。」</p>
+<p>「你爸把机器送来的第二天，我父亲叫我去仓库陪他。」</p>
+<p>「嗯。」</p>
+<p>「仓库在哪儿？」</p>
+<p>「你不想知道？」</p>
+<p>「后面。那排停锅炉的旧车间。」</p>
+<p>「你想说，会说。」</p>
+<p>沈未把杯子往旁边挪，给记事本让出位置。</p>
+<p>「你每次都这样。」</p>
+<p>「仓库里有一台电焊机，一只砂轮机，还有两排铁架。架子上放着坏喇叭、拆开的调音台、一箱没有标签的电容。」</p>
+<p>陈渡把螺丝放到桌角。螺丝滚了半圈，停在一条旧胶带旁边。</p>
+<p>沈未从抽屉里拿出一只搪瓷杯。杯底有一圈茶垢。她拧开暖水瓶，先给陈渡倒一半，再给自己倒半杯。两杯都只有半满。</p>
+<p>「117 放在哪？」</p>
+<p>「2003 年冬天，你爸送来一台录音机。」</p>
+<p>沈未走到门边，又把门掩上一半。她没有看陈渡，目光落在桌角那枚滑丝的十字螺丝上。</p>
+<p>「最下层。用一块布盖着。」</p>
+<p>「布什么颜色？」</p>
+<p>「修好的？」</p>
+<p>「灰蓝。边上有块补丁。」</p>
+<p>「他说修好了。」</p>
+<p>沈未停了停。</p>
+<p>「哪一台？」</p>
+<p>「苏式的。编号最后三位，117。」</p>
+<p>「你当时碰过机器？」</p>
+<p>陈渡把双手平放在膝盖上，压着裤子的接缝。墙上的钟走到四点二十七分，秒针每跳一格，都会发出一声很细的响。</p>
+<p>「没有。我父亲不让。」</p>
+<p>「为什么？」</p>
+<p>「那时候我五岁。」</p>
+<p>「里面有电容。」</p>
+<p>「我知道。」</p>
+<p>沈未拉过工具柜旁的小凳子。凳脚有一处没拧紧，她用鞋尖抵住，坐下。</p>
+<p>「你不知道。」</p>
+<p>「那天你爸带了万用表，还有一个黑色帆布包。包很重，搭扣上有锈。里面全是螺丝，大的小的，排在一块白布上。」</p>
+<p>她把记事本拿出来，翻到靠后的位置。纸上没有字，只有蓝笔画的几条横线。2003 年 12 月 18 日，下面写着「录音机一台」。</p>
+<p>「你父亲最后一回来，是 2003 年 12 月 18 日。下午两点二十六分。」</p>
+<p>「带回去的？」</p>
+<p>「我父亲是电机修理厂的钳工。你父亲跟他一起修过设备。」</p>
+<p>「带回去的。少了几颗。」</p>
+<p>「我听过。」</p>
+<p>陈渡把螺丝放回桌角。</p>
+<p>「你只听过一半。」</p>
+<p>「少了三颗。」</p>
+<p>沈未把本子合上。</p>
+<p>「那天你父亲来得很早。他把录音机放在我父亲工作台上，先擦外壳，再检查电源线。线皮发硬，他换了新的。机器底部两颗螺丝松了，他重新拧紧。」</p>
+<p>「你怎么知道？」</p>
+<p>「他说这个你留着？」</p>
+<p>「桌上四颗。你刚才拆门锁，手里两颗。现在桌上两颗，袋子装过一颗。」</p>
+<p>「他说，这个你留着，将来给一个人。」</p>
+<p>陈渡的手指从裤缝上移开。</p>
+<p>「你带走三颗。其中一颗是10微法，另一颗是4.7微法。」</p>
+<p>沈未看着他。</p>
+<p>「第三颗呢？」</p>
+<p>「我问给谁。」</p>
+<p>「掉了。在仓库门口。我父亲找了半天，没找到。」</p>
+<p>她用拇指擦掉虎口的黑粉。那道浅疤跟着弯了一下。</p>
+<p>「他怎么说？」</p>
+<p>陈渡看着她的鞋。鞋底那点白灰沾在橡胶纹里。</p>
+<p>「他说，给那个听得见自己、但不敢唱的人。」</p>
+<p>「谁掉的？」</p>
+<p>墙上挂钟的秒针跳过两格。</p>
+<p>「不知道。那天只有你爸，我父亲，还有我。」</p>
+<p>陈渡端起杯子，喝了一口。水已经凉了，杯底茶垢的味道贴在舌根。</p>
+<p>沈未摊开右手。掌心靠近虎口的位置有一道浅疤。</p>
+<p>「我五岁，不知道他说的不是你。我以为他说的是以后来的人。我妈死在殡仪馆，我常在这里等她下班。有人来送设备，我就坐在旁边听。」</p>
+<p>「我父亲让我去拿白布。我从门口往回走，机器底下有一点亮光。我没碰。等我回来，那颗电容已经不在了。」</p>
+<p>「听了多少？」</p>
+<p>「你爸看见了吗？」</p>
+<p>「不知道。没数过。」</p>
+<p>「看见了。他没找。」</p>
+<p>她拿走陈渡手里的杯子，又添了一点水。暖水瓶里只剩半瓶，水柱落进杯底，发出很短的响声。</p>
+<p>陈渡拿起暖水瓶，把剩下的小半瓶倒进她的杯子。</p>
+<p>「后来我做了这行。」</p>
+<p>「四年。」</p>
+<p>「我爸说过什么？」</p>
+<p>「三号厅后面有个储物间。坏掉的变压器、旧喇叭、没来取的衣服都放里面。那天他抱着一台十二伏变压器进来，问我借六号扳手。我给他找了七号，说六号被周隼拿走了。他没要。」</p>
+<p>「他说，东西自己走的。」</p>
+<p>「你知道。」</p>
+<p>沈未低头喝了一口。</p>
+<p>「你告诉过我。」</p>
+<p>「我那时以为他说的是耗子。」</p>
+<p>「我没告诉你全部。」</p>
+<p>桌下的排风扇转了一圈，叶片刮过外壳。墙上的钟走过四点四十四分。</p>
+<p>陈渡从背包侧袋取出螺丝刀，把门锁面板翻过来，刮掉接点上的氧化物。</p>
+<p>「你爸不是第一次送东西来。」</p>
+<p>「我爸修这台机器时，用的电容值一直是固定的？」</p>
+<p>「我没见。他不让小孩进工作台。」</p>
+<p>「他来过六次。录音机、两只音箱、一个十二伏变压器，还有一箱电容。」</p>
+<p>「1998 年之后，他每年冬天来一次。有时东西修好了，有时没有。他说留给我，等一个人。」</p>
+<p>沈未用指甲在纸箱大小上比了一下。</p>
+<p>「哪一年开始不来了？」</p>
+<p>「2003 年。」</p>
+<p>「箱子里是六只电容，还有一张清单。上面写着日期、数量、用途。最后一行是『拿回一只』。」</p>
+<p>「写的是我爸的字？」</p>
+<p>陈渡低头看桌面。桌面上有一道圆珠笔划过的弧线，蓝墨已经褪成灰。沈未用指甲沿着那道弧线刮了一下。</p>
+<p>陈渡把背包肩带从肩上卸下来一半。肩带扣碰着桌沿，发出金属声。</p>
+<p>「是。」</p>
+<p>「我问他为什么不给那个人。他说，那个人还不到时候。」</p>
+<p>「六只。拿回一只。剩下五只。」</p>
+<p>「我那时候没问。」</p>
+<p>陈渡停下螺丝刀。</p>
+<p>「现在问？」</p>
+<p>「仓库那只呢？」</p>
+<p>「我后来回旧车间看过。铁架已经拆了，地上只有水泥块。」</p>
+<p>沈未把记事本翻到最后一页。</p>
+<p>「清单还在？」</p>
+<p>「在。」</p>
+<p>「我十九岁那年在整理旧物，找到这台机器的维修记录。里面有改装项目，不是你写的，是另一个人的字。」</p>
+<p>「哪儿？」</p>
+<p>沈未拉开抽屉，从最下面取出一只透明文件袋。袋口封条发黄，里面装着一张对折的纸和两枚生锈的螺母。</p>
+<p>「殡仪馆搬过两次办公室。别的都能扔，这个我没扔。」</p>
+<p>「什么改装？」</p>
+<p>「输入线路。录音机的拾音线路中间加了一块板，用来隔离本机振荡。普通磁带机没有这个。装在磁头前面的拾音线路上。」</p>
+<p>陈渡放下螺丝刀，伸手去拿。沈未的手还压着袋口。</p>
+<p>「先说清楚。」</p>
+<p>「他修完变压器，蹲在门边接线盒上。红灯亮了一次，又灭。他说是负载没断，问我能不能晚十分钟再送。我跟值班员说了。那十分钟，他一直蹲在那里，膝盖压着工具包。」</p>
+<p>她翻过那一页。后一页夹着一张复写纸，边缘起了毛。</p>
+<p>「你爸说，机器能改，人不能改。」</p>
+<p>「这不是我爸的遗物。是周隼昨天放在我这里的。」</p>
+<p>陈渡的手停在桌面上。</p>
+<p>「他什么时候来的？」</p>
+<p>「昨晚七点四十。值班室的人打电话，说有人找陈渡。」</p>
+<p>陈渡看见纸上有两行铅笔字。第一行是日期。第二行是父亲惯用的记法：故障现象，修了什么，用了几个小时。</p>
+<p>「他怎么知道你在这里？」</p>
+<p>「1998 年 4 月 11 日。录音机。换了一只电容。对方说录不进自己的声音。没听懂。换回原样。」</p>
+<p>「他没找我。他问殡仪馆哪个修遗体整容师。我接了电话。」</p>
+<p>陈渡没有碰那张纸。</p>
+<p>「他说周隼找陈渡，你接了电话。」</p>
+<p>「这是你父亲写的。」</p>
+<p>「我不知道陈渡在哪儿。他说不用找，让我转交东西。我让他进门，他把袋子放在值班室，登记完就走了。」</p>
+<p>「清单为什么会在他手里？」</p>
+<p>「我父亲写的。1998 年，那张纸就在他的工具箱里。你爸写下的故障，他抄了一份。」</p>
+<p>沈未松开文件袋，把纸翻过来。背面还有一行。</p>
+<p>「他只说了一句。」</p>
+<p>「这一行才是你爸当时说的。」</p>
+<p>沈未将门把手向下压到底。门锁没有扣上，舌头缩在铁框里。</p>
+<p>「什么？」</p>
+<p>她念得很慢。</p>
+<p>「东西都有它来的地方。」</p>
+<p>「改线的人说，机器已经给他留好位置了。他说，别的声音都能进去，只有他进不去。」</p>
+<p>陈渡把文件袋拿过来。封条边缘卷起一道细口，里面两张螺母互相碰着，发出很轻的脆响。他没有拆封。</p>
+<p>「他怎么知道你会把东西给我？」</p>
+<p>「没说。」</p>
+<p>「你爸。录音机的主人。」</p>
+<p>「后来呢？」</p>
+<p>「他提着一个旧工具包。包侧面的皮开裂，露出里面的木柄。我认得那种工具包。」</p>
+<p>「你爸去找周隼。」</p>
+<p>陈渡拿起暖水瓶，发现已经空了，把瓶盖拧回去。</p>
+<p>「什么木柄？」</p>
+<p>沈未把纸折回去。</p>
+<p>「换电容用的。柄上有一道刀刻的斜线。我五岁那年在你爸的工具包里见过。」</p>
+<p>「周隼提来时也是那样。他们修了两个月。第一次没有把电容换回原样，机器能录进人声。后来你爸又说不行，让周隼改回去。」</p>
+<p>「清单上写过那把斜线吗？」</p>
+<p>「没有。」</p>
+<p>「周隼说的？」</p>
+<p>「修完以后，他去告别厅外等家属。他儿子从外地回来，签字时手一直抖。他站在玻璃窗后面，手里提着一个牛皮纸袋，袋口折了两次，用黑胶布缠住。」</p>
+<p>「你怎么认得？」</p>
+<p>「周隼也不知道。他只记设备。」</p>
+<p>「木头不会认字。」</p>
+<p>陈渡看着折痕。纸面已经起毛。</p>
+<p>「你爸为什么送给你？」</p>
+<p>「我认的是那道刻痕。工具包放在你爸帆布袋的侧袋里，露出一截。周隼提来时也是那样。」</p>
+<p>沈未合上记事本。</p>
+<p>陈渡把文件袋翻到背面。透明塑料被磨花，右下角粘着一小片黑色胶布。他抠起胶布，下面露出一行圆珠笔字。</p>
+<p>「117—5」。</p>
+<p>「他说过我的名字？」</p>
+<p>「你爸写的？」</p>
+<p>「没有。」</p>
+<p>「谁写的？」</p>
+<p>「周隼。」</p>
+<p>沈未伸手指了指那行字。</p>
+<p>「他修东西都记。哪年换的线，用了几个小时，机器响不响，他都记。」</p>
+<p>「我昨晚看见，问他。他说『写东西的人回来了』。」</p>
+<p>她把文件袋放回桌面，胶布朝上。</p>
+<p>「他说清单上少的那颗电容，不在箱子里。」</p>
+<p>「里面是什么？」</p>
+<p>「在哪儿？」</p>
+<p>「他说你已经有机器了。他也知道机器交给你了。」</p>
+<p>「在你身上。」</p>
+<p>「我没听见。」</p>
+<p>「那时候你还不到一岁。」</p>
+<p>沈未指了指桌面。</p>
+<p>「他说你今天拆过门锁。有一颗电容滚进了工具袋，带回铺子。他替你收着。」</p>
+<p>陈渡的手移到那枚螺丝旁。他把螺丝捏起来，又放下。金属碰木头，只有一声轻响。</p>
+<p>「多少微法？」</p>
+<p>「十微法。」</p>
+<p>「他怎么知道？」</p>
+<p>「他说，鼓包。」</p>
+<p>陈渡从左口袋翻出一枚螺丝、一小截绝缘胶布和两粒塑料齿轮，再从右口袋摸出一张折过的维修单。</p>
+<p>「后来你爸还是送来了。」</p>
+<p>单子背面写着一串电容值。前五项都划了勾。第六项是「10μF」，后面没有勾。</p>
+<p>「你爸留过设备单。」</p>
+<p>「修完以后留。」</p>
+<p>「每次都留？」</p>
+<p>「每次。」</p>
+<p>「不知道。他没打开。我问是不是机器，他说是给一个人的。」</p>
+<p>「你收到的是他修好的。」</p>
+<p>「为什么？」</p>
+<p>「我问过是谁修的。」</p>
+<p>「周隼。」</p>
+<p>「周隼既然有电容，为什么不一起送来？」</p>
+<p>沈未摇头。</p>
+<p>「他说那颗要当面给。」</p>
+<p>「周隼只改过一次。后来每次寄回来，都是你父亲自己动手。」</p>
+<p>「什么时候？」</p>
+<p>陈渡手指微微收紧。</p>
+<p>「你回铺子的时候。」</p>
+<p>「他为什么不让我知道？」</p>
+<p>陈渡看了一眼墙上的钟。四点四十七分。</p>
+<p>「他没说。你问过吗？」</p>
+<p>他把背包里的磁带机取出来。外壳比两只手掌合起来大一点，黑色烤漆掉了三处。侧面贴着白色标签，最后三位印着117。提手上缠着一圈旧胶布，中间磨穿了一截。</p>
+<p>「没有。」</p>
+<p>他把电源线放到桌上，线皮在接口处裂了一道细缝。</p>
+<p>「你十五岁离开家，后来在乐队、写歌、跟车、修设备。你一年回不了几次。他要给你，你接。你要问，他就修。」</p>
+<p>「可以通电吗？」</p>
+<p>她停了一下。走廊里的灯管响了一声，门缝里的白光照到她鞋尖。</p>
+<p>沈未看了一眼那道缝。</p>
+<p>「你和他一样。」</p>
+<p>「哪里一样？」</p>
+<p>「东西送到面前，先修。先通电。能用就行。」</p>
+<p>「你刚才不是说先通电？」</p>
+<p>陈渡没有反驳。</p>
+<p>「线换过。」</p>
+<p>墙上的钟走到四点四十三分。门外有人敲了两下门，没等回应便推开。值班员站在门口，手里捏着一张登记表。</p>
+<p>陈渡从背包夹层取出一卷黑色胶布，用牙咬开。胶布很黏，拉出一声细响。</p>
+<p>「沈老师，三号厅的家属到了。」</p>
+<p>沈未起身，把办公室角落的排插拖过来。排插上有三个插位，其中一个烧黑。她把坏的那个拆掉，露出两颗松动的铜片。</p>
+<p>「我知道了。」</p>
+<p>「别插那边。」</p>
+<p>「要 delaying 吗？」</p>
+<p>「知道。」</p>
+<p>沈未看了陈渡一眼。</p>
+<p>陈渡将磁带机放在桌面左侧。电源线绕两圈，再把插头按进完好的插位。排插的指示灯亮了一下，机器内部先传来继电器吸合的闷响。</p>
+<p>「让他等十分钟。」</p>
+<p>一百二十赫兹……一百八十……二百……</p>
+<p>「后来他去了仓库，把纸袋交给一个修录音机的人。那人提旧工具包，包侧面露出一截木柄。交接时他只说了一句：『东西自己会找到听得见的人。』」</p>
+<p>值班员关上门。</p>
+<p>底噪从喇叭里出来，夹着很轻的电流声，不是新机器该有的。</p>
+<p>沈未拿出乳胶手套，先套左手，再套右手，把手指一根根压平。</p>
+<p>「你要在这里待多久？」</p>
+<p>「有杂音。」</p>
+<p>「不知道。」</p>
+<p>「变压器在负载。」</p>
+<p>「周隼昨天来过电话。」</p>
+<p>「要修吗？」</p>
+<p>「先听。」</p>
+<p>「他说你去了他的铺子。」</p>
+<p>陈渡按下录音键。磁带盘转起来，左边供带轮先慢半拍。指示灯亮着，磁头在空白磁带上压下一道看不见的记录。</p>
+<p>「嗯。」</p>
+<p>他对着机器说：「一，二，三，四。」</p>
+<p>「他说什么？」</p>
+<p>没有唱。</p>
+<p>「让我别告诉你。」</p>
+<p>磁带继续转。秒针走完一圈，他按下停止键，把磁带倒回去，再按播放。</p>
+<p>底噪先出来。接着是继电器的咔声，磁带机外壳轻轻震动，还有沈未刚才碰到杯沿的叮声。</p>
+<p>陈渡弯腰拿起背包，肩带上的旧裂口重新露出来。文件袋在侧袋里硌着木板，发出一声脆响。</p>
+<p>没有刚才那四个数。</p>
+<p>她摘下左手手套，重新套了一遍。</p>
+<p>「他手里有账本吗？」</p>
+<p>「没有。」</p>
+<p>「你父亲的呢？」</p>
+<p>「在殡仪馆。」</p>
+<p>「录进去没有？」</p>
+<p>「录进环境了。」</p>
+<p>「先查线路。」</p>
+<p>「你没再试？」</p>
+<p>「是。」</p>
+<p>「在哪儿？」</p>
+<p>陈渡把磁带机翻过来。后盖有四颗螺丝，型号不一样。两颗十字，一颗一字，一颗被平口刀刮过，边缘留着新痕。</p>
+<p>「里面这颗快滑丝了。」沈未递来一把镊子。</p>
+<p>他用一字螺丝刀压住刮痕，慢慢转了半圈。盖板没松，螺丝却发出发涩的摩擦声。</p>
+<p>「能拧，就是费刀。」</p>
+<p>「你爸也是。」</p>
+<p>「还能用？」</p>
+<p>「你知道。」</p>
+<p>「你什么时候知道那是他最后一面？」</p>
+<p>陈渡抬手指了指自己的背包。包靠着桌腿，肩带上有一道旧裂口。</p>
+<p>沈未走到门边，手压住门把手。办公室的灯照着她半边脸，另外半边留在背光处。</p>
+<p>「我花了一小时，才记下那句话。」</p>
+<p>「你昨天走以后，我把盖板打开过。右下角那颗螺帽上有划痕。」</p>
+<p>「你爸把机器放下，说完那句话。我问给谁。他说了另一句。后来他走了。我在本子上写一遍，划掉，再写一遍。那年我不会写完整的字，只会把音记下来。」</p>
+<p>「打开了为什么不装回去？」</p>
+<p>她转过身。</p>
+<p>「线不够长。我没碰里面，只把盖板盖上。」</p>
+<p>「后来我学会写字，又照着记忆写了很多遍。每遍都不一样。」</p>
+<p>「现在是第几遍？」</p>
+<p>「第一百二十七遍。」</p>
+<p>陈渡把背包拉到膝上，拉开拉链。里面是一本蓝灰色账本，封皮磨白，右上角写着「维修记录」。</p>
+<p>「入口到变压器，四十三厘米。出口那截拖出来二十六厘米。」</p>
+<p>沈未拉开右侧第二个抽屉。里面是一把软尺、一卷棉线和两把手术剪。</p>
+<p>「你昨天量过。」</p>
+<p>「因为我今天第一次听你承认，你不知道他为什么送机器给你。」</p>
+<p>陈渡抽出软尺，摊在桌边。尺面印着厘米数，中间有一块洗不掉的褐色印子。</p>
+<p>「躺着量，站着量，肩宽和腿长。有时差一厘米，要改衣服。」</p>
+<p>「身体也会差。会肿，会有变化。所以要量两次。」</p>
+<p>「第二天。殡仪馆送来一张工作单，姓名栏写着陈九斤，修复项目那一栏空着。」</p>
+<p>「我什么时候抄的？」</p>
+<p>「二十七岁。」</p>
+<p>「线路量两次。通电一次。」</p>
+<p>「原件还在吗？」</p>
+<p>「在我家。」</p>
+<p>陈渡拔下电源，把后盖上的四颗螺丝逐一卸下。第一颗两圈，第二颗三圈，第三颗滑丝。他用镊子夹住螺帽，向上提了半厘米，再把螺丝从孔里抽出来。第四颗拧到一半，线皮裂口张开，露出一股发热的焦味。</p>
+<p>「变压器以前接过别的负载。」</p>
+<p>「焦味在电源线，不在变压器。」</p>
+<p>「换线能行？」</p>
+<p>「能行。二十分钟。」</p>
+<p>「那台机器呢？」</p>
+<p>「先看里面。」</p>
+<p>后盖卸下后，桌面落下一小片黑漆。陈渡用螺丝刀尖挑起一根固定线。线从左侧输入端子绕过磁头，接到底部一块绿色小板。板上有三只电容、一枚电阻和一段裸露铜箔。</p>
+<p>铜箔上焊着一块指甲盖大小的黑色元件。两个引脚一长一短，焊点已经发乌。</p>
+<p>「它和别的不一样。」</p>
+<p>「多了一层。」</p>
+<p>「做什么用？」</p>
+<p>「隔离本机的振荡。」</p>
+<p>「录不进自己的声音，是它造成的？」</p>
+<p>沈未从门边的挂钩上取下一张折过的表格，递到陈渡面前。纸边已经发黄，日期栏盖着一个蓝章。</p>
+<p>「不一定。」</p>
+<p>陈渡拿出万用表，拨到电阻档。两根表笔碰到元件两端，数字跳了一下，停在六百八十欧左右。</p>
+<p>「电容鼓包没有。」</p>
+<p>「鼓包的那颗，在周隼那里。」</p>
+<p>「换回去就不鼓了？」</p>
+<p>「先测。」</p>
+<p>他打开工具袋里的小螺丝盒。里面少了一个位置，剩下的电容按数值分装在透明塑料袋里。</p>
+<p>沈未拿起写着「4.7μF」的一袋，隔着袋子看了一眼。</p>
+<p>「这颗没鼓。」</p>
+<p>「新的，去年买的。」</p>
+<p>「鼓包的是什么？」</p>
+<p>「十微法。耐压二十五伏。用了十五年。」</p>
+<p>「鼓包就会录不进自己？」</p>
+<p>「不会。先测，再换。」</p>
+<p>「换了就会进去？」</p>
+<p>「不保证。」</p>
+<p>陈渡把万用表拨到电容档。黑表笔接一个测试点，红表笔换到另一个。屏幕上的数字缓慢上升，停在四百六十二 nanofarad。</p>
+<p>他换了一个方向。</p>
+<p>「四百六十一。」</p>
+<p>「背面有他的字。」</p>
+<p>「标的是多少？」</p>
+<p>「四百七十纳法。」</p>
+<p>「差九纳法。」</p>
+<p>「在范围内。」</p>
+<p>沈未把记事本拉近，在空白处写下「462」和「461」。</p>
+<p>「用得着记？」</p>
+<p>「要用。」</p>
+<p>「用在哪？」</p>
+<p>「报告。修机器也要写报告？」</p>
+<p>「不写以后找不到。」</p>
+<p>他将机器重新拼好，后盖没有装回。电源线接上新换的短线，黑胶布缠过裂口，绕了四圈。</p>
+<p>陈渡再次通电。</p>
+<p>继电器响。底噪比刚才低了一点。磁带盘转动时，供带轮的轴向左偏了不到一毫米。他用笔尖在那处做了记号。</p>
+<p>「能开机，不算修好。」</p>
+<p>「算能用。」</p>
+<p>「你要走？」</p>
+<p>「先送周隼。」</p>
+<p>「那颗电容？」</p>
+<p>「还有这颗。」</p>
+<p>陈渡接过来。表格背面写着三行字，最后一行是：「12V变压器，空载正常，带载不启。已换整流桥。」下面还有一道被划掉的补充。</p>
+<p>陈渡把黑元件夹进小塑料袋，翻出记号笔，写下「117-3」。</p>
+<p>「为什么是三？」</p>
+<p>「输入板上第一颗可拆的。鼓包那颗另有编号。」</p>
+<p>「你以前编过？」</p>
+<p>「上周。」</p>
+<p>「多久？」</p>
+<p>「四天。」</p>
+<p>她拿起桌上的文件袋。</p>
+<p>「周隼说的东西，你信？」</p>
+<p>「先测。」</p>
+<p>「他要是骗你呢？」</p>
+<p>「再测。」</p>
+<p>陈渡把磁带机装进背包。机器底部的电池扣擦着金属架，发出一声脆响。文件袋没有放进去。</p>
+<p>沈未把它递过来。</p>
+<p>「一起给他。」</p>
+<p>陈渡先看封条。刚才压平的地方又翘了起来。</p>
+<p>「清单是你的。」</p>
+<p>「你拿着。」</p>
+<p>「我不收你的东西。」</p>
+<p>划线下面，能辨出几个字：「纸袋未交。」</p>
+<p>「这不是我的。」</p>
+<p>「周隼的。」</p>
+<p>「那你更该拿。」</p>
+<p>陈渡看着袋里的两枚螺母。</p>
+<p>「周隼为什么不让别人转交？」</p>
+<p>沈未低头扣自己的袖口。</p>
+<p>「他说，只给听录音的人。」</p>
+<p>「你听见了？」</p>
+<p>「听见机器响。」</p>
+<p>「我呢？」</p>
+<p>「你一直在外面。」</p>
+<p>陈渡把文件袋塞进背包侧袋，胶布上的「117-5」朝外。</p>
+<p>门外传来两下敲门声。</p>
+<p>「沈老师，三号厅催了。」</p>
+<p>沈未站起来，把记事本压在文件袋原来的位置。她戴好的手套还没摘，右手虎口沾着一小片黑粉。</p>
+<p>「周隼如果问起那颗电容呢？」</p>
+<p>「让他先测。」</p>
+<p>「如果他说已经鼓了？」</p>
+<p>「换。」</p>
+<p>「如果不换？」</p>
+<p>陈渡拉好背包拉链，肩带上的旧裂口被压回原处。</p>
+<p>「我拆。」</p>
+<p>沈未走到门边，把手放在门把上。</p>
+<p>「他说，你从二十二岁开始，一直没唱过。」</p>
+<p>陈渡抬起背包，停在门把另一侧。</p>
+<p>沈未把门拉开一条缝。走廊灯照进来，切过她的鞋尖。</p>
+<p>「他还说，周隼那里有一张十九岁的照片。」</p>
+<p>走廊里的灯比办公室里亮。白光从门缝照进来，切过她脚边一小块地面。</p>
+<p>「后来我才知道，他说的机器，不是你手里那一台。」</p>
 ]]></content>
       <categories>
         <category>创作</category>
@@ -36350,6 +36350,142 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </categories>
   </entry>
   <entry>
+    <title>第800小时 12：第2900小时</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E7%AC%AC800%E5%B0%8F%E6%97%B6/d01198d7.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>3,100 这个数字，林野在四个地方见过。</p>
+<p>第四个是省体校旧档案室地下一层的《训练成绩复核簿》。牛皮纸封面，硬得像块砖，翻的时候要用两只手托着，不然书脊从中间裂开。每页一个队员，登记四栏：日期、登记环数、复核环数、经办人签名。</p>
+<p>父亲那一页的日期是 1999 年 3 月 11 日。登记环数 9.9，复核环数 7.2。</p>
+<p>2.7 环。</p>
+<p>林野没有往下翻。他把随身的本子摊在阅览桌上，笔尖压在第一行上：</p>
+<p>1999.3.11　登记 9.9　复核 7.2　差 2.7</p>
+<p>写完，他在下面留了三行空格。</p>
+<p>省体校的旧档案室在训练楼地下。除湿机在墙角嗡嗡地响，压缩机每隔十几分钟停一次，湿度计的指针在 52 上下抖。阅览桌是旧的，桌角包着一层铁皮。管理员老聂腰上挂着一串钥匙，走一步响一下。他把桌上的放大镜架往边上挪了半寸，架子上那张褪色标签露出来两个字：靶纸。</p>
+<p>「再往下翻，就是队史办要的东西了。」老聂说，「两年没人借。」</p>
+<p>「我借前面几本。」</p>
+<p>「本子不认人。」老聂把登记本推过来，「今天第二次来。」</p>
+<p>「嗯。」</p>
+<p>林野在登记本上填姓名、单位、用途三栏。用途那一栏他停了三四秒，写的是「查阅训练成绩记录」。</p>
+<p>老聂转身从抽屉里摸出一支铅笔，笔杆上贴着一圈白胶布，胶布上写着「借出」。</p>
+<p>「用这个。」他说，「钢笔不带进来。墨水洇，纸脆了看不清。」</p>
+<p>「纸脆了算谁的。」</p>
+<p>「算登记人的。」老聂说，「阅览用铅笔，复印要馆长批条。纸一张也不许带出去。」</p>
+<p>林野接过铅笔。笔尖写钝了，他在放大镜底下的玻璃片上蹭了两下。</p>
+<p>「九点关门。」</p>
+<p>墙上的钟指到八点十七。</p>
+<p>林野从登记本上抬起眼。那本登记簿他见过，上个月他在这上面签过一次名。往上是几行，一个名字他见过很多次：陶砚。日期 2002 年 12 月 20 日。</p>
+<p>2002 年 12 月 20 日。那是陶砚把训练日志摔在教练办公室门口的第二天。</p>
+<p>老聂没看他表情。「1999 年那本台账你也要？」</p>
+<p>「都要。」</p>
+<p>「台账在铁架第三层，一年的量一摞六本，你自己搬。」</p>
+<p>复核簿一共四十一个队员。林野从 1988 年往后翻，翻得很慢，一页一页核。列的宽度不匀，1991 年以前的「登记环数」一栏写得挤，后面写得松。填表的笔也不是一支，1988 到 1994 是蓝黑墨水，1995 年以后换成碳素笔。</p>
+<p>他把四十一个队员的差值按年份抄到自己的本子上，一行一个人，抄完是一列数。多数在 0.1 到 0.2 之间。除去后来对不上的那几处，四十一个人、十年的均值在 0.14 左右。</p>
+<p>他把这个 0.14 圈起来，在旁边写了两个字：底噪。</p>
+<p>登记那一栏是队员自己写的，复核那一栏是教练量的。同一张靶纸，队员先写，教练再数。</p>
+<p>十六岁那年他打开过这本复核簿，一次。那年他手上只有一本日志和一支笔，没有第二列数可比。他把父亲的行找出来，看了一眼，合上。</p>
+<p>今天他有第二列了。</p>
+<p>前 300 页，对不上的地方只有三处：一处 1992 年 5 月，一处 1996 年 9 月，一处 1997 年 1 月，全是登记比复核高 0.4 到 0.6。0.4 环是人为能犯的错——登记的时候把十发里最好的一发当平均抄了。</p>
+<p>林野把这三处记下来，在旁边标了「不可解释」。0.5 环以上的差距需要有人动过手。</p>
+<p>1998 年 12 月 28 日，第四处。</p>
+<p>那一页的登记环数是 9.6，复核环数是 7.3。</p>
+<p>林野的笔停住了。</p>
+<p>他往前翻一页。1998 年 9 月 15 日，同一个队员，登记 7.1，复核 7.0。</p>
+<p>再往前，1998 年 6 月 18 日，登记 7.4，复核 7.6。</p>
+<p>登记和复核之间那道 0.1 到 0.2 的缝，从 1988 年起就没断过。到 1998 年 12 月，缝变成了 2.3。</p>
+<p>他把两页并排摊开。</p>
+<p>六月，复核 7.6。九月，复核 7.0。十二月，复核 7.3。</p>
+<p>教练量的那个数，一年里在 7 上下走，最高 7.6，最低 7.0。他没有长进，也没有退步。</p>
+<p>队员写上去的那个数：六月 7.4，九月 7.1，十二月 9.6。</p>
+<p>折断的地方不在他的手上，在纸上。</p>
+<p>林野用指甲盖压住 9.6 那个数字的边。纸是脆的，指腹不敢落上去。</p>
+<p>2.3 是底噪的十六倍。</p>
+<p>他把这页拍下来，放在台灯边上，继续往后。</p>
+<p>1999 年 3 月 11 日，林崇，登记 9.9，复核 7.2。</p>
+<p>后面还有两页同一年的记录。1999 年 3 月 11 日，登记 9.4，复核 7.5。1999 年 3 月 12 日，登记 9.7，复核 7.1。</p>
+<p>一个季度，三次复核，登记环数一次比一次高，复核环数一次比一次低。三次都是同一个人，经办人签名栏里都是同一支笔写的两个字：守拙。</p>
+<p>「登记环数是谁报的。」林野问。</p>
+<p>「本人报一次。」老聂坐在门口的椅子上，手里捏着一只搪瓷缸子，「每季度一次，教练带着靶纸来，我们照着填。登记那一栏是队员自己写的，复核那一栏是教练量的。差值大于 0.5 环的要另附说明。」</p>
+<p>「说明在哪。」</p>
+<p>老聂从铁架底层抽出一个硬纸箱，箱盖上贴着标签，标签的字褪成了浅灰：「1998—1999 复核说明」。</p>
+<p>箱子里有七张纸。</p>
+<p>「1998 年 12 月那张。」老聂翻出来，递给他，「另外那几张是别的队。你自己看，看完放回原位，顺序别弄乱。」</p>
+<p>林野没有立刻接。</p>
+<p>「复核环数是谁量的。」</p>
+<p>「教练。」老聂说，「各队自己的教练量。有一年总教练自己下来量。」</p>
+<p>「哪一年。」</p>
+<p>「九九年。」老聂说，「开春那阵，队长不管了，他自己拿着放大镜，一张一张量，量完签字。」</p>
+<p>林野把手里的说明纸接过来，放在台灯下。</p>
+<p>纸上只有三行字，是队里统一印的表格，填得很满：</p>
+<p>「1998.12.28　三队林崇　登记 9.6　复核 7.3　差 2.3　队员自述：靶纸受潮，散布偏左，已按重打三次计。已核对。」</p>
+<p>「已核对」三个字下面压着一个签名：守拙。</p>
+<p>「重打三次计。」林野重复了一遍。</p>
+<p>「队里的规矩。」老聂说，「打坏的不算成绩，重打，打成什么算什么，打到三次为止。登记的时候写清楚就行。」</p>
+<p>「那这一栏该写什么。」</p>
+<p>「写实际情况。复核人签字。」</p>
+<p>「签了。」</p>
+<p>「签了。」老聂喝了口水，「我不管对不对，我管齐不齐。」</p>
+<p>林野把说明纸举高了一点。签名是钢笔连笔，两笔下来，中间不断。</p>
+<p>「表格是队里印的。」</p>
+<p>「是。」老聂说，「一式两份。」</p>
+<p>「队员自述那一栏，队员自己填。」</p>
+<p>「本人填。」老聂说，「他写完，教练签个字，纸就交上来。」</p>
+<p>「九九年三月那三次复核，说明上也是这个签名。」</p>
+<p>「一样的字。」老聂说。</p>
+<p>「他量出来多少，他签多少。」</p>
+<p>「量出来多少签多少。」老聂说，「这是规矩。」</p>
+<p>林野把说明纸放回箱子里，按原来的顺序压好。</p>
+<p>他坐回阅览桌，把《训练成绩复核簿》翻回 1998 年那一页，又把台历翻到 12 月。3,100、2,900、800、10,340、12,400，这些数字在他脑子里的位置是分开的，每隔几页纸，互相不认识。</p>
+<p>现在有两个开始互相认识了。</p>
+<p>3,100 后面是父亲。800 后面是录音里那个声音。10,340 和 12,400 后面是那面墙。2,900 后面原先什么都没有。</p>
+<p>现在它后面有了一张纸，纸上是 1998 年 12 月 28 日。</p>
+<p>2,900 和 3,100 之间隔着 200 个小时，200 个小时里出了三次复核，登记环数往上走了 0.1、0.3、0.3，复核环数往下走了 0.2、0.1、0.1。斜率不大，但方向是拧着的。</p>
+<p>他把《训练成绩复核簿》合上，去铁架第三层。</p>
+<p>台账按年份摞着，每本封面写着年份和队名，最上面那本是 1999 年的，封皮上有一块深色的水渍。林野把它抱下来放在桌上，翻到最后一页。1999 年 3 月 11 日那一行：</p>
+<p>「林崇　3,100　十发　9.9　离队。评语：因个人原因中途离队。」</p>
+<p>3,100。</p>
+<p>台账上的 9.9 和复核簿上的登记环数 9.9 是同一个数。这个数从队员手里出来，经过教练的手，最后盖进了台账。中间那一栏量出来的 7.2 留在复核簿里，没有抄进任何一张对外的表。</p>
+<p>和父亲说的一样。和父亲留给他那十四本日志最后一页写的一样——他十七岁那年翻父亲的书包，翻到最后一页，看见那个数字的时候，以为自己看错了，因为十四本日志加起来只有 2,640 小时。</p>
+<p>他当时以为那 460 小时是父亲自己编的。</p>
+<p>他当时把 2,640 和 3,100 放在一起，算出 460，把这 460 当成父亲编的证据。他把父亲的十四本日志从第一本翻到第十四本，翻了两天，翻完还在页眉上标了来源。</p>
+<p>后来他改过一次口径。他把这 460 小时摊到 1996 年往后那几年里，算出一天多出半个多小时。这个算法他用了半年。</p>
+<p>他抬起头，问老聂：「评语这一栏，谁写的。」</p>
+<p>「教练。」</p>
+<p>「三行字，签名呢。」</p>
+<p>老聂从椅子上站起来，走了两步，看了一眼那一行。「签名在下一栏，被折过去了。」</p>
+<p>林野把台账往自己这边挪了半尺，翻开折过去的那一角。签名栏里两个字，钢笔连笔，写得很轻：守拙。</p>
+<p>「省体校射击队的总教练。」老聂说，「那时候是他签字。」</p>
+<p>1999 年 3 月，父亲的离队手续上，签的是一个总教练的名字。总教练叫陈守拙。2002 年冬天，陈守拙当着全队把陶砚 812 小时的训练录像拆成一段一段，指着一个动作说，那个动作练了 800 小时，是错的。林野在基地的多功能厅听过这段课的录音，录音里那个声音不像是会替一个队员说半句好话的人。</p>
+<p>同一个名字签在三处。1998 年 12 月 28 日那张说明的复核人一栏，1999 年 3 月的三次复核的经办人一栏，1999 年 3 月 11 日那行离队评语的签名栏。</p>
+<p>林野把说明纸上的签名和台账上的签名并排记下来。两处写法一样，连笔的地方断在同一个位置。</p>
+<p>父亲最后一页写着 3,100。体校的台账上写着 3,100，评语是「因个人原因中途离队」，签字的是陈守拙。</p>
+<p>也就是说，这 460 小时不是父亲编的。编的是成绩，不是时数。</p>
+<p>时数是真的。3,100 个小时是父亲真的坐在训练馆里坐出来的。</p>
+<p>成绩不是。</p>
+<p>他从包里掏出自己那本随身的小本子，胶带补过两次，封面磨得起了毛。他翻到中间那一叠——1998 年，他照着父亲的日志格式抄过一遍记录格式，抄完还在页眉上标了来源：十四本，第二册。</p>
+<p>他把「成绩不是」这四个字抄在最上面一行，抄完又加了一行：签名的人，看过两个数。</p>
+<p>然后他停了一下，在这一行后面添了半句：看过两个数的人，还是签了字。</p>
+<p>他看着自己的字迹：日期、时数、动作、偏差、备注。五个格子，横平竖直。</p>
+<p>林崇的日志也是这五个格子。</p>
+<p>这五个格子他抄了很多年。他自己记的东西也记在这五格里，记法一样，字不一样。他的字小，笔画的收尾往左压一点，是十七岁那年的习惯，改不掉。</p>
+<p>他把小本子合上，塞回包里。</p>
+<p>然后他回到那本台账前，从后往前，一页一页地数。1999 年 3 月 11 日那一行的前一行是 2,900，日期 1998 年 12 月 28 日。那天之后的三次复核，登记环数都在 9 以上。</p>
+<p>3,100 减去 2,900 是 200。200 个小时，六周零三天。</p>
+<p>六周零三天，三次复核，三张说明，三次「已核对」。这 200 个小时里他坐在训练馆里的时间是真的，被写上去的环数是假的。</p>
+<p>他又把包里的本子拿出来摊开，在第一行下面那三行空格上落笔：</p>
+<p>1998.12.28　累计 2,900　第一次</p>
+<p>1999.3.11　离队　评语：因个人原因中途离队</p>
+<p>第三行他没写。他把笔尖压在纸上，顿了一下，在纸上留了一个墨点。</p>
+<p>复核人　守拙。</p>
+<p>墨点留在「守拙」两个字的下面。</p>
+<p>他把本子合上，装进包的夹层，拉链拉到底。老聂在门口拧钥匙，金属碰撞的声音在楼梯间里滚了两下。</p>
+<p>八点五十六。</p>
+<p>林野站起来，把《训练成绩复核簿》放回铁架第三层，位置和原来一样。他没有带走任何一页纸，只有三张手机拍的照片，一张是 1998 年 12 月 28 日那一页，一张是说明纸，一张是台账上那个签名。</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>小说·第800小时</category>
+      </categories>
+  </entry>
+  <entry>
     <title>第800小时 11：缺的那一页</title>
     <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E7%AC%AC800%E5%B0%8F%E6%97%B6/fc7a66d4.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>蓝封的日志少了一页。</p>
@@ -36512,142 +36648,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
 <p>他用指甲把折角挑开。里面是一张对折过两次的旧纸，比日志的纸更旧，边缘毛糙，折痕发白。他把纸摊开在方向盘上。</p>
 <p>纸上只有一行手写的数字：</p>
 <p>3,100。</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>小说·第800小时</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>第800小时 12：第2900小时</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E7%AC%AC800%E5%B0%8F%E6%97%B6/d01198d7.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>3,100 这个数字，林野在四个地方见过。</p>
-<p>第四个是省体校旧档案室地下一层的《训练成绩复核簿》。牛皮纸封面，硬得像块砖，翻的时候要用两只手托着，不然书脊从中间裂开。每页一个队员，登记四栏：日期、登记环数、复核环数、经办人签名。</p>
-<p>父亲那一页的日期是 1999 年 3 月 11 日。登记环数 9.9，复核环数 7.2。</p>
-<p>2.7 环。</p>
-<p>林野没有往下翻。他把随身的本子摊在阅览桌上，笔尖压在第一行上：</p>
-<p>1999.3.11　登记 9.9　复核 7.2　差 2.7</p>
-<p>写完，他在下面留了三行空格。</p>
-<p>省体校的旧档案室在训练楼地下。除湿机在墙角嗡嗡地响，压缩机每隔十几分钟停一次，湿度计的指针在 52 上下抖。阅览桌是旧的，桌角包着一层铁皮。管理员老聂腰上挂着一串钥匙，走一步响一下。他把桌上的放大镜架往边上挪了半寸，架子上那张褪色标签露出来两个字：靶纸。</p>
-<p>「再往下翻，就是队史办要的东西了。」老聂说，「两年没人借。」</p>
-<p>「我借前面几本。」</p>
-<p>「本子不认人。」老聂把登记本推过来，「今天第二次来。」</p>
-<p>「嗯。」</p>
-<p>林野在登记本上填姓名、单位、用途三栏。用途那一栏他停了三四秒，写的是「查阅训练成绩记录」。</p>
-<p>老聂转身从抽屉里摸出一支铅笔，笔杆上贴着一圈白胶布，胶布上写着「借出」。</p>
-<p>「用这个。」他说，「钢笔不带进来。墨水洇，纸脆了看不清。」</p>
-<p>「纸脆了算谁的。」</p>
-<p>「算登记人的。」老聂说，「阅览用铅笔，复印要馆长批条。纸一张也不许带出去。」</p>
-<p>林野接过铅笔。笔尖写钝了，他在放大镜底下的玻璃片上蹭了两下。</p>
-<p>「九点关门。」</p>
-<p>墙上的钟指到八点十七。</p>
-<p>林野从登记本上抬起眼。那本登记簿他见过，上个月他在这上面签过一次名。往上是几行，一个名字他见过很多次：陶砚。日期 2002 年 12 月 20 日。</p>
-<p>2002 年 12 月 20 日。那是陶砚把训练日志摔在教练办公室门口的第二天。</p>
-<p>老聂没看他表情。「1999 年那本台账你也要？」</p>
-<p>「都要。」</p>
-<p>「台账在铁架第三层，一年的量一摞六本，你自己搬。」</p>
-<p>复核簿一共四十一个队员。林野从 1988 年往后翻，翻得很慢，一页一页核。列的宽度不匀，1991 年以前的「登记环数」一栏写得挤，后面写得松。填表的笔也不是一支，1988 到 1994 是蓝黑墨水，1995 年以后换成碳素笔。</p>
-<p>他把四十一个队员的差值按年份抄到自己的本子上，一行一个人，抄完是一列数。多数在 0.1 到 0.2 之间。除去后来对不上的那几处，四十一个人、十年的均值在 0.14 左右。</p>
-<p>他把这个 0.14 圈起来，在旁边写了两个字：底噪。</p>
-<p>登记那一栏是队员自己写的，复核那一栏是教练量的。同一张靶纸，队员先写，教练再数。</p>
-<p>十六岁那年他打开过这本复核簿，一次。那年他手上只有一本日志和一支笔，没有第二列数可比。他把父亲的行找出来，看了一眼，合上。</p>
-<p>今天他有第二列了。</p>
-<p>前 300 页，对不上的地方只有三处：一处 1992 年 5 月，一处 1996 年 9 月，一处 1997 年 1 月，全是登记比复核高 0.4 到 0.6。0.4 环是人为能犯的错——登记的时候把十发里最好的一发当平均抄了。</p>
-<p>林野把这三处记下来，在旁边标了「不可解释」。0.5 环以上的差距需要有人动过手。</p>
-<p>1998 年 12 月 28 日，第四处。</p>
-<p>那一页的登记环数是 9.6，复核环数是 7.3。</p>
-<p>林野的笔停住了。</p>
-<p>他往前翻一页。1998 年 9 月 15 日，同一个队员，登记 7.1，复核 7.0。</p>
-<p>再往前，1998 年 6 月 18 日，登记 7.4，复核 7.6。</p>
-<p>登记和复核之间那道 0.1 到 0.2 的缝，从 1988 年起就没断过。到 1998 年 12 月，缝变成了 2.3。</p>
-<p>他把两页并排摊开。</p>
-<p>六月，复核 7.6。九月，复核 7.0。十二月，复核 7.3。</p>
-<p>教练量的那个数，一年里在 7 上下走，最高 7.6，最低 7.0。他没有长进，也没有退步。</p>
-<p>队员写上去的那个数：六月 7.4，九月 7.1，十二月 9.6。</p>
-<p>折断的地方不在他的手上，在纸上。</p>
-<p>林野用指甲盖压住 9.6 那个数字的边。纸是脆的，指腹不敢落上去。</p>
-<p>2.3 是底噪的十六倍。</p>
-<p>他把这页拍下来，放在台灯边上，继续往后。</p>
-<p>1999 年 3 月 11 日，林崇，登记 9.9，复核 7.2。</p>
-<p>后面还有两页同一年的记录。1999 年 3 月 11 日，登记 9.4，复核 7.5。1999 年 3 月 12 日，登记 9.7，复核 7.1。</p>
-<p>一个季度，三次复核，登记环数一次比一次高，复核环数一次比一次低。三次都是同一个人，经办人签名栏里都是同一支笔写的两个字：守拙。</p>
-<p>「登记环数是谁报的。」林野问。</p>
-<p>「本人报一次。」老聂坐在门口的椅子上，手里捏着一只搪瓷缸子，「每季度一次，教练带着靶纸来，我们照着填。登记那一栏是队员自己写的，复核那一栏是教练量的。差值大于 0.5 环的要另附说明。」</p>
-<p>「说明在哪。」</p>
-<p>老聂从铁架底层抽出一个硬纸箱，箱盖上贴着标签，标签的字褪成了浅灰：「1998—1999 复核说明」。</p>
-<p>箱子里有七张纸。</p>
-<p>「1998 年 12 月那张。」老聂翻出来，递给他，「另外那几张是别的队。你自己看，看完放回原位，顺序别弄乱。」</p>
-<p>林野没有立刻接。</p>
-<p>「复核环数是谁量的。」</p>
-<p>「教练。」老聂说，「各队自己的教练量。有一年总教练自己下来量。」</p>
-<p>「哪一年。」</p>
-<p>「九九年。」老聂说，「开春那阵，队长不管了，他自己拿着放大镜，一张一张量，量完签字。」</p>
-<p>林野把手里的说明纸接过来，放在台灯下。</p>
-<p>纸上只有三行字，是队里统一印的表格，填得很满：</p>
-<p>「1998.12.28　三队林崇　登记 9.6　复核 7.3　差 2.3　队员自述：靶纸受潮，散布偏左，已按重打三次计。已核对。」</p>
-<p>「已核对」三个字下面压着一个签名：守拙。</p>
-<p>「重打三次计。」林野重复了一遍。</p>
-<p>「队里的规矩。」老聂说，「打坏的不算成绩，重打，打成什么算什么，打到三次为止。登记的时候写清楚就行。」</p>
-<p>「那这一栏该写什么。」</p>
-<p>「写实际情况。复核人签字。」</p>
-<p>「签了。」</p>
-<p>「签了。」老聂喝了口水，「我不管对不对，我管齐不齐。」</p>
-<p>林野把说明纸举高了一点。签名是钢笔连笔，两笔下来，中间不断。</p>
-<p>「表格是队里印的。」</p>
-<p>「是。」老聂说，「一式两份。」</p>
-<p>「队员自述那一栏，队员自己填。」</p>
-<p>「本人填。」老聂说，「他写完，教练签个字，纸就交上来。」</p>
-<p>「九九年三月那三次复核，说明上也是这个签名。」</p>
-<p>「一样的字。」老聂说。</p>
-<p>「他量出来多少，他签多少。」</p>
-<p>「量出来多少签多少。」老聂说，「这是规矩。」</p>
-<p>林野把说明纸放回箱子里，按原来的顺序压好。</p>
-<p>他坐回阅览桌，把《训练成绩复核簿》翻回 1998 年那一页，又把台历翻到 12 月。3,100、2,900、800、10,340、12,400，这些数字在他脑子里的位置是分开的，每隔几页纸，互相不认识。</p>
-<p>现在有两个开始互相认识了。</p>
-<p>3,100 后面是父亲。800 后面是录音里那个声音。10,340 和 12,400 后面是那面墙。2,900 后面原先什么都没有。</p>
-<p>现在它后面有了一张纸，纸上是 1998 年 12 月 28 日。</p>
-<p>2,900 和 3,100 之间隔着 200 个小时，200 个小时里出了三次复核，登记环数往上走了 0.1、0.3、0.3，复核环数往下走了 0.2、0.1、0.1。斜率不大，但方向是拧着的。</p>
-<p>他把《训练成绩复核簿》合上，去铁架第三层。</p>
-<p>台账按年份摞着，每本封面写着年份和队名，最上面那本是 1999 年的，封皮上有一块深色的水渍。林野把它抱下来放在桌上，翻到最后一页。1999 年 3 月 11 日那一行：</p>
-<p>「林崇　3,100　十发　9.9　离队。评语：因个人原因中途离队。」</p>
-<p>3,100。</p>
-<p>台账上的 9.9 和复核簿上的登记环数 9.9 是同一个数。这个数从队员手里出来，经过教练的手，最后盖进了台账。中间那一栏量出来的 7.2 留在复核簿里，没有抄进任何一张对外的表。</p>
-<p>和父亲说的一样。和父亲留给他那十四本日志最后一页写的一样——他十七岁那年翻父亲的书包，翻到最后一页，看见那个数字的时候，以为自己看错了，因为十四本日志加起来只有 2,640 小时。</p>
-<p>他当时以为那 460 小时是父亲自己编的。</p>
-<p>他当时把 2,640 和 3,100 放在一起，算出 460，把这 460 当成父亲编的证据。他把父亲的十四本日志从第一本翻到第十四本，翻了两天，翻完还在页眉上标了来源。</p>
-<p>后来他改过一次口径。他把这 460 小时摊到 1996 年往后那几年里，算出一天多出半个多小时。这个算法他用了半年。</p>
-<p>他抬起头，问老聂：「评语这一栏，谁写的。」</p>
-<p>「教练。」</p>
-<p>「三行字，签名呢。」</p>
-<p>老聂从椅子上站起来，走了两步，看了一眼那一行。「签名在下一栏，被折过去了。」</p>
-<p>林野把台账往自己这边挪了半尺，翻开折过去的那一角。签名栏里两个字，钢笔连笔，写得很轻：守拙。</p>
-<p>「省体校射击队的总教练。」老聂说，「那时候是他签字。」</p>
-<p>1999 年 3 月，父亲的离队手续上，签的是一个总教练的名字。总教练叫陈守拙。2002 年冬天，陈守拙当着全队把陶砚 812 小时的训练录像拆成一段一段，指着一个动作说，那个动作练了 800 小时，是错的。林野在基地的多功能厅听过这段课的录音，录音里那个声音不像是会替一个队员说半句好话的人。</p>
-<p>同一个名字签在三处。1998 年 12 月 28 日那张说明的复核人一栏，1999 年 3 月的三次复核的经办人一栏，1999 年 3 月 11 日那行离队评语的签名栏。</p>
-<p>林野把说明纸上的签名和台账上的签名并排记下来。两处写法一样，连笔的地方断在同一个位置。</p>
-<p>父亲最后一页写着 3,100。体校的台账上写着 3,100，评语是「因个人原因中途离队」，签字的是陈守拙。</p>
-<p>也就是说，这 460 小时不是父亲编的。编的是成绩，不是时数。</p>
-<p>时数是真的。3,100 个小时是父亲真的坐在训练馆里坐出来的。</p>
-<p>成绩不是。</p>
-<p>他从包里掏出自己那本随身的小本子，胶带补过两次，封面磨得起了毛。他翻到中间那一叠——1998 年，他照着父亲的日志格式抄过一遍记录格式，抄完还在页眉上标了来源：十四本，第二册。</p>
-<p>他把「成绩不是」这四个字抄在最上面一行，抄完又加了一行：签名的人，看过两个数。</p>
-<p>然后他停了一下，在这一行后面添了半句：看过两个数的人，还是签了字。</p>
-<p>他看着自己的字迹：日期、时数、动作、偏差、备注。五个格子，横平竖直。</p>
-<p>林崇的日志也是这五个格子。</p>
-<p>这五个格子他抄了很多年。他自己记的东西也记在这五格里，记法一样，字不一样。他的字小，笔画的收尾往左压一点，是十七岁那年的习惯，改不掉。</p>
-<p>他把小本子合上，塞回包里。</p>
-<p>然后他回到那本台账前，从后往前，一页一页地数。1999 年 3 月 11 日那一行的前一行是 2,900，日期 1998 年 12 月 28 日。那天之后的三次复核，登记环数都在 9 以上。</p>
-<p>3,100 减去 2,900 是 200。200 个小时，六周零三天。</p>
-<p>六周零三天，三次复核，三张说明，三次「已核对」。这 200 个小时里他坐在训练馆里的时间是真的，被写上去的环数是假的。</p>
-<p>他又把包里的本子拿出来摊开，在第一行下面那三行空格上落笔：</p>
-<p>1998.12.28　累计 2,900　第一次</p>
-<p>1999.3.11　离队　评语：因个人原因中途离队</p>
-<p>第三行他没写。他把笔尖压在纸上，顿了一下，在纸上留了一个墨点。</p>
-<p>复核人　守拙。</p>
-<p>墨点留在「守拙」两个字的下面。</p>
-<p>他把本子合上，装进包的夹层，拉链拉到底。老聂在门口拧钥匙，金属碰撞的声音在楼梯间里滚了两下。</p>
-<p>八点五十六。</p>
-<p>林野站起来，把《训练成绩复核簿》放回铁架第三层，位置和原来一样。他没有带走任何一页纸，只有三张手机拍的照片，一张是 1998 年 12 月 28 日那一页，一张是说明纸，一张是台账上那个签名。</p>
 ]]></content>
       <categories>
         <category>创作</category>
@@ -38752,52 +38752,6 @@ n = 10000：A 做 1000 万次，B 做 1 亿次。<strong>A 快 10 倍。</strong
       </categories>
   </entry>
   <entry>
-    <title>科技停止于21世纪初，AI将沦为确定性副产品</title>
-    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/2203b34d.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="技术在2007年停下了吗"><a class="markdownIt-Anchor" href="#技术在2007年停下了吗"></a> 技术在2007年停下了吗</h2>
-<p><span class="hl">科技并未停止，但它正在失去改造生活的目标。</span></p>
-<p>我最初把“科技停止于21世纪初”理解成怀旧。回到那几年，人工智能还没普及，智能手机也没吞掉日常，手机只是工具，互联网也没成为所有人生活的底座。</p>
-<p>可那篇文章停在2007年6月，恰好让我重新想了一遍这个问题。</p>
-<blockquote>
-<p>如果技术继续沿着原来的方向前进，它究竟会把人带到哪里？</p>
-</blockquote>
-<p>我不认为技术真的停了。过去这些年，算力、模型和开源项目都在继续变化。变化本身没有停，停下来的是我对“更多技术必然带来更好生活”的信任。</p>
-<p>这也是我写《存储股成科技避风港只是低估值幻觉》时没有继续顺着市场叙事走的原因。我看到AI资本开支增加，也看到科技巨头自由现金流恶化。市场把存储当成便宜替代品，我更关心这种便宜是否遮住了周期风险和盈利质量问题。</p>
-<p>这次的问题也一样。技术进步是否等于生活改善？</p>
-<h2 id="算力扩张没有自动兑现自由"><a class="markdownIt-Anchor" href="#算力扩张没有自动兑现自由"></a> 算力扩张没有自动兑现自由</h2>
-<p><span class="hl">算力越多，只说明机器能处理更多任务。</span></p>
-<p>AI最直观的变化，是模型越来越大，训练和推理需要的算力越来越多。于是，芯片、数据中心、电力和网络都成了热门话题。</p>
-<p>这能证明技术仍在前进，却不能证明人的生活变得更从容。更多算力可能让模型回答更多问题，也可能让人更频繁地等待、重试、核对和返工。系统更强，使用它的门槛并没有同步下降。</p>
-<p>我以前会把“模型能力提升”直接等同于“工作变轻松”。现在看，中间少了一个关键环节：收益由谁获得，成本又由谁承担。</p>
-<p>如果AI只替人处理重复劳动，它确实能释放时间。可如果产品把每个环节都切成更细的动作，用户就需要不断确认、选择和修正。能力增加，使用负担也可能增加。</p>
-<blockquote>
-<p>雄安大剧院的幕墙采用3D打印装饰板拼贴而成，说明打印技术已经进入真实建筑。技术有没有因此让一个普通人的生活更自由？</p>
-</blockquote>
-<p>我暂时没有答案。能确认的是，技术指标和人的处境不能画等号。</p>
-<h2 id="模型变强开源也不等于权力增加"><a class="markdownIt-Anchor" href="#模型变强开源也不等于权力增加"></a> 模型变强，开源也不等于权力增加</h2>
-<p>模型侧的判断更容易被宣传语言遮住。今天的大模型确实比过去强。能处理更多模态，生成更长文本，在不少任务上少做很多重复劳动。</p>
-<p>但模型变强的方向，很大程度由产品目标和商业回报决定。人的需要未必排在最前面。</p>
-<p>开源看起来会改变这件事。更多人会使用模型，更多开发者会检查输出，研究者也少依赖封闭接口。可开源只提供代码和权重，最终模型由谁部署、算力由谁承担、服务是否进入普通人的生活，仍要看现实资源。</p>
-<blockquote>
-<p>技术能否成为公共资源，要看谁能获得它、使用它，并决定它做什么。</p>
-</blockquote>
-<p>我更愿意把开源看成降低参与门槛。它没有自动消除集中，也没有保证每个人都受益。模型开放之后，围绕数据和算力的控制反而可能继续集中。</p>
-<p>这也解释了我对“AI将沦为确定性副产品”的警惕。AI如果最终只负责生成可预测的内容，它会变得便宜，也会变得普通。真正稀缺的东西会转向模型之外：数据、信任、执行关系，以及决定何时使用机器的权力。</p>
-<p>技术或许仍在21世纪初的方向上，只是方向已经不是“让人生活得更好”。</p>
-<h2 id="技术进步和人的尺度"><a class="markdownIt-Anchor" href="#技术进步和人的尺度"></a> 技术进步和人的尺度</h2>
-<p>回到2007年6月，生活并不会因此回到更早的年代。人依然要工作，制度依然会制造压力，机器也会继续改变就业和关系。</p>
-<p><span class="hl">真正值得保留的是对技术边界的怀疑。</span></p>
-<p>我赞成保留智能手机、在线通信、现代医疗和材料生产。它们确实改善了许多人的生活。质疑技术，不等于拒绝技术。问题在于，我们是否还愿意承认某些技术进步需要被限制。</p>
-<p>如果一项产品让效率提高，却让人的注意力、判断和行动持续被接管，它就不该只拿“方便”来解释。便利如果以失去自主为代价，便利本身也需要重新定价。</p>
-<p>我到现在也没搞明白，2007年6月究竟是文章作者记忆里的黄金时刻，还是一个更普通的起点。人总容易把某个阶段想象成平衡点，再把后来的变化全部归咎于技术。</p>
-<p>也许技术从来没有真正停过。停下的是我们用技术改善生活的愿望。</p>
-]]></content>
-      <categories>
-        <category>观察评论</category>
-        <category>AI 与科技</category>
-      </categories>
-  </entry>
-  <entry>
     <title>黄仁勋致员工信风波暴露AI领袖权力新边界</title>
     <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/a551bc10.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="黄仁勋的一封信划出了领袖权力的边界"><a class="markdownIt-Anchor" href="#黄仁勋的一封信划出了领袖权力的边界"></a> 黄仁勋的一封信，划出了领袖权力的边界</h2>
@@ -38846,6 +38800,52 @@ n = 10000：A 做 1000 万次，B 做 1 亿次。<strong>A 快 10 倍。</strong
       <tags>
         <tag>AI</tag>
       </tags>
+  </entry>
+  <entry>
+    <title>科技停止于21世纪初，AI将沦为确定性副产品</title>
+    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/2203b34d.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="技术在2007年停下了吗"><a class="markdownIt-Anchor" href="#技术在2007年停下了吗"></a> 技术在2007年停下了吗</h2>
+<p><span class="hl">科技并未停止，但它正在失去改造生活的目标。</span></p>
+<p>我最初把“科技停止于21世纪初”理解成怀旧。回到那几年，人工智能还没普及，智能手机也没吞掉日常，手机只是工具，互联网也没成为所有人生活的底座。</p>
+<p>可那篇文章停在2007年6月，恰好让我重新想了一遍这个问题。</p>
+<blockquote>
+<p>如果技术继续沿着原来的方向前进，它究竟会把人带到哪里？</p>
+</blockquote>
+<p>我不认为技术真的停了。过去这些年，算力、模型和开源项目都在继续变化。变化本身没有停，停下来的是我对“更多技术必然带来更好生活”的信任。</p>
+<p>这也是我写《存储股成科技避风港只是低估值幻觉》时没有继续顺着市场叙事走的原因。我看到AI资本开支增加，也看到科技巨头自由现金流恶化。市场把存储当成便宜替代品，我更关心这种便宜是否遮住了周期风险和盈利质量问题。</p>
+<p>这次的问题也一样。技术进步是否等于生活改善？</p>
+<h2 id="算力扩张没有自动兑现自由"><a class="markdownIt-Anchor" href="#算力扩张没有自动兑现自由"></a> 算力扩张没有自动兑现自由</h2>
+<p><span class="hl">算力越多，只说明机器能处理更多任务。</span></p>
+<p>AI最直观的变化，是模型越来越大，训练和推理需要的算力越来越多。于是，芯片、数据中心、电力和网络都成了热门话题。</p>
+<p>这能证明技术仍在前进，却不能证明人的生活变得更从容。更多算力可能让模型回答更多问题，也可能让人更频繁地等待、重试、核对和返工。系统更强，使用它的门槛并没有同步下降。</p>
+<p>我以前会把“模型能力提升”直接等同于“工作变轻松”。现在看，中间少了一个关键环节：收益由谁获得，成本又由谁承担。</p>
+<p>如果AI只替人处理重复劳动，它确实能释放时间。可如果产品把每个环节都切成更细的动作，用户就需要不断确认、选择和修正。能力增加，使用负担也可能增加。</p>
+<blockquote>
+<p>雄安大剧院的幕墙采用3D打印装饰板拼贴而成，说明打印技术已经进入真实建筑。技术有没有因此让一个普通人的生活更自由？</p>
+</blockquote>
+<p>我暂时没有答案。能确认的是，技术指标和人的处境不能画等号。</p>
+<h2 id="模型变强开源也不等于权力增加"><a class="markdownIt-Anchor" href="#模型变强开源也不等于权力增加"></a> 模型变强，开源也不等于权力增加</h2>
+<p>模型侧的判断更容易被宣传语言遮住。今天的大模型确实比过去强。能处理更多模态，生成更长文本，在不少任务上少做很多重复劳动。</p>
+<p>但模型变强的方向，很大程度由产品目标和商业回报决定。人的需要未必排在最前面。</p>
+<p>开源看起来会改变这件事。更多人会使用模型，更多开发者会检查输出，研究者也少依赖封闭接口。可开源只提供代码和权重，最终模型由谁部署、算力由谁承担、服务是否进入普通人的生活，仍要看现实资源。</p>
+<blockquote>
+<p>技术能否成为公共资源，要看谁能获得它、使用它，并决定它做什么。</p>
+</blockquote>
+<p>我更愿意把开源看成降低参与门槛。它没有自动消除集中，也没有保证每个人都受益。模型开放之后，围绕数据和算力的控制反而可能继续集中。</p>
+<p>这也解释了我对“AI将沦为确定性副产品”的警惕。AI如果最终只负责生成可预测的内容，它会变得便宜，也会变得普通。真正稀缺的东西会转向模型之外：数据、信任、执行关系，以及决定何时使用机器的权力。</p>
+<p>技术或许仍在21世纪初的方向上，只是方向已经不是“让人生活得更好”。</p>
+<h2 id="技术进步和人的尺度"><a class="markdownIt-Anchor" href="#技术进步和人的尺度"></a> 技术进步和人的尺度</h2>
+<p>回到2007年6月，生活并不会因此回到更早的年代。人依然要工作，制度依然会制造压力，机器也会继续改变就业和关系。</p>
+<p><span class="hl">真正值得保留的是对技术边界的怀疑。</span></p>
+<p>我赞成保留智能手机、在线通信、现代医疗和材料生产。它们确实改善了许多人的生活。质疑技术，不等于拒绝技术。问题在于，我们是否还愿意承认某些技术进步需要被限制。</p>
+<p>如果一项产品让效率提高，却让人的注意力、判断和行动持续被接管，它就不该只拿“方便”来解释。便利如果以失去自主为代价，便利本身也需要重新定价。</p>
+<p>我到现在也没搞明白，2007年6月究竟是文章作者记忆里的黄金时刻，还是一个更普通的起点。人总容易把某个阶段想象成平衡点，再把后来的变化全部归咎于技术。</p>
+<p>也许技术从来没有真正停过。停下的是我们用技术改善生活的愿望。</p>
+]]></content>
+      <categories>
+        <category>观察评论</category>
+        <category>AI 与科技</category>
+      </categories>
   </entry>
   <entry>
     <title>AI 工具正把个人创意游戏推向可交付</title>
@@ -43202,6 +43202,44 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
+    <title>英伟达芯片走私案暴露AI供应链的合规真空</title>
+    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E5%95%86%E4%B8%9A%E4%B8%8E%E9%87%91%E8%9E%8D/f3193f0f.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="原厂能看见一级客户看不见终端"><a class="markdownIt-Anchor" href="#原厂能看见一级客户看不见终端"></a> 原厂能看见一级客户，看不见终端</h2>
+<p>黄仁勋在美国参议院银行委员会作证时说了一句被反复引用的话：英伟达把芯片卖给计算机公司，计算机公司再卖给数据中心，其中一部分还是云服务商，这条供应链「相当庞大复杂」，沿途存在泄漏点。</p>
+<p>这句是承认限制，不是辩解。芯片从原厂出去之后，英伟达无法可靠追踪它们最终去了哪里。</p>
+<blockquote>
+<p>芯片离开发票，不等于合规凭证。</p>
+</blockquote>
+<p>我最初把这则新闻理解成又一场出口管制的口水仗。看到审计与追踪那段时，我的判断变了：症结在渠道结构，不在某个孤立买家。芯片进入云平台、服务器集成商、分销商之后，原厂与终端用户之间的距离越拉越长，出口规则却只要求原厂回答直接客户是谁。</p>
+<p>要补这个缺口，得把云服务访问、服务器销售、区域部署和终端客户信息接到一起。任何一个环节只保留自己的订单编号，整条流向就还原不出来。<span class="hl">监管问的是芯片最终去了哪里，企业能回答的只有直接交易对象。</span></p>
+<h2 id="追踪断点落在二级市场"><a class="markdownIt-Anchor" href="#追踪断点落在二级市场"></a> 追踪断点落在二级市场</h2>
+<p>这些芯片被找到的路径比「泄漏」这种说法具体得多。《纽约时报》报道，英伟达的 Blackwell 芯片出现在 28 个服务器里，这些服务器与 Alice Huang 及其家人有关联，而这个系列是对华出口受限的型号。</p>
+<p>金额也公开。Megaspeed 是注册在新加坡的新云服务公司，据报道它买过 46 亿美元英伟达芯片，2025 年被列入英伟达的不卖名单。黄仁勋在 2026 年 10 月对外说过，他们「核查过 Megaspeed 的每一处部署，逐个数过」。参议员 Elizabeth Warren 在听证会上直接问：你是全世界唯一不看自家公司头版新闻的 CEO 吗。</p>
+<p>他回答那不是谎言，他相信 Megaspeed 没有把芯片转移给中国。这句话我没法核实，只能确认它出现在证词记录里。</p>
+<blockquote>
+<p>原厂的信任模型建立在一级客户的承诺上，转售环节没有约束力。</p>
+</blockquote>
+<p>同一套逻辑我在别的行业见过。厂商把合规责任写进一级经销商合同就算完事，二级市场怎么走不管。渠道一旦长过合同长度，原厂手里的合规凭证就停在第一跳。<span class="hl">英伟达能看见一级客户，看不见终端用户，这一段就是追踪断点。</span></p>
+<p>英伟达这几个月在补。新设了 C-suite 级别的安全与治理岗位，并要求所有非美国的新云客户使用它的 Fleet Intelligence 开源监控程序。这个项目 5 月发布，本周才变成强制要求。黄仁勋自己的结论是：没有哪家公司能独自阻止走私。</p>
+<h2 id="合规成本会先进报价单"><a class="markdownIt-Anchor" href="#合规成本会先进报价单"></a> 合规成本会先进报价单</h2>
+<p>出口管制针对最终用途和最终用户，采购文件大多停在中间环节。发票、合同、原厂序列号只能证明交易链的起点。规则若只约束原厂客户，没有覆盖云端实例、拆机芯片和重复转售，灰色渠道就会继续找最短的绕行路径。</p>
+<p>所以开发者采购时不能只看订单是否正规。采购凭证、原厂序列号与订单的对应关系、供应商的地区和最终用途声明、云端实例或服务器的部署位置，这四类信息要提前存下来。订单来自知名分销商只能过第一道核验。序列号对得上原厂记录，能减少二手货风险，设备是否在允许地区部署仍要另外确认。租用海外云实例要核对供应商的客户识别政策、地域政策和出口管制条款。价格明显偏低、没有序列号、不肯说明部署地点的报价，都该进人工复核。</p>
+<blockquote>
+<p>发票证明谁卖给你，序列号和部署记录才可能解释用在哪里。</p>
+</blockquote>
+<p>我更在意合同里有没有审计权和持续报告义务。交一次用途声明很方便，之后转售却没有约束。供应商如果只肯承诺「全部合法」，却拒绝提供可核验字段，这句话本身就不值得写进采购流程。</p>
+<p>这些审查会拖慢采购，也会增加管理成本。但一旦芯片来源被调查，订单、邮件和部署记录就是第一轮核验材料。提前整理的成本，远低于算力停机、项目延期和合同违约。</p>
+<p>合规成本最终会进报价，这部分对小团队最难受。我也没搞明白这笔钱最后由谁承担。云厂商有长期合同可以摊薄，模型公司只能自己扛。最终付账的人，未必是利润最高那个人。</p>
+]]></content>
+      <categories>
+        <category>观察评论</category>
+        <category>商业与金融</category>
+      </categories>
+      <tags>
+        <tag>半导体</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>为俄方做事的咖啡店跟踪暴露物理采集风险</title>
     <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E7%A4%BE%E4%BC%9A%E4%B8%8E%E8%81%8C%E4%B8%9A/775266b1.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="咖啡店里的屏幕比机房里的密码更难防"><a class="markdownIt-Anchor" href="#咖啡店里的屏幕比机房里的密码更难防"></a> 咖啡店里的屏幕，比机房里的密码更难防</h2>
@@ -43248,44 +43286,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
       <tags>
         <tag>科技</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>英伟达芯片走私案暴露AI供应链的合规真空</title>
-    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/%E5%95%86%E4%B8%9A%E4%B8%8E%E9%87%91%E8%9E%8D/f3193f0f.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="原厂能看见一级客户看不见终端"><a class="markdownIt-Anchor" href="#原厂能看见一级客户看不见终端"></a> 原厂能看见一级客户，看不见终端</h2>
-<p>黄仁勋在美国参议院银行委员会作证时说了一句被反复引用的话：英伟达把芯片卖给计算机公司，计算机公司再卖给数据中心，其中一部分还是云服务商，这条供应链「相当庞大复杂」，沿途存在泄漏点。</p>
-<p>这句是承认限制，不是辩解。芯片从原厂出去之后，英伟达无法可靠追踪它们最终去了哪里。</p>
-<blockquote>
-<p>芯片离开发票，不等于合规凭证。</p>
-</blockquote>
-<p>我最初把这则新闻理解成又一场出口管制的口水仗。看到审计与追踪那段时，我的判断变了：症结在渠道结构，不在某个孤立买家。芯片进入云平台、服务器集成商、分销商之后，原厂与终端用户之间的距离越拉越长，出口规则却只要求原厂回答直接客户是谁。</p>
-<p>要补这个缺口，得把云服务访问、服务器销售、区域部署和终端客户信息接到一起。任何一个环节只保留自己的订单编号，整条流向就还原不出来。<span class="hl">监管问的是芯片最终去了哪里，企业能回答的只有直接交易对象。</span></p>
-<h2 id="追踪断点落在二级市场"><a class="markdownIt-Anchor" href="#追踪断点落在二级市场"></a> 追踪断点落在二级市场</h2>
-<p>这些芯片被找到的路径比「泄漏」这种说法具体得多。《纽约时报》报道，英伟达的 Blackwell 芯片出现在 28 个服务器里，这些服务器与 Alice Huang 及其家人有关联，而这个系列是对华出口受限的型号。</p>
-<p>金额也公开。Megaspeed 是注册在新加坡的新云服务公司，据报道它买过 46 亿美元英伟达芯片，2025 年被列入英伟达的不卖名单。黄仁勋在 2026 年 10 月对外说过，他们「核查过 Megaspeed 的每一处部署，逐个数过」。参议员 Elizabeth Warren 在听证会上直接问：你是全世界唯一不看自家公司头版新闻的 CEO 吗。</p>
-<p>他回答那不是谎言，他相信 Megaspeed 没有把芯片转移给中国。这句话我没法核实，只能确认它出现在证词记录里。</p>
-<blockquote>
-<p>原厂的信任模型建立在一级客户的承诺上，转售环节没有约束力。</p>
-</blockquote>
-<p>同一套逻辑我在别的行业见过。厂商把合规责任写进一级经销商合同就算完事，二级市场怎么走不管。渠道一旦长过合同长度，原厂手里的合规凭证就停在第一跳。<span class="hl">英伟达能看见一级客户，看不见终端用户，这一段就是追踪断点。</span></p>
-<p>英伟达这几个月在补。新设了 C-suite 级别的安全与治理岗位，并要求所有非美国的新云客户使用它的 Fleet Intelligence 开源监控程序。这个项目 5 月发布，本周才变成强制要求。黄仁勋自己的结论是：没有哪家公司能独自阻止走私。</p>
-<h2 id="合规成本会先进报价单"><a class="markdownIt-Anchor" href="#合规成本会先进报价单"></a> 合规成本会先进报价单</h2>
-<p>出口管制针对最终用途和最终用户，采购文件大多停在中间环节。发票、合同、原厂序列号只能证明交易链的起点。规则若只约束原厂客户，没有覆盖云端实例、拆机芯片和重复转售，灰色渠道就会继续找最短的绕行路径。</p>
-<p>所以开发者采购时不能只看订单是否正规。采购凭证、原厂序列号与订单的对应关系、供应商的地区和最终用途声明、云端实例或服务器的部署位置，这四类信息要提前存下来。订单来自知名分销商只能过第一道核验。序列号对得上原厂记录，能减少二手货风险，设备是否在允许地区部署仍要另外确认。租用海外云实例要核对供应商的客户识别政策、地域政策和出口管制条款。价格明显偏低、没有序列号、不肯说明部署地点的报价，都该进人工复核。</p>
-<blockquote>
-<p>发票证明谁卖给你，序列号和部署记录才可能解释用在哪里。</p>
-</blockquote>
-<p>我更在意合同里有没有审计权和持续报告义务。交一次用途声明很方便，之后转售却没有约束。供应商如果只肯承诺「全部合法」，却拒绝提供可核验字段，这句话本身就不值得写进采购流程。</p>
-<p>这些审查会拖慢采购，也会增加管理成本。但一旦芯片来源被调查，订单、邮件和部署记录就是第一轮核验材料。提前整理的成本，远低于算力停机、项目延期和合同违约。</p>
-<p>合规成本最终会进报价，这部分对小团队最难受。我也没搞明白这笔钱最后由谁承担。云厂商有长期合同可以摊薄，模型公司只能自己扛。最终付账的人，未必是利润最高那个人。</p>
-]]></content>
-      <categories>
-        <category>观察评论</category>
-        <category>商业与金融</category>
-      </categories>
-      <tags>
-        <tag>半导体</tag>
       </tags>
   </entry>
   <entry>
@@ -43652,6 +43652,47 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
+    <title>Self-Evolving Agents 的底座是蚂蚁 Ontology</title>
+    <url>/%E6%8A%80%E6%9C%AF/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8E-Agent/f5799a9f.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="本体建模先于能力升级"><a class="markdownIt-Anchor" href="#本体建模先于能力升级"></a> 本体建模先于能力升级</h2>
+<p><span class="hl">我最初理解 Self-Evolving Agents，注意力一直在模型会不会改写自己的提示词、工具调用会不会越来越熟练。</span>这些变化发生在执行层，却依赖执行层之外更稳定的结构：系统知道什么是对象、对象之间有什么关系、哪些事允许发生。</p>
+<p>蚂蚁 Ontology 给我看的正是这层结构。工蚁侦察、蚁后繁殖、幼蚁成长，看似不同任务，背后靠的是共享的本体和明确分工。智能体也一样。没有对象定义，学习结果只能堆在上下文里。</p>
+<p>我做过低代码平台、流程引擎、组织管理和权限管理，这些工作大多围绕同一件事展开：让业务对象进入系统后，能被识别、流转和审计。模型能力再强，也无法自动补齐领域里含糊的责任边界。</p>
+<p>本体也不是静态字典。它要描述实体、关系、状态和约束，还要允许新经验写回原有结构。否则所谓进化，只是在不断生成互不兼容的局部答案。</p>
+<blockquote>
+<p>一个对象如果不能被命名、定位和授权，记忆越多，混乱就越多。</p>
+</blockquote>
+<h2 id="动态记忆需要可验证的边界"><a class="markdownIt-Anchor" href="#动态记忆需要可验证的边界"></a> 动态记忆需要可验证的边界</h2>
+<p>动态记忆常被描述成智能体的长期记忆：保存经历，持续召回，再影响下一次行动。我更关心另一端。记忆写进去以后，谁可以改？依据是什么？旧信息何时失效？</p>
+<p><span class="hl">我自己的 mem-md 是文件系统式记忆系统，不依赖向量库，已知召回命中率约为 9%。</span>这个结果并不好看，却让我看清一个事实：存储方式只是底层问题，召回失败也可能来自内容边界模糊。</p>
+<p>蚂蚁的群体记忆并不等于无限堆积。路线信息通过信息素传递，并会随环境变化衰减。智能体记忆同样需要时效、来源和置信状态。否则一次错误判断会被反复强化，系统还会把重复出现误当成可靠证据。</p>
+<p>可验证的边界可以很朴素。每条记录保留来源、时间与适用范围。召回时先过滤，再比较。冲突出现时保留版本，不急着覆盖旧判断。</p>
+<blockquote>
+<p>命中率约 9% 提醒我，召回数量增加不等于有效记忆增加。</p>
+</blockquote>
+<p>这也涉及模型自身的位置。执行模型可以提出修订，却不应直接拥有修改关键事实的权限。重要记忆经过规则校验或人工确认，才能进入共享本体。进化速度由此降低，错误扩散也会受到限制。</p>
+<h2 id="权限治理决定进化能否持续"><a class="markdownIt-Anchor" href="#权限治理决定进化能否持续"></a> 权限治理决定进化能否持续</h2>
+<p>自主进化最容易让管理者兴奋，也最容易让人忽略授权边界。智能体每多获得一种工具、每多写入一个数据域，系统暴露面都会扩大。能力增长必须与治理能力同步。</p>
+<p>我更愿意把权限拆成三类：观察权限、提议权限、处置权限。智能体可以普遍观察环境，在授权范围内提出修改；涉及身份、资金、删除、对外发布等动作，则需要独立校验。处置权限不应跟着学习过程自动扩张。</p>
+<p>这和《DigitalOcean托管智能体暴露云厂商新战场》（2026-11-17）讨论的问题有关。那篇文章关注托管服务如何承担运行、扩缩容和部署，让我看到持续运行已经成为独立产品层。本文再往底层推一步：持续运行还要有稳定对象、可控记忆和明确授权，否则托管只是替用户承担了更多不透明动作。</p>
+<p>权限也不是外部检查员。好的治理规则应进入智能体执行路径。哪些信息可读，哪些结果可写，什么条件必须停下，都应成为系统约束，而非口头提醒。</p>
+<blockquote>
+<p>智能体可以越来越会做事，但不能让“能做”自动变成“有权做”。</p>
+</blockquote>
+<h2 id="从能力竞赛转向治理底座"><a class="markdownIt-Anchor" href="#从能力竞赛转向治理底座"></a> 从能力竞赛转向治理底座</h2>
+<p>蚂蚁 Ontology 对我的启发，不是给智能体套一层生物学隐喻。它把三个工程问题放到了一起：对象如何被理解，经验如何被保留，行动如何被约束。少掉任何一项，自主进化都可能变成不可审计的能力扩张。</p>
+<p>我仍在思考一个边界：多少治理应该固化进本体，多少应允许智能体通过经验调整。若规则完全固定，系统难以适应环境；若调整权限完全开放，错误又可能进入共享状态。关键选择在于处置权限的归属。</p>
+<p>也许下一代 Self-Evolving Agents 的差异，不主要来自更大的模型，而来自更可靠的本体更新、更诚实的记忆边界，以及更细的权限治理。到那时，“自主”仍然需要回答一个问题：智能体究竟能替谁作出哪种不可撤销的决定？</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>大模型与 Agent</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>M890优化释放的不是算力而是Agent交付能力</title>
     <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/9c23fbe5.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="m890优化释放的不是算力而是agent交付能力"><a class="markdownIt-Anchor" href="#m890优化释放的不是算力而是agent交付能力"></a> M890优化释放的不是算力而是Agent交付能力</h2>
@@ -43692,47 +43733,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       <categories>
         <category>观察评论</category>
         <category>AI 与科技</category>
-      </categories>
-      <tags>
-        <tag>AI</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Self-Evolving Agents 的底座是蚂蚁 Ontology</title>
-    <url>/%E6%8A%80%E6%9C%AF/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8E-Agent/f5799a9f.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="本体建模先于能力升级"><a class="markdownIt-Anchor" href="#本体建模先于能力升级"></a> 本体建模先于能力升级</h2>
-<p><span class="hl">我最初理解 Self-Evolving Agents，注意力一直在模型会不会改写自己的提示词、工具调用会不会越来越熟练。</span>这些变化发生在执行层，却依赖执行层之外更稳定的结构：系统知道什么是对象、对象之间有什么关系、哪些事允许发生。</p>
-<p>蚂蚁 Ontology 给我看的正是这层结构。工蚁侦察、蚁后繁殖、幼蚁成长，看似不同任务，背后靠的是共享的本体和明确分工。智能体也一样。没有对象定义，学习结果只能堆在上下文里。</p>
-<p>我做过低代码平台、流程引擎、组织管理和权限管理，这些工作大多围绕同一件事展开：让业务对象进入系统后，能被识别、流转和审计。模型能力再强，也无法自动补齐领域里含糊的责任边界。</p>
-<p>本体也不是静态字典。它要描述实体、关系、状态和约束，还要允许新经验写回原有结构。否则所谓进化，只是在不断生成互不兼容的局部答案。</p>
-<blockquote>
-<p>一个对象如果不能被命名、定位和授权，记忆越多，混乱就越多。</p>
-</blockquote>
-<h2 id="动态记忆需要可验证的边界"><a class="markdownIt-Anchor" href="#动态记忆需要可验证的边界"></a> 动态记忆需要可验证的边界</h2>
-<p>动态记忆常被描述成智能体的长期记忆：保存经历，持续召回，再影响下一次行动。我更关心另一端。记忆写进去以后，谁可以改？依据是什么？旧信息何时失效？</p>
-<p><span class="hl">我自己的 mem-md 是文件系统式记忆系统，不依赖向量库，已知召回命中率约为 9%。</span>这个结果并不好看，却让我看清一个事实：存储方式只是底层问题，召回失败也可能来自内容边界模糊。</p>
-<p>蚂蚁的群体记忆并不等于无限堆积。路线信息通过信息素传递，并会随环境变化衰减。智能体记忆同样需要时效、来源和置信状态。否则一次错误判断会被反复强化，系统还会把重复出现误当成可靠证据。</p>
-<p>可验证的边界可以很朴素。每条记录保留来源、时间与适用范围。召回时先过滤，再比较。冲突出现时保留版本，不急着覆盖旧判断。</p>
-<blockquote>
-<p>命中率约 9% 提醒我，召回数量增加不等于有效记忆增加。</p>
-</blockquote>
-<p>这也涉及模型自身的位置。执行模型可以提出修订，却不应直接拥有修改关键事实的权限。重要记忆经过规则校验或人工确认，才能进入共享本体。进化速度由此降低，错误扩散也会受到限制。</p>
-<h2 id="权限治理决定进化能否持续"><a class="markdownIt-Anchor" href="#权限治理决定进化能否持续"></a> 权限治理决定进化能否持续</h2>
-<p>自主进化最容易让管理者兴奋，也最容易让人忽略授权边界。智能体每多获得一种工具、每多写入一个数据域，系统暴露面都会扩大。能力增长必须与治理能力同步。</p>
-<p>我更愿意把权限拆成三类：观察权限、提议权限、处置权限。智能体可以普遍观察环境，在授权范围内提出修改；涉及身份、资金、删除、对外发布等动作，则需要独立校验。处置权限不应跟着学习过程自动扩张。</p>
-<p>这和《DigitalOcean托管智能体暴露云厂商新战场》（2026-11-17）讨论的问题有关。那篇文章关注托管服务如何承担运行、扩缩容和部署，让我看到持续运行已经成为独立产品层。本文再往底层推一步：持续运行还要有稳定对象、可控记忆和明确授权，否则托管只是替用户承担了更多不透明动作。</p>
-<p>权限也不是外部检查员。好的治理规则应进入智能体执行路径。哪些信息可读，哪些结果可写，什么条件必须停下，都应成为系统约束，而非口头提醒。</p>
-<blockquote>
-<p>智能体可以越来越会做事，但不能让“能做”自动变成“有权做”。</p>
-</blockquote>
-<h2 id="从能力竞赛转向治理底座"><a class="markdownIt-Anchor" href="#从能力竞赛转向治理底座"></a> 从能力竞赛转向治理底座</h2>
-<p>蚂蚁 Ontology 对我的启发，不是给智能体套一层生物学隐喻。它把三个工程问题放到了一起：对象如何被理解，经验如何被保留，行动如何被约束。少掉任何一项，自主进化都可能变成不可审计的能力扩张。</p>
-<p>我仍在思考一个边界：多少治理应该固化进本体，多少应允许智能体通过经验调整。若规则完全固定，系统难以适应环境；若调整权限完全开放，错误又可能进入共享状态。关键选择在于处置权限的归属。</p>
-<p>也许下一代 Self-Evolving Agents 的差异，不主要来自更大的模型，而来自更可靠的本体更新、更诚实的记忆边界，以及更细的权限治理。到那时，“自主”仍然需要回答一个问题：智能体究竟能替谁作出哪种不可撤销的决定？</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>大模型与 Agent</category>
       </categories>
       <tags>
         <tag>AI</tag>
@@ -49616,6 +49616,106 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
       <tags>
         <tag>技术</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>模型升级正在加速淘汰依赖低能力差价的创业公司</title>
+    <url>/AI/7cd7cf3f.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="模型升级会先淘汰依赖低能力差价的创业公司"><a class="markdownIt-Anchor" href="#模型升级会先淘汰依赖低能力差价的创业公司"></a> 模型升级会先淘汰依赖低能力差价的创业公司</h2>
+<p>我最初把模型升级理解成工具变强。写 AI 创业方向时，我也盯着信息差：模型暂时不会做，或者做得不够好，独立开发者就能钻空子。</p>
+<p>这个判断现在需要修正。模型每轮升级，都在压缩“临时做不到”的范围。能力差一旦收窄，靠低能力差收钱的创业公司会先失去价格空间。护城河随之迁移，数据和工作流开始比提示词技巧更重要。</p>
+<blockquote>
+<p>2025 年 3 月 10 日，OpenAI 从“拯救人类”的理想主义故事走到商业巨头阶段。这个变化发生在模型能力之外，也提醒创业者：平台强大后，套利空间会持续缩小。</p>
+</blockquote>
+<p>我更在意的，是独立开发者还能控制什么。模型公司掌握通用能力、算力和分发渠道。应用层创业公司若只提供一层薄薄的能力差，很难长期守住。</p>
+<p>这也解释了我为什么一直没有把 Hermes Atlas 直接包装成产品。我还在做信息差套利，卡住的地方却很具体：解决什么问题、谁付钱、怎么收钱。模型进步后，单纯“替人节省时间”的价值更难单独收费。</p>
+<h2 id="应用仍值得做壁垒必须提前放进数据里"><a class="markdownIt-Anchor" href="#应用仍值得做壁垒必须提前放进数据里"></a> 应用仍值得做，壁垒必须提前放进数据里</h2>
+<p>独立开发者押应用，未必是错命题。问题出在应用究竟替谁完成什么工作。</p>
+<p>有价值的应用通常深入具体流程，接入内部资料，形成持续反馈，再替用户完成一项明确任务。模型负责通用推理，应用负责场景约束。模型升级后，场景里的数据、权限和流程连接仍然有用。</p>
+<p>Anthropic 对 Claude Opus 的定位，一直强调安全、准确、可控和可解释。中国 AI 公司原点星辉发布 StartLux-Prism v1.1 时，也把重点放在决策模型专用推理引擎。专用能力仍有机会，机会却越来越难靠“模型还不够聪明”获得。</p>
+<blockquote>
+<p>模型公司把能力做成通用基础设施，创业公司再用提示词重新包装一遍，这层价值很容易下降。</p>
+</blockquote>
+<p>应用层也有新的竞争风险。模型厂商可以直接加入工作流、记忆和工具调用能力。你的界面、模板与快捷操作，可能被吸收进平台原有产品。</p>
+<p>所以，应用必须拥有模型之外的资产。它需要持续积累的数据，或进入客户已有流程，或者掌握分发渠道。单纯提高回答质量，不足以构成长期壁垒。</p>
+<p>我的 mem-md 召回命中率约 9%，这个已知痛点恰好说明一点。文件组织和召回做得不理想时，增加一个模型入口，只会更快地产生低质量答案。模型能力无法替代知识组织质量，数据也不能靠标签自动变成资产。</p>
+<p><span class="hl">应用可以借模型能力成长，数据却要在用户使用过程中长出来。</span></p>
+<p>押应用的前提，是应用会留下别人难以复制的数据。这个数据不必神秘。它可以是一批经过整理、标注、纠错并持续更新的专业记录，也可以是客户反复使用后形成的工作路径。</p>
+<h2 id="真正值得押注的是持续产生的数据权"><a class="markdownIt-Anchor" href="#真正值得押注的是持续产生的数据权"></a> 真正值得押注的是持续产生的数据权</h2>
+<p>我以前更看重“把已有能力重新组合”。这类产品上线快，演示也好看。模型升级后，组合的难度不断下降。</p>
+<p>现在我会先问三个问题：产品使用一次后，留下什么数据？下次使用是否更准确？模型替换后，这些数据能否继续工作？如果三个答案都模糊，创业公司很可能只是替模型厂商保存了一层临时界面。</p>
+<p>数据权也不等于囤积数据。用户授权、合法来源和持续更新，决定数据能否形成资产。把客户资料锁在系统里，却没有可迁移的价值，既不构成护城河，也可能变成责任。</p>
+<p>《AI代理订票遇阻》记录了一个具体问题：智能体可以规划行程，航空公司却不接受它直接付款。模型能力已经进入交易环节，权限边界仍掌握在业务方手里。</p>
+<blockquote>
+<p>航空公司限制 AI 代理订票，说明通用能力之外，真实交易还需要身份、接口和责任安排。</p>
+</blockquote>
+<p>这件事对独立开发者的启发很直接。与其押注某个能力暂时领先，不如进入模型难以独立完成的环节。谁承担后果，谁掌握权限，谁提供持续更新的数据，价值就可能留在那里。</p>
+<p><span class="hl">模型能力可以替换，数据来源、工作流位置和责任关系更难替换。</span></p>
+<p>至于最终该押应用还是数据，我还没有一个固定答案。我的方向仍是 Hermes Atlas，但产品形态可能需要调整。重点不该是“知识库做得更方便”，而应是一个具体群体持续使用后，是否会留下模型无法直接获得的数据。</p>
+<p>模型升级还会继续。靠低能力差活下来的创业公司会被迫重找价值。先找一个模型短期内替代不了的工作流程，再让数据随使用积累，可能比追逐模型能力更稳。</p>
+<p>独立开发者最终要回答的，仍是三个老问题：解决什么问题，谁付钱，怎么收钱。模型越强，这三个问题越不能靠能力差来回避。</p>
+]]></content>
+      <categories>
+        <category>AI</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>AI重塑安全的终局是权限而非模型</title>
+    <url>/AI/25725e45.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="模型能力之外安全边界由权限决定"><a class="markdownIt-Anchor" href="#模型能力之外安全边界由权限决定"></a> 模型能力之外，安全边界由权限决定</h2>
+<p>AI 安全正在变成基础设施问题。</p>
+<p>2026 年的安全新闻里，AI 同时扮演了攻击者、防御者和被攻击对象。它被用于发现过去难以触及的漏洞，也能以更快速度发动攻击。营销声量又跑在真实防护前面。</p>
+<p>我最初关注模型本身。模型会不会被越狱、提示注入是否有效、工具调用是否可靠，都直接影响 Agent 的安全性。</p>
+<p>后来的关注点发生了变化。模型再强，也只是执行动作的一层。真正决定动作边界的是身份、授权和审计。</p>
+<p>Meta 的 Muse 提供了一个清楚的反例。这个获得高度权限的 Agent 宣称从隐私和安全出发重新设计，研究人员 Patrick Wardle 随后发现了一个零日漏洞。它可以让已安装应用和终端命令完全控制 Agent。</p>
+<p>问题出在模型是否足够聪明吗？漏洞确实利用了模型或系统实现上的缺陷。但后果之所以严重，还因为 Agent 拥有应用安装和终端命令权限。模型少犯一个错，风险可能降低一层。权限少放错一次，后果可能完全不同。</p>
+<p>安全边界最终落在<span class="hl">谁可以做什么，以及系统能否证明它做过什么</span>。</p>
+<h2 id="agent-权限必须从身份开始"><a class="markdownIt-Anchor" href="#agent-权限必须从身份开始"></a> Agent 权限必须从身份开始</h2>
+<p>传统应用通常围绕账号与角色运行。Agent 改变了动作发起者。用户说一句自然语言，模型便可能检索文件、调用接口、修改代码，甚至执行命令。</p>
+<p>这会打破原有权限模型。</p>
+<p>过去可以按用户和岗位分配权限。Agent 加入后，还要区分模型、工具、工作流与具体数据。某个用户授权 Agent 读取文档，不代表它可以替用户向外部系统提交数据。一个工具获得访问令牌，也不代表它可以执行该令牌权限内的全部动作。</p>
+<p>我此前在《多模型路由只是入口，办公Agent胜负取决于意图理解》中写过，多模型接入解决不了意图理解。更往后一层，意图被识别后，系统仍要判断这次任务可以调用哪些工具，以及每一步能触及哪些资源。</p>
+<p>身份是权限的起点。系统至少需要回答三个问题：当前请求代表谁，Agent 获得了哪些临时授权，执行结束或中途失败后如何回收授权。</p>
+<p>临时授权尤其重要。一次性读取和长期开放访问，风险结构完全不同。把“只读”改写为“可读、可改、可发送”，也应该触发重新授权。</p>
+<br>
+<blockquote>
+<p>一个模型判断失误可能产生错误输出。<br />
+一个继承过高权限的 Agent 判断失误，可以直接产生系统级操作。</p>
+</blockquote>
+<br>
+<p>缺少这层拆分，模型越强，错误动作的传播范围越大。自然语言可以提高操作效率，也可以降低发起高风险操作的门槛。</p>
+<p>权限需要变成可计算、可限制、可回收的对象。模型负责理解任务，授权系统负责约束任务。</p>
+<h2 id="审计机制决定责任能否追溯"><a class="markdownIt-Anchor" href="#审计机制决定责任能否追溯"></a> 审计机制决定责任能否追溯</h2>
+<p>权限设计解决行动前能否发生，审计机制解决行动后能否解释。</p>
+<p>企业采用 Agent 后，常见做法是记录聊天日志。日志能保留用户说了什么，却没有完整呈现系统实际做了什么。模型可能改写请求，工具可能生成参数，审批系统可能改变动作范围。</p>
+<p>完整审计至少要串联几类信息：发起者身份、模型及版本、使用的工具、实际执行参数、授权来源、审批记录与返回结果。只保存最终回复，无法解释真实执行路径。</p>
+<p>我以前做权限管理、流程引擎和组织管理项目时，熟悉的做法是把角色、资源和流程拆开。Agent 也该沿用这条路径。模型输出属于建议，工具执行属于动作，审计记录属于证据。三者必须能够对应起来。</p>
+<p>这也能改变责任划分。若审计记录只显示“用户要求 Agent 删除文件”，团队很难判断是提示注入、模型误解、权限继承错误，还是工具缺少确认。涉及客户数据和代码修改时，这个区别会直接影响处理方式。</p>
+<br>
+<blockquote>
+<p>提示注入是一种攻击。<br />
+过宽授权放大了攻击。<br />
+缺少审计让两者无法区分。</p>
+</blockquote>
+<br>
+<p>我的判断很直接：<span class="hl">没有身份边界的授权是裸奔，没有执行记录的审计是失忆</span>。模型安全仍然重要，但它无法替代基础设施中的约束与证据。</p>
+<h2 id="把-agent-当成新的执行主体"><a class="markdownIt-Anchor" href="#把-agent-当成新的执行主体"></a> 把 Agent 当成新的执行主体</h2>
+<p>AI 安全常被描述成模型攻防。输入经过过滤，输出接受检测，危险请求交给人工审核。这套方法适合处理内容风险。</p>
+<p>Agent 面对的风险还涉及动作真实性。文本看起来无害，不代表工具调用无害。调用参数被篡改，也不一定产生明显异常的回复。</p>
+<p>安全设计因此需要下沉到基础设施。每个工具定义输入参数和资源范围，每次调用绑定临时身份，每次高风险动作要求独立授权，每次执行都留下可关联的记录。</p>
+<p>这样一来，模型可以被替换，工具可以升级，审计平台也可以更换。安全边界仍然成立。</p>
+<p>这也是我从模型能力转向权限机制的原因。模型决定 Agent 能不能理解请求，权限系统决定这个请求有没有资格被执行。审计则让组织能够在事后回答责任问题。</p>
+<p>AI 重塑安全之后，核心问题会越来越集中在三个词：身份、授权、审计。它们决定 AI 是受控的执行者，还是拥有系统级影响能力却无法追责的操作入口。</p>
+<p>我还在思考一个更难的问题：当 Agent 开始代表用户作出连续决策时，一次授权应该覆盖多长的操作链。这个边界可能不会只由技术规则回答，还会进入组织制度，甚至进入人与自动化系统之间的责任划分。</p>
+]]></content>
+      <categories>
+        <category>AI</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
       </tags>
   </entry>
 </search>
