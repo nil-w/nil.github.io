@@ -722,12 +722,12 @@
     <title>路</title>
     <url>/%E5%88%9B%E4%BD%9C/%E9%9A%8F%E7%AC%94%E4%B8%8E%E8%AF%97/3042827788.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script>
-        <div id="aplayer-vWJPNdLM" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
+        <div id="aplayer-sijIrWBe" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;">
             <pre class="aplayer-lrc-content"></pre>
         </div>
         <script>
           var ap = new APlayer({
-            element: document.getElementById("aplayer-vWJPNdLM"),
+            element: document.getElementById("aplayer-sijIrWBe"),
             narrow: false,
             autoplay: true,
             showlrc: false,
@@ -2648,6 +2648,62 @@ ExcelUtil --> RecordHandler</pre>
       </tags>
   </entry>
   <entry>
+    <title>mysql count函数正确使用姿势</title>
+    <url>/%E6%8A%80%E6%9C%AF/%E5%B7%A5%E7%A8%8B%E4%B8%8E%E8%BF%90%E7%BB%B4/9f600c63.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>  <code>count()</code> 是<code>mysql</code>聚合函数，返回指定匹配条件的行数。开发中常用来统计表中数据，全部数据，不为null数据，或者去重数据。</p>
+<span id="more"></span>
+<figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="comment">-- 统计表中数据包括null</span></span><br><span class="line"><span class="keyword">select</span> <span class="built_in">count</span>(<span class="number">1</span>) <span class="keyword">from</span> zs_access_log;</span><br><span class="line"></span><br><span class="line"><span class="comment">-- 统计表中数据包括null</span></span><br><span class="line"><span class="keyword">select</span> <span class="built_in">count</span>(<span class="operator">*</span>) <span class="keyword">from</span> zs_access_log;</span><br><span class="line"></span><br><span class="line"><span class="comment">-- 统计表中指定列不为null的数据</span></span><br><span class="line"><span class="keyword">select</span> <span class="built_in">count</span>(id) <span class="keyword">from</span> zs_access_log;</span><br><span class="line"></span><br><span class="line"><span class="comment">-- 统计表中指定列去重不为null的数据</span></span><br><span class="line"><span class="keyword">select</span> <span class="built_in">count</span>(<span class="keyword">distinct</span> id) <span class="keyword">from</span> zs_access_log;</span><br></pre></td></tr></table></figure>
+<h2 id="1-背景"><a class="markdownIt-Anchor" href="#1-背景"></a> 1. 背景</h2>
+<p>  生产环境使用 <code>mysql: 8.0.18 Innodb</code>，  <code>mybatis</code>分页查询由两次查询完成，第一次获取总的记录行数，再次获取具体分页数据。<br />
+  以下查询可以看到<code>count</code>是存在性能问题的，接口的响应<code>&gt; 800ms</code>  <code>&lt; 4s</code>，但是该如何优化呢？</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(*) from zs_access_log;</span><br><span class="line">+----------+</span><br><span class="line">| count(*) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.53 sec)</span><br><span class="line"></span><br><span class="line">mysql&gt; <span class="keyword">select</span> * from zs_access_log  <span class="built_in">limit</span> 0,10;</span><br><span class="line">10 rows <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h2 id="2-count性能对比"><a class="markdownIt-Anchor" href="#2-count性能对比"></a> 2. count性能对比</h2>
+<p>​		对比 <code>count</code> 几种使用姿势，在<code>InnoDB</code>和<code>MyISAM</code>引擎的性能对比。</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; show engines;</span><br><span class="line">+--------------------+---------+----------------------------------------------------------------+--------------+------+------------+</span><br><span class="line">| Engine             | Support | Comment                                                        | Transactions | XA   | Savepoints |</span><br><span class="line">+--------------------+---------+----------------------------------------------------------------+--------------+------+------------+</span><br><span class="line">| FEDERATED          | NO      | Federated MySQL storage engine                                 | NULL         | NULL | NULL       |</span><br><span class="line">| MEMORY             | YES     | Hash based, stored <span class="keyword">in</span> memory, useful <span class="keyword">for</span> temporary tables      | NO           | NO   | NO         |</span><br><span class="line">| InnoDB             | DEFAULT | Supports transactions, row-level locking, and foreign keys     | YES          | YES  | YES        |</span><br><span class="line">| PERFORMANCE_SCHEMA | YES     | Performance Schema                                             | NO           | NO   | NO         |</span><br><span class="line">| MyISAM             | YES     | MyISAM storage engine                                          | NO           | NO   | NO         |</span><br><span class="line">| MRG_MYISAM         | YES     | Collection of identical MyISAM tables                          | NO           | NO   | NO         |</span><br><span class="line">| BLACKHOLE          | YES     | /dev/null storage engine (anything you write to it disappears) | NO           | NO   | NO         |</span><br><span class="line">| CSV                | YES     | CSV storage engine                                             | NO           | NO   | NO         |</span><br><span class="line">| ARCHIVE            | YES     | Archive storage engine                                         | NO           | NO   | NO         |</span><br><span class="line">+--------------------+---------+----------------------------------------------------------------+--------------+------+------------+</span><br><span class="line">9 rows <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
+<p>​		数据表 <code>zs_access_log</code> 和 <code>zs_access_log_myisam</code></p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> TABLE_NAME , ENGINE from information_schema.tables <span class="built_in">where</span> TABLE_SCHEMA = <span class="string">&#x27;unified-form&#x27;</span> and TABLE_NAME like <span class="string">&#x27;%zs_access%&#x27;</span>;</span><br><span class="line">+----------------------+--------+</span><br><span class="line">| TABLE_NAME           | ENGINE |</span><br><span class="line">+----------------------+--------+</span><br><span class="line">| zs_access_log        | InnoDB |</span><br><span class="line">| zs_access_log_myisam | MyISAM |</span><br><span class="line">+----------------------+--------+</span><br><span class="line">2 rows <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
+<h2 id="21-innodb"><a class="markdownIt-Anchor" href="#21-innodb"></a> 2.1 InnoDB</h2>
+<h3 id="211-count1"><a class="markdownIt-Anchor" href="#211-count1"></a> 2.1.1 count(1)</h3>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(1) from zs_access_log;</span><br><span class="line">+----------+</span><br><span class="line">| count(1) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.53 sec)</span><br></pre></td></tr></table></figure>
+<h3 id="212-count"><a class="markdownIt-Anchor" href="#212-count"></a> 2.1.2 count(*)</h3>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(*) from zs_access_log;</span><br><span class="line">+----------+</span><br><span class="line">| count(*) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.52 sec)</span><br></pre></td></tr></table></figure>
+<h3 id="213-countcolumn"><a class="markdownIt-Anchor" href="#213-countcolumn"></a> 2.1.3 count(column)</h3>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(<span class="built_in">id</span>) from zs_access_log;</span><br><span class="line">+-----------+</span><br><span class="line">| count(<span class="built_in">id</span>) |</span><br><span class="line">+-----------+</span><br><span class="line">|     37485 |</span><br><span class="line">+-----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.50 sec)</span><br></pre></td></tr></table></figure>
+<p>​		数据表明以上几种方式查询效率相差无几，为什么会出现这样的问题呢？</p>
+<h2 id="22-myisam"><a class="markdownIt-Anchor" href="#22-myisam"></a> 2.2 MyISAM</h2>
+<h3 id="211-count1-2"><a class="markdownIt-Anchor" href="#211-count1-2"></a> 2.1.1 count(1)</h3>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(1) from zs_access_log_myisam;</span><br><span class="line">+----------+</span><br><span class="line">| count(1) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
+<h3 id="212-count-2"><a class="markdownIt-Anchor" href="#212-count-2"></a> 2.1.2 count(*)</h3>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(*) from zs_access_log_myisam;</span><br><span class="line">+----------+</span><br><span class="line">| count(*) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
+<h3 id="213-countcolumn-2"><a class="markdownIt-Anchor" href="#213-countcolumn-2"></a> 2.1.3 count(column)</h3>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(<span class="built_in">id</span>) from zs_access_log_myisam;</span><br><span class="line">+-----------+</span><br><span class="line">| count(<span class="built_in">id</span>) |</span><br><span class="line">+-----------+</span><br><span class="line">|     37485 |</span><br><span class="line">+-----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
+<p>​		数据表明以上几种方式在<code>InnoDB</code>和<code>MyISAM</code>引擎中，查询效率差别很大。</p>
+<p>​		<code>MyISAM</code>把总行数存在磁盘(<code>information_schema.partitions</code>)中，<code>count(*)</code>和<code>count(1)</code>的性能会好很多。</p>
+<p>​		<code>InnoDB</code>获取所有数据，并逐行计算总行数，<code>count(*)</code>和<code>count(1)</code>的性能会差很多。`</p>
+<p><a href="https://dev.mysql.com/doc/refman/8.0/en/aggregate-functions.html#function_count">mysql文档原文</a></p>
+<h2 id="3-性能优化"><a class="markdownIt-Anchor" href="#3-性能优化"></a> 3. 性能优化</h2>
+<p>​		在实际开发过程中，业务系统的数据表均使用<code>InnoDB</code>支持事务。</p>
+<p>​		该如何优化<code>InnoDB</code>中<code>count</code>的性能？</p>
+<ul class="lvl-0">
+<li class="lvl-2">
+<p>使用<code>redis</code>记录数据行数</p>
+</li>
+<li class="lvl-2">
+<p>使用除了<code>主键</code>以外索引列</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(<span class="built_in">id</span>) from zs_access_log;</span><br><span class="line">+-----------+</span><br><span class="line">| count(<span class="built_in">id</span>) |</span><br><span class="line">+-----------+</span><br><span class="line">|     37485 |</span><br><span class="line">+-----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.54 sec)</span><br><span class="line"></span><br><span class="line">mysql&gt; <span class="keyword">select</span> count(action) from zs_access_log;</span><br><span class="line">+---------------+</span><br><span class="line">| count(action) |</span><br><span class="line">+---------------+</span><br><span class="line">|         37485 |</span><br><span class="line">+---------------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.01 sec)</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>工程与运维</category>
+      </categories>
+      <tags>
+        <tag>mysql</tag>
+        <tag>mybatis</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>芝麻叶糊涂面</title>
     <url>/%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/1d180e51.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>芝麻叶面条是河南的家常面食，喜不喜欢面食，吃上一次就会想第二次。</p>
@@ -2734,62 +2790,6 @@ ExcelUtil --> RecordHandler</pre>
       </categories>
       <tags>
         <tag>美食</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>mysql count函数正确使用姿势</title>
-    <url>/%E6%8A%80%E6%9C%AF/%E5%B7%A5%E7%A8%8B%E4%B8%8E%E8%BF%90%E7%BB%B4/9f600c63.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>  <code>count()</code> 是<code>mysql</code>聚合函数，返回指定匹配条件的行数。开发中常用来统计表中数据，全部数据，不为null数据，或者去重数据。</p>
-<span id="more"></span>
-<figure class="highlight sql"><table><tr><td class="code"><pre><span class="line"><span class="comment">-- 统计表中数据包括null</span></span><br><span class="line"><span class="keyword">select</span> <span class="built_in">count</span>(<span class="number">1</span>) <span class="keyword">from</span> zs_access_log;</span><br><span class="line"></span><br><span class="line"><span class="comment">-- 统计表中数据包括null</span></span><br><span class="line"><span class="keyword">select</span> <span class="built_in">count</span>(<span class="operator">*</span>) <span class="keyword">from</span> zs_access_log;</span><br><span class="line"></span><br><span class="line"><span class="comment">-- 统计表中指定列不为null的数据</span></span><br><span class="line"><span class="keyword">select</span> <span class="built_in">count</span>(id) <span class="keyword">from</span> zs_access_log;</span><br><span class="line"></span><br><span class="line"><span class="comment">-- 统计表中指定列去重不为null的数据</span></span><br><span class="line"><span class="keyword">select</span> <span class="built_in">count</span>(<span class="keyword">distinct</span> id) <span class="keyword">from</span> zs_access_log;</span><br></pre></td></tr></table></figure>
-<h2 id="1-背景"><a class="markdownIt-Anchor" href="#1-背景"></a> 1. 背景</h2>
-<p>  生产环境使用 <code>mysql: 8.0.18 Innodb</code>，  <code>mybatis</code>分页查询由两次查询完成，第一次获取总的记录行数，再次获取具体分页数据。<br />
-  以下查询可以看到<code>count</code>是存在性能问题的，接口的响应<code>&gt; 800ms</code>  <code>&lt; 4s</code>，但是该如何优化呢？</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(*) from zs_access_log;</span><br><span class="line">+----------+</span><br><span class="line">| count(*) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.53 sec)</span><br><span class="line"></span><br><span class="line">mysql&gt; <span class="keyword">select</span> * from zs_access_log  <span class="built_in">limit</span> 0,10;</span><br><span class="line">10 rows <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<h2 id="2-count性能对比"><a class="markdownIt-Anchor" href="#2-count性能对比"></a> 2. count性能对比</h2>
-<p>​		对比 <code>count</code> 几种使用姿势，在<code>InnoDB</code>和<code>MyISAM</code>引擎的性能对比。</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; show engines;</span><br><span class="line">+--------------------+---------+----------------------------------------------------------------+--------------+------+------------+</span><br><span class="line">| Engine             | Support | Comment                                                        | Transactions | XA   | Savepoints |</span><br><span class="line">+--------------------+---------+----------------------------------------------------------------+--------------+------+------------+</span><br><span class="line">| FEDERATED          | NO      | Federated MySQL storage engine                                 | NULL         | NULL | NULL       |</span><br><span class="line">| MEMORY             | YES     | Hash based, stored <span class="keyword">in</span> memory, useful <span class="keyword">for</span> temporary tables      | NO           | NO   | NO         |</span><br><span class="line">| InnoDB             | DEFAULT | Supports transactions, row-level locking, and foreign keys     | YES          | YES  | YES        |</span><br><span class="line">| PERFORMANCE_SCHEMA | YES     | Performance Schema                                             | NO           | NO   | NO         |</span><br><span class="line">| MyISAM             | YES     | MyISAM storage engine                                          | NO           | NO   | NO         |</span><br><span class="line">| MRG_MYISAM         | YES     | Collection of identical MyISAM tables                          | NO           | NO   | NO         |</span><br><span class="line">| BLACKHOLE          | YES     | /dev/null storage engine (anything you write to it disappears) | NO           | NO   | NO         |</span><br><span class="line">| CSV                | YES     | CSV storage engine                                             | NO           | NO   | NO         |</span><br><span class="line">| ARCHIVE            | YES     | Archive storage engine                                         | NO           | NO   | NO         |</span><br><span class="line">+--------------------+---------+----------------------------------------------------------------+--------------+------+------------+</span><br><span class="line">9 rows <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
-<p>​		数据表 <code>zs_access_log</code> 和 <code>zs_access_log_myisam</code></p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> TABLE_NAME , ENGINE from information_schema.tables <span class="built_in">where</span> TABLE_SCHEMA = <span class="string">&#x27;unified-form&#x27;</span> and TABLE_NAME like <span class="string">&#x27;%zs_access%&#x27;</span>;</span><br><span class="line">+----------------------+--------+</span><br><span class="line">| TABLE_NAME           | ENGINE |</span><br><span class="line">+----------------------+--------+</span><br><span class="line">| zs_access_log        | InnoDB |</span><br><span class="line">| zs_access_log_myisam | MyISAM |</span><br><span class="line">+----------------------+--------+</span><br><span class="line">2 rows <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
-<h2 id="21-innodb"><a class="markdownIt-Anchor" href="#21-innodb"></a> 2.1 InnoDB</h2>
-<h3 id="211-count1"><a class="markdownIt-Anchor" href="#211-count1"></a> 2.1.1 count(1)</h3>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(1) from zs_access_log;</span><br><span class="line">+----------+</span><br><span class="line">| count(1) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.53 sec)</span><br></pre></td></tr></table></figure>
-<h3 id="212-count"><a class="markdownIt-Anchor" href="#212-count"></a> 2.1.2 count(*)</h3>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(*) from zs_access_log;</span><br><span class="line">+----------+</span><br><span class="line">| count(*) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.52 sec)</span><br></pre></td></tr></table></figure>
-<h3 id="213-countcolumn"><a class="markdownIt-Anchor" href="#213-countcolumn"></a> 2.1.3 count(column)</h3>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(<span class="built_in">id</span>) from zs_access_log;</span><br><span class="line">+-----------+</span><br><span class="line">| count(<span class="built_in">id</span>) |</span><br><span class="line">+-----------+</span><br><span class="line">|     37485 |</span><br><span class="line">+-----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.50 sec)</span><br></pre></td></tr></table></figure>
-<p>​		数据表明以上几种方式查询效率相差无几，为什么会出现这样的问题呢？</p>
-<h2 id="22-myisam"><a class="markdownIt-Anchor" href="#22-myisam"></a> 2.2 MyISAM</h2>
-<h3 id="211-count1-2"><a class="markdownIt-Anchor" href="#211-count1-2"></a> 2.1.1 count(1)</h3>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(1) from zs_access_log_myisam;</span><br><span class="line">+----------+</span><br><span class="line">| count(1) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
-<h3 id="212-count-2"><a class="markdownIt-Anchor" href="#212-count-2"></a> 2.1.2 count(*)</h3>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(*) from zs_access_log_myisam;</span><br><span class="line">+----------+</span><br><span class="line">| count(*) |</span><br><span class="line">+----------+</span><br><span class="line">|    37485 |</span><br><span class="line">+----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
-<h3 id="213-countcolumn-2"><a class="markdownIt-Anchor" href="#213-countcolumn-2"></a> 2.1.3 count(column)</h3>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(<span class="built_in">id</span>) from zs_access_log_myisam;</span><br><span class="line">+-----------+</span><br><span class="line">| count(<span class="built_in">id</span>) |</span><br><span class="line">+-----------+</span><br><span class="line">|     37485 |</span><br><span class="line">+-----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.00 sec)</span><br></pre></td></tr></table></figure>
-<p>​		数据表明以上几种方式在<code>InnoDB</code>和<code>MyISAM</code>引擎中，查询效率差别很大。</p>
-<p>​		<code>MyISAM</code>把总行数存在磁盘(<code>information_schema.partitions</code>)中，<code>count(*)</code>和<code>count(1)</code>的性能会好很多。</p>
-<p>​		<code>InnoDB</code>获取所有数据，并逐行计算总行数，<code>count(*)</code>和<code>count(1)</code>的性能会差很多。`</p>
-<p><a href="https://dev.mysql.com/doc/refman/8.0/en/aggregate-functions.html#function_count">mysql文档原文</a></p>
-<h2 id="3-性能优化"><a class="markdownIt-Anchor" href="#3-性能优化"></a> 3. 性能优化</h2>
-<p>​		在实际开发过程中，业务系统的数据表均使用<code>InnoDB</code>支持事务。</p>
-<p>​		该如何优化<code>InnoDB</code>中<code>count</code>的性能？</p>
-<ul class="lvl-0">
-<li class="lvl-2">
-<p>使用<code>redis</code>记录数据行数</p>
-</li>
-<li class="lvl-2">
-<p>使用除了<code>主键</code>以外索引列</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mysql&gt; <span class="keyword">select</span> count(<span class="built_in">id</span>) from zs_access_log;</span><br><span class="line">+-----------+</span><br><span class="line">| count(<span class="built_in">id</span>) |</span><br><span class="line">+-----------+</span><br><span class="line">|     37485 |</span><br><span class="line">+-----------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.54 sec)</span><br><span class="line"></span><br><span class="line">mysql&gt; <span class="keyword">select</span> count(action) from zs_access_log;</span><br><span class="line">+---------------+</span><br><span class="line">| count(action) |</span><br><span class="line">+---------------+</span><br><span class="line">|         37485 |</span><br><span class="line">+---------------+</span><br><span class="line">1 row <span class="keyword">in</span> <span class="built_in">set</span> (0.01 sec)</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>工程与运维</category>
-      </categories>
-      <tags>
-        <tag>mysql</tag>
-        <tag>mybatis</tag>
       </tags>
   </entry>
   <entry>
@@ -11899,6 +11899,40 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </tags>
   </entry>
   <entry>
+    <title>读书与账 02：先找到你已经在买的东西</title>
+    <url>/%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/b24e9d17.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>彼得·林奇在麦哲伦基金管了十三年，年化 <strong>29%</strong>，他给业余投资者的建议里能直接拿来用的排在最前面一步。</p>
+<p>别找赛道，先看你每天在买什么、点什么。</p>
+<h2 id="十倍股的线索长在日常里"><a class="markdownIt-Anchor" href="#十倍股的线索长在日常里"></a> 十倍股的线索长在日常里</h2>
+<p>林奇给的识别特征有五条：主营业务一句话讲得清，市场份额在扩大，门店在扩张而单店销售稳定，口碑传播出来而不是广告砸出来，竞争对手不多。</p>
+<p>这几条讲的是「你在生活里能观察到的变化」，跟财务报表没关系。书里举的例子都很小，在商场看见某家连锁店排队的人变多，发现孩子脚上的运动鞋总是同一个牌子，看到办公室的打印机租赁合同来自施乐某个部门。</p>
+<p>从现象到投资，中间隔着一整套验证，林奇强调这条线只是起点，后面还得用财报去核，不能因为自己用着好就断定股票值得买。</p>
+<h2 id="我读过-687-本书"><a class="markdownIt-Anchor" href="#我读过-687-本书"></a> 我读过 687 本书</h2>
+<p>这句话在我这儿只说明一件事，我做了一次盘点。</p>
+<p>实体书库 12 个分类目录里有 <strong>573 个</strong>电子书文件，按书名去重 <strong>555 本</strong>；<code>~/iBook</code> 另存 <strong>137 本</strong>，129 个 epub，8 个 pdf；两边重叠 5 本，加起来 <strong>687 本</strong>。真正被我用过、做成了东西的只有 <strong>17 本</strong>，剩下 <strong>670 本</strong>停在硬盘和书架上。</p>
+<p>那 17 本里有 4 本是数学书，《程序员的数学》《程序员的数学2：概率统计》《程序员的数学3：线性代数》《统计思维》，四个书名加起来 <strong>31 篇笔记</strong>，正文 <strong>31573 字</strong>。光《程序员的数学》这一本，我从 2018 年读到 2026 年，前后四轮，笔记 <strong>17 篇</strong>。八六年里干的是同一件事，把一本难书拆成能讲给同行听的顺序。</p>
+<p><strong>这件事本身就是证据，证明我能对某个东西懂得比大多数读者深。</strong></p>
+<h2 id="林奇的第二步我卡住了"><a class="markdownIt-Anchor" href="#林奇的第二步我卡住了"></a> 林奇的第二步，我卡住了</h2>
+<p>我的方向是信息差工具，三年了答不出三件事：解决什么问题，谁付钱，怎么收钱。林奇的路径绕开了这个问题，他不问「哪个行业有前途」，他问「你了解什么」。</p>
+<p>对着 687 本书往下筛，筛法可以很朴素：这本我能不能给一个陌生人讲 40 分钟不念稿，能的 17 本，不能的 670 本。然后对每一本再问一句，它替我省掉了什么麻烦，减掉麻烦就是价值；有人愿意为省掉麻烦付钱，「谁付钱」就有答案了；省掉的麻烦能不能做成可交付的东西，「收什么钱」也有答案了。《穷爸爸富爸爸》省掉的麻烦，是把一张空表填成能看懂的表；《程序员的数学》省掉的麻烦，是让一个写业务代码的人看懂线性代数在哪儿用。</p>
+<h2 id="林奇那句警告得留着"><a class="markdownIt-Anchor" href="#林奇那句警告得留着"></a> 林奇那句警告得留着</h2>
+<p>&quot;产品好&quot;和「值得买」之间不能划等号，理由是价格可能已经把好处算进去了。</p>
+<p>同理，「我懂」和「别人愿意付钱」之间也不一定划等号，<strong>区别在于，我懂的那件事是不是别人的麻烦</strong>。我懂 Rust，懂记忆系统，hexo 部署也是我的工作内容，这些是我的活，不是别人的麻烦；687 本书里如果只有这类书值钱，那 687 本就都白读了。</p>
+<p>所以筛书要挑「我懂」加上「它对我有用」的那一批，再看「它对我有用」这件事对别人算不算麻烦，三件事同时成立，才是一本书能变成产品的地方。</p>
+<h2 id="下一步"><a class="markdownIt-Anchor" href="#下一步"></a> 下一步</h2>
+<p><strong>从 17 本里挑 5 本，每本写一篇「这本书替我省掉了什么麻烦」，写完看哪几篇有人接话。</strong></p>
+<p>接话的人就是我未来的用户。</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+        <category>生活随笔</category>
+      </categories>
+      <tags>
+        <tag>独立开发</tag>
+        <tag>理财</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>读书与账 03：先想清楚，谈崩了我会怎么样</title>
     <url>/%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/8c1d5a30.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>《策略思维》是 1991 年的书，迪克西特和奈尔伯夫合著，整本讲一件事：结果取决于两件事，你怎么做，以及对方怎么回应。</p>
@@ -11959,40 +11993,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
         <category>生活随笔</category>
       </categories>
       <tags>
-        <tag>理财</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>读书与账 02：先找到你已经在买的东西</title>
-    <url>/%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB%E9%9A%8F%E7%AC%94/b24e9d17.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>彼得·林奇在麦哲伦基金管了十三年，年化 <strong>29%</strong>，他给业余投资者的建议里能直接拿来用的排在最前面一步。</p>
-<p>别找赛道，先看你每天在买什么、点什么。</p>
-<h2 id="十倍股的线索长在日常里"><a class="markdownIt-Anchor" href="#十倍股的线索长在日常里"></a> 十倍股的线索长在日常里</h2>
-<p>林奇给的识别特征有五条：主营业务一句话讲得清，市场份额在扩大，门店在扩张而单店销售稳定，口碑传播出来而不是广告砸出来，竞争对手不多。</p>
-<p>这几条讲的是「你在生活里能观察到的变化」，跟财务报表没关系。书里举的例子都很小，在商场看见某家连锁店排队的人变多，发现孩子脚上的运动鞋总是同一个牌子，看到办公室的打印机租赁合同来自施乐某个部门。</p>
-<p>从现象到投资，中间隔着一整套验证，林奇强调这条线只是起点，后面还得用财报去核，不能因为自己用着好就断定股票值得买。</p>
-<h2 id="我读过-687-本书"><a class="markdownIt-Anchor" href="#我读过-687-本书"></a> 我读过 687 本书</h2>
-<p>这句话在我这儿只说明一件事，我做了一次盘点。</p>
-<p>实体书库 12 个分类目录里有 <strong>573 个</strong>电子书文件，按书名去重 <strong>555 本</strong>；<code>~/iBook</code> 另存 <strong>137 本</strong>，129 个 epub，8 个 pdf；两边重叠 5 本，加起来 <strong>687 本</strong>。真正被我用过、做成了东西的只有 <strong>17 本</strong>，剩下 <strong>670 本</strong>停在硬盘和书架上。</p>
-<p>那 17 本里有 4 本是数学书，《程序员的数学》《程序员的数学2：概率统计》《程序员的数学3：线性代数》《统计思维》，四个书名加起来 <strong>31 篇笔记</strong>，正文 <strong>31573 字</strong>。光《程序员的数学》这一本，我从 2018 年读到 2026 年，前后四轮，笔记 <strong>17 篇</strong>。八六年里干的是同一件事，把一本难书拆成能讲给同行听的顺序。</p>
-<p><strong>这件事本身就是证据，证明我能对某个东西懂得比大多数读者深。</strong></p>
-<h2 id="林奇的第二步我卡住了"><a class="markdownIt-Anchor" href="#林奇的第二步我卡住了"></a> 林奇的第二步，我卡住了</h2>
-<p>我的方向是信息差工具，三年了答不出三件事：解决什么问题，谁付钱，怎么收钱。林奇的路径绕开了这个问题，他不问「哪个行业有前途」，他问「你了解什么」。</p>
-<p>对着 687 本书往下筛，筛法可以很朴素：这本我能不能给一个陌生人讲 40 分钟不念稿，能的 17 本，不能的 670 本。然后对每一本再问一句，它替我省掉了什么麻烦，减掉麻烦就是价值；有人愿意为省掉麻烦付钱，「谁付钱」就有答案了；省掉的麻烦能不能做成可交付的东西，「收什么钱」也有答案了。《穷爸爸富爸爸》省掉的麻烦，是把一张空表填成能看懂的表；《程序员的数学》省掉的麻烦，是让一个写业务代码的人看懂线性代数在哪儿用。</p>
-<h2 id="林奇那句警告得留着"><a class="markdownIt-Anchor" href="#林奇那句警告得留着"></a> 林奇那句警告得留着</h2>
-<p>&quot;产品好&quot;和「值得买」之间不能划等号，理由是价格可能已经把好处算进去了。</p>
-<p>同理，「我懂」和「别人愿意付钱」之间也不一定划等号，<strong>区别在于，我懂的那件事是不是别人的麻烦</strong>。我懂 Rust，懂记忆系统，hexo 部署也是我的工作内容，这些是我的活，不是别人的麻烦；687 本书里如果只有这类书值钱，那 687 本就都白读了。</p>
-<p>所以筛书要挑「我懂」加上「它对我有用」的那一批，再看「它对我有用」这件事对别人算不算麻烦，三件事同时成立，才是一本书能变成产品的地方。</p>
-<h2 id="下一步"><a class="markdownIt-Anchor" href="#下一步"></a> 下一步</h2>
-<p><strong>从 17 本里挑 5 本，每本写一篇「这本书替我省掉了什么麻烦」，写完看哪几篇有人接话。</strong></p>
-<p>接话的人就是我未来的用户。</p>
-]]></content>
-      <categories>
-        <category>生活</category>
-        <category>生活随笔</category>
-      </categories>
-      <tags>
-        <tag>独立开发</tag>
         <tag>理财</tag>
       </tags>
   </entry>
@@ -18231,6 +18231,548 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </categories>
   </entry>
   <entry>
+    <title>慢车 13：回来的人</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/b61d20cb.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>塑料饭勺碰着搪瓷碗沿，响了三下。</p>
+<p>老板娘还是把两碗面端来了。碗底有水，切面泡得发白，葱花黏在汤面上。</p>
+<p>老许把钱压在盐罐下面，先数了两遍。三张一百，一张不够，另外三张五十，两张二十，一张十块。</p>
+<p>老许看了看面，没动筷子。</p>
+<p>「三百二。」陈渡说。</p>
+<p>「不饿？」陈渡问。</p>
+<p>「多了二十。」</p>
+<p>「车上有盒饭。」</p>
+<p>「六年前是三百。」陈渡把零钱推回去，「利息。」</p>
+<p>「两点的车，还是四点的？」</p>
+<p>老许没拿。他从烟盒里抽出一根烟，没点，只在桌上滚了半圈。</p>
+<p>「四点的。转车，三点二十到省城。」</p>
+<p>「你还是这样。」</p>
+<p>「什么车？」</p>
+<p>「哪样。」</p>
+<p>「普速。K7。」</p>
+<p>「算得清。」</p>
+<p>陈渡把筷子拆开，抽出两根，在桌沿磕齐。</p>
+<p>饭馆里只有两张桌子空着。靠墙那张堆着没拆的啤酒箱，泡沫露在箱缝里。灶上的锅盖碰着铁勺，每隔十几秒响一下。</p>
+<p>老许看他一眼：「你坐过？」</p>
+<p>陈渡把胶带卷放到脚边。老许的右手一直压着裤兜，那里装着一部屏幕裂了的手机。</p>
+<p>「十一小时。」</p>
+<p>「你回来多久了？」陈渡问。</p>
+<p>「哪一段？」</p>
+<p>「上个月。」</p>
+<p>「南昌到衡阳。」</p>
+<p>「住哪儿？」</p>
+<p>「硬座？」</p>
+<p>「城南那个老纺织厂。租了间房，十二平。」老许说，「窗户关不上，纱窗少了一块。」</p>
+<p>「硬座。」</p>
+<p>「现在做什么？」</p>
+<p>老许拿起筷子，夹住一片姜，咬了一半。</p>
+<p>「物流。先在城南拉货，后来去郑霖那儿。」</p>
+<p>「到衡阳要多久？」</p>
+<p>「哪个郑霖。」</p>
+<p>「四个多钟头。」</p>
+<p>「你那个鼓手。」</p>
+<p>「你那台机器带在身边？」</p>
+<p>陈渡拿起茶壶，给老许续了半杯。壶嘴离杯口还有两寸，水柱细，断了一次。</p>
+<p>陈渡用筷子拨开碗里的面。</p>
+<p>「他找你的？」</p>
+<p>「能放桌下。」</p>
+<p>「去年找的。」老许说，「我那时候在海口送货，他问我认不认识陈渡。」</p>
+<p>「怕丢？」</p>
+<p>陈渡的手停在壶柄上。</p>
+<p>「怕压。」</p>
+<p>「你怎么说的。」</p>
+<p>老许把半片姜吐到碟子里。</p>
+<p>「我说认识。跑过同一个场子，欠你三百块，一直没还。」</p>
+<p>「机壳哪边裂了？」</p>
+<p>「然后呢。」</p>
+<p>「左边提手下面。螺丝孔松了两颗。」</p>
+<p>「然后他问你在哪儿写东西。」</p>
+<p>「铁的还是塑料？」</p>
+<p>服务员端来两碗面。汤面上浮着葱花，其中一片贴在陈渡的筷子头上。</p>
+<p>「铁。上次用四十八号钻头扩过，没吃住。」</p>
+<p>陈渡把葱花挑到碗边，先吃了一口面。</p>
+<p>老许从裤袋里摸出一包烟，抽出一根，没拆封。</p>
+<p>「我不在哪儿写东西。」</p>
+<p>「我车上有六号扳手。」</p>
+<p>「我也这么说。他不信。」老许把手机从裤兜里拿出来，屏幕朝下扣在桌上，「他就拿出手机，里面有一首歌。」</p>
+<p>「六号开不了机壳。」</p>
+<p>「什么歌。」</p>
+<p>「我知道。开不了。」</p>
+<p>「《白线》。」</p>
+<p>「四号内六角。」</p>
+<p>陈渡的筷子停在碗里。</p>
+<p>老许把烟放回桌上。</p>
+<p>《白线》是郑霖前年直播间唱得最多的一首。副歌里有一句：「我把名字留在白线外，等一个人开着慢车回来。」陈渡改过十七稿，最后留下的是：「我把名字留在白线外，等一辆慢车经过。」</p>
+<p>「你包里那套不全？」</p>
+<p>郑霖唱的是「回来」。</p>
+<p>「差一把。四号短柄的，前年丢在海口。」</p>
+<p>「副歌改了。」陈渡说。</p>
+<p>「新的三十八。」</p>
+<p>「我听出来了。」老许说，「他问我原版是不是‘经过’。我说不知道。我连词都没写全过。」</p>
+<p>「有孔位就十二。」</p>
+<p>「你怎么答的。」</p>
+<p>老许笑了一声。</p>
+<p>「我说，陈渡不写完整歌词。他只写几句，发群里。谁接得上，谁就唱。」</p>
+<p>「修磁带机也这样？」</p>
+<p>陈渡喝了一口汤。</p>
+<p>「哪样。」</p>
+<p>「他给你看过原稿吗？」</p>
+<p>「什么都要换算成钱。」</p>
+<p>「没有。就那一张截图。我拿手机拍过，后来删了。」</p>
+<p>「不换算，就记着。」</p>
+<p>「为什么删？」</p>
+<p>陈渡从工具包侧层抽出一张折叠的维修单。纸边已经起毛，右下角有两滴黑色机油。他把纸摊在桌上，压住被热茶顶起的杯底。</p>
+<p>「留着干什么。他现在是老板，我犯不上。」老许笑了一声，「再说了，那歌我唱不来。音太高。」</p>
+<p>上面列着日期、机器、故障、换件、工时。最下面一行是空的，只有日期栏写着「11.03」。</p>
+<p>门外有人拉卷帘门，铁片蹭过铁片，尖响从门缝钻进来。</p>
+<p>老许伸手要看。陈渡把纸往回收了两寸。</p>
+<p>老许把烟折了一下，折痕压断烟身。</p>
+<p>「还剩几个电容？」老许问。</p>
+<p>「他问我你还写不写。」</p>
+<p>「三个。」</p>
+<p>「你怎么答？」</p>
+<p>「鼓包几个？」</p>
+<p>「我说不知道。六年没见你写歌了。」</p>
+<p>「两个。还有一个漏液。」</p>
+<p>陈渡把面推到一边。碗底沉着两片姜，边缘发黑。</p>
+<p>「漏多久了？」</p>
+<p>「你今天来，除了还钱，还问这个？」</p>
+<p>「上次通电以后。」</p>
+<p>「钱就是钱。」老许说，「以前不想还。拖着不想见面。现在要走了，该还。」</p>
+<p>「多久没通？」</p>
+<p>「去哪儿。」</p>
+<p>「三个月。」</p>
+<p>「郑霖给我开了三个月。试用期，两千八。过了再谈。」</p>
+<p>「那先别上电。」</p>
+<p>「什么岗位？」</p>
+<p>「知道。」</p>
+<p>「运营。管六个直播间，排时段，做数据。他那边现在一天要三首新词，排下来连轴转。」</p>
+<p>「电容漏液会把线路腐蚀。」</p>
+<p>老许说得很顺，像在报一张表。</p>
+<p>「所以先拍照。」</p>
+<p>陈渡拿起茶壶，又给老许添满。</p>
+<p>老许盯着那张维修单。</p>
+<p>「运营还管写词？」</p>
+<p>「你每台都拍？」</p>
+<p>「管。词不够就找外包。给钱，按条算，一首八十。改一版二十。」</p>
+<p>「要送人的拍。自己的不拍。」</p>
+<p>「一天三首。」陈渡说。</p>
+<p>「为什么？」</p>
+<p>「三首还不止。有时候六首。二十四小时播，唱两小时就要换新词，不然老粉听出来就骂。」</p>
+<p>「自己的坏了，换就是。」</p>
+<p>「郑霖自己写？」</p>
+<p>「你那台不是自己的？」</p>
+<p>「他写不全。」老许说，「他拿别人的来改。开头留一段，结尾留一段，中间换掉。不能跟上一首重太多。也不能太怪。」</p>
+<p>陈渡把维修单重新折好，塞回侧层。</p>
+<p>老许从手机里点开一段直播回放。手机外放很小，郑霖的声音从裂开的喇叭里挤出来。</p>
+<p>「机器是我的。」</p>
+<p>「走过路口，别回头看，白线还在我这一边——」</p>
+<p>老许没接这句。他端起杯子，吹开浮在水面的茶叶梗，抿了一口。</p>
+<p>唱到这里，他停了。</p>
+<p>「电容多少微法？」</p>
+<p>「后面的词换过。」老许说，「直播里这版，后面是‘等一个人开着慢车回来’。你原来那句不是这个意思。」</p>
+<p>「一万二。」</p>
+<p>陈渡把手机推回去。</p>
+<p>「耐压？」</p>
+<p>「什么原来的意思。」</p>
+<p>「六十三伏。」</p>
+<p>「我不知道。」老许说，「我又不是写的人。」</p>
+<p>「鼓包的是多少？」</p>
+<p>灶上的锅盖又响了一下。</p>
+<p>「也是一万二。」</p>
+<p>老许看了一眼墙上的钟。</p>
+<p>「那两个换新的，漏液的换同规格。别拿低容量的顶，滤波曲线不一样。」</p>
+<p>「他问我陈渡写过什么歌。我说《白线》。他问我还有没有。我说了《雨停在南站》《空车经过》《二十三点半的出口》。」</p>
+<p>「知道。」</p>
+<p>「还有吗？」</p>
+<p>老许抬起眼：「你真改过那台机器？」</p>
+<p>「还有一首，名字我不记得了。里面有一句‘门没关严，走廊全是你的声音’。」</p>
+<p>「改过。」</p>
+<p>陈渡拿筷子的手往后缩了一寸。</p>
+<p>「改到不录自己？」</p>
+<p>那是两年前的东西。他写在县城旅馆的便签上，后来给一个婚庆乐队。对方没要词，只抄了电话号码。</p>
+<p>「先通电。」</p>
+<p>「你告诉他了？」</p>
+<p>「这不是回答。」</p>
+<p>「就这些。」</p>
+<p>「是回答。」</p>
+<p>「怎么说的。」</p>
+<p>陈渡把碗里那几根已经泡软的细面夹起来，放到碟边。他没有再吃。</p>
+<p>「原话说‘陈渡以前写词挺多，现在不写了’。」老许说，「郑霖问‘他真不写了’，我说‘我见他的时候没写’。他问‘你肯定’，我说‘不敢肯定’。」</p>
+<p>老许把手机拿起来，点开相册。里面有一张后台表格的截图，红色表头，六列。最下面一栏写着「词源确认」。</p>
+<p>「为什么不敢肯定。」</p>
+<p>「我昨晚加的。」老许说，「郑总说运营要标。」</p>
+<p>老许低头看着桌上的烟。</p>
+<p>「标什么？」</p>
+<p>「因为有次我给他送谱，他在纸上写了一整页。」</p>
+<p>「原创、改编、拼歌、外包。」</p>
+<p>「什么谱。」</p>
+<p>「怎么分？」</p>
+<p>「不知道。他写完就折起来了。」</p>
+<p>「他说，听着像自己写的就算原创。」</p>
+<p>服务员来收空碗。陈渡把面汤往旁边挪，让她端走。</p>
+<p>陈渡看了一眼屏幕。</p>
+<p>「还有一句。」老许说，「你写的时候，他在旁边。他说你不写整歌，只写两句。别人唱，他不管。」</p>
+<p>「后面那列呢。」</p>
+<p>陈渡看着桌面的划痕。一道旧刀印从烟灰缸边拖到老许面前。</p>
+<p>「词作者。」</p>
+<p>「他现在知道词是你写的了。」</p>
+<p>「现在写谁？」</p>
+<p>「可能吧。」</p>
+<p>「郑总。」</p>
+<p>「可能？」</p>
+<p>「三十七首都写他？」</p>
+<p>「我说了那些歌，他自己会查。」老许说，「查不到作者，就说原创。网上那些介绍我都看过，写的是‘郑霖独立创作’。」</p>
+<p>「改了名的写郑总。旧的没改的，词作者空着，等公司确认。」</p>
+<p>「你告诉他了。」</p>
+<p>「谁确认。」</p>
+<p>「我说第一次见你的时候，你写过词。」</p>
+<p>「法务。」</p>
+<p>「这不是一样。」</p>
+<p>老许往下滑了一格。</p>
+<p>「对他来说一样。」老许说，「他把那几句发到群里，十二个人都说好。第二天就改成直播版。」</p>
+<p>表格最下面有三十七个编号。十八个旁边标着红色对勾，四个写着「待补授权」，其余空着。</p>
+<p>陈渡把胶带卷拿起来，撕下一段。胶带粘在指腹，拉出一声细响。</p>
+<p>「这个呢？」陈渡指着一行。</p>
+<p>「老许。」</p>
+<p>《白线》。词作者栏里写着郑霖，备注栏只有三个字：可商用。</p>
+<p>「嗯。」</p>
+<p>「这张表发给几个人？」</p>
+<p>「那些改了十七稿的词，是被别人改着改着传出去的。」</p>
+<p>「运营组。行政。财务。」</p>
+<p>老许没接话。</p>
+<p>「周老师呢？」</p>
+<p>「怎么？」陈渡问。</p>
+<p>老许抬头：「周老师？」</p>
+<p>「没什么。」老许把手机翻过来，屏幕亮了，「我当时说的是『改成直播版』。」</p>
+<p>「发给他了？」</p>
+<p>「十七稿不在改一版里？」</p>
+<p>「没有。」</p>
+<p>「那是你说的。」</p>
+<p>「为什么？」</p>
+<p>「我没说过。」</p>
+<p>「公司群。」老许说，「郑总说内部资料，不外传。」</p>
+<p>「那就是你自己算的。」</p>
+<p>「那你怎么拿到的？」</p>
+<p>陈渡把胶带贴在杯子底下，压住翘起的一角。</p>
+<p>「我做的。」</p>
+<p>老许看着他。</p>
+<p>老许把手机放回桌上，拇指在屏幕边缘来回蹭了两下。屏幕裂纹里卡着一小片灰。</p>
+<p>「有区别吗？」</p>
+<p>陈渡拿过桌上的胶带卷，撕下三厘米，压住维修单露在外面的边角。</p>
+<p>陈渡没回答。</p>
+<p>「周老师去年那台调音台，修完没有？」陈渡问。</p>
+<p>老许用指甲划开烟盒的封口，抽出那根折断的烟。烟丝从断口漏出来，落在桌面上。</p>
+<p>「修了。我带电容过去，他当场换了。」</p>
+<p>「郑霖去年问过我三次。」他说，「第一次问你在哪儿，第二次问你还写不写，第三次让我找人，要你以前的词。」</p>
+<p>「啸叫停了？」</p>
+<p>「你找了吗？」</p>
+<p>「停了。十分钟后又响。」</p>
+<p>「找了。乐队群解散了，我问过两个。一个拉货，一个开汽修店。都没存。」</p>
+<p>「什么频段？」</p>
+<p>「郑霖手里有多少。」</p>
+<p>「我没听出来。像是话筒_gain太高。」</p>
+<p>「我看见三十七首。」</p>
+<p>「增益不是频段。」</p>
+<p>陈渡的指腹压在胶带接缝上。</p>
+<p>「他说接近两到三千。」</p>
+<p>「三十七首。」</p>
+<p>「三千赫兹，像反馈。」</p>
+<p>「运营后台有文档。他让我排直播顺序，说这些都要拆。」</p>
+<p>「后来呢？」</p>
+<p>「拆成什么？」</p>
+<p>「后来把增益降了六格。好了。」</p>
+<p>「一句一首，三十秒。或者十五秒。短视频用。直播用。」</p>
+<p>老许把烟盒转了半圈。</p>
+<p>老许把折断的烟放进空烟盒，盖上盖子。</p>
+<p>「周老师问过你没有？」</p>
+<p>「他还说，词不能太完整。完整了像歌，太完整就不够日常。」</p>
+<p>「问什么。」</p>
+<p>「谁说的。」</p>
+<p>「问你去哪儿。」</p>
+<p>「他说做直播的人都这么说。」</p>
+<p>「你怎么答的。」</p>
+<p>陈渡抬眼看他。</p>
+<p>「我说不知道。」</p>
+<p>「他改过你的？」</p>
+<p>「他就没再说？」</p>
+<p>「改过。每首至少三个版本。‘等’换‘等’，这个不用改。‘回来’换‘经过’。‘回来’有结束的意思，‘经过’没有，用户爱听没结果的。」</p>
+<p>「他让我听这个。」</p>
+<p>「这是谁教他的？」</p>
+<p>老许学不出周隼说话时的停顿，只把烟盒往柜台那边推了推。</p>
+<p>「数据。平台数据。」老许说，「运营部十个人，每天开会看曲线。他说三首词不一定都留下，得看哪首涨粉。」</p>
+<p>「还说什么了？」</p>
+<p>陈渡把杯子转了半圈。杯底压着的那截胶带翘起来，粘起一块桌面上的油渍。</p>
+<p>「说那只电容不是他做的。」</p>
+<p>老许伸手去拿茶壶。</p>
+<p>陈渡拆开工具包最里层的拉链。里面是一只透明塑料袋，装着三只黑色电容。袋口用记号笔写着「12K63」，最后一笔描了两遍。</p>
+<p>陈渡先把壶提起来，给两个人续满。</p>
+<p>「后来呢？」</p>
+<p>「你什么时候进的公司？」</p>
+<p>「后来他让我把电容带回来。」</p>
+<p>「上个月十七号。」</p>
+<p>「带回来做什么？」</p>
+<p>「他招你之前，知道你是谁吗？」</p>
+<p>「装到机器上。」</p>
+<p>「知道。」</p>
+<p>「你带回来了？」</p>
+<p>「知道你欠我钱？」</p>
+<p>「没有。」</p>
+<p>「也说过。」老许喝了一口茶，「他说既然来，就别拖旧账。工资试用期扣两百。」</p>
+<p>「为什么？」</p>
+<p>「扣了？」</p>
+<p>「郑总不让。」</p>
+<p>「扣了。」</p>
+<p>「他说电容有问题？」</p>
+<p>「那你刚才又多给我二十。」</p>
+<p>「他说来源不清。」</p>
+<p>「我没带够三百。」</p>
+<p>陈渡捏住其中一只电容的引脚，轻轻弯了一下。引脚没有断。</p>
+<p>陈渡从口袋里拿出手机，打开计算器，把屏幕转向老许。</p>
+<p>「现在还在周老师那里。」</p>
+<p>「一百八十四。」他说。</p>
+<p>「应该在。」</p>
+<p>老许看着那三个数字，没有伸手。</p>
+<p>「他会不会拆。」</p>
+<p>「真不够。」</p>
+<p>「我没问。」</p>
+<p>「你手机里不是有转账？」</p>
+<p>老许的手机又震了一下。他没有翻过来，只用指腹按住侧边。</p>
+<p>「郑霖让我别乱点。广告后台权限没开，不能乱进系统。」</p>
+<p>「下午的车票呢？」陈渡问。</p>
+<p>陈渡收起手机。</p>
+<p>「买了。」</p>
+<p>「六年前，是什么场子？」</p>
+<p>「几号车厢。」</p>
+<p>「南站后面那个仓库。」老许说，「你带四个设备，鼓、贝斯、吉他和一台键盘。我忘词，你替我补。你那次不是唱，是打键盘。」</p>
+<p>「还没选。」</p>
+<p>「你欠三百。」</p>
+<p>「有卧铺就买卧铺。」</p>
+<p>「对。散场后你说要给周老师买磁带。我拿走了三百，后来一直没给。」</p>
+<p>「买不到。」</p>
+<p>「我没问你要过。」</p>
+<p>「站台票能补。」</p>
+<p>「我知道。」老许说，「所以拖了六年。」</p>
+<p>「K7全程十一个钟头。中间还有两段限速，站着也能睡。」</p>
+<p>「周隼给了磁带？」</p>
+<p>陈渡把三只电容重新装回塑料袋，压平袋口。</p>
+<p>「我不知道。你拿钱的时候，他在。他让我先买一箱，后来又拿了两盘空白带。」</p>
+<p>「你到省城以后，先把表改了。」</p>
+<p>「哪一年？」</p>
+<p>「怎么改？」</p>
+<p>「2018。秋天。」</p>
+<p>「没签授权的，不标商用。」</p>
+<p>「不是六年前。」</p>
+<p>「郑总问呢？」</p>
+<p>老许拿烟盒的手停住。</p>
+<p>「说没有授权。」</p>
+<p>「那五年我记错了。」</p>
+<p>「他会骂。」</p>
+<p>「你欠的是六年前。」</p>
+<p>「让他问。」</p>
+<p>「可能。」</p>
+<p>老许把手机翻过来。屏幕上不是郑霖的来电，是一个文档提醒。</p>
+<p>陈渡看着他。</p>
+<p>《慢车》拆词表。</p>
+<p>老许避开他的视线，把桌上那截断烟捡起来，放进烟盒。</p>
+<p>预计完成：13:40。</p>
+<p>「你为什么找我？」陈渡问。</p>
+<p>陈渡看了两秒，把目光移到窗外。玻璃上贴着半张旧外卖单，浆糊从边角翘起，露出后面更旧的一层白纸。</p>
+<p>「还钱。」</p>
+<p>「你这首拆了吗？」老许问。</p>
+<p>「还有呢。」</p>
+<p>「没有。」</p>
+<p>「看看你还写不写。」</p>
+<p>「两首就够。」</p>
+<p>「不写。」</p>
+<p>「我不拆。」</p>
+<p>「郑霖也不信。」</p>
+<p>「先做五首。」</p>
+<p>「他信不信跟我不写没有关系。」</p>
+<p>「我不做。」</p>
+<p>老许笑了一下。</p>
+<p>「那就按格式抄。」</p>
+<p>「你现在说话真像周老师。」</p>
+<p>陈渡把胶带卷收回工具包，红线从拉链上垂下来，擦过桌沿。</p>
+<p>陈渡把筷子摆在碗沿。筷尖朝外，一根长，一根短。</p>
+<p>「格式发我。」</p>
+<p>「周老师什么时候给过你？」</p>
+<p>老许愣了一下。</p>
+<p>「去年十一月。直播公司有台调音台啸叫，他让我去找周老师。他一听，说带一个电容过去。」</p>
+<p>「什么？」</p>
+<p>「什么电容。」</p>
+<p>「拆词格式。」</p>
+<p>「他没细说。说拿那种耐压高、容量小的。」</p>
+<p>「你不是说——」</p>
+<p>陈渡点头。</p>
+<p>「我看一眼。」</p>
+<p>老许看了他一眼。</p>
+<p>老许解开手机，点开文档。屏幕上先出现的是标题、时长、情绪、投放时段，最下面是原词与新词两栏。</p>
+<p>「你们聊什么？」</p>
+<p>陈渡把屏幕拿过去。</p>
+<p>「没聊。」</p>
+<p>第一行写：《白线》。</p>
+<p>「我提你名字了。」</p>
+<p>原词栏只截了三句。新词栏里，「回来」两个字被圈过，旁边标着「保留，高转化」。</p>
+<p>「那更没聊。」</p>
+<p>他把手机还给老许。</p>
+<p>老许把茶杯往桌心推。杯底在塑料桌布上擦出一条水痕。</p>
+<p>「这不算拆词。」</p>
+<p>「你知道他为什么找你吗？」</p>
+<p>「郑总要能唱。」</p>
+<p>「修设备。」</p>
+<p>「原词也能唱。」</p>
+<p>「他还想拿那台机器。」</p>
+<p>「原词少一个爆点。」</p>
+<p>陈渡的手离开杯子。</p>
+<p>「爆点在哪。」</p>
+<p>「谁说的。」</p>
+<p>「最后一句。」</p>
+<p>「他问过我，你那台改装机还在不在。」</p>
+<p>「最后一句有什么问题。」</p>
+<p>「你怎么答。」</p>
+<p>「太平。」</p>
+<p>「我说不知道。乐队散的时候，我没见过你的箱子。」</p>
+<p>「哪平。」</p>
+<p>「还在。」</p>
+<p>老许盯着屏幕：「用户得听出来这里要停。」</p>
+<p>「在哪？」</p>
+<p>「它本来就要停。」</p>
+<p>「我身上。」</p>
+<p>老许没说话。灶上的锅盖落回锅沿，金属声连响了两下。</p>
+<p>老许往他背上看了一眼。那只黑色工具包立在桌脚旁，拉链上拴着一截红线。</p>
+<p>「这个表谁做的？」陈渡问。</p>
+<p>「那台机器能录自己吗？」</p>
+<p>「我按郑总的录音改的。」</p>
+<p>「能。」</p>
+<p>「他唱过《白线》的旧版？」</p>
+<p>「现在能了？」</p>
+<p>「唱过。」</p>
+<p>「先通电。」</p>
+<p>「什么时候。」</p>
+<p>「还是录不进？」</p>
+<p>「去年直播。」</p>
+<p>「没试。」</p>
+<p>「哪一场？」</p>
+<p>老许把身体往前倾。</p>
+<p>「十一月吧。改版之前。」</p>
+<p>「郑霖说那台机器不录人声。他让人查过，说是磁头老化。」</p>
+<p>「哪个月十一日？」</p>
+<p>「谁让人查的？」</p>
+<p>老许想了片刻。</p>
+<p>「他朋友。卖二手音响的。拆了后盖，看不懂，就说是磁头。」</p>
+<p>「十一日还是十二日。那天他在说新歌。」</p>
+<p>陈渡打开工具包侧袋，摸出一支测电笔。笔尖的黄铜碰了碰桌角。</p>
+<p>陈渡看向墙上的钟。</p>
+<p>「磁头不在拾音线路里。」</p>
+<p>十一点三十六分。</p>
+<p>「那在哪？」</p>
+<p>他把塑料袋塞回工具包最里层，又将拉链拉过头，留出那截红线在外面。</p>
+<p>「我改过的地方。」</p>
+<p>「改了七年？」</p>
+<p>「七年。」</p>
+<p>「能修吗？」</p>
+<p>「能用就行。」</p>
+<p>老许笑了一下。</p>
+<p>「你还是这句话。」</p>
+<p>陈渡把测电笔收回去。</p>
+<p>「你现在住哪儿？」</p>
+<p>「纺织厂那边。老二室。押金三百，六百八一个月。」</p>
+<p>「水电另算？」</p>
+<p>「水四块一吨，电一块二。」</p>
+<p>「够住。」</p>
+<p>「够。窗纱得自己买。」</p>
+<p>老许把手机揣回裤兜，又拿出来看了一眼。</p>
+<p>「我下午四点的车。」</p>
+<p>陈渡看了一眼墙上的钟。十一点二十六。</p>
+<p>「去哪儿？」</p>
+<p>「省城。接运营总监的班。他休假十天。」</p>
+<p>「十天以后呢？」</p>
+<p>「再看郑霖招不招正式工。」</p>
+<p>「你现在是试用期。」</p>
+<p>「对。」</p>
+<p>陈渡把胶带卷放回包里，拉上拉链。</p>
+<p>老许从椅子上站起来。</p>
+<p>「那三百二，我先拿走。」</p>
+<p>陈渡从裤袋里掏出折叠的钱，数出三张一百和两张二十，放到桌上。</p>
+<p>「三百二。」</p>
+<p>「不是说欠三百？」</p>
+<p>「六年前三百。现在三百二。」</p>
+<p>「我说不用利息。」</p>
+<p>「我没说不用。」</p>
+<p>老许看着那几张钱，没有拿。</p>
+<p>「你以前不这样。」</p>
+<p>「以前你也不还。」</p>
+<p>灶上的抽油烟机发出连续的嗡声。频率不高，压住说话声，却压不住桌边手机震了一下。</p>
+<p>老许拿出来，屏幕上显示」郑总「。</p>
+<p>他看了一眼，没有接。</p>
+<p>「怎么不接？」陈渡问。</p>
+<p>「他问进度。」</p>
+<p>「什么进度。」</p>
+<p>「下午面试。还有……你。」</p>
+<p>陈渡抬头。</p>
+<p>老许把手机放回桌面，拇指按住了接听键。</p>
+<p>「喂，郑总。」</p>
+<p>电话里的声音开得很大，贴在裂开的屏幕上。</p>
+<p>「找到了？中午吃饭了吗？」郑霖说，「晚上那个场子提前，运营组全员到。名单发群里了，老许你第一个到。」</p>
+<p>「我在县城。」老许说，「下午四点的车。」</p>
+<p>「提前回来，车票我报。上午把陈渡那几首的拆词做出来，下午开会要用。」</p>
+<p>「拆词？」</p>
+<p>「三十七首，按分钟切。那几首带‘慢车’的先做。还有《白线》，副歌现在这版不够好，再改。」</p>
+<p>「往哪改？」</p>
+<p>「往用户嘴里改。上一版‘回来’数据最好，保留。前面几句再顺一遍。」</p>
+<p>电话那边有人在喊名字，背景里有六七个麦克风一起开着，电流声挤成一团。</p>
+<p>郑霖说：「两点前给我。」</p>
+<p>老许看向陈渡。</p>
+<p>「她不在。」老许说，「陈渡没写词。」</p>
+<p>「她？」郑霖的声音停了一下，「陈渡男的吧？」</p>
+<p>「他男的。」</p>
+<p>「那就你做。照我发你的格式。」</p>
+<p>「做不了那么快。」</p>
+<p>「先拆五首。拆完再说你做不了。」</p>
+<p>电话挂断。</p>
+<p>老许把手机扣在桌上。</p>
+<p>「他一直这样。」他说，「电话多，事情快，一分钟嫌长。」</p>
+<p>陈渡拿起桌上那五百块，数回三百，又把一百和一百放进口袋。</p>
+<p>「他会用我的词。」</p>
+<p>「已经用了。」</p>
+<p>「他给钱吗？」</p>
+<p>「平台给，郑霖是主播。词外包八十，改版二十。做出来按条结。」</p>
+<p>「我呢？」</p>
+<p>老许没回答。</p>
+<p>他拿起桌上的三百二，一张一张理齐，塞进钱包。钱包鼓起来，最外面那张一百折了边。</p>
+<p>「他说过词作者有分成吗？」陈渡问。</p>
+<p>「没有。」</p>
+<p>「合同呢？」</p>
+<p>「只有员工合同。试用期三个月，两千八。」</p>
+<p>「外包的呢？」</p>
+<p>「跟公司签。公司收，再转给写词的人。签电子合同，身份证，银行卡。」</p>
+<p>「署名呢？」</p>
+<p>「郑霖说，直播歌不署作者。只有上电台或者短视频买版权的时候才写词作者。」</p>
+<p>「写谁。」</p>
+<p>「写郑霖。」</p>
+<p>陈渡把工具包提到脚边。</p>
+<p>「他还不知道那些词是你写的吧？」</p>
+<p>老许正把钱包按回裤兜，手停了一下。</p>
+<p>「他知道你会写。」老许说，「他问过很多回。你在哪儿，你写什么，你跟周老师什么关系。」</p>
+<p>「那他知道。」</p>
+<p>「可能知道一部分。」</p>
+<p>「哪些词是我写的，哪些不是。」</p>
+<p>老许抬头看他。</p>
+<p>「他不知道那些词是你写的吧？」</p>
+<p>陈渡把工具包的带子绕过提手，拉紧。</p>
+<p>「他知道的。」</p>
+<p>老许愣了一下。</p>
+<p>「那他为什么不给你钱。」</p>
+<p>饭馆老板娘在灶边喊了一声，问他们要不要加面。桌上两碗面都见了底，汤里只剩葱花和蒜末。</p>
+<p>陈渡没有回头。</p>
+<p>「先通电。」</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>小说·慢车</category>
+      </categories>
+  </entry>
+  <entry>
     <title>慢车 12：电平表</title>
     <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/c2120a2d.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>林岫把防风毛衣罩套上话筒时，罩口擦过她的下巴，发出一声很轻的摩擦声。</p>
@@ -18823,548 +19365,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
 <p>陈渡重新戴上耳机，把那一段倒回去。</p>
 <p>女人的骂声从楼上传下来。</p>
 <p>他的手指停在按键上，没有按停。</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>小说·慢车</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>慢车 13：回来的人</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/b61d20cb.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>塑料饭勺碰着搪瓷碗沿，响了三下。</p>
-<p>老板娘还是把两碗面端来了。碗底有水，切面泡得发白，葱花黏在汤面上。</p>
-<p>老许把钱压在盐罐下面，先数了两遍。三张一百，一张不够，另外三张五十，两张二十，一张十块。</p>
-<p>老许看了看面，没动筷子。</p>
-<p>「三百二。」陈渡说。</p>
-<p>「不饿？」陈渡问。</p>
-<p>「多了二十。」</p>
-<p>「车上有盒饭。」</p>
-<p>「六年前是三百。」陈渡把零钱推回去，「利息。」</p>
-<p>「两点的车，还是四点的？」</p>
-<p>老许没拿。他从烟盒里抽出一根烟，没点，只在桌上滚了半圈。</p>
-<p>「四点的。转车，三点二十到省城。」</p>
-<p>「你还是这样。」</p>
-<p>「什么车？」</p>
-<p>「哪样。」</p>
-<p>「普速。K7。」</p>
-<p>「算得清。」</p>
-<p>陈渡把筷子拆开，抽出两根，在桌沿磕齐。</p>
-<p>饭馆里只有两张桌子空着。靠墙那张堆着没拆的啤酒箱，泡沫露在箱缝里。灶上的锅盖碰着铁勺，每隔十几秒响一下。</p>
-<p>老许看他一眼：「你坐过？」</p>
-<p>陈渡把胶带卷放到脚边。老许的右手一直压着裤兜，那里装着一部屏幕裂了的手机。</p>
-<p>「十一小时。」</p>
-<p>「你回来多久了？」陈渡问。</p>
-<p>「哪一段？」</p>
-<p>「上个月。」</p>
-<p>「南昌到衡阳。」</p>
-<p>「住哪儿？」</p>
-<p>「硬座？」</p>
-<p>「城南那个老纺织厂。租了间房，十二平。」老许说，「窗户关不上，纱窗少了一块。」</p>
-<p>「硬座。」</p>
-<p>「现在做什么？」</p>
-<p>老许拿起筷子，夹住一片姜，咬了一半。</p>
-<p>「物流。先在城南拉货，后来去郑霖那儿。」</p>
-<p>「到衡阳要多久？」</p>
-<p>「哪个郑霖。」</p>
-<p>「四个多钟头。」</p>
-<p>「你那个鼓手。」</p>
-<p>「你那台机器带在身边？」</p>
-<p>陈渡拿起茶壶，给老许续了半杯。壶嘴离杯口还有两寸，水柱细，断了一次。</p>
-<p>陈渡用筷子拨开碗里的面。</p>
-<p>「他找你的？」</p>
-<p>「能放桌下。」</p>
-<p>「去年找的。」老许说，「我那时候在海口送货，他问我认不认识陈渡。」</p>
-<p>「怕丢？」</p>
-<p>陈渡的手停在壶柄上。</p>
-<p>「怕压。」</p>
-<p>「你怎么说的。」</p>
-<p>老许把半片姜吐到碟子里。</p>
-<p>「我说认识。跑过同一个场子，欠你三百块，一直没还。」</p>
-<p>「机壳哪边裂了？」</p>
-<p>「然后呢。」</p>
-<p>「左边提手下面。螺丝孔松了两颗。」</p>
-<p>「然后他问你在哪儿写东西。」</p>
-<p>「铁的还是塑料？」</p>
-<p>服务员端来两碗面。汤面上浮着葱花，其中一片贴在陈渡的筷子头上。</p>
-<p>「铁。上次用四十八号钻头扩过，没吃住。」</p>
-<p>陈渡把葱花挑到碗边，先吃了一口面。</p>
-<p>老许从裤袋里摸出一包烟，抽出一根，没拆封。</p>
-<p>「我不在哪儿写东西。」</p>
-<p>「我车上有六号扳手。」</p>
-<p>「我也这么说。他不信。」老许把手机从裤兜里拿出来，屏幕朝下扣在桌上，「他就拿出手机，里面有一首歌。」</p>
-<p>「六号开不了机壳。」</p>
-<p>「什么歌。」</p>
-<p>「我知道。开不了。」</p>
-<p>「《白线》。」</p>
-<p>「四号内六角。」</p>
-<p>陈渡的筷子停在碗里。</p>
-<p>老许把烟放回桌上。</p>
-<p>《白线》是郑霖前年直播间唱得最多的一首。副歌里有一句：「我把名字留在白线外，等一个人开着慢车回来。」陈渡改过十七稿，最后留下的是：「我把名字留在白线外，等一辆慢车经过。」</p>
-<p>「你包里那套不全？」</p>
-<p>郑霖唱的是「回来」。</p>
-<p>「差一把。四号短柄的，前年丢在海口。」</p>
-<p>「副歌改了。」陈渡说。</p>
-<p>「新的三十八。」</p>
-<p>「我听出来了。」老许说，「他问我原版是不是‘经过’。我说不知道。我连词都没写全过。」</p>
-<p>「有孔位就十二。」</p>
-<p>「你怎么答的。」</p>
-<p>老许笑了一声。</p>
-<p>「我说，陈渡不写完整歌词。他只写几句，发群里。谁接得上，谁就唱。」</p>
-<p>「修磁带机也这样？」</p>
-<p>陈渡喝了一口汤。</p>
-<p>「哪样。」</p>
-<p>「他给你看过原稿吗？」</p>
-<p>「什么都要换算成钱。」</p>
-<p>「没有。就那一张截图。我拿手机拍过，后来删了。」</p>
-<p>「不换算，就记着。」</p>
-<p>「为什么删？」</p>
-<p>陈渡从工具包侧层抽出一张折叠的维修单。纸边已经起毛，右下角有两滴黑色机油。他把纸摊在桌上，压住被热茶顶起的杯底。</p>
-<p>「留着干什么。他现在是老板，我犯不上。」老许笑了一声，「再说了，那歌我唱不来。音太高。」</p>
-<p>上面列着日期、机器、故障、换件、工时。最下面一行是空的，只有日期栏写着「11.03」。</p>
-<p>门外有人拉卷帘门，铁片蹭过铁片，尖响从门缝钻进来。</p>
-<p>老许伸手要看。陈渡把纸往回收了两寸。</p>
-<p>老许把烟折了一下，折痕压断烟身。</p>
-<p>「还剩几个电容？」老许问。</p>
-<p>「他问我你还写不写。」</p>
-<p>「三个。」</p>
-<p>「你怎么答？」</p>
-<p>「鼓包几个？」</p>
-<p>「我说不知道。六年没见你写歌了。」</p>
-<p>「两个。还有一个漏液。」</p>
-<p>陈渡把面推到一边。碗底沉着两片姜，边缘发黑。</p>
-<p>「漏多久了？」</p>
-<p>「你今天来，除了还钱，还问这个？」</p>
-<p>「上次通电以后。」</p>
-<p>「钱就是钱。」老许说，「以前不想还。拖着不想见面。现在要走了，该还。」</p>
-<p>「多久没通？」</p>
-<p>「去哪儿。」</p>
-<p>「三个月。」</p>
-<p>「郑霖给我开了三个月。试用期，两千八。过了再谈。」</p>
-<p>「那先别上电。」</p>
-<p>「什么岗位？」</p>
-<p>「知道。」</p>
-<p>「运营。管六个直播间，排时段，做数据。他那边现在一天要三首新词，排下来连轴转。」</p>
-<p>「电容漏液会把线路腐蚀。」</p>
-<p>老许说得很顺，像在报一张表。</p>
-<p>「所以先拍照。」</p>
-<p>陈渡拿起茶壶，又给老许添满。</p>
-<p>老许盯着那张维修单。</p>
-<p>「运营还管写词？」</p>
-<p>「你每台都拍？」</p>
-<p>「管。词不够就找外包。给钱，按条算，一首八十。改一版二十。」</p>
-<p>「要送人的拍。自己的不拍。」</p>
-<p>「一天三首。」陈渡说。</p>
-<p>「为什么？」</p>
-<p>「三首还不止。有时候六首。二十四小时播，唱两小时就要换新词，不然老粉听出来就骂。」</p>
-<p>「自己的坏了，换就是。」</p>
-<p>「郑霖自己写？」</p>
-<p>「你那台不是自己的？」</p>
-<p>「他写不全。」老许说，「他拿别人的来改。开头留一段，结尾留一段，中间换掉。不能跟上一首重太多。也不能太怪。」</p>
-<p>陈渡把维修单重新折好，塞回侧层。</p>
-<p>老许从手机里点开一段直播回放。手机外放很小，郑霖的声音从裂开的喇叭里挤出来。</p>
-<p>「机器是我的。」</p>
-<p>「走过路口，别回头看，白线还在我这一边——」</p>
-<p>老许没接这句。他端起杯子，吹开浮在水面的茶叶梗，抿了一口。</p>
-<p>唱到这里，他停了。</p>
-<p>「电容多少微法？」</p>
-<p>「后面的词换过。」老许说，「直播里这版，后面是‘等一个人开着慢车回来’。你原来那句不是这个意思。」</p>
-<p>「一万二。」</p>
-<p>陈渡把手机推回去。</p>
-<p>「耐压？」</p>
-<p>「什么原来的意思。」</p>
-<p>「六十三伏。」</p>
-<p>「我不知道。」老许说，「我又不是写的人。」</p>
-<p>「鼓包的是多少？」</p>
-<p>灶上的锅盖又响了一下。</p>
-<p>「也是一万二。」</p>
-<p>老许看了一眼墙上的钟。</p>
-<p>「那两个换新的，漏液的换同规格。别拿低容量的顶，滤波曲线不一样。」</p>
-<p>「他问我陈渡写过什么歌。我说《白线》。他问我还有没有。我说了《雨停在南站》《空车经过》《二十三点半的出口》。」</p>
-<p>「知道。」</p>
-<p>「还有吗？」</p>
-<p>老许抬起眼：「你真改过那台机器？」</p>
-<p>「还有一首，名字我不记得了。里面有一句‘门没关严，走廊全是你的声音’。」</p>
-<p>「改过。」</p>
-<p>陈渡拿筷子的手往后缩了一寸。</p>
-<p>「改到不录自己？」</p>
-<p>那是两年前的东西。他写在县城旅馆的便签上，后来给一个婚庆乐队。对方没要词，只抄了电话号码。</p>
-<p>「先通电。」</p>
-<p>「你告诉他了？」</p>
-<p>「这不是回答。」</p>
-<p>「就这些。」</p>
-<p>「是回答。」</p>
-<p>「怎么说的。」</p>
-<p>陈渡把碗里那几根已经泡软的细面夹起来，放到碟边。他没有再吃。</p>
-<p>「原话说‘陈渡以前写词挺多，现在不写了’。」老许说，「郑霖问‘他真不写了’，我说‘我见他的时候没写’。他问‘你肯定’，我说‘不敢肯定’。」</p>
-<p>老许把手机拿起来，点开相册。里面有一张后台表格的截图，红色表头，六列。最下面一栏写着「词源确认」。</p>
-<p>「为什么不敢肯定。」</p>
-<p>「我昨晚加的。」老许说，「郑总说运营要标。」</p>
-<p>老许低头看着桌上的烟。</p>
-<p>「标什么？」</p>
-<p>「因为有次我给他送谱，他在纸上写了一整页。」</p>
-<p>「原创、改编、拼歌、外包。」</p>
-<p>「什么谱。」</p>
-<p>「怎么分？」</p>
-<p>「不知道。他写完就折起来了。」</p>
-<p>「他说，听着像自己写的就算原创。」</p>
-<p>服务员来收空碗。陈渡把面汤往旁边挪，让她端走。</p>
-<p>陈渡看了一眼屏幕。</p>
-<p>「还有一句。」老许说，「你写的时候，他在旁边。他说你不写整歌，只写两句。别人唱，他不管。」</p>
-<p>「后面那列呢。」</p>
-<p>陈渡看着桌面的划痕。一道旧刀印从烟灰缸边拖到老许面前。</p>
-<p>「词作者。」</p>
-<p>「他现在知道词是你写的了。」</p>
-<p>「现在写谁？」</p>
-<p>「可能吧。」</p>
-<p>「郑总。」</p>
-<p>「可能？」</p>
-<p>「三十七首都写他？」</p>
-<p>「我说了那些歌，他自己会查。」老许说，「查不到作者，就说原创。网上那些介绍我都看过，写的是‘郑霖独立创作’。」</p>
-<p>「改了名的写郑总。旧的没改的，词作者空着，等公司确认。」</p>
-<p>「你告诉他了。」</p>
-<p>「谁确认。」</p>
-<p>「我说第一次见你的时候，你写过词。」</p>
-<p>「法务。」</p>
-<p>「这不是一样。」</p>
-<p>老许往下滑了一格。</p>
-<p>「对他来说一样。」老许说，「他把那几句发到群里，十二个人都说好。第二天就改成直播版。」</p>
-<p>表格最下面有三十七个编号。十八个旁边标着红色对勾，四个写着「待补授权」，其余空着。</p>
-<p>陈渡把胶带卷拿起来，撕下一段。胶带粘在指腹，拉出一声细响。</p>
-<p>「这个呢？」陈渡指着一行。</p>
-<p>「老许。」</p>
-<p>《白线》。词作者栏里写着郑霖，备注栏只有三个字：可商用。</p>
-<p>「嗯。」</p>
-<p>「这张表发给几个人？」</p>
-<p>「那些改了十七稿的词，是被别人改着改着传出去的。」</p>
-<p>「运营组。行政。财务。」</p>
-<p>老许没接话。</p>
-<p>「周老师呢？」</p>
-<p>「怎么？」陈渡问。</p>
-<p>老许抬头：「周老师？」</p>
-<p>「没什么。」老许把手机翻过来，屏幕亮了，「我当时说的是『改成直播版』。」</p>
-<p>「发给他了？」</p>
-<p>「十七稿不在改一版里？」</p>
-<p>「没有。」</p>
-<p>「那是你说的。」</p>
-<p>「为什么？」</p>
-<p>「我没说过。」</p>
-<p>「公司群。」老许说，「郑总说内部资料，不外传。」</p>
-<p>「那就是你自己算的。」</p>
-<p>「那你怎么拿到的？」</p>
-<p>陈渡把胶带贴在杯子底下，压住翘起的一角。</p>
-<p>「我做的。」</p>
-<p>老许看着他。</p>
-<p>老许把手机放回桌上，拇指在屏幕边缘来回蹭了两下。屏幕裂纹里卡着一小片灰。</p>
-<p>「有区别吗？」</p>
-<p>陈渡拿过桌上的胶带卷，撕下三厘米，压住维修单露在外面的边角。</p>
-<p>陈渡没回答。</p>
-<p>「周老师去年那台调音台，修完没有？」陈渡问。</p>
-<p>老许用指甲划开烟盒的封口，抽出那根折断的烟。烟丝从断口漏出来，落在桌面上。</p>
-<p>「修了。我带电容过去，他当场换了。」</p>
-<p>「郑霖去年问过我三次。」他说，「第一次问你在哪儿，第二次问你还写不写，第三次让我找人，要你以前的词。」</p>
-<p>「啸叫停了？」</p>
-<p>「你找了吗？」</p>
-<p>「停了。十分钟后又响。」</p>
-<p>「找了。乐队群解散了，我问过两个。一个拉货，一个开汽修店。都没存。」</p>
-<p>「什么频段？」</p>
-<p>「郑霖手里有多少。」</p>
-<p>「我没听出来。像是话筒_gain太高。」</p>
-<p>「我看见三十七首。」</p>
-<p>「增益不是频段。」</p>
-<p>陈渡的指腹压在胶带接缝上。</p>
-<p>「他说接近两到三千。」</p>
-<p>「三十七首。」</p>
-<p>「三千赫兹，像反馈。」</p>
-<p>「运营后台有文档。他让我排直播顺序，说这些都要拆。」</p>
-<p>「后来呢？」</p>
-<p>「拆成什么？」</p>
-<p>「后来把增益降了六格。好了。」</p>
-<p>「一句一首，三十秒。或者十五秒。短视频用。直播用。」</p>
-<p>老许把烟盒转了半圈。</p>
-<p>老许把折断的烟放进空烟盒，盖上盖子。</p>
-<p>「周老师问过你没有？」</p>
-<p>「他还说，词不能太完整。完整了像歌，太完整就不够日常。」</p>
-<p>「问什么。」</p>
-<p>「谁说的。」</p>
-<p>「问你去哪儿。」</p>
-<p>「他说做直播的人都这么说。」</p>
-<p>「你怎么答的。」</p>
-<p>陈渡抬眼看他。</p>
-<p>「我说不知道。」</p>
-<p>「他改过你的？」</p>
-<p>「他就没再说？」</p>
-<p>「改过。每首至少三个版本。‘等’换‘等’，这个不用改。‘回来’换‘经过’。‘回来’有结束的意思，‘经过’没有，用户爱听没结果的。」</p>
-<p>「他让我听这个。」</p>
-<p>「这是谁教他的？」</p>
-<p>老许学不出周隼说话时的停顿，只把烟盒往柜台那边推了推。</p>
-<p>「数据。平台数据。」老许说，「运营部十个人，每天开会看曲线。他说三首词不一定都留下，得看哪首涨粉。」</p>
-<p>「还说什么了？」</p>
-<p>陈渡把杯子转了半圈。杯底压着的那截胶带翘起来，粘起一块桌面上的油渍。</p>
-<p>「说那只电容不是他做的。」</p>
-<p>老许伸手去拿茶壶。</p>
-<p>陈渡拆开工具包最里层的拉链。里面是一只透明塑料袋，装着三只黑色电容。袋口用记号笔写着「12K63」，最后一笔描了两遍。</p>
-<p>陈渡先把壶提起来，给两个人续满。</p>
-<p>「后来呢？」</p>
-<p>「你什么时候进的公司？」</p>
-<p>「后来他让我把电容带回来。」</p>
-<p>「上个月十七号。」</p>
-<p>「带回来做什么？」</p>
-<p>「他招你之前，知道你是谁吗？」</p>
-<p>「装到机器上。」</p>
-<p>「知道。」</p>
-<p>「你带回来了？」</p>
-<p>「知道你欠我钱？」</p>
-<p>「没有。」</p>
-<p>「也说过。」老许喝了一口茶，「他说既然来，就别拖旧账。工资试用期扣两百。」</p>
-<p>「为什么？」</p>
-<p>「扣了？」</p>
-<p>「郑总不让。」</p>
-<p>「扣了。」</p>
-<p>「他说电容有问题？」</p>
-<p>「那你刚才又多给我二十。」</p>
-<p>「他说来源不清。」</p>
-<p>「我没带够三百。」</p>
-<p>陈渡捏住其中一只电容的引脚，轻轻弯了一下。引脚没有断。</p>
-<p>陈渡从口袋里拿出手机，打开计算器，把屏幕转向老许。</p>
-<p>「现在还在周老师那里。」</p>
-<p>「一百八十四。」他说。</p>
-<p>「应该在。」</p>
-<p>老许看着那三个数字，没有伸手。</p>
-<p>「他会不会拆。」</p>
-<p>「真不够。」</p>
-<p>「我没问。」</p>
-<p>「你手机里不是有转账？」</p>
-<p>老许的手机又震了一下。他没有翻过来，只用指腹按住侧边。</p>
-<p>「郑霖让我别乱点。广告后台权限没开，不能乱进系统。」</p>
-<p>「下午的车票呢？」陈渡问。</p>
-<p>陈渡收起手机。</p>
-<p>「买了。」</p>
-<p>「六年前，是什么场子？」</p>
-<p>「几号车厢。」</p>
-<p>「南站后面那个仓库。」老许说，「你带四个设备，鼓、贝斯、吉他和一台键盘。我忘词，你替我补。你那次不是唱，是打键盘。」</p>
-<p>「还没选。」</p>
-<p>「你欠三百。」</p>
-<p>「有卧铺就买卧铺。」</p>
-<p>「对。散场后你说要给周老师买磁带。我拿走了三百，后来一直没给。」</p>
-<p>「买不到。」</p>
-<p>「我没问你要过。」</p>
-<p>「站台票能补。」</p>
-<p>「我知道。」老许说，「所以拖了六年。」</p>
-<p>「K7全程十一个钟头。中间还有两段限速，站着也能睡。」</p>
-<p>「周隼给了磁带？」</p>
-<p>陈渡把三只电容重新装回塑料袋，压平袋口。</p>
-<p>「我不知道。你拿钱的时候，他在。他让我先买一箱，后来又拿了两盘空白带。」</p>
-<p>「你到省城以后，先把表改了。」</p>
-<p>「哪一年？」</p>
-<p>「怎么改？」</p>
-<p>「2018。秋天。」</p>
-<p>「没签授权的，不标商用。」</p>
-<p>「不是六年前。」</p>
-<p>「郑总问呢？」</p>
-<p>老许拿烟盒的手停住。</p>
-<p>「说没有授权。」</p>
-<p>「那五年我记错了。」</p>
-<p>「他会骂。」</p>
-<p>「你欠的是六年前。」</p>
-<p>「让他问。」</p>
-<p>「可能。」</p>
-<p>老许把手机翻过来。屏幕上不是郑霖的来电，是一个文档提醒。</p>
-<p>陈渡看着他。</p>
-<p>《慢车》拆词表。</p>
-<p>老许避开他的视线，把桌上那截断烟捡起来，放进烟盒。</p>
-<p>预计完成：13:40。</p>
-<p>「你为什么找我？」陈渡问。</p>
-<p>陈渡看了两秒，把目光移到窗外。玻璃上贴着半张旧外卖单，浆糊从边角翘起，露出后面更旧的一层白纸。</p>
-<p>「还钱。」</p>
-<p>「你这首拆了吗？」老许问。</p>
-<p>「还有呢。」</p>
-<p>「没有。」</p>
-<p>「看看你还写不写。」</p>
-<p>「两首就够。」</p>
-<p>「不写。」</p>
-<p>「我不拆。」</p>
-<p>「郑霖也不信。」</p>
-<p>「先做五首。」</p>
-<p>「他信不信跟我不写没有关系。」</p>
-<p>「我不做。」</p>
-<p>老许笑了一下。</p>
-<p>「那就按格式抄。」</p>
-<p>「你现在说话真像周老师。」</p>
-<p>陈渡把胶带卷收回工具包，红线从拉链上垂下来，擦过桌沿。</p>
-<p>陈渡把筷子摆在碗沿。筷尖朝外，一根长，一根短。</p>
-<p>「格式发我。」</p>
-<p>「周老师什么时候给过你？」</p>
-<p>老许愣了一下。</p>
-<p>「去年十一月。直播公司有台调音台啸叫，他让我去找周老师。他一听，说带一个电容过去。」</p>
-<p>「什么？」</p>
-<p>「什么电容。」</p>
-<p>「拆词格式。」</p>
-<p>「他没细说。说拿那种耐压高、容量小的。」</p>
-<p>「你不是说——」</p>
-<p>陈渡点头。</p>
-<p>「我看一眼。」</p>
-<p>老许看了他一眼。</p>
-<p>老许解开手机，点开文档。屏幕上先出现的是标题、时长、情绪、投放时段，最下面是原词与新词两栏。</p>
-<p>「你们聊什么？」</p>
-<p>陈渡把屏幕拿过去。</p>
-<p>「没聊。」</p>
-<p>第一行写：《白线》。</p>
-<p>「我提你名字了。」</p>
-<p>原词栏只截了三句。新词栏里，「回来」两个字被圈过，旁边标着「保留，高转化」。</p>
-<p>「那更没聊。」</p>
-<p>他把手机还给老许。</p>
-<p>老许把茶杯往桌心推。杯底在塑料桌布上擦出一条水痕。</p>
-<p>「这不算拆词。」</p>
-<p>「你知道他为什么找你吗？」</p>
-<p>「郑总要能唱。」</p>
-<p>「修设备。」</p>
-<p>「原词也能唱。」</p>
-<p>「他还想拿那台机器。」</p>
-<p>「原词少一个爆点。」</p>
-<p>陈渡的手离开杯子。</p>
-<p>「爆点在哪。」</p>
-<p>「谁说的。」</p>
-<p>「最后一句。」</p>
-<p>「他问过我，你那台改装机还在不在。」</p>
-<p>「最后一句有什么问题。」</p>
-<p>「你怎么答。」</p>
-<p>「太平。」</p>
-<p>「我说不知道。乐队散的时候，我没见过你的箱子。」</p>
-<p>「哪平。」</p>
-<p>「还在。」</p>
-<p>老许盯着屏幕：「用户得听出来这里要停。」</p>
-<p>「在哪？」</p>
-<p>「它本来就要停。」</p>
-<p>「我身上。」</p>
-<p>老许没说话。灶上的锅盖落回锅沿，金属声连响了两下。</p>
-<p>老许往他背上看了一眼。那只黑色工具包立在桌脚旁，拉链上拴着一截红线。</p>
-<p>「这个表谁做的？」陈渡问。</p>
-<p>「那台机器能录自己吗？」</p>
-<p>「我按郑总的录音改的。」</p>
-<p>「能。」</p>
-<p>「他唱过《白线》的旧版？」</p>
-<p>「现在能了？」</p>
-<p>「唱过。」</p>
-<p>「先通电。」</p>
-<p>「什么时候。」</p>
-<p>「还是录不进？」</p>
-<p>「去年直播。」</p>
-<p>「没试。」</p>
-<p>「哪一场？」</p>
-<p>老许把身体往前倾。</p>
-<p>「十一月吧。改版之前。」</p>
-<p>「郑霖说那台机器不录人声。他让人查过，说是磁头老化。」</p>
-<p>「哪个月十一日？」</p>
-<p>「谁让人查的？」</p>
-<p>老许想了片刻。</p>
-<p>「他朋友。卖二手音响的。拆了后盖，看不懂，就说是磁头。」</p>
-<p>「十一日还是十二日。那天他在说新歌。」</p>
-<p>陈渡打开工具包侧袋，摸出一支测电笔。笔尖的黄铜碰了碰桌角。</p>
-<p>陈渡看向墙上的钟。</p>
-<p>「磁头不在拾音线路里。」</p>
-<p>十一点三十六分。</p>
-<p>「那在哪？」</p>
-<p>他把塑料袋塞回工具包最里层，又将拉链拉过头，留出那截红线在外面。</p>
-<p>「我改过的地方。」</p>
-<p>「改了七年？」</p>
-<p>「七年。」</p>
-<p>「能修吗？」</p>
-<p>「能用就行。」</p>
-<p>老许笑了一下。</p>
-<p>「你还是这句话。」</p>
-<p>陈渡把测电笔收回去。</p>
-<p>「你现在住哪儿？」</p>
-<p>「纺织厂那边。老二室。押金三百，六百八一个月。」</p>
-<p>「水电另算？」</p>
-<p>「水四块一吨，电一块二。」</p>
-<p>「够住。」</p>
-<p>「够。窗纱得自己买。」</p>
-<p>老许把手机揣回裤兜，又拿出来看了一眼。</p>
-<p>「我下午四点的车。」</p>
-<p>陈渡看了一眼墙上的钟。十一点二十六。</p>
-<p>「去哪儿？」</p>
-<p>「省城。接运营总监的班。他休假十天。」</p>
-<p>「十天以后呢？」</p>
-<p>「再看郑霖招不招正式工。」</p>
-<p>「你现在是试用期。」</p>
-<p>「对。」</p>
-<p>陈渡把胶带卷放回包里，拉上拉链。</p>
-<p>老许从椅子上站起来。</p>
-<p>「那三百二，我先拿走。」</p>
-<p>陈渡从裤袋里掏出折叠的钱，数出三张一百和两张二十，放到桌上。</p>
-<p>「三百二。」</p>
-<p>「不是说欠三百？」</p>
-<p>「六年前三百。现在三百二。」</p>
-<p>「我说不用利息。」</p>
-<p>「我没说不用。」</p>
-<p>老许看着那几张钱，没有拿。</p>
-<p>「你以前不这样。」</p>
-<p>「以前你也不还。」</p>
-<p>灶上的抽油烟机发出连续的嗡声。频率不高，压住说话声，却压不住桌边手机震了一下。</p>
-<p>老许拿出来，屏幕上显示」郑总「。</p>
-<p>他看了一眼，没有接。</p>
-<p>「怎么不接？」陈渡问。</p>
-<p>「他问进度。」</p>
-<p>「什么进度。」</p>
-<p>「下午面试。还有……你。」</p>
-<p>陈渡抬头。</p>
-<p>老许把手机放回桌面，拇指按住了接听键。</p>
-<p>「喂，郑总。」</p>
-<p>电话里的声音开得很大，贴在裂开的屏幕上。</p>
-<p>「找到了？中午吃饭了吗？」郑霖说，「晚上那个场子提前，运营组全员到。名单发群里了，老许你第一个到。」</p>
-<p>「我在县城。」老许说，「下午四点的车。」</p>
-<p>「提前回来，车票我报。上午把陈渡那几首的拆词做出来，下午开会要用。」</p>
-<p>「拆词？」</p>
-<p>「三十七首，按分钟切。那几首带‘慢车’的先做。还有《白线》，副歌现在这版不够好，再改。」</p>
-<p>「往哪改？」</p>
-<p>「往用户嘴里改。上一版‘回来’数据最好，保留。前面几句再顺一遍。」</p>
-<p>电话那边有人在喊名字，背景里有六七个麦克风一起开着，电流声挤成一团。</p>
-<p>郑霖说：「两点前给我。」</p>
-<p>老许看向陈渡。</p>
-<p>「她不在。」老许说，「陈渡没写词。」</p>
-<p>「她？」郑霖的声音停了一下，「陈渡男的吧？」</p>
-<p>「他男的。」</p>
-<p>「那就你做。照我发你的格式。」</p>
-<p>「做不了那么快。」</p>
-<p>「先拆五首。拆完再说你做不了。」</p>
-<p>电话挂断。</p>
-<p>老许把手机扣在桌上。</p>
-<p>「他一直这样。」他说，「电话多，事情快，一分钟嫌长。」</p>
-<p>陈渡拿起桌上那五百块，数回三百，又把一百和一百放进口袋。</p>
-<p>「他会用我的词。」</p>
-<p>「已经用了。」</p>
-<p>「他给钱吗？」</p>
-<p>「平台给，郑霖是主播。词外包八十，改版二十。做出来按条结。」</p>
-<p>「我呢？」</p>
-<p>老许没回答。</p>
-<p>他拿起桌上的三百二，一张一张理齐，塞进钱包。钱包鼓起来，最外面那张一百折了边。</p>
-<p>「他说过词作者有分成吗？」陈渡问。</p>
-<p>「没有。」</p>
-<p>「合同呢？」</p>
-<p>「只有员工合同。试用期三个月，两千八。」</p>
-<p>「外包的呢？」</p>
-<p>「跟公司签。公司收，再转给写词的人。签电子合同，身份证，银行卡。」</p>
-<p>「署名呢？」</p>
-<p>「郑霖说，直播歌不署作者。只有上电台或者短视频买版权的时候才写词作者。」</p>
-<p>「写谁。」</p>
-<p>「写郑霖。」</p>
-<p>陈渡把工具包提到脚边。</p>
-<p>「他还不知道那些词是你写的吧？」</p>
-<p>老许正把钱包按回裤兜，手停了一下。</p>
-<p>「他知道你会写。」老许说，「他问过很多回。你在哪儿，你写什么，你跟周老师什么关系。」</p>
-<p>「那他知道。」</p>
-<p>「可能知道一部分。」</p>
-<p>「哪些词是我写的，哪些不是。」</p>
-<p>老许抬头看他。</p>
-<p>「他不知道那些词是你写的吧？」</p>
-<p>陈渡把工具包的带子绕过提手，拉紧。</p>
-<p>「他知道的。」</p>
-<p>老许愣了一下。</p>
-<p>「那他为什么不给你钱。」</p>
-<p>饭馆老板娘在灶边喊了一声，问他们要不要加面。桌上两碗面都见了底，汤里只剩葱花和蒜末。</p>
-<p>陈渡没有回头。</p>
-<p>「先通电。」</p>
 ]]></content>
       <categories>
         <category>创作</category>
@@ -23452,295 +23452,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
       </categories>
   </entry>
   <entry>
-    <title>慢车 21：换一台</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/d15e7048.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>五金市场的卷帘门刚拉开一半，里面就响起电钻声。</p>
-<p>他把短接用的导线从焊盘上挑起来，剪下靠近烙铁的一段。线头还带着锡，落到桌面上，滚到记录本旁边。</p>
-<p>陈渡站在门口等了几秒，等声音停了，才侧身进去。柜台后面摆着两排电容，透明塑料壳里挤满褐色、蓝色和黑色。老板娘正拿螺丝刀撬一只纸箱。</p>
-<p>陈渡伸手按住线头，扔进桌上的空焊锡盒。</p>
-<p>楼上有人拖动椅子，椅脚刮过水泥地。陈渡把机器侧盖往桌边推了半寸，腾出一块地方，翻看拆下来的零件。</p>
-<p>「买什么？」她问。</p>
-<p>盒子底部有一层细碎的锡渣。他用螺丝刀拨了拨，线头在里面翻了两下，露出一截发黑的铜丝。</p>
-<p>「录音机的零件。」</p>
-<p>台灯照在那条焊点上。两个孔之间的锡已经冷了，表面有轻微的皱。他用镊子碰了碰，没动。再碰一下，焊点旁边翘起一片薄薄的锡皮。</p>
-<p>那只鼓包电容的引脚已经发黑。他用镊子夹住外壳，针尖一碰，电容表面就留下一个凹坑。</p>
-<p>「哪种机？」</p>
-<p>「没烧。」他说。</p>
-<p>陈渡从帆布包里拿出一张折过四次的纸，摊在柜台上。上面列了十二项名称，后面标着数量。型号一栏空着。</p>
-<p>这句话是说给机器听的。机器没有回答，只在桌上压出一块铁灰色的影子。外壳右侧有一处凹痕，边缘被手磨得发亮。那是每次拆装时螺丝刀蹭出来的。凹痕旁边贴着一小块褪色标签，只剩「11」两个数字，后面的漆掉在桌缝里。</p>
-<p>门缝外有人停住。</p>
-<p>「苏式，编号末三位一一七。」他说，「原来的电路我拆过。现在要换一批。」</p>
-<p>陈渡把标签抠下来，底下粘着一层胶。胶里卡着几粒灰。他用刀尖刮掉，重新贴回去。</p>
-<p>老板娘扫了一眼：「这么老，现在没人修这个。」</p>
-<p>记录本上，第48次那一行下面空着。他没有继续写。笔放在本子边，笔帽朝着墙。</p>
-<p>「小陈？」老板娘在楼道里喊，「你落下东西了。」</p>
-<p>「有。」</p>
-<p>楼下有人拖动铁桶。桶底沿水泥地擦过，声音从门缝底下钻进来。陈渡等声音远了，才把万用表从桌上拿下来。</p>
-<p>「哪里修？」</p>
-<p>表的电池刚换过，屏幕右下角还有一点反光。他拨到直流电压档，先测机器外壳对地，再测输入孔对地。</p>
-<p>陈渡打开门。老板娘站在门外，手里捏着一卷黑色胶布。</p>
-<p>「我自己修。」</p>
-<p>表笔碰到输入孔时，数值停在零。</p>
-<p>她把纸推回来：「买齐了也未必能用。」</p>
-<p>他换了表笔，黑笔接地，笔尖在输入孔边缘刮出很轻的响声。随后数值升到零点几，跳了两下，停在 0.3。</p>
-<p>「你买的这个，不是屏蔽线。」</p>
-<p>「先买齐。」</p>
-<p>「三百毫伏。」</p>
-<p>陈渡又从包里拿出一只旧放大镜，镜框用胶带缠过。他蹲下身，查看柜台下面堆放的元件。纸箱底部受潮，几只电容外壳上有水印。</p>
-<p>机器的电源插头还插在墙上的排插里。排插旁边是一只塑料脸盆，盆里泡着两块电路板，水面上浮着一层细灰。陈渡看了一眼，把排插上的插头拔了。</p>
-<p>陈渡接过来，用指甲刮了刮线皮。表面掉下一层灰，芯线也没有绞合，只是一根黑塑料包着的单股铜丝。</p>
-<p>「这几只不要。」他指着箱子，「日期太早。国产的也行，只要不是翻新。」</p>
-<p>屏幕上的数值退到零。</p>
-<p>「翻新怎么认？」</p>
-<p>他拔下话筒线，线头的金属部分露出来。话筒外壳是黑色塑料，靠近网罩的地方裂了一道缝，里面几根铜丝被胶带缠住。胶带已经发黄，边缘起了毛。</p>
-<p>「多少钱？」</p>
-<p>「看底部。翻新的字印浅。」</p>
-<p>陈渡用指甲抠下一小块胶带。</p>
-<p>老板娘笑了一声：「你比采购还难伺候。」</p>
-<p>里面没有断线。</p>
-<p>「按屏蔽线算的。」</p>
-<p>「买错一次，全坏。」</p>
-<p>他把胶带按回去，拿细砂纸在话筒线上磨了几下。砂纸粗糙，磨过的地方起了一层白毛。线外皮有六处压印，最深的一处落在桌边。</p>
-<p>她从货架上拿下几只盒子，逐个摆到纸上。陈渡拿起万用表，拨到电阻档。表笔碰到引脚，数字跳了两下，停住。</p>
-<p>他顺着线往下摸，摸到插头根部的胶布。</p>
-<p>他将线头放进台灯下，剥开两厘米。里面没有编织层，只有几根平行的铜丝，中间留着缝。</p>
-<p>「一百八十七千欧。」他说，「标一百九十。差一点。」</p>
-<p>胶布下鼓起一小团。</p>
-<p>「这批次。」</p>
-<p>陈渡拆开胶布。</p>
-<p>「这个不能接话筒线。」</p>
-<p>「换。」</p>
-<p>里面的铜丝断了两根。</p>
-<p>老板娘又拿来三只。陈渡逐一测量，留下其中一只。他把电阻放进纸箱，又去拿二极管。</p>
-<p>他把断口对着台灯看。铜丝断口发黑，不是从中间齐断的，是被拧过。旁边压着一小片白色塑料屑，像插头外壳里的绝缘垫。</p>
-<p>「能通就行。」</p>
-<p>纸箱上标着「整流」，每袋二十只。他没有立刻拆袋，先看封口。封口胶带颜色一致，没有二次拆封的痕迹。</p>
-<p>他拿出万用表，把话筒线的两头夹在测试夹上，拨到通断档。</p>
-<p>「拿两袋。」</p>
-<p>屏幕上显示开路。</p>
-<p>老板娘把胶布递给他：「那我不退了。」</p>
-<p>「录音机还缺这个？」</p>
-<p>陈渡把话筒线放到桌面上，拆掉整段胶布。线皮裂口比看上去大，里面还剩三根线能用。红色那根被压断，绿色那根弯折发白，黑色那根完整。</p>
-<p>「电源部分要换。」</p>
-<p>他从零件箱里找出一截屏蔽线，又找出一只旧插头。旧插头的金属杆有一道纵向划痕，拧紧后容易漏接。</p>
-<p>陈渡把胶布接过来，拇指在封口处按了一下。胶布已经开封，粘性还在，边缘沾着细灰。</p>
-<p>「电源坏了，你直接换整块板子更快。」</p>
-<p>他没有马上接线。</p>
-<p>「型号不明。」</p>
-<p>桌上那只小放大镜被他推到一边。镜面映出一截台灯灯罩，灯罩边缘有一圈黑灰。陈渡用棉签蘸了酒精，先擦话筒网罩，再擦裂开的塑料外壳。酒精从缝里流进去一滴，他用布接住。</p>
-<p>「多少钱？」</p>
-<p>「你这张纸上不都写了吗？」</p>
-<p>「话筒坏了，也不会正好没有声音。」他说。</p>
-<p>陈渡把放大镜放下：「只写功能，不写位置。原厂板子拆下来才知道。」</p>
-<p>说完，他抬头看了看窗台。</p>
-<p>「送你了。」</p>
-<p>二极管、电阻、瓷片电容、铝电解电容、变压器、磁头、按键开关，他一样一样往纸箱里放。买到变压器时，老板娘说只有 220 伏和 110 伏两种。</p>
-<p>窗台上放着一只搪瓷杯，杯口缺了一小块。杯里没有水，只有一圈干掉的白印。陈渡把杯盖翻过来，扣在话筒外壳上。</p>
-<p>「这批是 220。」</p>
-<p>话筒接进机器。</p>
-<p>他把胶布放在桌角，又拿起那卷线。</p>
-<p>「我那边能用。」</p>
-<p>他重新通电，按下录音键。耳机里出现底噪，比刚才薄了一层。风扇声还在，水管声还在。自己的呼吸贴着耳膜过去，仍旧没有留下人声。</p>
-<p>「保险丝呢？」</p>
-<p>陈渡把录音键松开，拿起耳机听。</p>
-<p>「先测。」</p>
-<p>「一起拿。」</p>
-<p>喇叭里的底噪像一层细砂。他调到 3kHz 左右，风扇的叶片声被放大，机器内部某个接点的轻响也清楚了。</p>
-<p>他买了两只保险丝，一卷耐热线，一盒焊锡。柜台上的计算器不停跳，最后停在 286 元。</p>
-<p>他把音量压低。</p>
-<p>陈渡接上短接用的测试夹，把线的一端夹住，拨到通断档。屏幕亮了一下，显示开路。他换了一端，还是开路。</p>
-<p>老板娘用手指敲了敲计算器：「两百八十六。」</p>
-<p>再按录音。</p>
-<p>陈渡从钱包里抽出三张一百块。</p>
-<p>耳机里传出磁带倒转的摩擦声。那是磁头离开磁带时，卷轴反向带动的细响。接着是桌面被手肘碰到的轻响。</p>
-<p>「中间断了。」</p>
-<p>「找不开。」</p>
-<p>没有声音。</p>
-<p>「那就找十四。」</p>
-<p>陈渡把耳机摘下一边，只留一只耳朵贴在机器外壳上。外壳有震动。变压器在工作，频率很低，手指贴上去只能感觉到轻微的嗡。</p>
-<p>老板娘探头看了一眼：「一根线也测？」</p>
-<p>「一块。」</p>
-<p>他用螺丝刀敲了敲外壳。</p>
-<p>「今天没有。」</p>
-<p>耳机里的底噪跟着跳了一下。</p>
-<p>「先通电。」</p>
-<p>「那就两块。」</p>
-<p>「磁头没有贴紧。」他说。</p>
-<p>老板娘从抽屉里摸出两个一块硬币。陈渡接过来，放进上衣口袋。</p>
-<p>他打开侧盖，找到压带轮。轮子的胶圈已经发硬，表面有两道细裂。压带轮旁边的弹簧少了一圈弹性，螺杆上抹了厚厚一层黑色润滑脂。</p>
-<p>他把线放到一边，另从零件箱里找出一只测线器。金属触点有些发黑，他用酒精擦过，夹住线头。表针没有动。</p>
-<p>「还缺什么？」她问。</p>
-<p>陈渡用棉签把旧脂擦掉，换了新脂。胶圈被压下去时发出很小的吱声。</p>
-<p>「不缺。」</p>
-<p>他重新装好磁带，倒回起点，按下录音键。</p>
-<p>陈渡拆开胶布，重新压紧。线皮裂到铜丝，铜丝断口发白。他把断处接上，焊锡太少，锡只包住一侧。</p>
-<p>「你每次都说买齐了，回头又来。」</p>
-<p>这次耳机里多出一声很轻的咔哒。</p>
-<p>「这次不。」</p>
-<p>不是话。</p>
-<p>「换一个。」</p>
-<p>他抱起纸箱，箱子底部压住箱子边角。走到卷帘门下时，里面又响起电钻声。他侧着身出去，纸箱擦过门框，掉下一颗螺母。</p>
-<p>是磁头压带前，机械开关的触点合上。</p>
-<p>他蹲下捡起那颗螺母，看了看螺纹。没问题，放进口袋。</p>
-<p>陈渡看着录音键，等磁带转过五秒。他抬手摸了一下喉咙，又把手放下。</p>
-<p>老板娘从柜台下面拿出一卷新线。</p>
-<p>出租屋在五金市场后面一栋楼里，四楼。门口堆着两只坏风扇，楼上住户把煤炉放在过道上，炉口还亮着。陈渡侧身进门，鞋底带进一层灰。</p>
-<p>喉结旁有一小块旧伤，是小时候被自行车把手磕的，碰到时皮肤发硬。</p>
-<p>他没开大灯，只拧亮桌上那盏 40 瓦台灯。</p>
-<p>他打开记录本，在第48次后面另起一行，写下：「话筒线断。换线后复测。无变化。」</p>
-<p>这卷线外皮印着白色规格，边缘没有毛刺。陈渡抽出一截，剥开线头。里面的铜丝颜色均匀，捻距约两毫米。</p>
-<p>磁带机放在桌角，编号末三位一一七。外壳已经拆过，四颗螺丝放在一只烟盒盖里。机器左侧接着一只话筒，话筒线从桌边垂到地上，插头裹着黑胶布。</p>
-<p>笔尖停住。</p>
-<p>陈渡把零件纸箱搬到地上，按清单一项项往桌面摆。</p>
-<p>他把「复测」划掉，改成「第49次」。</p>
-<p>他用测试器夹住两端。表针先归零，再抬到中段，停住。</p>
-<p>他先取下磁头，用螺丝刀碰了两下。磁头表面有一道细痕，录音时经过那一段，声音会发闷。他拿白棉签蘸酒精，擦了三遍。</p>
-<p>这一行只写了日期、故障和换件。最后留下一个空格。</p>
-<p>酒精的气味散开。桌上的电烙铁还热着。他把烙铁架好，拿铜丝清理烙铁头。</p>
-<p>空格里没有字。</p>
-<p>「通的。」</p>
-<p>焊锡在烙铁头上化开，落成一小颗。陈渡吹了吹。</p>
-<p>陈渡把笔放下，去洗刚才用过的棉签。水龙头在走廊尽头，水管先吐出一股带铁锈色的水。他等颜色变清，才把棉签冲干净。池底有一圈白碱，积得很厚。</p>
-<p>「一百二十赫兹……」</p>
-<p>回来时，桌上的记录本多了一处水印。</p>
-<p>「那你早说。」</p>
-<p>他打开机器外壳，逐点检查旧电路。功率管旁边有一片炭黑。电解电容顶部鼓起，最高的一只已经裂出白印。两只电阻发黄，颜色不匀。</p>
-<p>他把本子拿到灯下。</p>
-<p>「二百……三百……」</p>
-<p>水印没有碰到字，只洇开了刚才空着的那一格。他用袖口吸掉边缘的水。</p>
-<p>陈渡把新线绕在旧测试夹上，拧紧。夹口太窄，铜丝被压出一道折痕。他换了鳄鱼夹，重新夹住。</p>
-<p>万用表的红表笔接测试点，黑表笔接地。数值在屏幕上跳。</p>
-<p>楼下铁桶又拖了一次。</p>
-<p>他记下位置，换下第一只鼓包电容。镊子夹住引脚，烙铁从背面加热。旧电容拔出来时，板子上留下两个圆形焊点。</p>
-<p>陈渡看向门口，门缝下没有光。走廊的声控灯坏了，只能从楼梯间的窗户看见一块灰白色。他把门带上，插销没有扣紧，留了一指宽。</p>
-<p>表针仍停在中段。</p>
-<p>新电容比旧的矮。他转了两次方向，确认极性，再把引脚插回去。锡化开，铺满焊盘。他没有立刻剪短，剪到留出三毫米，弯折，压平。</p>
-<p>回到桌前，他把那卷记录纸摊平。纸角已经卷起，用一只旧打火机压住。</p>
-<p>第二只是电源滤波电容。容量一样，耐压不同。原厂用的是 400 伏，他买的是 450 伏。</p>
-<p>打火机外壳缺了一块漆。煤油味从盖缝里出来，混着烙铁留下的松香味。</p>
-<p>「能用就行。」</p>
-<p>「先通电。」</p>
-<p>他重新拿起短接线。</p>
-<p>他没有立刻测整机，而是把新装的电容单独放到测试夹上。直流电源调到 12 伏，表笔接两端。数值从零慢慢升到 11.8，停了。</p>
-<p>这回他没有把它接到焊盘上，而是剪成两段，分别夹在万用表的两根表线上。表笔前端有鳄鱼夹，夹口很窄，他用镊子把线头压扁，再夹紧。</p>
-<p>他把测试线装进纸箱，拿记号笔在旧线外皮上画了一道。线头短，只够试一次。旧线放回箱底，新线留在手边。</p>
-<p>「能用就行。」</p>
-<p>一只鳄鱼夹接输入孔，另一只接地。</p>
-<p>桌角那台苏式磁带机没有电源指示灯。陈渡按下播放键，机械部分开始走带。卷轴转得很慢，磁带经过磁头时发出细响。</p>
-<p>耳机接到机器上。</p>
-<p>台灯下的焊盘有两个亮点。他拿起镊子，夹住短接线的铜丝，送到焊盘上方。烙铁的温度计指着三百二十度，锡丝靠近便开始发亮。</p>
-<p>他把声音录进自己的耳朵。</p>
-<p>「先通电。」</p>
-<p>没有说话声。</p>
-<p>电流表没有明显变化。机器的输入端仍然只有 0.3 伏的底噪。</p>
-<p>他停了一下。</p>
-<p>他取下磁带，换上一盘空白带。按下录音键，话筒线接在输入孔上。他清了清嗓子，又试了一次。</p>
-<p>陈渡用另一根导线碰了一下输入端。</p>
-<p>房间里只有磁头压住磁带的声音。</p>
-<p>耳机里出现一声短促的啪。</p>
-<p>楼下铁桶擦过水泥地。声音到门口时变轻，到了楼梯口又清楚起来。陈渡把烙铁放下，等那声音走远，才把铜丝压进第一个焊点。</p>
-<p>他没有换线，也没有立刻动烙铁。他把录音键松开，倒回去，戴上耳机，按下播放。</p>
-<p>不是声音。</p>
-<p>耳机里先是一段底噪。接着是风扇叶片擦过外壳的声音，远处有水管响。再往后，是他自己按录音键时布料摩擦的动静。</p>
-<p>是线路里某处被碰断了。</p>
-<p>旧电阻被拆在桌角。两根引脚弯向一侧，中段有一道细裂。他用镊子碰了碰，裂口没有继续张开。</p>
-<p>人声轨还是空的。</p>
-<p>他把导线拿开，检查输入孔。孔口内侧有一圈黑色氧化物，夹子接触不良。他用细砂纸磨掉一点，再夹紧。</p>
-<p>陈渡把耳机摘下来，放在桌面。</p>
-<p>耳机里的啪声消失。</p>
-<p>短接线没有立刻接上。</p>
-<p>磁带走到尾端，自动停机。他把带子倒回去，又听了一遍。</p>
-<p>陈渡按住录音键，等磁带转过十秒。表上的数值缓慢上升，停在 0.7。</p>
-<p>第二遍没有发现新东西。</p>
-<p>他松手。</p>
-<p>他拿起那张线路图，对着灯看。纸背印着几行俄文，字号很小。电容符号旁边标着电压，电阻符号旁边只有一个短横。</p>
-<p>他拿出记录本。前面记着四十七次试验，每一行都差不多。</p>
-<p>数值回落。</p>
-<p>「第47次：换输入电容。无变化。」</p>
-<p>「接地还是不对。」他说。</p>
-<p>那截黑线仍压在胶下面。</p>
-<p>他写完，在下一行写「第48次」。</p>
-<p>他将机器侧面的接地螺丝松开。螺丝下面压着一根编织铜线，线头已经散了，铜丝分成几股，夹在金属片下面。</p>
-<p>笔尖停在纸上。</p>
-<p>陈渡用小号尖嘴钳把铜丝拉直，重新压进金属片。螺丝拧到一半时，底壳和线路板之间露出一小段灰白色胶。</p>
-<p>陈渡把线路图折回原样，用旧打火机压住折角。火机盖上的煤油味又散出来。他拿烙铁在焊盘上补了一点锡，锡面铺平，边缘没有连到旁边的铜箔。</p>
-<p>机器里的电阻还在。录音线路中有一只电阻，是原厂留下的。陈渡拆过几次，知道它装在话筒输入的前级，作用是限制信号进入下一级。</p>
-<p>他停手。</p>
-<p>他把线路图从机器底部翻出来。纸已经发脆，折痕处断开一块。图上只标了元件位置，没有完整参数。</p>
-<p>那截胶已经老化，边缘翘起。里面压着一根很细的黑色线。</p>
-<p>桌面上，两只测试夹之间还夹着一段断线。</p>
-<p>维修铺的周隼曾经看过这张图。</p>
-<p>陈渡没有碰它。</p>
-<p>那一次，周隼拆开机器，手没有停。他只说：「东西都有它来的地方。」</p>
-<p>他把螺丝退回半圈，用镊子把翘起的胶边压回去。黑色线仍被夹在原处，只露出不到两毫米的一截。</p>
-<p>陈渡把断线取下来，放进零件箱最底层。线皮上的白印朝上，旁边压着一只废弃的电容。</p>
-<p>陈渡没有问这只电阻是谁装的。</p>
-<p>他继续拧紧螺丝，测试接地。</p>
-<p>现在他把原厂电阻拆下来。焊点烧得发黑，拆的时候有一小股烟。烟贴着台灯往上走，碰到灯罩后散开。</p>
-<p>输入端数值降到 0.1。</p>
-<p>他拿起新线，先测了三次。通。</p>
-<p>他盯着线路板上两个空焊点。</p>
-<p>耳机里底噪变小，远处的水管声几乎没了。磁带转动时，机械结构的声音变得更清楚。</p>
-<p>原厂电阻是设计。</p>
-<p>陈渡按下录音键。</p>
-<p>然后把机器推回灯下。</p>
-<p>陈渡在纸上写下这句话，后面画了一道横线。他又在旁边写：「设计缺陷。」</p>
-<p>房间里只有磁带向前走的细响。</p>
-<p>划掉。</p>
-<p>他等磁带走到尽头，摘下耳机，倒回去，戴上。</p>
-<p>再写：「可绕开。」</p>
-<p>底噪之后，是台灯镇流器的嗡声。</p>
-<p>他从零件箱里找出一段短导线，量好长度。短接，是把原本经过电阻的两个位置直接接在一起，让信号不再经过这个限流元件。导线的阻值接近零。</p>
-<p>随后，他听见自己呼吸时，衣领擦过下巴。</p>
-<p>陈渡把导线两端上锡，压到两个焊点上。</p>
-<p>那一下也被录进去了。</p>
-<p>烙铁离开时，焊点边缘冒出一圈烟。</p>
-<p>陈渡看向话筒。话筒离他的嘴还有两米，刚才他没有靠近。</p>
-<p>他接通电源，把空白带装进去，按下录音键。</p>
-<p>他把磁带倒回起点，走到话筒前。</p>
-<p>尖锐的声音从机器里冲出来。</p>
-<p>「一、二、三、四。」</p>
-<p>啸叫，不是人声。那是高频信号在电路里绕了一圈，又从话筒位置返回输入端，形成反馈。声音越走越高，刺得陈渡眉骨发紧。</p>
-<p>按键。</p>
-<p>他拔掉电源。</p>
-<p>声音没有进磁带。</p>
-<p>啸叫停了。</p>
-<p>他退回桌边，重新检查接地线。数值稳定，输入端没有啸叫。</p>
-<p>桌上的台灯亮着，灯罩里的镇流器发出很轻的嗡声。陈渡等了几秒，确认电路没有烧。</p>
-<p>他拿螺丝刀碰了碰那只被夹住的黑线。线没有动，胶也没有脱落。</p>
-<p>第一次短接，失败。磁带上留下的是巨大的啸叫。</p>
-<p>磁带机的卷轴还在慢慢转。陈渡按住停止键，拆下耳机，把刚才那盘带子放进纸盒。盒子外侧写着日期：2024年11月7日。</p>
-<p>他把磁带倒回去，戴上耳机，只听了两秒，按下停止。磁带上的啸叫被削成一道尖线，刺耳程度没有降低。</p>
-<p>他在标签下面又添了一行：「第49次，接地线重新压接。」</p>
-<p>他拆掉短接线，重新装上原厂电阻。</p>
-<p>纸盒盖没有盖严，留下一道缝。里面的磁带从缝里露出一截，边缘有一道浅浅的白色划痕。</p>
-<p>烙铁刚离开焊点，他又停住。</p>
-<p>「原来是这个。」他说。</p>
-<p>他看了一眼桌上的记录本，又把刚焊好的电阻拆下来。</p>
-<p>第二次短接，他换了一个位置。没有把整段线路都短接，只绕过那只电阻。焊点一边接触良好，另一边留了不到半毫米的缝。</p>
-<p>通电。</p>
-<p>没有啸叫。</p>
-<p>陈渡按住录音键，等磁带转过五秒。他没有说话，只看着转轴。等带子走到尽头，机器自动停下。</p>
-<p>他把磁带倒回去。</p>
-<p>耳机里是底噪。</p>
-<p>有风扇声，有台灯镇流器，有他的手碰到机器外壳的轻响。</p>
-<p>没有人声。</p>
-<p>陈渡摘下耳机，量了量刚才那段线路的电压。数值比第一次稳定。短接没有让输入级彻底失控，可磁带上的声音仍停在原来的位置。</p>
-<p>他把记录本翻开，在「第48次」后面写：「短接。失败。啸叫。」</p>
-<p>墨水在「啸叫」两个字上多停了一瞬。</p>
-<p>他没有翻页。</p>
-<p>那一页原先每行都以日期、次数和故障开头。设备参数占了十七行，剩下的是磁带型号、焊点位置、电压数值。他从二十七岁开始记，一直记到今天。</p>
-<p>陈渡把笔移到下一行。</p>
-<p>写完「第48次」后，他又添了几个字。</p>
-<p>「如果它天生这样，那我这七年是在跟谁较劲。」</p>
-<p>笔画比前面的记录慢。最后一个句号落在纸面右下角，圆得很小。</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>小说·慢车</category>
-      </categories>
-  </entry>
-  <entry>
     <title>慢车 22：你不是没有声音</title>
     <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/640779fb.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>「你不是没有声音。你是从来不唱。」</p>
@@ -24352,6 +24063,916 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
 <p>周隼松开手。</p>
 <p>「那你迟早会翻到那一页。」</p>
 <p>桌上摆着两本绿色账本。</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>小说·慢车</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>慢车 21：换一台</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/d15e7048.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>五金市场的卷帘门刚拉开一半，里面就响起电钻声。</p>
+<p>他把短接用的导线从焊盘上挑起来，剪下靠近烙铁的一段。线头还带着锡，落到桌面上，滚到记录本旁边。</p>
+<p>陈渡站在门口等了几秒，等声音停了，才侧身进去。柜台后面摆着两排电容，透明塑料壳里挤满褐色、蓝色和黑色。老板娘正拿螺丝刀撬一只纸箱。</p>
+<p>陈渡伸手按住线头，扔进桌上的空焊锡盒。</p>
+<p>楼上有人拖动椅子，椅脚刮过水泥地。陈渡把机器侧盖往桌边推了半寸，腾出一块地方，翻看拆下来的零件。</p>
+<p>「买什么？」她问。</p>
+<p>盒子底部有一层细碎的锡渣。他用螺丝刀拨了拨，线头在里面翻了两下，露出一截发黑的铜丝。</p>
+<p>「录音机的零件。」</p>
+<p>台灯照在那条焊点上。两个孔之间的锡已经冷了，表面有轻微的皱。他用镊子碰了碰，没动。再碰一下，焊点旁边翘起一片薄薄的锡皮。</p>
+<p>那只鼓包电容的引脚已经发黑。他用镊子夹住外壳，针尖一碰，电容表面就留下一个凹坑。</p>
+<p>「哪种机？」</p>
+<p>「没烧。」他说。</p>
+<p>陈渡从帆布包里拿出一张折过四次的纸，摊在柜台上。上面列了十二项名称，后面标着数量。型号一栏空着。</p>
+<p>这句话是说给机器听的。机器没有回答，只在桌上压出一块铁灰色的影子。外壳右侧有一处凹痕，边缘被手磨得发亮。那是每次拆装时螺丝刀蹭出来的。凹痕旁边贴着一小块褪色标签，只剩「11」两个数字，后面的漆掉在桌缝里。</p>
+<p>门缝外有人停住。</p>
+<p>「苏式，编号末三位一一七。」他说，「原来的电路我拆过。现在要换一批。」</p>
+<p>陈渡把标签抠下来，底下粘着一层胶。胶里卡着几粒灰。他用刀尖刮掉，重新贴回去。</p>
+<p>老板娘扫了一眼：「这么老，现在没人修这个。」</p>
+<p>记录本上，第48次那一行下面空着。他没有继续写。笔放在本子边，笔帽朝着墙。</p>
+<p>「小陈？」老板娘在楼道里喊，「你落下东西了。」</p>
+<p>「有。」</p>
+<p>楼下有人拖动铁桶。桶底沿水泥地擦过，声音从门缝底下钻进来。陈渡等声音远了，才把万用表从桌上拿下来。</p>
+<p>「哪里修？」</p>
+<p>表的电池刚换过，屏幕右下角还有一点反光。他拨到直流电压档，先测机器外壳对地，再测输入孔对地。</p>
+<p>陈渡打开门。老板娘站在门外，手里捏着一卷黑色胶布。</p>
+<p>「我自己修。」</p>
+<p>表笔碰到输入孔时，数值停在零。</p>
+<p>她把纸推回来：「买齐了也未必能用。」</p>
+<p>他换了表笔，黑笔接地，笔尖在输入孔边缘刮出很轻的响声。随后数值升到零点几，跳了两下，停在 0.3。</p>
+<p>「你买的这个，不是屏蔽线。」</p>
+<p>「先买齐。」</p>
+<p>「三百毫伏。」</p>
+<p>陈渡又从包里拿出一只旧放大镜，镜框用胶带缠过。他蹲下身，查看柜台下面堆放的元件。纸箱底部受潮，几只电容外壳上有水印。</p>
+<p>机器的电源插头还插在墙上的排插里。排插旁边是一只塑料脸盆，盆里泡着两块电路板，水面上浮着一层细灰。陈渡看了一眼，把排插上的插头拔了。</p>
+<p>陈渡接过来，用指甲刮了刮线皮。表面掉下一层灰，芯线也没有绞合，只是一根黑塑料包着的单股铜丝。</p>
+<p>「这几只不要。」他指着箱子，「日期太早。国产的也行，只要不是翻新。」</p>
+<p>屏幕上的数值退到零。</p>
+<p>「翻新怎么认？」</p>
+<p>他拔下话筒线，线头的金属部分露出来。话筒外壳是黑色塑料，靠近网罩的地方裂了一道缝，里面几根铜丝被胶带缠住。胶带已经发黄，边缘起了毛。</p>
+<p>「多少钱？」</p>
+<p>「看底部。翻新的字印浅。」</p>
+<p>陈渡用指甲抠下一小块胶带。</p>
+<p>老板娘笑了一声：「你比采购还难伺候。」</p>
+<p>里面没有断线。</p>
+<p>「按屏蔽线算的。」</p>
+<p>「买错一次，全坏。」</p>
+<p>他把胶带按回去，拿细砂纸在话筒线上磨了几下。砂纸粗糙，磨过的地方起了一层白毛。线外皮有六处压印，最深的一处落在桌边。</p>
+<p>她从货架上拿下几只盒子，逐个摆到纸上。陈渡拿起万用表，拨到电阻档。表笔碰到引脚，数字跳了两下，停住。</p>
+<p>他顺着线往下摸，摸到插头根部的胶布。</p>
+<p>他将线头放进台灯下，剥开两厘米。里面没有编织层，只有几根平行的铜丝，中间留着缝。</p>
+<p>「一百八十七千欧。」他说，「标一百九十。差一点。」</p>
+<p>胶布下鼓起一小团。</p>
+<p>「这批次。」</p>
+<p>陈渡拆开胶布。</p>
+<p>「这个不能接话筒线。」</p>
+<p>「换。」</p>
+<p>里面的铜丝断了两根。</p>
+<p>老板娘又拿来三只。陈渡逐一测量，留下其中一只。他把电阻放进纸箱，又去拿二极管。</p>
+<p>他把断口对着台灯看。铜丝断口发黑，不是从中间齐断的，是被拧过。旁边压着一小片白色塑料屑，像插头外壳里的绝缘垫。</p>
+<p>「能通就行。」</p>
+<p>纸箱上标着「整流」，每袋二十只。他没有立刻拆袋，先看封口。封口胶带颜色一致，没有二次拆封的痕迹。</p>
+<p>他拿出万用表，把话筒线的两头夹在测试夹上，拨到通断档。</p>
+<p>「拿两袋。」</p>
+<p>屏幕上显示开路。</p>
+<p>老板娘把胶布递给他：「那我不退了。」</p>
+<p>「录音机还缺这个？」</p>
+<p>陈渡把话筒线放到桌面上，拆掉整段胶布。线皮裂口比看上去大，里面还剩三根线能用。红色那根被压断，绿色那根弯折发白，黑色那根完整。</p>
+<p>「电源部分要换。」</p>
+<p>他从零件箱里找出一截屏蔽线，又找出一只旧插头。旧插头的金属杆有一道纵向划痕，拧紧后容易漏接。</p>
+<p>陈渡把胶布接过来，拇指在封口处按了一下。胶布已经开封，粘性还在，边缘沾着细灰。</p>
+<p>「电源坏了，你直接换整块板子更快。」</p>
+<p>他没有马上接线。</p>
+<p>「型号不明。」</p>
+<p>桌上那只小放大镜被他推到一边。镜面映出一截台灯灯罩，灯罩边缘有一圈黑灰。陈渡用棉签蘸了酒精，先擦话筒网罩，再擦裂开的塑料外壳。酒精从缝里流进去一滴，他用布接住。</p>
+<p>「多少钱？」</p>
+<p>「你这张纸上不都写了吗？」</p>
+<p>「话筒坏了，也不会正好没有声音。」他说。</p>
+<p>陈渡把放大镜放下：「只写功能，不写位置。原厂板子拆下来才知道。」</p>
+<p>说完，他抬头看了看窗台。</p>
+<p>「送你了。」</p>
+<p>二极管、电阻、瓷片电容、铝电解电容、变压器、磁头、按键开关，他一样一样往纸箱里放。买到变压器时，老板娘说只有 220 伏和 110 伏两种。</p>
+<p>窗台上放着一只搪瓷杯，杯口缺了一小块。杯里没有水，只有一圈干掉的白印。陈渡把杯盖翻过来，扣在话筒外壳上。</p>
+<p>「这批是 220。」</p>
+<p>话筒接进机器。</p>
+<p>他把胶布放在桌角，又拿起那卷线。</p>
+<p>「我那边能用。」</p>
+<p>他重新通电，按下录音键。耳机里出现底噪，比刚才薄了一层。风扇声还在，水管声还在。自己的呼吸贴着耳膜过去，仍旧没有留下人声。</p>
+<p>「保险丝呢？」</p>
+<p>陈渡把录音键松开，拿起耳机听。</p>
+<p>「先测。」</p>
+<p>「一起拿。」</p>
+<p>喇叭里的底噪像一层细砂。他调到 3kHz 左右，风扇的叶片声被放大，机器内部某个接点的轻响也清楚了。</p>
+<p>他买了两只保险丝，一卷耐热线，一盒焊锡。柜台上的计算器不停跳，最后停在 286 元。</p>
+<p>他把音量压低。</p>
+<p>陈渡接上短接用的测试夹，把线的一端夹住，拨到通断档。屏幕亮了一下，显示开路。他换了一端，还是开路。</p>
+<p>老板娘用手指敲了敲计算器：「两百八十六。」</p>
+<p>再按录音。</p>
+<p>陈渡从钱包里抽出三张一百块。</p>
+<p>耳机里传出磁带倒转的摩擦声。那是磁头离开磁带时，卷轴反向带动的细响。接着是桌面被手肘碰到的轻响。</p>
+<p>「中间断了。」</p>
+<p>「找不开。」</p>
+<p>没有声音。</p>
+<p>「那就找十四。」</p>
+<p>陈渡把耳机摘下一边，只留一只耳朵贴在机器外壳上。外壳有震动。变压器在工作，频率很低，手指贴上去只能感觉到轻微的嗡。</p>
+<p>老板娘探头看了一眼：「一根线也测？」</p>
+<p>「一块。」</p>
+<p>他用螺丝刀敲了敲外壳。</p>
+<p>「今天没有。」</p>
+<p>耳机里的底噪跟着跳了一下。</p>
+<p>「先通电。」</p>
+<p>「那就两块。」</p>
+<p>「磁头没有贴紧。」他说。</p>
+<p>老板娘从抽屉里摸出两个一块硬币。陈渡接过来，放进上衣口袋。</p>
+<p>他打开侧盖，找到压带轮。轮子的胶圈已经发硬，表面有两道细裂。压带轮旁边的弹簧少了一圈弹性，螺杆上抹了厚厚一层黑色润滑脂。</p>
+<p>他把线放到一边，另从零件箱里找出一只测线器。金属触点有些发黑，他用酒精擦过，夹住线头。表针没有动。</p>
+<p>「还缺什么？」她问。</p>
+<p>陈渡用棉签把旧脂擦掉，换了新脂。胶圈被压下去时发出很小的吱声。</p>
+<p>「不缺。」</p>
+<p>他重新装好磁带，倒回起点，按下录音键。</p>
+<p>陈渡拆开胶布，重新压紧。线皮裂到铜丝，铜丝断口发白。他把断处接上，焊锡太少，锡只包住一侧。</p>
+<p>「你每次都说买齐了，回头又来。」</p>
+<p>这次耳机里多出一声很轻的咔哒。</p>
+<p>「这次不。」</p>
+<p>不是话。</p>
+<p>「换一个。」</p>
+<p>他抱起纸箱，箱子底部压住箱子边角。走到卷帘门下时，里面又响起电钻声。他侧着身出去，纸箱擦过门框，掉下一颗螺母。</p>
+<p>是磁头压带前，机械开关的触点合上。</p>
+<p>他蹲下捡起那颗螺母，看了看螺纹。没问题，放进口袋。</p>
+<p>陈渡看着录音键，等磁带转过五秒。他抬手摸了一下喉咙，又把手放下。</p>
+<p>老板娘从柜台下面拿出一卷新线。</p>
+<p>出租屋在五金市场后面一栋楼里，四楼。门口堆着两只坏风扇，楼上住户把煤炉放在过道上，炉口还亮着。陈渡侧身进门，鞋底带进一层灰。</p>
+<p>喉结旁有一小块旧伤，是小时候被自行车把手磕的，碰到时皮肤发硬。</p>
+<p>他没开大灯，只拧亮桌上那盏 40 瓦台灯。</p>
+<p>他打开记录本，在第48次后面另起一行，写下：「话筒线断。换线后复测。无变化。」</p>
+<p>这卷线外皮印着白色规格，边缘没有毛刺。陈渡抽出一截，剥开线头。里面的铜丝颜色均匀，捻距约两毫米。</p>
+<p>磁带机放在桌角，编号末三位一一七。外壳已经拆过，四颗螺丝放在一只烟盒盖里。机器左侧接着一只话筒，话筒线从桌边垂到地上，插头裹着黑胶布。</p>
+<p>笔尖停住。</p>
+<p>陈渡把零件纸箱搬到地上，按清单一项项往桌面摆。</p>
+<p>他把「复测」划掉，改成「第49次」。</p>
+<p>他用测试器夹住两端。表针先归零，再抬到中段，停住。</p>
+<p>他先取下磁头，用螺丝刀碰了两下。磁头表面有一道细痕，录音时经过那一段，声音会发闷。他拿白棉签蘸酒精，擦了三遍。</p>
+<p>这一行只写了日期、故障和换件。最后留下一个空格。</p>
+<p>酒精的气味散开。桌上的电烙铁还热着。他把烙铁架好，拿铜丝清理烙铁头。</p>
+<p>空格里没有字。</p>
+<p>「通的。」</p>
+<p>焊锡在烙铁头上化开，落成一小颗。陈渡吹了吹。</p>
+<p>陈渡把笔放下，去洗刚才用过的棉签。水龙头在走廊尽头，水管先吐出一股带铁锈色的水。他等颜色变清，才把棉签冲干净。池底有一圈白碱，积得很厚。</p>
+<p>「一百二十赫兹……」</p>
+<p>回来时，桌上的记录本多了一处水印。</p>
+<p>「那你早说。」</p>
+<p>他打开机器外壳，逐点检查旧电路。功率管旁边有一片炭黑。电解电容顶部鼓起，最高的一只已经裂出白印。两只电阻发黄，颜色不匀。</p>
+<p>他把本子拿到灯下。</p>
+<p>「二百……三百……」</p>
+<p>水印没有碰到字，只洇开了刚才空着的那一格。他用袖口吸掉边缘的水。</p>
+<p>陈渡把新线绕在旧测试夹上，拧紧。夹口太窄，铜丝被压出一道折痕。他换了鳄鱼夹，重新夹住。</p>
+<p>万用表的红表笔接测试点，黑表笔接地。数值在屏幕上跳。</p>
+<p>楼下铁桶又拖了一次。</p>
+<p>他记下位置，换下第一只鼓包电容。镊子夹住引脚，烙铁从背面加热。旧电容拔出来时，板子上留下两个圆形焊点。</p>
+<p>陈渡看向门口，门缝下没有光。走廊的声控灯坏了，只能从楼梯间的窗户看见一块灰白色。他把门带上，插销没有扣紧，留了一指宽。</p>
+<p>表针仍停在中段。</p>
+<p>新电容比旧的矮。他转了两次方向，确认极性，再把引脚插回去。锡化开，铺满焊盘。他没有立刻剪短，剪到留出三毫米，弯折，压平。</p>
+<p>回到桌前，他把那卷记录纸摊平。纸角已经卷起，用一只旧打火机压住。</p>
+<p>第二只是电源滤波电容。容量一样，耐压不同。原厂用的是 400 伏，他买的是 450 伏。</p>
+<p>打火机外壳缺了一块漆。煤油味从盖缝里出来，混着烙铁留下的松香味。</p>
+<p>「能用就行。」</p>
+<p>「先通电。」</p>
+<p>他重新拿起短接线。</p>
+<p>他没有立刻测整机，而是把新装的电容单独放到测试夹上。直流电源调到 12 伏，表笔接两端。数值从零慢慢升到 11.8，停了。</p>
+<p>这回他没有把它接到焊盘上，而是剪成两段，分别夹在万用表的两根表线上。表笔前端有鳄鱼夹，夹口很窄，他用镊子把线头压扁，再夹紧。</p>
+<p>他把测试线装进纸箱，拿记号笔在旧线外皮上画了一道。线头短，只够试一次。旧线放回箱底，新线留在手边。</p>
+<p>「能用就行。」</p>
+<p>一只鳄鱼夹接输入孔，另一只接地。</p>
+<p>桌角那台苏式磁带机没有电源指示灯。陈渡按下播放键，机械部分开始走带。卷轴转得很慢，磁带经过磁头时发出细响。</p>
+<p>耳机接到机器上。</p>
+<p>台灯下的焊盘有两个亮点。他拿起镊子，夹住短接线的铜丝，送到焊盘上方。烙铁的温度计指着三百二十度，锡丝靠近便开始发亮。</p>
+<p>他把声音录进自己的耳朵。</p>
+<p>「先通电。」</p>
+<p>没有说话声。</p>
+<p>电流表没有明显变化。机器的输入端仍然只有 0.3 伏的底噪。</p>
+<p>他停了一下。</p>
+<p>他取下磁带，换上一盘空白带。按下录音键，话筒线接在输入孔上。他清了清嗓子，又试了一次。</p>
+<p>陈渡用另一根导线碰了一下输入端。</p>
+<p>房间里只有磁头压住磁带的声音。</p>
+<p>耳机里出现一声短促的啪。</p>
+<p>楼下铁桶擦过水泥地。声音到门口时变轻，到了楼梯口又清楚起来。陈渡把烙铁放下，等那声音走远，才把铜丝压进第一个焊点。</p>
+<p>他没有换线，也没有立刻动烙铁。他把录音键松开，倒回去，戴上耳机，按下播放。</p>
+<p>不是声音。</p>
+<p>耳机里先是一段底噪。接着是风扇叶片擦过外壳的声音，远处有水管响。再往后，是他自己按录音键时布料摩擦的动静。</p>
+<p>是线路里某处被碰断了。</p>
+<p>旧电阻被拆在桌角。两根引脚弯向一侧，中段有一道细裂。他用镊子碰了碰，裂口没有继续张开。</p>
+<p>人声轨还是空的。</p>
+<p>他把导线拿开，检查输入孔。孔口内侧有一圈黑色氧化物，夹子接触不良。他用细砂纸磨掉一点，再夹紧。</p>
+<p>陈渡把耳机摘下来，放在桌面。</p>
+<p>耳机里的啪声消失。</p>
+<p>短接线没有立刻接上。</p>
+<p>磁带走到尾端，自动停机。他把带子倒回去，又听了一遍。</p>
+<p>陈渡按住录音键，等磁带转过十秒。表上的数值缓慢上升，停在 0.7。</p>
+<p>第二遍没有发现新东西。</p>
+<p>他松手。</p>
+<p>他拿起那张线路图，对着灯看。纸背印着几行俄文，字号很小。电容符号旁边标着电压，电阻符号旁边只有一个短横。</p>
+<p>他拿出记录本。前面记着四十七次试验，每一行都差不多。</p>
+<p>数值回落。</p>
+<p>「第47次：换输入电容。无变化。」</p>
+<p>「接地还是不对。」他说。</p>
+<p>那截黑线仍压在胶下面。</p>
+<p>他写完，在下一行写「第48次」。</p>
+<p>他将机器侧面的接地螺丝松开。螺丝下面压着一根编织铜线，线头已经散了，铜丝分成几股，夹在金属片下面。</p>
+<p>笔尖停在纸上。</p>
+<p>陈渡用小号尖嘴钳把铜丝拉直，重新压进金属片。螺丝拧到一半时，底壳和线路板之间露出一小段灰白色胶。</p>
+<p>陈渡把线路图折回原样，用旧打火机压住折角。火机盖上的煤油味又散出来。他拿烙铁在焊盘上补了一点锡，锡面铺平，边缘没有连到旁边的铜箔。</p>
+<p>机器里的电阻还在。录音线路中有一只电阻，是原厂留下的。陈渡拆过几次，知道它装在话筒输入的前级，作用是限制信号进入下一级。</p>
+<p>他停手。</p>
+<p>他把线路图从机器底部翻出来。纸已经发脆，折痕处断开一块。图上只标了元件位置，没有完整参数。</p>
+<p>那截胶已经老化，边缘翘起。里面压着一根很细的黑色线。</p>
+<p>桌面上，两只测试夹之间还夹着一段断线。</p>
+<p>维修铺的周隼曾经看过这张图。</p>
+<p>陈渡没有碰它。</p>
+<p>那一次，周隼拆开机器，手没有停。他只说：「东西都有它来的地方。」</p>
+<p>他把螺丝退回半圈，用镊子把翘起的胶边压回去。黑色线仍被夹在原处，只露出不到两毫米的一截。</p>
+<p>陈渡把断线取下来，放进零件箱最底层。线皮上的白印朝上，旁边压着一只废弃的电容。</p>
+<p>陈渡没有问这只电阻是谁装的。</p>
+<p>他继续拧紧螺丝，测试接地。</p>
+<p>现在他把原厂电阻拆下来。焊点烧得发黑，拆的时候有一小股烟。烟贴着台灯往上走，碰到灯罩后散开。</p>
+<p>输入端数值降到 0.1。</p>
+<p>他拿起新线，先测了三次。通。</p>
+<p>他盯着线路板上两个空焊点。</p>
+<p>耳机里底噪变小，远处的水管声几乎没了。磁带转动时，机械结构的声音变得更清楚。</p>
+<p>原厂电阻是设计。</p>
+<p>陈渡按下录音键。</p>
+<p>然后把机器推回灯下。</p>
+<p>陈渡在纸上写下这句话，后面画了一道横线。他又在旁边写：「设计缺陷。」</p>
+<p>房间里只有磁带向前走的细响。</p>
+<p>划掉。</p>
+<p>他等磁带走到尽头，摘下耳机，倒回去，戴上。</p>
+<p>再写：「可绕开。」</p>
+<p>底噪之后，是台灯镇流器的嗡声。</p>
+<p>他从零件箱里找出一段短导线，量好长度。短接，是把原本经过电阻的两个位置直接接在一起，让信号不再经过这个限流元件。导线的阻值接近零。</p>
+<p>随后，他听见自己呼吸时，衣领擦过下巴。</p>
+<p>陈渡把导线两端上锡，压到两个焊点上。</p>
+<p>那一下也被录进去了。</p>
+<p>烙铁离开时，焊点边缘冒出一圈烟。</p>
+<p>陈渡看向话筒。话筒离他的嘴还有两米，刚才他没有靠近。</p>
+<p>他接通电源，把空白带装进去，按下录音键。</p>
+<p>他把磁带倒回起点，走到话筒前。</p>
+<p>尖锐的声音从机器里冲出来。</p>
+<p>「一、二、三、四。」</p>
+<p>啸叫，不是人声。那是高频信号在电路里绕了一圈，又从话筒位置返回输入端，形成反馈。声音越走越高，刺得陈渡眉骨发紧。</p>
+<p>按键。</p>
+<p>他拔掉电源。</p>
+<p>声音没有进磁带。</p>
+<p>啸叫停了。</p>
+<p>他退回桌边，重新检查接地线。数值稳定，输入端没有啸叫。</p>
+<p>桌上的台灯亮着，灯罩里的镇流器发出很轻的嗡声。陈渡等了几秒，确认电路没有烧。</p>
+<p>他拿螺丝刀碰了碰那只被夹住的黑线。线没有动，胶也没有脱落。</p>
+<p>第一次短接，失败。磁带上留下的是巨大的啸叫。</p>
+<p>磁带机的卷轴还在慢慢转。陈渡按住停止键，拆下耳机，把刚才那盘带子放进纸盒。盒子外侧写着日期：2024年11月7日。</p>
+<p>他把磁带倒回去，戴上耳机，只听了两秒，按下停止。磁带上的啸叫被削成一道尖线，刺耳程度没有降低。</p>
+<p>他在标签下面又添了一行：「第49次，接地线重新压接。」</p>
+<p>他拆掉短接线，重新装上原厂电阻。</p>
+<p>纸盒盖没有盖严，留下一道缝。里面的磁带从缝里露出一截，边缘有一道浅浅的白色划痕。</p>
+<p>烙铁刚离开焊点，他又停住。</p>
+<p>「原来是这个。」他说。</p>
+<p>他看了一眼桌上的记录本，又把刚焊好的电阻拆下来。</p>
+<p>第二次短接，他换了一个位置。没有把整段线路都短接，只绕过那只电阻。焊点一边接触良好，另一边留了不到半毫米的缝。</p>
+<p>通电。</p>
+<p>没有啸叫。</p>
+<p>陈渡按住录音键，等磁带转过五秒。他没有说话，只看着转轴。等带子走到尽头，机器自动停下。</p>
+<p>他把磁带倒回去。</p>
+<p>耳机里是底噪。</p>
+<p>有风扇声，有台灯镇流器，有他的手碰到机器外壳的轻响。</p>
+<p>没有人声。</p>
+<p>陈渡摘下耳机，量了量刚才那段线路的电压。数值比第一次稳定。短接没有让输入级彻底失控，可磁带上的声音仍停在原来的位置。</p>
+<p>他把记录本翻开，在「第48次」后面写：「短接。失败。啸叫。」</p>
+<p>墨水在「啸叫」两个字上多停了一瞬。</p>
+<p>他没有翻页。</p>
+<p>那一页原先每行都以日期、次数和故障开头。设备参数占了十七行，剩下的是磁带型号、焊点位置、电压数值。他从二十七岁开始记，一直记到今天。</p>
+<p>陈渡把笔移到下一行。</p>
+<p>写完「第48次」后，他又添了几个字。</p>
+<p>「如果它天生这样，那我这七年是在跟谁较劲。」</p>
+<p>笔画比前面的记录慢。最后一个句号落在纸面右下角，圆得很小。</p>
+]]></content>
+      <categories>
+        <category>创作</category>
+        <category>小说·慢车</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>慢车 24：不是没有，是被盖住</title>
+    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/8848aace.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>林岫把监听音量拧到七。</p>
+<p>耳机里先是一阵电流声，细，密，像指甲刮玻璃。接着是椅子腿拖过地板的摩擦声，再往后，是陈渡吸进去的一口气。</p>
+<p>那口气拖得很长。</p>
+<p>「别动。」</p>
+<p>陈渡坐在两台录音机中间。左边是他的苏式磁带机，右边是林岫的两轨机。指向型话筒离他不到半米，防风毛衣罩离下巴不到二十厘米。</p>
+<p>他唱了一句《回声壁》开头。没有伴奏，他拿不准该怎么唱，往下降了些音高。</p>
+<p>「我坐过……很多列车……」</p>
+<p>声音贴着耳机传过来。没有混响。窗外货车压过道岔，震得桌上的空杯轻轻一颤，可他的声音就在那阵震动里面。</p>
+<p>林岫按下停止键。</p>
+<p>「再唱一次。」</p>
+<p>「哪里不对？」</p>
+<p>「没让你问。」</p>
+<p>第二遍，他唱得轻了些。</p>
+<p>林岫摘下一边耳机递给他。</p>
+<p>「你自己听。」</p>
+<p>陈渡戴上耳机，按下倒带键。磁带轴发出细细的摩擦声。他数到第六圈，林岫按了播放。</p>
+<p>他的声音又出来了。</p>
+<p>低。靠后。像从一堵厚墙后面传来。</p>
+<p>可那确实是他的声音。</p>
+<p>他听见了胸腔里的震动，也听见最后一个字收住时，喉咙擦过的杂音。不好听，边缘也不干净。他唱了二十年，不知道自己唱出来是这个样子。</p>
+<p>「再听。」林岫说。</p>
+<p>「我听见了。」</p>
+<p>「这是第一遍。」</p>
+<p>陈渡重新按下去。这一遍，他只听。</p>
+<p>第一个字之前，有一次很轻的吸气。唱到「很多」两个字时，音高往下掉了一点。最后一个「车」字拖得太长，尾音在鼻腔里蹭了一下。</p>
+<p>他按下停止。</p>
+<p>「声带振动正常。」林岫说。</p>
+<p>「怎么判断？」</p>
+<p>「你说话和唱歌时，颈前那条肌肉收缩幅度不一样。」她指了指自己的喉结，「唱歌时更深。刚才那一下，位置没错。」</p>
+<p>「我问的是声音。」</p>
+<p>「声音也正常。」</p>
+<p>「我没唱好。」</p>
+<p>「我没说唱得好。」</p>
+<p>林岫把两轨机的屏幕转向他。屏幕上是一条平直的绿线，唱到长音时抬高，又慢慢落回来。</p>
+<p>「这一轨是你。」</p>
+<p>「我唱得低。」</p>
+<p>「你唱得低。」</p>
+<p>「你以前听过我的歌。」</p>
+<p>「录音里听过。」</p>
+<p>「那不是我的声音。」</p>
+<p>林岫摘下耳机，放在桌上。</p>
+<p>「这是原声。」</p>
+<p>「不是同一件事。」</p>
+<p>「哪一件？」</p>
+<p>陈渡没有回答。他把耳机重新扣回去，再按一次播放。</p>
+<p>第三遍，他仍只听。</p>
+<p>电子钟走到十点二十七分。冰箱压缩机停了，屋角旧风扇落到最低档，叶片每转一圈都带出一点风。</p>
+<p>他唱过同一句几十次。给乐队排练时唱过，给婚庆队临时缺人时唱过，在地下排练棚里对着音箱唱过。每次开口前，他都会先看别人一眼。等别人点头，他才把音高落下去。</p>
+<p>他不知道自己的声音这么低。</p>
+<p>播放键松开后，耳机里只剩底噪。</p>
+<p>林岫在笔记本上写了一行数字。</p>
+<p>「你还要试吗？」</p>
+<p>「试什么？」</p>
+<p>「你的机器。」</p>
+<p>陈渡看向桌角的苏式磁带机。117 的编号刻在外壳右下角，边缘那道锉痕还在。磁带仓开着，录音键没有弹起。</p>
+<p>「用你的两轨机做对照实验。」林岫说，「同一支话筒，同一个位置。你的机器接你的话筒，我的机器也接同一支话筒。你唱一次，分开录，再换输入。」</p>
+<p>「线不一样。」</p>
+<p>「我知道。」</p>
+<p>「你的机器低噪声输入，底噪更低。我的机器是磁头录音，灵敏度靠偏压。」</p>
+<p>「所以要比。」</p>
+<p>「比了也不能证明什么。」</p>
+<p>「现在能证明一件事。」她把耳机推到他面前，「你的机器没录到你的声音，我的机器录到了。」</p>
+<p>陈渡拿起那台苏式磁带机。灰色烤漆外壳，底部两角磨掉了漆，电源线缠在机身上，插头上沾着一小块绝缘胶布。</p>
+<p>他摸了一下磁带仓边的转轴。没有卡滞。</p>
+<p>「先通电。」</p>
+<p>林岫看了他一眼。</p>
+<p>「它在响。」</p>
+<p>「响不等于正常。」</p>
+<p>他插上电源，打开音量。没有放磁带，喇叭里先出来一阵沙沙声。</p>
+<p>「一百二十赫兹……二百……」</p>
+<p>林岫打开两轨机。</p>
+<p>「先录环境。」</p>
+<p>她把同一支话筒接到自己的机器上，话筒仍对着陈渡。录音键按下后，她退到窗边。</p>
+<p>「环境里有三样东西。」她看着计时器，「你的呼吸，风扇，还有楼上拖椅子的声音。」</p>
+<p>「十二赫兹的交流声也在。」陈渡说。</p>
+<p>「来源是冰箱。」</p>
+<p>「不是日光灯。」</p>
+<p>「对。」</p>
+<p>录了二十秒，林岫停机，把文件倒回去。风扇在左边，拖椅子的声音在右边。陈渡的呼吸夹在中间，离话筒很近。</p>
+<p>「距离九厘米。」林岫说。</p>
+<p>「十七厘米。」</p>
+<p>「你坐下以后，话筒往前挪了。」</p>
+<p>陈渡低头看话筒架。他没注意。</p>
+<p>林岫把两轨机的输入切到苏式磁带机，拿起那只小型接线盒。一端是话筒线，另一端是外接录音口，中间有一只衰减器。</p>
+<p>「转换线。」</p>
+<p>「我知道。」</p>
+<p>「你检查。」</p>
+<p>陈渡捏住插头转了一圈。焊点很稳，衰减器旋钮停在六点钟。他转了两格，又拨回去。</p>
+<p>「先测电平。」</p>
+<p>林岫打开录音电平。指向型话筒的输出很稳定。她用指甲敲了敲桌面，录音表跳了一下。</p>
+<p>「你敲一下。」</p>
+<p>「做什么？」</p>
+<p>「看有没有反接。」</p>
+<p>陈渡用指节敲了两下。录音表两次都往上抬。</p>
+<p>「没反。」</p>
+<p>「两轨机正常。」</p>
+<p>他把磁带推进机器，按下录音键。磁带开始转，左轮带右轮，指示窗里的带子缓慢移动。</p>
+<p>林岫按下两轨机的同步键。</p>
+<p>「现在唱。」</p>
+<p>陈渡没有立刻唱。他看着磁带仓里的带子。每一寸都要经过磁头。</p>
+<p>「唱什么？」</p>
+<p>「刚才那首。」</p>
+<p>「前面有伴奏。」</p>
+<p>「这次没有。」</p>
+<p>陈渡吸了一口气，先发出一个很低的音，找到位置，再往上走半度。</p>
+<p>「我坐过很多列车……」</p>
+<p>唱到第二句时，林岫忽然抬手。</p>
+<p>陈渡停了。</p>
+<p>「怎么了？」</p>
+<p>「你的手碰到了桌沿。」</p>
+<p>他低头看。右手食指正压在桌沿上，随着拍子敲。</p>
+<p>「再唱。」</p>
+<p>他把手收回来，放在膝盖上。</p>
+<p>第二遍唱得很干净。没有敲击，没有挪脚。唱完以后，林岫让磁带继续空转了五秒。压带轮压住带面，发出均匀的摩擦声。电机声很低，频率大约一百二十赫兹。</p>
+<p>「停了。」她说。</p>
+<p>陈渡没有动。</p>
+<p>林岫按下停止键，把磁带倒回去。她取出两轨机的磁带，装进另一台机器的卡座，将播放键按下去。</p>
+<p>风扇。冰箱。楼上的椅子。</p>
+<p>然后，陈渡的声音出现了。</p>
+<p>「我坐过很多列车……」</p>
+<p>他坐着没动。</p>
+<p>林岫把耳机摘下来，放在中间。</p>
+<p>「你自己听。」</p>
+<p>「已经听过了。」</p>
+<p>「这次是录下来的。」</p>
+<p>「一样。」</p>
+<p>「不一样。」</p>
+<p>陈渡拿起耳机，戴上。</p>
+<p>播放键还亮着。陈渡的声音从耳机罩里漏出来，很轻。他伸手把音量拧大，又把耳机压得更紧。</p>
+<p>声音没有变。磁带机没有抖，电流没有漂。他甚至能听见自己换气时鼻腔里的那一点干涩。</p>
+<p>他以前唱歌时，听见的都是声音经过音箱之后的结果。低音被音箱吃掉，中音混在鼓点里，高音有时会被麦克风削平。乐队里的人都说他音色稳，不抢位置。</p>
+<p>他不知道那是他故意把声音放低以后的结果。</p>
+<p>他重新听了一遍。</p>
+<p>又一遍。</p>
+<p>两轨机里的歌走完，剩下三秒底噪。林岫按下停止。</p>
+<p>陈渡还坐着。</p>
+<p>「再录一次。」</p>
+<p>林岫没有回答。</p>
+<p>「这次换你的机器录，我唱，你听。」</p>
+<p>「已经录了。」</p>
+<p>「我想确认不是偶发。」</p>
+<p>「是什么偶发？」</p>
+<p>陈渡看着苏式磁带机。</p>
+<p>「接触不良。」</p>
+<p>「我检查过接线。」</p>
+<p>「磁头可能有污。」</p>
+<p>林岫拿出一包棉签。</p>
+<p>陈渡打开磁带仓，用湿棉签擦过磁头缝隙，又擦了一遍压带轮。磁粉落在白纸上，留下两条浅黑的痕。</p>
+<p>他盯着那两条痕。</p>
+<p>「你先唱。」</p>
+<p>「为什么？」</p>
+<p>「你唱完要听。先确认我的机器没改过。」</p>
+<p>「我知道你的机器没改。」</p>
+<p>「那就唱。」</p>
+<p>陈渡把磁带倒回去。</p>
+<p>「你真要录？」</p>
+<p>「录。」</p>
+<p>「原声。」</p>
+<p>「原声。」</p>
+<p>他重新按下录音键，唱的是《回声壁》第二段。唱到「慢车不问终点」时，他把「慢」字压得更低，低到喉咙里只剩一层震动。</p>
+<p>唱完以后，他说：「停。」</p>
+<p>林岫取出磁带，装进两轨机，按下播放。</p>
+<p>底噪。电机转动声。风。</p>
+<p>没有人声。</p>
+<p>她把耳机递给陈渡。</p>
+<p>陈渡戴上。耳机里只有风扇和冰箱。</p>
+<p>他把播放键退回去，重新播放。还是风扇，还是冰箱。</p>
+<p>他把两轨机的音量推到十。</p>
+<p>「再倒一点。」</p>
+<p>林岫帮他倒带。</p>
+<p>从头开始。陈渡的呼吸在第二个秒数进入录音。</p>
+<p>「我坐过很多列车……」</p>
+<p>没有。</p>
+<p>磁带转过那八秒，应该出现声音的位置只剩一条空线。</p>
+<p>林岫按下停止。</p>
+<p>「同一支话筒。」</p>
+<p>「我知道。」</p>
+<p>「同一支话筒，同一个位置。」</p>
+<p>「我知道。」</p>
+<p>「你的机器没录到。」</p>
+<p>陈渡摘下耳机，放到两轨机上。</p>
+<p>「线衰减太大。」</p>
+<p>「衰减器两边电平我看过。输入没有掉。」</p>
+<p>「磁头有污。」</p>
+<p>「刚擦过。」</p>
+<p>「压带轮。」</p>
+<p>「已经换过。」</p>
+<p>「那就是磁带。」</p>
+<p>林岫把磁带盒翻过来。</p>
+<p>「这盘是新的。你自己的机器上一盘也是新的。」</p>
+<p>「受潮。」</p>
+<p>「室温二十三度。湿度计显示百分之四十八。」</p>
+<p>陈渡拿起那盘磁带。塑料外壳边缘有一圈白印。他用指甲刮了一下，白印没有掉。</p>
+<p>「新带也有白印。」</p>
+<p>「那是放音轴的支撑。」</p>
+<p>他放回磁带，拿起万用表，测苏式磁带机的输入电平。红线闪了一下。</p>
+<p>「电平正常。」</p>
+<p>林岫说：「所以不是线断了。」</p>
+<p>「磁头偏了。」</p>
+<p>「你没拆过磁头组件？」</p>
+<p>陈渡的手停在机器外壳上。</p>
+<p>「拆过。」</p>
+<p>「什么时候？」</p>
+<p>「第七年。」</p>
+<p>「换过偏压？」</p>
+<p>「换过。」</p>
+<p>「型号？」</p>
+<p>「原来十二微法，后来换十微法。」</p>
+<p>「为什么？」</p>
+<p>「底噪大。」</p>
+<p>林岫把两轨机的磁带退回去，重新装上，按下播放。</p>
+<p>这一次，她没有递耳机。声音从两轨机的小喇叭里出来。风扇、冰箱、陈渡的呼吸，全挤在一个很小的范围里。他的声音从里面浮出来，低，几乎贴着地面。</p>
+<p>「我坐过很多列车……」</p>
+<p>唱到第四句时，陈渡自己听见了。他转过头。</p>
+<p>林岫只盯着两轨机上的电平灯。灯随着他的声音闪动。每次张嘴，灯往右抬；每次换气，灯落回中间。</p>
+<p>唱到最后一句，灯抬得最高。</p>
+<p>陈渡没有唱完整。</p>
+<p>「够了。」</p>
+<p>林岫按下停止。</p>
+<p>陈渡走回桌边，伸手拿耳机。</p>
+<p>林岫往自己这边收了半寸。</p>
+<p>「先别拿。」</p>
+<p>「我听过了。」</p>
+<p>「这一遍不算。」</p>
+<p>「为什么？」</p>
+<p>「你在听有没有杂音。」</p>
+<p>陈渡的手还伸在半空。</p>
+<p>林岫打开回放，没有从头开始，而是拖动进度条，找到陈渡唱第一句的位置。</p>
+<p>「别挑。」</p>
+<p>她按下播放。</p>
+<p>陈渡听见自己的呼吸。然后，声音出来了。</p>
+<p>耳机把它放大了，放进耳朵里更近，也更低。胸腔的震动没有多少，声音从喉咙深处绕出来，经过口腔时带着一点潮湿。</p>
+<p>他听见了自己没唱准的地方。</p>
+<p>第二句最后一个字高了四分之一个音。</p>
+<p>第四句的「终点」两个字咬得太紧。</p>
+<p>还有一处很轻的沙声，在「很多」之前，几乎被呼吸盖住。</p>
+<p>他把进度条拖回去。</p>
+<p>再听。</p>
+<p>那一下沙声又听了两遍。他从前不知道那是什么。排练时，郑霖说他一进副歌就「糊」。他以为是麦的问题，换过三次话筒。后来乐队换了拾音器，还是糊。</p>
+<p>现在那一下就在他耳朵里。</p>
+<p>不算糊。</p>
+<p>只是没唱稳。</p>
+<p>林岫点了暂停。</p>
+<p>「不要一直找毛病。」</p>
+<p>陈渡摘下耳机。</p>
+<p>「你听出来了吗？」</p>
+<p>「听出什么？」</p>
+<p>「里面有什么。」</p>
+<p>「有你的声音。」</p>
+<p>「我唱得不好。」</p>
+<p>「这和你没有关系。」</p>
+<p>「有关系。」</p>
+<p>林岫把录音进度拖到最开始。</p>
+<p>「你听过自己的声音吗？」</p>
+<p>「听录音。」</p>
+<p>「不是录音。是唱完以后，旁边有人告诉你？」</p>
+<p>陈渡的手放在两轨机上。</p>
+<p>「不需要。」</p>
+<p>「为什么？」</p>
+<p>「会分心。」</p>
+<p>「你分过吗？」</p>
+<p>「唱的时候只想唱。」</p>
+<p>林岫点开另一段文件。</p>
+<p>文件名是03417.wav。</p>
+<p>里面是一段雨声。远处有车经过，玻璃上的水珠被车轮震动带落。再远一点，有人说话，听不清词。录音持续二十三秒，最后被一只关门声截断。</p>
+<p>「这是今天的？」</p>
+<p>「上个月。」</p>
+<p>「地点？」</p>
+<p>「南边一个客运站。」</p>
+<p>「为什么录这个？」</p>
+<p>「值班室旁边有人关门。」</p>
+<p>「留着做什么？」</p>
+<p>「这段我要留着。」</p>
+<p>林岫按下停止。</p>
+<p>「你的机器录过这段吗？」</p>
+<p>「没有。」</p>
+<p>「你当时带着？」</p>
+<p>「不带。」</p>
+<p>「为什么不带？」</p>
+<p>「它录不了我。」</p>
+<p>「你不需要录自己。」</p>
+<p>「我录环境。」</p>
+<p>林岫看着他。</p>
+<p>「你一直用它录环境？」</p>
+<p>「还能录别的。」</p>
+<p>「别人说话？」</p>
+<p>「能。」</p>
+<p>「你呢？」</p>
+<p>陈渡没回答。</p>
+<p>林岫调出一段旧录音。扬声器里先是一阵脚步声，然后有别人说话。</p>
+<p>一个男人问：「刚才那句你听见没有？」</p>
+<p>另一个声音说：「再来一遍。」</p>
+<p>林岫按下暂停。</p>
+<p>「这是你的机器录的？」</p>
+<p>「两年前。」</p>
+<p>「你在现场？」</p>
+<p>「不在。机器放在窗边。我回去取的时候，它还在录。」</p>
+<p>「所以你只听见他们。」</p>
+<p>「机器录下谁，就是谁。」</p>
+<p>林岫关掉文件。</p>
+<p>「你刚才唱的时候，它也录下你了。」</p>
+<p>「没有。」</p>
+<p>「你听见了。」</p>
+<p>「那不是机器录的。」</p>
+<p>「哪一部分不是？」</p>
+<p>陈渡把万用表推到一边。</p>
+<p>「同一支话筒，同一个位置，同一个人。区别在机器。」</p>
+<p>「对。」</p>
+<p>「所以是机器的问题。」</p>
+<p>「也可以是你的问题。」</p>
+<p>「我的声带没问题。」</p>
+<p>「我没说声带。」</p>
+<p>林岫把椅子往后挪了一点。</p>
+<p>「你唱完以后，为什么不等反馈？」</p>
+<p>「没有反馈。」</p>
+<p>「录音机给你反馈了。」</p>
+<p>「那不是反馈。」</p>
+<p>林岫没有追问。她把两轨机的录音线拔下来，又接回去。接头插进插孔时发出咔的一声。</p>
+<p>「再做一次。」</p>
+<p>陈渡看着她。</p>
+<p>「够了。」</p>
+<p>「你刚才听了很多遍。」</p>
+<p>「我想查机器。」</p>
+<p>「那就再查。」</p>
+<p>她按下录音键。</p>
+<p>陈渡坐在桌前，没有唱。他先吸气，然后发了一个长音。</p>
+<p>「啊——」</p>
+<p>两轨机的电平表向右偏。</p>
+<p>林岫停机。</p>
+<p>「机器正常。」</p>
+<p>「我没唱。」</p>
+<p>「你发了声音。」</p>
+<p>「不是唱。」</p>
+<p>「录音不区分这个。」</p>
+<p>陈渡低头看那两根线。</p>
+<p>林岫把磁带机推到他面前。</p>
+<p>「把电平推上去。你平时录人，不是这么录吗？」</p>
+<p>陈渡拿起苏式磁带机，拔掉外接线，打开后盖，找到录音增益旋钮。他把旋钮推到九点钟。</p>
+<p>「再唱。」</p>
+<p>林岫重新按下录音键。</p>
+<p>陈渡对着话筒唱了《回声壁》第一句。</p>
+<p>「我坐过很多列车……」</p>
+<p>声音进入话筒。话筒线连着两轨机，电平表在跳。</p>
+<p>林岫停机，把苏式磁带机切到磁带录音。磁带转动。</p>
+<p>陈渡又唱了一遍。</p>
+<p>两轨机里能听清每个字。苏式磁带机里没有。</p>
+<p>林岫让他把增益再拧高。</p>
+<p>「到底。」</p>
+<p>陈渡拧到十二点。</p>
+<p>「够了，再大会削波。」</p>
+<p>「唱。」</p>
+<p>他唱。</p>
+<p>磁带里仍只有房间的环境声。</p>
+<p>林岫看了一眼磁带仓。</p>
+<p>「你还要再试什么？」</p>
+<p>「换磁头。」</p>
+<p>「你会换？」</p>
+<p>「会。」</p>
+<p>「现在换？」</p>
+<p>陈渡打开工具袋。里面有三把螺丝刀、万用表、尖嘴钳、一卷焊锡和几段热缩管。他拿起十字螺丝刀，把磁头组件的两颗固定螺丝拧松。</p>
+<p>磁头组件露了出来。</p>
+<p>他用示波笔连上线路。屏幕上的波形起伏很小。输入端有信号，输出端只剩一层毛刺。</p>
+<p>「偏压不对。」</p>
+<p>林岫凑近看了一眼。</p>
+<p>「能修？」</p>
+<p>「能试。」</p>
+<p>「要多久？」</p>
+<p>「四十分钟。」</p>
+<p>「先别修。」</p>
+<p>陈渡抬头。</p>
+<p>「为什么？」</p>
+<p>「我想先听一个完整版本。」</p>
+<p>「什么完整版本？」</p>
+<p>「你的。」</p>
+<p>「刚才不是录了。」</p>
+<p>「两轨机录的。」</p>
+<p>「同一个声音。」</p>
+<p>林岫看向苏式磁带机。</p>
+<p>「这个版本呢？」</p>
+<p>陈渡放下示波笔。</p>
+<p>「这个没有声音。」</p>
+<p>「那就再录。」</p>
+<p>「录不到。」</p>
+<p>「你已经用同一支话筒试了六次。」</p>
+<p>「七次。」</p>
+<p>林岫顿了一下。</p>
+<p>「好。七次。」</p>
+<p>「换线、换磁带、换增益，都试过。」</p>
+<p>「还差一样。」</p>
+<p>「什么？」</p>
+<p>「你坐近一点。」</p>
+<p>陈渡没有动。</p>
+<p>「话筒离你不到二十厘米。」</p>
+<p>「嘴唇离防风罩二十三厘米。」</p>
+<p>「距离不是问题。」</p>
+<p>「我知道。」</p>
+<p>林岫拿起两轨机，走到陈渡面前，把机器放在他膝盖上，话筒立在书堆上，位置比刚才低了十厘米。</p>
+<p>「再试一次。」</p>
+<p>「没必要。」</p>
+<p>「有必要。」</p>
+<p>「你已经录到了。」</p>
+<p>「我想录清楚。」</p>
+<p>陈渡按住膝盖上的机器。</p>
+<p>「你想做什么？」</p>
+<p>「录你。」</p>
+<p>「为什么？」</p>
+<p>「因为你的声音不在你的机器里。」</p>
+<p>「所以？」</p>
+<p>「我想知道它在哪儿。」</p>
+<p>陈渡把机器推回去。</p>
+<p>「录音不能证明它在哪儿。」</p>
+<p>「可以证明它在。」</p>
+<p>楼上的人又拖动椅子。椅腿从一块地面滑到另一块地面，响了三次。</p>
+<p>陈渡抬手，在桌面下摸到那只小型接线盒。他翻过来。背面有一道旧焊痕。盒里有三只元件，其中一只被单独换过，颜色比旁边两只深。</p>
+<p>他用指甲刮了刮外壳。</p>
+<p>「这个盒子是你做的？」</p>
+<p>林岫看了一眼。</p>
+<p>「不是。寄来的。」</p>
+<p>「谁寄的？」</p>
+<p>「周隼。」</p>
+<p>陈渡的手停住。</p>
+<p>「他怎么知道你有这个？」</p>
+<p>「他说我以前用过一个，后来寄回来。」</p>
+<p>「他说过里面有什么吗？」</p>
+<p>「没有。」</p>
+<p>「什么时候寄的？」</p>
+<p>「上个月。」</p>
+<p>陈渡把接线盒放到桌上，用螺丝刀拆开侧盖。里面除了两只电阻，还有一只小型电位器。旋钮被胶水固定过，留下一圈发白的胶痕。</p>
+<p>「衰减器。」林岫说。</p>
+<p>「不全是。」</p>
+<p>「我检查过线路。」</p>
+<p>「你检查的是接出来的那根线。」</p>
+<p>林岫看着那只盒子。</p>
+<p>陈渡用表笔测了三处焊点。数值对得上。他把电位器拆下来，转动旋钮，测出两端电阻。</p>
+<p>中间抽头接触不稳。</p>
+<p>他轻轻拨动一下，数值从六千欧跳到一千二。</p>
+<p>「这里会断。」</p>
+<p>林岫把两轨机接回接线盒。</p>
+<p>「现在试。」</p>
+<p>「会削波。」</p>
+<p>「可以看波形。」</p>
+<p>陈渡重新坐到话筒前。</p>
+<p>「你唱。」</p>
+<p>林岫按下录音键。</p>
+<p>陈渡唱第一句。</p>
+<p>两轨机的电平表抬到接近刻度顶。他立刻停了一下。</p>
+<p>「低两格。」</p>
+<p>林岫把增益调低。</p>
+<p>「唱。」</p>
+<p>他重新开口。这次声音完整地进入机器。电平表没有碰到红线。波形边缘平直，只在最后一个长音上出现一点弯曲。</p>
+<p>林岫停止录音，把磁带倒回去，按下播放。</p>
+<p>陈渡听见自己的第一口气，然后是那个低沉的起音。和刚才相比，这次少了防风罩贴在桌面上的摩擦声，也少了房间的混响。他的声音贴着两轨机的小喇叭出来，像有人在隔壁房间关着门唱。</p>
+<p>唱到第三句，林岫把音量又拧高一格。</p>
+<p>播放结束后，她没有按停止。磁带里的底噪继续响着。</p>
+<p>「再录一次。」陈渡说。</p>
+<p>「这一遍还不够？」</p>
+<p>「不够。」</p>
+<p>「你听什么？」</p>
+<p>「听位置。」</p>
+<p>「什么位置？」</p>
+<p>陈渡把手放在胸口。</p>
+<p>「这里。」</p>
+<p>林岫按下停止。</p>
+<p>「那就再唱一遍。」</p>
+<p>陈渡唱了第三遍。</p>
+<p>这一遍，他唱得更轻。没有压低音高，也没有把声音顶出来。唱到「慢车不问终点」时，他的喉咙几乎没怎么用力。</p>
+<p>林岫录完，回放。</p>
+<p>「这个好。」</p>
+<p>「哪里好？」</p>
+<p>「不知道。」</p>
+<p>「你不是说声音不改？」</p>
+<p>「我没改。」</p>
+<p>「原声有几段？」</p>
+<p>「这段也是原声。」</p>
+<p>陈渡听着回放。耳机里，他的声音从「慢车」两个字开始往下走。不是音箱压低，也不是混响。那两个字的音高就在那里。</p>
+<p>他伸手摸自己的喉结。</p>
+<p>「你以前听郑霖唱歌。」林岫说。</p>
+<p>「听过。」</p>
+<p>「他唱得高。」</p>
+<p>「他一直那么唱。」</p>
+<p>「你写的歌低。」</p>
+<p>「是调低。」</p>
+<p>「谁调的？」</p>
+<p>「他。」</p>
+<p>「你呢？」</p>
+<p>陈渡摘下耳机。</p>
+<p>「我不唱。」</p>
+<p>「今天唱了。」</p>
+<p>「今天试机器。」</p>
+<p>林岫没有争。她把录音文件命名。</p>
+<p>陈渡看见她输入「03418」。</p>
+<p>「后面还有？」</p>
+<p>「有。」</p>
+<p>「多少？」</p>
+<p>「没数。」</p>
+<p>「硬盘多大？」</p>
+<p>「四块，一块两兆。」</p>
+<p>「不够就换。」</p>
+<p>「用完再换。」</p>
+<p>她把文件保存。陈渡听见硬盘转动，声音很细，像磁带在远处空转。</p>
+<p>林岫拔下录音线。</p>
+<p>「还要试吗？」</p>
+<p>陈渡看着那只拆开的接线盒。</p>
+<p>「换回原来的。」</p>
+<p>「哪只？」</p>
+<p>「你的两轨机不用这个。」</p>
+<p>「我的两轨机接的是这个。」</p>
+<p>陈渡停住。</p>
+<p>他把盒子重新装好，又用万用表量了一次。</p>
+<p>「你一直用它录？」</p>
+<p>「四个月。」</p>
+<p>「为什么？」</p>
+<p>「方便。指向型话筒的线不够长。」</p>
+<p>「寄来的盒子不是你的？」</p>
+<p>「不是。」</p>
+<p>「里面被动过。」</p>
+<p>「我不知道。」</p>
+<p>「你检查过。」</p>
+<p>「我检查了接线，没检查电位器。」</p>
+<p>陈渡把工具袋拉上，拉链卡在一枚螺丝上。他把螺丝取出来，拉链才合拢。</p>
+<p>「那我以前用这个盒子录的那些呢？」</p>
+<p>「都在硬盘里。」</p>
+<p>「多少？」</p>
+<p>「四百一十二段。」</p>
+<p>「有我的声音吗？」</p>
+<p>林岫抬头看他。</p>
+<p>「有。」</p>
+<p>陈渡的手压在工具袋上。</p>
+<p>「我不唱。」</p>
+<p>「有几段是别人唱。」</p>
+<p>「有你唱吗？」</p>
+<p>「没有。」</p>
+<p>「那就是别人唱。」</p>
+<p>他站起身，把工具袋挂到肩上。林岫也站起来。</p>
+<p>「陈渡。」</p>
+<p>「我带机器回去。」</p>
+<p>「明天还试吗？」</p>
+<p>「先查接线盒。」</p>
+<p>「查完呢？」</p>
+<p>「再试。」</p>
+<p>「你要查多久？」</p>
+<p>「一个小时。」</p>
+<p>「如果还是录不到？」</p>
+<p>「换电容。」</p>
+<p>「换了电容以后？」</p>
+<p>「换磁头。」</p>
+<p>「换了磁头以后？」</p>
+<p>「换拾音线路。」</p>
+<p>林岫把两轨机的耳机线绕在手指上。</p>
+<p>「一直换呢？」</p>
+<p>陈渡看着窗外。窗框下沿卡着一粒干掉的白漆。</p>
+<p>「它录别人。」</p>
+<p>「嗯。」</p>
+<p>「别人唱得低，它也录得低。」</p>
+<p>「嗯。」</p>
+<p>「我用同一支话筒唱，它不录。」</p>
+<p>「对。」</p>
+<p>「这说明线路只排我的声音。」</p>
+<p>林岫没有出声。</p>
+<p>陈渡把手伸向苏式磁带机，指尖碰到外壳上的编号。</p>
+<p>「一百一十七。」</p>
+<p>「什么？」</p>
+<p>「机器编号。最后三位。」</p>
+<p>「你来的时候说过。」</p>
+<p>「你记得？」</p>
+<p>「数字好记。」</p>
+<p>他把手收回去。</p>
+<p>「我父亲也记数字。」</p>
+<p>「什么数字？」</p>
+<p>「故障。更换。用了多少小时。」</p>
+<p>林岫把接线盒推到他面前。</p>
+<p>「这个也记。」</p>
+<p>「不用。」</p>
+<p>「为什么？」</p>
+<p>「不是我的东西。」</p>
+<p>「你借走的。」</p>
+<p>「借的东西也要记。」</p>
+<p>林岫从抽屉里拿出一张空白设备卡，推到他面前。</p>
+<p>陈渡拿起笔。</p>
+<p>设备名称，他写：衰减接线盒。</p>
+<p>用途，他写：两轨机外接话筒。</p>
+<p>故障，他写：电位器中间抽头接触不稳。</p>
+<p>备注，他停了两秒，写：来源不明。</p>
+<p>林岫看着最后两个字。</p>
+<p>「周隼寄来的。」</p>
+<p>「寄来不等于来源。」</p>
+<p>「他没改过？」</p>
+<p>「你问过吗？」</p>
+<p>「没有。」</p>
+<p>「那就写来源不明。」</p>
+<p>他合上笔帽，把设备卡放在接线盒上。</p>
+<p>林岫重新打开两轨机，找到刚才的录音。她没有打开扬声器，把耳机递给他。</p>
+<p>「最后一遍。」</p>
+<p>陈渡戴上耳机。</p>
+<p>林岫把进度拖到开头，按下播放。</p>
+<p>耳机里先是一声吸气。</p>
+<p>然后，一个低而清楚的声音说：</p>
+<p>「我坐过很多列车。」</p>
+<p>陈渡听着自己的声音。</p>
+<p>「很多列车」四个字落下去时，音高没有变。声音在喉咙深处收住，再从口腔里出来，带着一点沙。</p>
+<p>他想起二十二岁那年的舞台。那次他写了一首歌，交给一个临时乐队。排练时，郑霖说副歌太高，要往下压。他站在音箱后面听，觉得他们唱得不对。</p>
+<p>后来那首歌被人唱了。</p>
+<p>他没有听过自己的版本。</p>
+<p>耳机里的声音还在继续。</p>
+<p>唱到第二句时，林岫把手放在音量旋钮上。等整段结束，她摘下一边耳机。</p>
+<p>「你的声音低。」</p>
+<p>陈渡没有按停止。</p>
+<p>磁带还在空转。耳机里只剩底噪。</p>
+<p>「比你以为的低很多。」</p>
+<p>他摘下耳机。</p>
+<p>「唱了二十年了。」陈渡说。</p>
+<p>「我以为我很高。」</p>
 ]]></content>
       <categories>
         <category>创作</category>
@@ -25403,627 +26024,6 @@ s-65,47,-65,47z M834 80H400000v40H845z'/></svg></span></span></span><span class=
 <p>陈渡的左手压住了四根弦。</p>
 <p>琴弦全部闷住。</p>
 <p>宴会厅里的音乐还在继续。鼓手抬手落下，脚踩得踏板一沉。陈渡的右手悬在弦上，没有再拨。</p>
-]]></content>
-      <categories>
-        <category>创作</category>
-        <category>小说·慢车</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>慢车 24：不是没有，是被盖住</title>
-    <url>/%E5%88%9B%E4%BD%9C/%E5%B0%8F%E8%AF%B4%C2%B7%E6%85%A2%E8%BD%A6/8848aace.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><p>林岫把监听音量拧到七。</p>
-<p>耳机里先是一阵电流声，细，密，像指甲刮玻璃。接着是椅子腿拖过地板的摩擦声，再往后，是陈渡吸进去的一口气。</p>
-<p>那口气拖得很长。</p>
-<p>「别动。」</p>
-<p>陈渡坐在两台录音机中间。左边是他的苏式磁带机，右边是林岫的两轨机。指向型话筒离他不到半米，防风毛衣罩离下巴不到二十厘米。</p>
-<p>他唱了一句《回声壁》开头。没有伴奏，他拿不准该怎么唱，往下降了些音高。</p>
-<p>「我坐过……很多列车……」</p>
-<p>声音贴着耳机传过来。没有混响。窗外货车压过道岔，震得桌上的空杯轻轻一颤，可他的声音就在那阵震动里面。</p>
-<p>林岫按下停止键。</p>
-<p>「再唱一次。」</p>
-<p>「哪里不对？」</p>
-<p>「没让你问。」</p>
-<p>第二遍，他唱得轻了些。</p>
-<p>林岫摘下一边耳机递给他。</p>
-<p>「你自己听。」</p>
-<p>陈渡戴上耳机，按下倒带键。磁带轴发出细细的摩擦声。他数到第六圈，林岫按了播放。</p>
-<p>他的声音又出来了。</p>
-<p>低。靠后。像从一堵厚墙后面传来。</p>
-<p>可那确实是他的声音。</p>
-<p>他听见了胸腔里的震动，也听见最后一个字收住时，喉咙擦过的杂音。不好听，边缘也不干净。他唱了二十年，不知道自己唱出来是这个样子。</p>
-<p>「再听。」林岫说。</p>
-<p>「我听见了。」</p>
-<p>「这是第一遍。」</p>
-<p>陈渡重新按下去。这一遍，他只听。</p>
-<p>第一个字之前，有一次很轻的吸气。唱到「很多」两个字时，音高往下掉了一点。最后一个「车」字拖得太长，尾音在鼻腔里蹭了一下。</p>
-<p>他按下停止。</p>
-<p>「声带振动正常。」林岫说。</p>
-<p>「怎么判断？」</p>
-<p>「你说话和唱歌时，颈前那条肌肉收缩幅度不一样。」她指了指自己的喉结，「唱歌时更深。刚才那一下，位置没错。」</p>
-<p>「我问的是声音。」</p>
-<p>「声音也正常。」</p>
-<p>「我没唱好。」</p>
-<p>「我没说唱得好。」</p>
-<p>林岫把两轨机的屏幕转向他。屏幕上是一条平直的绿线，唱到长音时抬高，又慢慢落回来。</p>
-<p>「这一轨是你。」</p>
-<p>「我唱得低。」</p>
-<p>「你唱得低。」</p>
-<p>「你以前听过我的歌。」</p>
-<p>「录音里听过。」</p>
-<p>「那不是我的声音。」</p>
-<p>林岫摘下耳机，放在桌上。</p>
-<p>「这是原声。」</p>
-<p>「不是同一件事。」</p>
-<p>「哪一件？」</p>
-<p>陈渡没有回答。他把耳机重新扣回去，再按一次播放。</p>
-<p>第三遍，他仍只听。</p>
-<p>电子钟走到十点二十七分。冰箱压缩机停了，屋角旧风扇落到最低档，叶片每转一圈都带出一点风。</p>
-<p>他唱过同一句几十次。给乐队排练时唱过，给婚庆队临时缺人时唱过，在地下排练棚里对着音箱唱过。每次开口前，他都会先看别人一眼。等别人点头，他才把音高落下去。</p>
-<p>他不知道自己的声音这么低。</p>
-<p>播放键松开后，耳机里只剩底噪。</p>
-<p>林岫在笔记本上写了一行数字。</p>
-<p>「你还要试吗？」</p>
-<p>「试什么？」</p>
-<p>「你的机器。」</p>
-<p>陈渡看向桌角的苏式磁带机。117 的编号刻在外壳右下角，边缘那道锉痕还在。磁带仓开着，录音键没有弹起。</p>
-<p>「用你的两轨机做对照实验。」林岫说，「同一支话筒，同一个位置。你的机器接你的话筒，我的机器也接同一支话筒。你唱一次，分开录，再换输入。」</p>
-<p>「线不一样。」</p>
-<p>「我知道。」</p>
-<p>「你的机器低噪声输入，底噪更低。我的机器是磁头录音，灵敏度靠偏压。」</p>
-<p>「所以要比。」</p>
-<p>「比了也不能证明什么。」</p>
-<p>「现在能证明一件事。」她把耳机推到他面前，「你的机器没录到你的声音，我的机器录到了。」</p>
-<p>陈渡拿起那台苏式磁带机。灰色烤漆外壳，底部两角磨掉了漆，电源线缠在机身上，插头上沾着一小块绝缘胶布。</p>
-<p>他摸了一下磁带仓边的转轴。没有卡滞。</p>
-<p>「先通电。」</p>
-<p>林岫看了他一眼。</p>
-<p>「它在响。」</p>
-<p>「响不等于正常。」</p>
-<p>他插上电源，打开音量。没有放磁带，喇叭里先出来一阵沙沙声。</p>
-<p>「一百二十赫兹……二百……」</p>
-<p>林岫打开两轨机。</p>
-<p>「先录环境。」</p>
-<p>她把同一支话筒接到自己的机器上，话筒仍对着陈渡。录音键按下后，她退到窗边。</p>
-<p>「环境里有三样东西。」她看着计时器，「你的呼吸，风扇，还有楼上拖椅子的声音。」</p>
-<p>「十二赫兹的交流声也在。」陈渡说。</p>
-<p>「来源是冰箱。」</p>
-<p>「不是日光灯。」</p>
-<p>「对。」</p>
-<p>录了二十秒，林岫停机，把文件倒回去。风扇在左边，拖椅子的声音在右边。陈渡的呼吸夹在中间，离话筒很近。</p>
-<p>「距离九厘米。」林岫说。</p>
-<p>「十七厘米。」</p>
-<p>「你坐下以后，话筒往前挪了。」</p>
-<p>陈渡低头看话筒架。他没注意。</p>
-<p>林岫把两轨机的输入切到苏式磁带机，拿起那只小型接线盒。一端是话筒线，另一端是外接录音口，中间有一只衰减器。</p>
-<p>「转换线。」</p>
-<p>「我知道。」</p>
-<p>「你检查。」</p>
-<p>陈渡捏住插头转了一圈。焊点很稳，衰减器旋钮停在六点钟。他转了两格，又拨回去。</p>
-<p>「先测电平。」</p>
-<p>林岫打开录音电平。指向型话筒的输出很稳定。她用指甲敲了敲桌面，录音表跳了一下。</p>
-<p>「你敲一下。」</p>
-<p>「做什么？」</p>
-<p>「看有没有反接。」</p>
-<p>陈渡用指节敲了两下。录音表两次都往上抬。</p>
-<p>「没反。」</p>
-<p>「两轨机正常。」</p>
-<p>他把磁带推进机器，按下录音键。磁带开始转，左轮带右轮，指示窗里的带子缓慢移动。</p>
-<p>林岫按下两轨机的同步键。</p>
-<p>「现在唱。」</p>
-<p>陈渡没有立刻唱。他看着磁带仓里的带子。每一寸都要经过磁头。</p>
-<p>「唱什么？」</p>
-<p>「刚才那首。」</p>
-<p>「前面有伴奏。」</p>
-<p>「这次没有。」</p>
-<p>陈渡吸了一口气，先发出一个很低的音，找到位置，再往上走半度。</p>
-<p>「我坐过很多列车……」</p>
-<p>唱到第二句时，林岫忽然抬手。</p>
-<p>陈渡停了。</p>
-<p>「怎么了？」</p>
-<p>「你的手碰到了桌沿。」</p>
-<p>他低头看。右手食指正压在桌沿上，随着拍子敲。</p>
-<p>「再唱。」</p>
-<p>他把手收回来，放在膝盖上。</p>
-<p>第二遍唱得很干净。没有敲击，没有挪脚。唱完以后，林岫让磁带继续空转了五秒。压带轮压住带面，发出均匀的摩擦声。电机声很低，频率大约一百二十赫兹。</p>
-<p>「停了。」她说。</p>
-<p>陈渡没有动。</p>
-<p>林岫按下停止键，把磁带倒回去。她取出两轨机的磁带，装进另一台机器的卡座，将播放键按下去。</p>
-<p>风扇。冰箱。楼上的椅子。</p>
-<p>然后，陈渡的声音出现了。</p>
-<p>「我坐过很多列车……」</p>
-<p>他坐着没动。</p>
-<p>林岫把耳机摘下来，放在中间。</p>
-<p>「你自己听。」</p>
-<p>「已经听过了。」</p>
-<p>「这次是录下来的。」</p>
-<p>「一样。」</p>
-<p>「不一样。」</p>
-<p>陈渡拿起耳机，戴上。</p>
-<p>播放键还亮着。陈渡的声音从耳机罩里漏出来，很轻。他伸手把音量拧大，又把耳机压得更紧。</p>
-<p>声音没有变。磁带机没有抖，电流没有漂。他甚至能听见自己换气时鼻腔里的那一点干涩。</p>
-<p>他以前唱歌时，听见的都是声音经过音箱之后的结果。低音被音箱吃掉，中音混在鼓点里，高音有时会被麦克风削平。乐队里的人都说他音色稳，不抢位置。</p>
-<p>他不知道那是他故意把声音放低以后的结果。</p>
-<p>他重新听了一遍。</p>
-<p>又一遍。</p>
-<p>两轨机里的歌走完，剩下三秒底噪。林岫按下停止。</p>
-<p>陈渡还坐着。</p>
-<p>「再录一次。」</p>
-<p>林岫没有回答。</p>
-<p>「这次换你的机器录，我唱，你听。」</p>
-<p>「已经录了。」</p>
-<p>「我想确认不是偶发。」</p>
-<p>「是什么偶发？」</p>
-<p>陈渡看着苏式磁带机。</p>
-<p>「接触不良。」</p>
-<p>「我检查过接线。」</p>
-<p>「磁头可能有污。」</p>
-<p>林岫拿出一包棉签。</p>
-<p>陈渡打开磁带仓，用湿棉签擦过磁头缝隙，又擦了一遍压带轮。磁粉落在白纸上，留下两条浅黑的痕。</p>
-<p>他盯着那两条痕。</p>
-<p>「你先唱。」</p>
-<p>「为什么？」</p>
-<p>「你唱完要听。先确认我的机器没改过。」</p>
-<p>「我知道你的机器没改。」</p>
-<p>「那就唱。」</p>
-<p>陈渡把磁带倒回去。</p>
-<p>「你真要录？」</p>
-<p>「录。」</p>
-<p>「原声。」</p>
-<p>「原声。」</p>
-<p>他重新按下录音键，唱的是《回声壁》第二段。唱到「慢车不问终点」时，他把「慢」字压得更低，低到喉咙里只剩一层震动。</p>
-<p>唱完以后，他说：「停。」</p>
-<p>林岫取出磁带，装进两轨机，按下播放。</p>
-<p>底噪。电机转动声。风。</p>
-<p>没有人声。</p>
-<p>她把耳机递给陈渡。</p>
-<p>陈渡戴上。耳机里只有风扇和冰箱。</p>
-<p>他把播放键退回去，重新播放。还是风扇，还是冰箱。</p>
-<p>他把两轨机的音量推到十。</p>
-<p>「再倒一点。」</p>
-<p>林岫帮他倒带。</p>
-<p>从头开始。陈渡的呼吸在第二个秒数进入录音。</p>
-<p>「我坐过很多列车……」</p>
-<p>没有。</p>
-<p>磁带转过那八秒，应该出现声音的位置只剩一条空线。</p>
-<p>林岫按下停止。</p>
-<p>「同一支话筒。」</p>
-<p>「我知道。」</p>
-<p>「同一支话筒，同一个位置。」</p>
-<p>「我知道。」</p>
-<p>「你的机器没录到。」</p>
-<p>陈渡摘下耳机，放到两轨机上。</p>
-<p>「线衰减太大。」</p>
-<p>「衰减器两边电平我看过。输入没有掉。」</p>
-<p>「磁头有污。」</p>
-<p>「刚擦过。」</p>
-<p>「压带轮。」</p>
-<p>「已经换过。」</p>
-<p>「那就是磁带。」</p>
-<p>林岫把磁带盒翻过来。</p>
-<p>「这盘是新的。你自己的机器上一盘也是新的。」</p>
-<p>「受潮。」</p>
-<p>「室温二十三度。湿度计显示百分之四十八。」</p>
-<p>陈渡拿起那盘磁带。塑料外壳边缘有一圈白印。他用指甲刮了一下，白印没有掉。</p>
-<p>「新带也有白印。」</p>
-<p>「那是放音轴的支撑。」</p>
-<p>他放回磁带，拿起万用表，测苏式磁带机的输入电平。红线闪了一下。</p>
-<p>「电平正常。」</p>
-<p>林岫说：「所以不是线断了。」</p>
-<p>「磁头偏了。」</p>
-<p>「你没拆过磁头组件？」</p>
-<p>陈渡的手停在机器外壳上。</p>
-<p>「拆过。」</p>
-<p>「什么时候？」</p>
-<p>「第七年。」</p>
-<p>「换过偏压？」</p>
-<p>「换过。」</p>
-<p>「型号？」</p>
-<p>「原来十二微法，后来换十微法。」</p>
-<p>「为什么？」</p>
-<p>「底噪大。」</p>
-<p>林岫把两轨机的磁带退回去，重新装上，按下播放。</p>
-<p>这一次，她没有递耳机。声音从两轨机的小喇叭里出来。风扇、冰箱、陈渡的呼吸，全挤在一个很小的范围里。他的声音从里面浮出来，低，几乎贴着地面。</p>
-<p>「我坐过很多列车……」</p>
-<p>唱到第四句时，陈渡自己听见了。他转过头。</p>
-<p>林岫只盯着两轨机上的电平灯。灯随着他的声音闪动。每次张嘴，灯往右抬；每次换气，灯落回中间。</p>
-<p>唱到最后一句，灯抬得最高。</p>
-<p>陈渡没有唱完整。</p>
-<p>「够了。」</p>
-<p>林岫按下停止。</p>
-<p>陈渡走回桌边，伸手拿耳机。</p>
-<p>林岫往自己这边收了半寸。</p>
-<p>「先别拿。」</p>
-<p>「我听过了。」</p>
-<p>「这一遍不算。」</p>
-<p>「为什么？」</p>
-<p>「你在听有没有杂音。」</p>
-<p>陈渡的手还伸在半空。</p>
-<p>林岫打开回放，没有从头开始，而是拖动进度条，找到陈渡唱第一句的位置。</p>
-<p>「别挑。」</p>
-<p>她按下播放。</p>
-<p>陈渡听见自己的呼吸。然后，声音出来了。</p>
-<p>耳机把它放大了，放进耳朵里更近，也更低。胸腔的震动没有多少，声音从喉咙深处绕出来，经过口腔时带着一点潮湿。</p>
-<p>他听见了自己没唱准的地方。</p>
-<p>第二句最后一个字高了四分之一个音。</p>
-<p>第四句的「终点」两个字咬得太紧。</p>
-<p>还有一处很轻的沙声，在「很多」之前，几乎被呼吸盖住。</p>
-<p>他把进度条拖回去。</p>
-<p>再听。</p>
-<p>那一下沙声又听了两遍。他从前不知道那是什么。排练时，郑霖说他一进副歌就「糊」。他以为是麦的问题，换过三次话筒。后来乐队换了拾音器，还是糊。</p>
-<p>现在那一下就在他耳朵里。</p>
-<p>不算糊。</p>
-<p>只是没唱稳。</p>
-<p>林岫点了暂停。</p>
-<p>「不要一直找毛病。」</p>
-<p>陈渡摘下耳机。</p>
-<p>「你听出来了吗？」</p>
-<p>「听出什么？」</p>
-<p>「里面有什么。」</p>
-<p>「有你的声音。」</p>
-<p>「我唱得不好。」</p>
-<p>「这和你没有关系。」</p>
-<p>「有关系。」</p>
-<p>林岫把录音进度拖到最开始。</p>
-<p>「你听过自己的声音吗？」</p>
-<p>「听录音。」</p>
-<p>「不是录音。是唱完以后，旁边有人告诉你？」</p>
-<p>陈渡的手放在两轨机上。</p>
-<p>「不需要。」</p>
-<p>「为什么？」</p>
-<p>「会分心。」</p>
-<p>「你分过吗？」</p>
-<p>「唱的时候只想唱。」</p>
-<p>林岫点开另一段文件。</p>
-<p>文件名是03417.wav。</p>
-<p>里面是一段雨声。远处有车经过，玻璃上的水珠被车轮震动带落。再远一点，有人说话，听不清词。录音持续二十三秒，最后被一只关门声截断。</p>
-<p>「这是今天的？」</p>
-<p>「上个月。」</p>
-<p>「地点？」</p>
-<p>「南边一个客运站。」</p>
-<p>「为什么录这个？」</p>
-<p>「值班室旁边有人关门。」</p>
-<p>「留着做什么？」</p>
-<p>「这段我要留着。」</p>
-<p>林岫按下停止。</p>
-<p>「你的机器录过这段吗？」</p>
-<p>「没有。」</p>
-<p>「你当时带着？」</p>
-<p>「不带。」</p>
-<p>「为什么不带？」</p>
-<p>「它录不了我。」</p>
-<p>「你不需要录自己。」</p>
-<p>「我录环境。」</p>
-<p>林岫看着他。</p>
-<p>「你一直用它录环境？」</p>
-<p>「还能录别的。」</p>
-<p>「别人说话？」</p>
-<p>「能。」</p>
-<p>「你呢？」</p>
-<p>陈渡没回答。</p>
-<p>林岫调出一段旧录音。扬声器里先是一阵脚步声，然后有别人说话。</p>
-<p>一个男人问：「刚才那句你听见没有？」</p>
-<p>另一个声音说：「再来一遍。」</p>
-<p>林岫按下暂停。</p>
-<p>「这是你的机器录的？」</p>
-<p>「两年前。」</p>
-<p>「你在现场？」</p>
-<p>「不在。机器放在窗边。我回去取的时候，它还在录。」</p>
-<p>「所以你只听见他们。」</p>
-<p>「机器录下谁，就是谁。」</p>
-<p>林岫关掉文件。</p>
-<p>「你刚才唱的时候，它也录下你了。」</p>
-<p>「没有。」</p>
-<p>「你听见了。」</p>
-<p>「那不是机器录的。」</p>
-<p>「哪一部分不是？」</p>
-<p>陈渡把万用表推到一边。</p>
-<p>「同一支话筒，同一个位置，同一个人。区别在机器。」</p>
-<p>「对。」</p>
-<p>「所以是机器的问题。」</p>
-<p>「也可以是你的问题。」</p>
-<p>「我的声带没问题。」</p>
-<p>「我没说声带。」</p>
-<p>林岫把椅子往后挪了一点。</p>
-<p>「你唱完以后，为什么不等反馈？」</p>
-<p>「没有反馈。」</p>
-<p>「录音机给你反馈了。」</p>
-<p>「那不是反馈。」</p>
-<p>林岫没有追问。她把两轨机的录音线拔下来，又接回去。接头插进插孔时发出咔的一声。</p>
-<p>「再做一次。」</p>
-<p>陈渡看着她。</p>
-<p>「够了。」</p>
-<p>「你刚才听了很多遍。」</p>
-<p>「我想查机器。」</p>
-<p>「那就再查。」</p>
-<p>她按下录音键。</p>
-<p>陈渡坐在桌前，没有唱。他先吸气，然后发了一个长音。</p>
-<p>「啊——」</p>
-<p>两轨机的电平表向右偏。</p>
-<p>林岫停机。</p>
-<p>「机器正常。」</p>
-<p>「我没唱。」</p>
-<p>「你发了声音。」</p>
-<p>「不是唱。」</p>
-<p>「录音不区分这个。」</p>
-<p>陈渡低头看那两根线。</p>
-<p>林岫把磁带机推到他面前。</p>
-<p>「把电平推上去。你平时录人，不是这么录吗？」</p>
-<p>陈渡拿起苏式磁带机，拔掉外接线，打开后盖，找到录音增益旋钮。他把旋钮推到九点钟。</p>
-<p>「再唱。」</p>
-<p>林岫重新按下录音键。</p>
-<p>陈渡对着话筒唱了《回声壁》第一句。</p>
-<p>「我坐过很多列车……」</p>
-<p>声音进入话筒。话筒线连着两轨机，电平表在跳。</p>
-<p>林岫停机，把苏式磁带机切到磁带录音。磁带转动。</p>
-<p>陈渡又唱了一遍。</p>
-<p>两轨机里能听清每个字。苏式磁带机里没有。</p>
-<p>林岫让他把增益再拧高。</p>
-<p>「到底。」</p>
-<p>陈渡拧到十二点。</p>
-<p>「够了，再大会削波。」</p>
-<p>「唱。」</p>
-<p>他唱。</p>
-<p>磁带里仍只有房间的环境声。</p>
-<p>林岫看了一眼磁带仓。</p>
-<p>「你还要再试什么？」</p>
-<p>「换磁头。」</p>
-<p>「你会换？」</p>
-<p>「会。」</p>
-<p>「现在换？」</p>
-<p>陈渡打开工具袋。里面有三把螺丝刀、万用表、尖嘴钳、一卷焊锡和几段热缩管。他拿起十字螺丝刀，把磁头组件的两颗固定螺丝拧松。</p>
-<p>磁头组件露了出来。</p>
-<p>他用示波笔连上线路。屏幕上的波形起伏很小。输入端有信号，输出端只剩一层毛刺。</p>
-<p>「偏压不对。」</p>
-<p>林岫凑近看了一眼。</p>
-<p>「能修？」</p>
-<p>「能试。」</p>
-<p>「要多久？」</p>
-<p>「四十分钟。」</p>
-<p>「先别修。」</p>
-<p>陈渡抬头。</p>
-<p>「为什么？」</p>
-<p>「我想先听一个完整版本。」</p>
-<p>「什么完整版本？」</p>
-<p>「你的。」</p>
-<p>「刚才不是录了。」</p>
-<p>「两轨机录的。」</p>
-<p>「同一个声音。」</p>
-<p>林岫看向苏式磁带机。</p>
-<p>「这个版本呢？」</p>
-<p>陈渡放下示波笔。</p>
-<p>「这个没有声音。」</p>
-<p>「那就再录。」</p>
-<p>「录不到。」</p>
-<p>「你已经用同一支话筒试了六次。」</p>
-<p>「七次。」</p>
-<p>林岫顿了一下。</p>
-<p>「好。七次。」</p>
-<p>「换线、换磁带、换增益，都试过。」</p>
-<p>「还差一样。」</p>
-<p>「什么？」</p>
-<p>「你坐近一点。」</p>
-<p>陈渡没有动。</p>
-<p>「话筒离你不到二十厘米。」</p>
-<p>「嘴唇离防风罩二十三厘米。」</p>
-<p>「距离不是问题。」</p>
-<p>「我知道。」</p>
-<p>林岫拿起两轨机，走到陈渡面前，把机器放在他膝盖上，话筒立在书堆上，位置比刚才低了十厘米。</p>
-<p>「再试一次。」</p>
-<p>「没必要。」</p>
-<p>「有必要。」</p>
-<p>「你已经录到了。」</p>
-<p>「我想录清楚。」</p>
-<p>陈渡按住膝盖上的机器。</p>
-<p>「你想做什么？」</p>
-<p>「录你。」</p>
-<p>「为什么？」</p>
-<p>「因为你的声音不在你的机器里。」</p>
-<p>「所以？」</p>
-<p>「我想知道它在哪儿。」</p>
-<p>陈渡把机器推回去。</p>
-<p>「录音不能证明它在哪儿。」</p>
-<p>「可以证明它在。」</p>
-<p>楼上的人又拖动椅子。椅腿从一块地面滑到另一块地面，响了三次。</p>
-<p>陈渡抬手，在桌面下摸到那只小型接线盒。他翻过来。背面有一道旧焊痕。盒里有三只元件，其中一只被单独换过，颜色比旁边两只深。</p>
-<p>他用指甲刮了刮外壳。</p>
-<p>「这个盒子是你做的？」</p>
-<p>林岫看了一眼。</p>
-<p>「不是。寄来的。」</p>
-<p>「谁寄的？」</p>
-<p>「周隼。」</p>
-<p>陈渡的手停住。</p>
-<p>「他怎么知道你有这个？」</p>
-<p>「他说我以前用过一个，后来寄回来。」</p>
-<p>「他说过里面有什么吗？」</p>
-<p>「没有。」</p>
-<p>「什么时候寄的？」</p>
-<p>「上个月。」</p>
-<p>陈渡把接线盒放到桌上，用螺丝刀拆开侧盖。里面除了两只电阻，还有一只小型电位器。旋钮被胶水固定过，留下一圈发白的胶痕。</p>
-<p>「衰减器。」林岫说。</p>
-<p>「不全是。」</p>
-<p>「我检查过线路。」</p>
-<p>「你检查的是接出来的那根线。」</p>
-<p>林岫看着那只盒子。</p>
-<p>陈渡用表笔测了三处焊点。数值对得上。他把电位器拆下来，转动旋钮，测出两端电阻。</p>
-<p>中间抽头接触不稳。</p>
-<p>他轻轻拨动一下，数值从六千欧跳到一千二。</p>
-<p>「这里会断。」</p>
-<p>林岫把两轨机接回接线盒。</p>
-<p>「现在试。」</p>
-<p>「会削波。」</p>
-<p>「可以看波形。」</p>
-<p>陈渡重新坐到话筒前。</p>
-<p>「你唱。」</p>
-<p>林岫按下录音键。</p>
-<p>陈渡唱第一句。</p>
-<p>两轨机的电平表抬到接近刻度顶。他立刻停了一下。</p>
-<p>「低两格。」</p>
-<p>林岫把增益调低。</p>
-<p>「唱。」</p>
-<p>他重新开口。这次声音完整地进入机器。电平表没有碰到红线。波形边缘平直，只在最后一个长音上出现一点弯曲。</p>
-<p>林岫停止录音，把磁带倒回去，按下播放。</p>
-<p>陈渡听见自己的第一口气，然后是那个低沉的起音。和刚才相比，这次少了防风罩贴在桌面上的摩擦声，也少了房间的混响。他的声音贴着两轨机的小喇叭出来，像有人在隔壁房间关着门唱。</p>
-<p>唱到第三句，林岫把音量又拧高一格。</p>
-<p>播放结束后，她没有按停止。磁带里的底噪继续响着。</p>
-<p>「再录一次。」陈渡说。</p>
-<p>「这一遍还不够？」</p>
-<p>「不够。」</p>
-<p>「你听什么？」</p>
-<p>「听位置。」</p>
-<p>「什么位置？」</p>
-<p>陈渡把手放在胸口。</p>
-<p>「这里。」</p>
-<p>林岫按下停止。</p>
-<p>「那就再唱一遍。」</p>
-<p>陈渡唱了第三遍。</p>
-<p>这一遍，他唱得更轻。没有压低音高，也没有把声音顶出来。唱到「慢车不问终点」时，他的喉咙几乎没怎么用力。</p>
-<p>林岫录完，回放。</p>
-<p>「这个好。」</p>
-<p>「哪里好？」</p>
-<p>「不知道。」</p>
-<p>「你不是说声音不改？」</p>
-<p>「我没改。」</p>
-<p>「原声有几段？」</p>
-<p>「这段也是原声。」</p>
-<p>陈渡听着回放。耳机里，他的声音从「慢车」两个字开始往下走。不是音箱压低，也不是混响。那两个字的音高就在那里。</p>
-<p>他伸手摸自己的喉结。</p>
-<p>「你以前听郑霖唱歌。」林岫说。</p>
-<p>「听过。」</p>
-<p>「他唱得高。」</p>
-<p>「他一直那么唱。」</p>
-<p>「你写的歌低。」</p>
-<p>「是调低。」</p>
-<p>「谁调的？」</p>
-<p>「他。」</p>
-<p>「你呢？」</p>
-<p>陈渡摘下耳机。</p>
-<p>「我不唱。」</p>
-<p>「今天唱了。」</p>
-<p>「今天试机器。」</p>
-<p>林岫没有争。她把录音文件命名。</p>
-<p>陈渡看见她输入「03418」。</p>
-<p>「后面还有？」</p>
-<p>「有。」</p>
-<p>「多少？」</p>
-<p>「没数。」</p>
-<p>「硬盘多大？」</p>
-<p>「四块，一块两兆。」</p>
-<p>「不够就换。」</p>
-<p>「用完再换。」</p>
-<p>她把文件保存。陈渡听见硬盘转动，声音很细，像磁带在远处空转。</p>
-<p>林岫拔下录音线。</p>
-<p>「还要试吗？」</p>
-<p>陈渡看着那只拆开的接线盒。</p>
-<p>「换回原来的。」</p>
-<p>「哪只？」</p>
-<p>「你的两轨机不用这个。」</p>
-<p>「我的两轨机接的是这个。」</p>
-<p>陈渡停住。</p>
-<p>他把盒子重新装好，又用万用表量了一次。</p>
-<p>「你一直用它录？」</p>
-<p>「四个月。」</p>
-<p>「为什么？」</p>
-<p>「方便。指向型话筒的线不够长。」</p>
-<p>「寄来的盒子不是你的？」</p>
-<p>「不是。」</p>
-<p>「里面被动过。」</p>
-<p>「我不知道。」</p>
-<p>「你检查过。」</p>
-<p>「我检查了接线，没检查电位器。」</p>
-<p>陈渡把工具袋拉上，拉链卡在一枚螺丝上。他把螺丝取出来，拉链才合拢。</p>
-<p>「那我以前用这个盒子录的那些呢？」</p>
-<p>「都在硬盘里。」</p>
-<p>「多少？」</p>
-<p>「四百一十二段。」</p>
-<p>「有我的声音吗？」</p>
-<p>林岫抬头看他。</p>
-<p>「有。」</p>
-<p>陈渡的手压在工具袋上。</p>
-<p>「我不唱。」</p>
-<p>「有几段是别人唱。」</p>
-<p>「有你唱吗？」</p>
-<p>「没有。」</p>
-<p>「那就是别人唱。」</p>
-<p>他站起身，把工具袋挂到肩上。林岫也站起来。</p>
-<p>「陈渡。」</p>
-<p>「我带机器回去。」</p>
-<p>「明天还试吗？」</p>
-<p>「先查接线盒。」</p>
-<p>「查完呢？」</p>
-<p>「再试。」</p>
-<p>「你要查多久？」</p>
-<p>「一个小时。」</p>
-<p>「如果还是录不到？」</p>
-<p>「换电容。」</p>
-<p>「换了电容以后？」</p>
-<p>「换磁头。」</p>
-<p>「换了磁头以后？」</p>
-<p>「换拾音线路。」</p>
-<p>林岫把两轨机的耳机线绕在手指上。</p>
-<p>「一直换呢？」</p>
-<p>陈渡看着窗外。窗框下沿卡着一粒干掉的白漆。</p>
-<p>「它录别人。」</p>
-<p>「嗯。」</p>
-<p>「别人唱得低，它也录得低。」</p>
-<p>「嗯。」</p>
-<p>「我用同一支话筒唱，它不录。」</p>
-<p>「对。」</p>
-<p>「这说明线路只排我的声音。」</p>
-<p>林岫没有出声。</p>
-<p>陈渡把手伸向苏式磁带机，指尖碰到外壳上的编号。</p>
-<p>「一百一十七。」</p>
-<p>「什么？」</p>
-<p>「机器编号。最后三位。」</p>
-<p>「你来的时候说过。」</p>
-<p>「你记得？」</p>
-<p>「数字好记。」</p>
-<p>他把手收回去。</p>
-<p>「我父亲也记数字。」</p>
-<p>「什么数字？」</p>
-<p>「故障。更换。用了多少小时。」</p>
-<p>林岫把接线盒推到他面前。</p>
-<p>「这个也记。」</p>
-<p>「不用。」</p>
-<p>「为什么？」</p>
-<p>「不是我的东西。」</p>
-<p>「你借走的。」</p>
-<p>「借的东西也要记。」</p>
-<p>林岫从抽屉里拿出一张空白设备卡，推到他面前。</p>
-<p>陈渡拿起笔。</p>
-<p>设备名称，他写：衰减接线盒。</p>
-<p>用途，他写：两轨机外接话筒。</p>
-<p>故障，他写：电位器中间抽头接触不稳。</p>
-<p>备注，他停了两秒，写：来源不明。</p>
-<p>林岫看着最后两个字。</p>
-<p>「周隼寄来的。」</p>
-<p>「寄来不等于来源。」</p>
-<p>「他没改过？」</p>
-<p>「你问过吗？」</p>
-<p>「没有。」</p>
-<p>「那就写来源不明。」</p>
-<p>他合上笔帽，把设备卡放在接线盒上。</p>
-<p>林岫重新打开两轨机，找到刚才的录音。她没有打开扬声器，把耳机递给他。</p>
-<p>「最后一遍。」</p>
-<p>陈渡戴上耳机。</p>
-<p>林岫把进度拖到开头，按下播放。</p>
-<p>耳机里先是一声吸气。</p>
-<p>然后，一个低而清楚的声音说：</p>
-<p>「我坐过很多列车。」</p>
-<p>陈渡听着自己的声音。</p>
-<p>「很多列车」四个字落下去时，音高没有变。声音在喉咙深处收住，再从口腔里出来，带着一点沙。</p>
-<p>他想起二十二岁那年的舞台。那次他写了一首歌，交给一个临时乐队。排练时，郑霖说副歌太高，要往下压。他站在音箱后面听，觉得他们唱得不对。</p>
-<p>后来那首歌被人唱了。</p>
-<p>他没有听过自己的版本。</p>
-<p>耳机里的声音还在继续。</p>
-<p>唱到第二句时，林岫把手放在音量旋钮上。等整段结束，她摘下一边耳机。</p>
-<p>「你的声音低。」</p>
-<p>陈渡没有按停止。</p>
-<p>磁带还在空转。耳机里只剩底噪。</p>
-<p>「比你以为的低很多。」</p>
-<p>他摘下耳机。</p>
-<p>「唱了二十年了。」陈渡说。</p>
-<p>「我以为我很高。」</p>
 ]]></content>
       <categories>
         <category>创作</category>
@@ -39569,59 +39569,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
-    <title>大模型入门 06｜Token 与账单</title>
-    <url>/%E6%8A%80%E6%9C%AF/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8E-Agent/llm101-06.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
-<p><strong>大模型入门系列</strong> · 共 14 集 · 本集为第 6 集<br />
-上一集：<a href="/AI/llm101-05.html">五、微调</a> ｜ 下一集：<a href="/AI/llm101-07.html">七、量化与端侧推理</a> ｜ <a href="/AI/7b3f9a21.html">系列总览</a></p>
-</blockquote>
-<p><img src="/images/llm-101/llm-token-cost.png" alt="llm-token-cost" /></p>
-<iframe src="/slide/llm-token-cost.html" style="width:100%;height:520px;border:0;border-radius:8px" loading="lazy" allowfullscreen></iframe>
-<p>账单为什么会这么高？三句话能解释八成的话费：输出比输入贵三到五倍；缓存命中能打到骨折；多轮工具调用在放大总输入。这三条都不涉及单价谈判，全是结构问题，而结构是你自己设计的。</p>
-<p>第一个误区是 Token 不等于字数。它不是按字切，是按子词切。一句「请问这个订单什么时候发货」，大约六到九个 token，大致一个字等于一点几 token；纯英文大约四字符一个 token；而一段二十三字符的混合串可能被切成八个 token——符号和数字最费。按字数估 token，会差出一倍以上。中文、英文、代码、JSON、日志，同样长度花的钱完全不同。</p>
-<p>准确估算法只有一个：用官方 tokenizer 实测，别用字数除以二。这一步省下的都是真金白银，因为它决定了你后面所有预算判断是否成立。</p>
-<h3 id="一张账单其实是四档不同的价"><a class="markdownIt-Anchor" href="#一张账单其实是四档不同的价"></a> 一张账单其实是四档不同的价</h3>
-<p>把输入价记为 1，相对关系大体如下。普通输入是你发给它的所有内容。缓存命中是前缀和上次完全一样时直接复用算过的结果，价格大约是十分之一。缓存写入是第一次建立缓存，比正常输入还贵一点。输出是它生成的每一个字，包括思考过程，价格是三到五倍。</p>
-<p>记住这组比例就够了：输出一个字的钱，够你输入十个字。所以「限制输出长度」是最直接的省钱操作，比任何单价优化都立竿见影。</p>
-<h3 id="为什么输出贵四倍"><a class="markdownIt-Anchor" href="#为什么输出贵四倍"></a> 为什么输出贵四倍</h3>
-<p>因为它是「一个一个蹦出来的」。同样一千个 token，输入和输出的计算方式完全不同。输入是一次前向全部算完，GPU 并行吃满，效率极高，耗时大致一个单位。输出是每生成一个字都要跑一次完整前向，而且必须等上一个出来才能算下一个，一千字就是一千个单位。</p>
-<p>所以输入是并行的，输出是串行的。贵的那部分，买的是串行的算力时间，不是 token 的「信息量」。推论很反直觉：让模型「少想一点再答」并不会省钱，因为思考 token 也按输出算价，嘴上省了，账上没省。</p>
-<h3 id="最被低估的一档缓存命中"><a class="markdownIt-Anchor" href="#最被低估的一档缓存命中"></a> 最被低估的一档：缓存命中</h3>
-<p>同样是发一段系统提示词，第二次发的时候可能便宜十倍。</p>
-<p>算一笔：不开缓存，两千 token 乘 1.0，等于两千单位。开缓存且前缀没变，两百 token 乘 1.0 加一千八百 token 乘 0.1，等于三百八十单位。差了五倍多。</p>
-<p>命中条件很苛刻：前缀一个字都不能变；必须放在最前面；中间不能插时间戳、随机 ID。三个常见破坏源：系统提示里写了「当前时间」；每轮都重新生成工具列表；提示词拼接顺序每次不同。修法只有一条：不变的放前面，会变的放后面。这是投入产出比最高的一次重构。</p>
-<h3 id="真正的成本黑洞多轮工具调用"><a class="markdownIt-Anchor" href="#真正的成本黑洞多轮工具调用"></a> 真正的成本黑洞：多轮工具调用</h3>
-<p>模型是无状态的，每一轮它都要把前面所有内容重新发一遍。</p>
-<p>第 1 轮，系统提示 500 加用户 50。第 2 轮，加上次回复 80 加工具结果 200。第 3 轮，再加上次回复 80 加工具结果 300。第 4 轮，再加 80 加 250。结果四轮任务，输入成本是单次发送的 7.5 倍，而真实情况更糟：一个 Agent 任务十五到三十轮是常态，每轮都在为全部历史付费，输入 token 线性累加，总成本按三角形增长。</p>
-<p>所以省钱的第一刀，永远砍在「塞进上下文的工具结果」。把工具返回的整个 JSON 原样塞进去，是新手最贵的习惯。只留用得上的字段——这一刀通常能砍掉三到五成输入。</p>
-<h3 id="把它算成一道公式"><a class="markdownIt-Anchor" href="#把它算成一道公式"></a> 把它算成一道公式</h3>
-<p>单次任务成本等于每轮输入 token 乘输入价之和，加上每轮输出 token 乘输出价之和。不用记单价，记住这个结构就够了。</p>
-<p>代入一个中等规模的 Agent 任务：输入合计 6000 单位，输出合计 3200 单位，总计 9200 单位。注意分布——输出只占 token 数的百分之十二，却吃掉了百分之三十五的钱。</p>
-<p>结论：想省大钱，改结构；想省小钱，改措辞。上线前先用 tokenizer 量一遍典型任务的 token 数，乘以单价。很多项目不是被模型能力卡住的，是被第一次月度账单卡住的。</p>
-<h3 id="六个开关按性价比排序"><a class="markdownIt-Anchor" href="#六个开关按性价比排序"></a> 六个开关，按性价比排序</h3>
-<p>提示词缓存：把系统提示固定放最前，别掺变量。限制输出：设 max_tokens，明确要求简洁、不要复述。工具结果裁剪：只回传需要的字段。模型路由：简单任务给小模型，难的才给大模型。上下文压缩：历史太长就总结，别硬塞。批处理接口：非实时的活攒起来走离线队列。至于流式输出，它不是省钱手段，只是体感手段，下一节还会再提。</p>
-<p>优先级很简单：先动上下文，再动轮数，最后才考虑换供应商。</p>
-<h3 id="便宜模型不一定便宜"><a class="markdownIt-Anchor" href="#便宜模型不一定便宜"></a> 便宜模型不一定便宜</h3>
-<p>看的是「完成一件事的总成本」，不是「名义单价」。</p>
-<p>一个小模型标价确实只有十分之一，但基础单价要乘上步数变多（三倍）、输出更啰嗦（一点五倍）、失败重试的损耗——实际总成本可能只是便宜了四分之三，而大模型两步搞定、一次就对。</p>
-<p>所以正确做法是路由，不是全用便宜模型。让大模型反复救小模型的场，是账单上最难看的一种。还有一笔隐性成本别忘：失败任务要有人兜底，人工一分钟，比几万 token 贵得多。</p>
-<blockquote>
-<p><strong>原来如此</strong>：成本是设计出来的，不是省出来的。上线前算一遍，比上线后砍一半容易得多。</p>
-</blockquote>
-<hr />
-<blockquote>
-<p>上一集：<a href="/AI/llm101-05.html">五、微调</a> ｜ 下一集：<a href="/AI/llm101-07.html">七、量化与端侧推理</a> ｜ <a href="/AI/7b3f9a21.html">系列总览</a></p>
-</blockquote>
-]]></content>
-      <categories>
-        <category>技术</category>
-        <category>大模型与 Agent</category>
-      </categories>
-      <tags>
-        <tag>大模型</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>大模型入门 05｜微调</title>
     <url>/%E6%8A%80%E6%9C%AF/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8E-Agent/llm101-05.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
@@ -39673,6 +39620,59 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <hr />
 <blockquote>
 <p>上一集：<a href="/AI/llm101-04.html">四、上下文工程与 Agent 可靠性</a> ｜ 下一集：<a href="/AI/llm101-06.html">六、Token 与账单</a> ｜ <a href="/AI/7b3f9a21.html">系列总览</a></p>
+</blockquote>
+]]></content>
+      <categories>
+        <category>技术</category>
+        <category>大模型与 Agent</category>
+      </categories>
+      <tags>
+        <tag>大模型</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>大模型入门 06｜Token 与账单</title>
+    <url>/%E6%8A%80%E6%9C%AF/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8E-Agent/llm101-06.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
+<p><strong>大模型入门系列</strong> · 共 14 集 · 本集为第 6 集<br />
+上一集：<a href="/AI/llm101-05.html">五、微调</a> ｜ 下一集：<a href="/AI/llm101-07.html">七、量化与端侧推理</a> ｜ <a href="/AI/7b3f9a21.html">系列总览</a></p>
+</blockquote>
+<p><img src="/images/llm-101/llm-token-cost.png" alt="llm-token-cost" /></p>
+<iframe src="/slide/llm-token-cost.html" style="width:100%;height:520px;border:0;border-radius:8px" loading="lazy" allowfullscreen></iframe>
+<p>账单为什么会这么高？三句话能解释八成的话费：输出比输入贵三到五倍；缓存命中能打到骨折；多轮工具调用在放大总输入。这三条都不涉及单价谈判，全是结构问题，而结构是你自己设计的。</p>
+<p>第一个误区是 Token 不等于字数。它不是按字切，是按子词切。一句「请问这个订单什么时候发货」，大约六到九个 token，大致一个字等于一点几 token；纯英文大约四字符一个 token；而一段二十三字符的混合串可能被切成八个 token——符号和数字最费。按字数估 token，会差出一倍以上。中文、英文、代码、JSON、日志，同样长度花的钱完全不同。</p>
+<p>准确估算法只有一个：用官方 tokenizer 实测，别用字数除以二。这一步省下的都是真金白银，因为它决定了你后面所有预算判断是否成立。</p>
+<h3 id="一张账单其实是四档不同的价"><a class="markdownIt-Anchor" href="#一张账单其实是四档不同的价"></a> 一张账单其实是四档不同的价</h3>
+<p>把输入价记为 1，相对关系大体如下。普通输入是你发给它的所有内容。缓存命中是前缀和上次完全一样时直接复用算过的结果，价格大约是十分之一。缓存写入是第一次建立缓存，比正常输入还贵一点。输出是它生成的每一个字，包括思考过程，价格是三到五倍。</p>
+<p>记住这组比例就够了：输出一个字的钱，够你输入十个字。所以「限制输出长度」是最直接的省钱操作，比任何单价优化都立竿见影。</p>
+<h3 id="为什么输出贵四倍"><a class="markdownIt-Anchor" href="#为什么输出贵四倍"></a> 为什么输出贵四倍</h3>
+<p>因为它是「一个一个蹦出来的」。同样一千个 token，输入和输出的计算方式完全不同。输入是一次前向全部算完，GPU 并行吃满，效率极高，耗时大致一个单位。输出是每生成一个字都要跑一次完整前向，而且必须等上一个出来才能算下一个，一千字就是一千个单位。</p>
+<p>所以输入是并行的，输出是串行的。贵的那部分，买的是串行的算力时间，不是 token 的「信息量」。推论很反直觉：让模型「少想一点再答」并不会省钱，因为思考 token 也按输出算价，嘴上省了，账上没省。</p>
+<h3 id="最被低估的一档缓存命中"><a class="markdownIt-Anchor" href="#最被低估的一档缓存命中"></a> 最被低估的一档：缓存命中</h3>
+<p>同样是发一段系统提示词，第二次发的时候可能便宜十倍。</p>
+<p>算一笔：不开缓存，两千 token 乘 1.0，等于两千单位。开缓存且前缀没变，两百 token 乘 1.0 加一千八百 token 乘 0.1，等于三百八十单位。差了五倍多。</p>
+<p>命中条件很苛刻：前缀一个字都不能变；必须放在最前面；中间不能插时间戳、随机 ID。三个常见破坏源：系统提示里写了「当前时间」；每轮都重新生成工具列表；提示词拼接顺序每次不同。修法只有一条：不变的放前面，会变的放后面。这是投入产出比最高的一次重构。</p>
+<h3 id="真正的成本黑洞多轮工具调用"><a class="markdownIt-Anchor" href="#真正的成本黑洞多轮工具调用"></a> 真正的成本黑洞：多轮工具调用</h3>
+<p>模型是无状态的，每一轮它都要把前面所有内容重新发一遍。</p>
+<p>第 1 轮，系统提示 500 加用户 50。第 2 轮，加上次回复 80 加工具结果 200。第 3 轮，再加上次回复 80 加工具结果 300。第 4 轮，再加 80 加 250。结果四轮任务，输入成本是单次发送的 7.5 倍，而真实情况更糟：一个 Agent 任务十五到三十轮是常态，每轮都在为全部历史付费，输入 token 线性累加，总成本按三角形增长。</p>
+<p>所以省钱的第一刀，永远砍在「塞进上下文的工具结果」。把工具返回的整个 JSON 原样塞进去，是新手最贵的习惯。只留用得上的字段——这一刀通常能砍掉三到五成输入。</p>
+<h3 id="把它算成一道公式"><a class="markdownIt-Anchor" href="#把它算成一道公式"></a> 把它算成一道公式</h3>
+<p>单次任务成本等于每轮输入 token 乘输入价之和，加上每轮输出 token 乘输出价之和。不用记单价，记住这个结构就够了。</p>
+<p>代入一个中等规模的 Agent 任务：输入合计 6000 单位，输出合计 3200 单位，总计 9200 单位。注意分布——输出只占 token 数的百分之十二，却吃掉了百分之三十五的钱。</p>
+<p>结论：想省大钱，改结构；想省小钱，改措辞。上线前先用 tokenizer 量一遍典型任务的 token 数，乘以单价。很多项目不是被模型能力卡住的，是被第一次月度账单卡住的。</p>
+<h3 id="六个开关按性价比排序"><a class="markdownIt-Anchor" href="#六个开关按性价比排序"></a> 六个开关，按性价比排序</h3>
+<p>提示词缓存：把系统提示固定放最前，别掺变量。限制输出：设 max_tokens，明确要求简洁、不要复述。工具结果裁剪：只回传需要的字段。模型路由：简单任务给小模型，难的才给大模型。上下文压缩：历史太长就总结，别硬塞。批处理接口：非实时的活攒起来走离线队列。至于流式输出，它不是省钱手段，只是体感手段，下一节还会再提。</p>
+<p>优先级很简单：先动上下文，再动轮数，最后才考虑换供应商。</p>
+<h3 id="便宜模型不一定便宜"><a class="markdownIt-Anchor" href="#便宜模型不一定便宜"></a> 便宜模型不一定便宜</h3>
+<p>看的是「完成一件事的总成本」，不是「名义单价」。</p>
+<p>一个小模型标价确实只有十分之一，但基础单价要乘上步数变多（三倍）、输出更啰嗦（一点五倍）、失败重试的损耗——实际总成本可能只是便宜了四分之三，而大模型两步搞定、一次就对。</p>
+<p>所以正确做法是路由，不是全用便宜模型。让大模型反复救小模型的场，是账单上最难看的一种。还有一笔隐性成本别忘：失败任务要有人兜底，人工一分钟，比几万 token 贵得多。</p>
+<blockquote>
+<p><strong>原来如此</strong>：成本是设计出来的，不是省出来的。上线前算一遍，比上线后砍一半容易得多。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>上一集：<a href="/AI/llm101-05.html">五、微调</a> ｜ 下一集：<a href="/AI/llm101-07.html">七、量化与端侧推理</a> ｜ <a href="/AI/7b3f9a21.html">系列总览</a></p>
 </blockquote>
 ]]></content>
       <categories>
@@ -40166,6 +40166,56 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
+    <title>AI 原生数据库的关键不是快而是理解意图</title>
+    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/e0bea174.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="上下文决定数据库能不能接住意图"><a class="markdownIt-Anchor" href="#上下文决定数据库能不能接住意图"></a> 上下文决定数据库能不能接住意图</h2>
+<p>AI 原生数据库的核心能力，在于把用户意图落实到正确的数据操作上。</p>
+<p>我在《从零构建 Hermes Agent 记忆系统——memory-filtration-layer 迭代手记》（2026-05-22）里处理过一类具体故障。系统记得很多内容，却经常检索不到真正需要的信息。用户换了表达，记忆就像断开了。</p>
+<p>这件事让我意识到，Agent 的执行质量取决于系统能否维持稳定的语义关联。数据库如果只能按字段匹配，就很难独立支撑 Agent。</p>
+<blockquote>
+<p>旧问题不是存储量不足，而是“截图工具”和“微信截图”没有落进同一个可检索语义单元。</p>
+</blockquote>
+<p>上下文工程也不只是 Prompt 技巧。《大模型入门 04｜上下文工程与 Agent 可靠性》（2026-11-10）已经讨论过模型如何获得完成任务所需的信息。</p>
+<p>数据库承担的角色很具体。它需要把当前请求、历史对话、业务规则和可用数据组织起来，再交给 Agent 决定调用。</p>
+<p><span class="hl">数据库要理解的是一次操作中的上下文关系。</span></p>
+<p>传统查询要求调用方先知道表名、字段名和关联方式。Agent 面对自然语言请求时，这些信息通常散落在用户表达、历史记录和业务规则里。</p>
+<p>例如，用户说“找出上个月仍未处理的有效订单”。系统至少要识别时间范围、订单状态、业务有效性，以及“未处理”的具体含义。</p>
+<p>每个条件都要映射到可执行的数据动作。任一映射含糊，结果就会偏离原意。</p>
+<blockquote>
+<p>一个自然语言要求，至少会落到时间、状态、规则和数据范围四类约束上。</p>
+</blockquote>
+<h2 id="语义层承担从表达到操作的转换"><a class="markdownIt-Anchor" href="#语义层承担从表达到操作的转换"></a> 语义层承担从表达到操作的转换</h2>
+<p>数据库需要提供一层稳定的语义接口，让 Agent 不必猜测物理结构。</p>
+<p>这层接口至少应表达实体、关系、动作与约束。用户提到“客户”时，系统需要知道它对应什么对象。用户要求“冻结账户”时，系统需要知道影响哪些记录、允许哪些状态变化。</p>
+<p>权限边界也必须进入上下文。Agent 能否查看完整信息，能否执行写操作，能否使用敏感字段，都应该在调用前明确。</p>
+<p><span class="hl">理解意图必须包含理解操作权限。</span></p>
+<p>我在《改造 Hermes Agent 记忆系统：基于 MemPalace 的实践》（2026-05-01）里改过 key-value 存储。固定 key 适合简单读取，却难以处理同义表达、实体关联和上下文变化。</p>
+<p>记忆系统已经暴露出语义层缺失的问题。业务数据库若只提供表和字段，这个问题会继续留在 Agent 侧。</p>
+<p>Agent 每次临时生成 SQL，会带来更多不稳定因素。同一句请求可能得到不同查询逻辑，复杂约束也容易被遗漏。数据库需要把常用语义和关键约束沉淀下来。</p>
+<p>这一步无法完全替代模型判断，却能减少模型反复解释业务结构的负担。</p>
+<blockquote>
+<p>可靠执行的标志，是同类请求能落到一致的查询范围和操作边界。</p>
+</blockquote>
+<h2 id="agent-可靠性依赖可验证的执行过程"><a class="markdownIt-Anchor" href="#agent-可靠性依赖可验证的执行过程"></a> Agent 可靠性依赖可验证的执行过程</h2>
+<p>我的初步判断是，AI 原生数据库会先在语义层成熟，再逐步进入执行闭环。现在我还不能确定最终产品形态。</p>
+<p>但 Agent 的执行过程必须留下可检查的记录。数据库不能只返回答案，还要保留这次调用依据了哪些上下文，采用了什么数据范围，以及触发了哪些业务规则。</p>
+<p>这会直接影响错误处理。查询无结果、语义冲突和权限不足，需要分别反馈。Agent 才能修正请求，而不是反复提交相似操作。</p>
+<p>写入操作更需要验证。Agent 从意图中识别出“更新”，不代表可以直接覆盖原数据。系统需要检查对象是否存在、当前状态是否允许修改，以及操作是否超出授权范围。</p>
+<p><span class="hl">Agent 的可靠性来自意图、执行和反馈能够对齐。</span></p>
+<p>《Hello Hermes Agent》（2026-04-27）记录了我对 Agent 系统的早期兴趣。那时我更关注工具能否调用起来。现在我会先追问：工具调用是否建立在准确的数据语义上。</p>
+<p>这改变了我的评估顺序。响应速度依然重要。意图识别错了，查询完成得再快，也只是更快地交付错误结果。</p>
+<p>我到现在也没想清楚，语义理解应主要放在数据库、Agent，还是两者之间。实践已经给出一个方向：数据库必须拥有足够稳定的语义描述，让 Agent 的每次执行都能被约束和验证。</p>
+<p>下一次评估 AI 原生数据库，我会先看它能否接住请求中的关系、规则与权限，再看查询性能。</p>
+]]></content>
+      <categories>
+        <category>观察评论</category>
+        <category>AI 与科技</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>大模型入门：从猜下一个字，到接进业务流程</title>
     <url>/%E6%8A%80%E6%9C%AF/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8E-Agent/7b3f9a21.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><blockquote>
@@ -40381,56 +40431,6 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </categories>
       <tags>
         <tag>大模型</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>AI 原生数据库的关键不是快而是理解意图</title>
-    <url>/%E8%A7%82%E5%AF%9F%E8%AF%84%E8%AE%BA/AI-%E4%B8%8E%E7%A7%91%E6%8A%80/e0bea174.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="上下文决定数据库能不能接住意图"><a class="markdownIt-Anchor" href="#上下文决定数据库能不能接住意图"></a> 上下文决定数据库能不能接住意图</h2>
-<p>AI 原生数据库的核心能力，在于把用户意图落实到正确的数据操作上。</p>
-<p>我在《从零构建 Hermes Agent 记忆系统——memory-filtration-layer 迭代手记》（2026-05-22）里处理过一类具体故障。系统记得很多内容，却经常检索不到真正需要的信息。用户换了表达，记忆就像断开了。</p>
-<p>这件事让我意识到，Agent 的执行质量取决于系统能否维持稳定的语义关联。数据库如果只能按字段匹配，就很难独立支撑 Agent。</p>
-<blockquote>
-<p>旧问题不是存储量不足，而是“截图工具”和“微信截图”没有落进同一个可检索语义单元。</p>
-</blockquote>
-<p>上下文工程也不只是 Prompt 技巧。《大模型入门 04｜上下文工程与 Agent 可靠性》（2026-11-10）已经讨论过模型如何获得完成任务所需的信息。</p>
-<p>数据库承担的角色很具体。它需要把当前请求、历史对话、业务规则和可用数据组织起来，再交给 Agent 决定调用。</p>
-<p><span class="hl">数据库要理解的是一次操作中的上下文关系。</span></p>
-<p>传统查询要求调用方先知道表名、字段名和关联方式。Agent 面对自然语言请求时，这些信息通常散落在用户表达、历史记录和业务规则里。</p>
-<p>例如，用户说“找出上个月仍未处理的有效订单”。系统至少要识别时间范围、订单状态、业务有效性，以及“未处理”的具体含义。</p>
-<p>每个条件都要映射到可执行的数据动作。任一映射含糊，结果就会偏离原意。</p>
-<blockquote>
-<p>一个自然语言要求，至少会落到时间、状态、规则和数据范围四类约束上。</p>
-</blockquote>
-<h2 id="语义层承担从表达到操作的转换"><a class="markdownIt-Anchor" href="#语义层承担从表达到操作的转换"></a> 语义层承担从表达到操作的转换</h2>
-<p>数据库需要提供一层稳定的语义接口，让 Agent 不必猜测物理结构。</p>
-<p>这层接口至少应表达实体、关系、动作与约束。用户提到“客户”时，系统需要知道它对应什么对象。用户要求“冻结账户”时，系统需要知道影响哪些记录、允许哪些状态变化。</p>
-<p>权限边界也必须进入上下文。Agent 能否查看完整信息，能否执行写操作，能否使用敏感字段，都应该在调用前明确。</p>
-<p><span class="hl">理解意图必须包含理解操作权限。</span></p>
-<p>我在《改造 Hermes Agent 记忆系统：基于 MemPalace 的实践》（2026-05-01）里改过 key-value 存储。固定 key 适合简单读取，却难以处理同义表达、实体关联和上下文变化。</p>
-<p>记忆系统已经暴露出语义层缺失的问题。业务数据库若只提供表和字段，这个问题会继续留在 Agent 侧。</p>
-<p>Agent 每次临时生成 SQL，会带来更多不稳定因素。同一句请求可能得到不同查询逻辑，复杂约束也容易被遗漏。数据库需要把常用语义和关键约束沉淀下来。</p>
-<p>这一步无法完全替代模型判断，却能减少模型反复解释业务结构的负担。</p>
-<blockquote>
-<p>可靠执行的标志，是同类请求能落到一致的查询范围和操作边界。</p>
-</blockquote>
-<h2 id="agent-可靠性依赖可验证的执行过程"><a class="markdownIt-Anchor" href="#agent-可靠性依赖可验证的执行过程"></a> Agent 可靠性依赖可验证的执行过程</h2>
-<p>我的初步判断是，AI 原生数据库会先在语义层成熟，再逐步进入执行闭环。现在我还不能确定最终产品形态。</p>
-<p>但 Agent 的执行过程必须留下可检查的记录。数据库不能只返回答案，还要保留这次调用依据了哪些上下文，采用了什么数据范围，以及触发了哪些业务规则。</p>
-<p>这会直接影响错误处理。查询无结果、语义冲突和权限不足，需要分别反馈。Agent 才能修正请求，而不是反复提交相似操作。</p>
-<p>写入操作更需要验证。Agent 从意图中识别出“更新”，不代表可以直接覆盖原数据。系统需要检查对象是否存在、当前状态是否允许修改，以及操作是否超出授权范围。</p>
-<p><span class="hl">Agent 的可靠性来自意图、执行和反馈能够对齐。</span></p>
-<p>《Hello Hermes Agent》（2026-04-27）记录了我对 Agent 系统的早期兴趣。那时我更关注工具能否调用起来。现在我会先追问：工具调用是否建立在准确的数据语义上。</p>
-<p>这改变了我的评估顺序。响应速度依然重要。意图识别错了，查询完成得再快，也只是更快地交付错误结果。</p>
-<p>我到现在也没想清楚，语义理解应主要放在数据库、Agent，还是两者之间。实践已经给出一个方向：数据库必须拥有足够稳定的语义描述，让 Agent 的每次执行都能被约束和验证。</p>
-<p>下一次评估 AI 原生数据库，我会先看它能否接住请求中的关系、规则与权限，再看查询性能。</p>
-]]></content>
-      <categories>
-        <category>观察评论</category>
-        <category>AI 与科技</category>
-      </categories>
-      <tags>
-        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -49815,36 +49815,46 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
   <entry>
     <title>Google撤回Pixel AI功能暴露产品承诺与治理脱节</title>
     <url>/AI/8b8cb269.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="撤回动作很小责任机制却没有跟上"><a class="markdownIt-Anchor" href="#撤回动作很小责任机制却没有跟上"></a> 撤回动作很小，责任机制却没有跟上</h2>
-<p>Google撤回Camera Coach，说明Pixel的AI功能仍缺少稳定的发布约束。Camera Coach去年在Pixel 10上首次亮相，如今会自动从Pixel 10 and Pixel 11 devices的相机应用中移除，日期定在January 31st, 2027。</p>
-<p>按RSS原始摘要，Google在给Pixel用户的邮件中说明了移除安排，却没有解释Camera Coach被撤回的具体原因。上一项被撤下的Daily Hub至少给出了一个理由：Google称撤回它是为了“enhance its performance”。</p>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="撤回本身不是问题撤得不彻底才是"><a class="markdownIt-Anchor" href="#撤回本身不是问题撤得不彻底才是"></a> 撤回本身不是问题，撤得不彻底才是</h2>
+<p>我最初把这件事当成一条普通的产品更新：Google 从 Pixel 10 和 Pixel 11 设备上移除 Camera Coach，同时给用户 30 天过渡期。看完原始报道后，我改变看法了。</p>
+<p>问题不在于 Google 会撤回功能。撤回是正常的资源决策。问题在于 Google 是怎么撤回的。</p>
+<p>Camera Coach 原本会在拍照时给出构图和光线建议。Google 在 2026 年 8 月 12 日发布 Pixel 11 系列时，官方发布材料强调新机的 AI 能力是核心卖点。不到半年，Camera Coach 就被移除，而且不是永久下线，而是从设备上撤走，用户不再拥有这个能力。</p>
 <blockquote>
-<p>一个功能先上线，再通过邮件通知用户退出；第二次撤回连原因都没有完整说明。</p>
+<p>一个功能先被当作核心卖点推出去，再被从设备上收回去。中间这一步没有交代原因。</p>
 </blockquote>
-<p>我最初把Camera Coach看成一次普通的产品调整。看完时间线后，我改变看法了。Daily Hub在去年9月被移除，Camera Coach成为第二个被撤下的Pixel 10 launch feature。两次动作间隔不到半年，却呈现出相同的路径：发布进入系统，承诺进入营销材料，用户最后才收到退出通知。</p>
-<p>这和我去年12月18日写的《Google放弃强推AI摘要暴露搜索生态信任危机》不同。那篇文章讨论的是搜索生态的外部信任，尤其是流量、版权和教育场景中的退出权。Pixel这次缺少外部制衡，问题出在内部发布机制。产品团队有权力把功能推到用户设备上，却没有同步建立公开的退出标准、原因说明和复盘记录。</p>
-<p><span class="hl">撤回功能可以很快，责任说明不能只藏在邮件里。</span></p>
-<h2 id="测试过关不等于产品承诺成立"><a class="markdownIt-Anchor" href="#测试过关不等于产品承诺成立"></a> 测试过关不等于产品承诺成立</h2>
-<p>Camera Coach原本用于指导用户拍出更好的照片。功能被撤回，不等于指导拍照没有价值。它可能涉及识别错误、建议失准、耗电、隐私处理或设备覆盖等问题。RSS原始摘要没有给出这些答案，我也不能替Google补齐。</p>
-<p>但“技术测试通过”与“产品承诺成立”之间，至少隔着三道检查。</p>
-<p>第一道是准确性测试。系统给出的拍摄建议能否稳定命中真实场景？第二道是隐私测试。相机画面是否被上传、保存，或用于模型改进？第三道是发布测试。Google是否确认Pixel 10 and Pixel 11 devices上的功能范围、适用条件与移除日期？</p>
-<p>第三道最容易被忽略。Google在2026年8月12日发布Pixel 11系列时，官方搜索结果强调“全系标配256GB存储起步”“899 美元起”。这些数字说明硬件配置和价格，也说明新品发布有明确的宣传节点。AI功能却可能在硬件定型、系统冻结和发布材料完成后才被重新评估。</p>
+<p>相隔不到半年，Google 已经第二次撤回 Pixel 上的 AI 功能。上一次是 Daily Hub，在 2025 年 9 月被移除。</p>
+<p>两次动作间隔不到半年，撤的都是用户用得上的 AI 能力。这已经不像零散的产品调整了。</p>
+<h2 id="用户收到的通知只讲了动作不讲原因"><a class="markdownIt-Anchor" href="#用户收到的通知只讲了动作不讲原因"></a> 用户收到的通知，只讲了动作不讲原因</h2>
+<p>用户收到的邮件说明了移除时间表：2027 年 1 月 31 日起，Camera Coach 会从 Pixel 10 和 Pixel 11 上消失，之后不会有替代方案。邮件也说明现有照片和视频不受影响。</p>
+<p>但邮件没有说为什么撤。</p>
+<p>Google 的公开说法是「使用率有限」。这个理由成立，但只解释了决策的输入，不解释决策本身。同样有限的使用率，可以有很多处理方式：降级为设置项、缩小触发范围、放到云端而不是端侧、或者干脆不做。</p>
 <blockquote>
-<p>硬件规格可以写进发布会，AI功能为何不适合继续发布，却要等用户收到邮件才知道？</p>
+<p>「使用率有限」是一个输入条件，不是一个决定。做决定的过程和权衡，没有出现在用户面前。</p>
 </blockquote>
-<p>我写《Google工程师离职暴露AI狂奔的治理真空》时，关注的是研发速度与责任机制之间的落差。现在看，Pixel的功能撤回提供了更具体的证据：速度仍然跑在前面。功能进入产品比进入市场快，退出市场也比公开解释责任快。</p>
-<p><span class="hl">测试若只回答“能不能运行”，就漏掉了“是否值得继续承诺”。</span></p>
-<p>我也没有查到Google公开了Camera Coach的测试标准、失败样本或撤回复盘。现有材料只能确认两点：它被撤回了；Google没有在邮件中完整说明原因。缺席的信息本身值得记录，但不应被写成未经证实的质量问题。</p>
-<h2 id="发布机制需要一个明确的停止规则"><a class="markdownIt-Anchor" href="#发布机制需要一个明确的停止规则"></a> 发布机制需要一个明确的停止规则</h2>
-<p>我在推Hermes Atlas时，也会遇到类似的产品边界：功能能不能运行，和功能是否应该继续提供，是两组问题。我的知识库召回命中率约9%，这是已知痛点。我没有把它包装成成熟方案。遇到这个数据时，真正需要回答的是保留、调整还是停止，而不是继续强调功能已经上线。</p>
-<p>这套判断不能简单复制到Google。个人项目可以快速撤回，成熟产品还要处理用户预期、硬件适配、系统更新和服务承诺。但两者都有一个共同要求：停止条件必须提前写下来。</p>
-<p>Google至少需要公开四类信息：撤回原因、影响设备、替代方案，以及重新发布前必须通过的测试。Camera Coach将于January 31st, 2027自动移除，影响范围包括Pixel 10 and Pixel 11 devices。用户至少要知道它为何消失，Google又依据什么判断可以重新提供。</p>
+<p>这件事更值得看的地方在于它是第二次。Daily Hub 也在 2025 年 9 月被拿掉，同样没有给出替代方案。两次都没有过渡性安排，两次都直接切掉。</p>
+<p>我在这里停了一下，因为我原本想写「这是多AI功能缺乏治理」，但这个说法太大了。真正能站住的说法是：Google 在 Pixel 上撤回 AI 功能时，没有把决策过程同步给用户。</p>
+<p>这和我 2026 年 12 月 18 日写的《Google放弃强推AI摘要暴露搜索生态信任危机》不同。那一篇讲的是 Google 在网页结果中放弃强推 AI 摘要，用户和内容方都获得了知情权。这一次是反过来的：用户先得到了功能，然后失去了它，中间没有解释。</p>
+<p><span class="hl">承诺是产品的一部分，撤承诺却不给解释，等于让用户单方面承担产品决策的成本。</span></p>
+<h2 id="硬件配置很具体ai-承诺很模糊"><a class="markdownIt-Anchor" href="#硬件配置很具体ai-承诺很模糊"></a> 硬件配置很具体，AI 承诺很模糊</h2>
+<p>看 Google 这代 Pixel 的发布材料，会发现一个明显的不对称。</p>
+<p>硬件部分的参数很硬：全系标配 256GB 存储，Pixel 11 起售价 899 美元。存储容量和价格都写在明确的数字里，用户能据此判断自己买的是什么。</p>
+<p>AI 部分则没有对应的量化承诺。Google 讲了 AI 能做什么，讲了模型能力如何提升，但没有说哪些 AI 功能会长期存在、以什么形式存在、以及在什么条件下会被撤回。</p>
+<p>这个不对称本身不必是恶意的。硬件规格要上市前冻结，AI 能力还在快速变化。但既然要把 AI 功能作为核心卖点推出去，至少应该给出和硬件同等清晰的边界。</p>
+<p><span class="hl">硬件参数冻结需要几周，AI 承诺要撑几年。用同一套不确定性标准对待两者，只会让其中一边成为模糊地带。</span></p>
+<p>我对 AI 产品的判断标准一直偏保守。一个 AI 功能如果随时可能被从设备上撤走，用户实际拿到的是使用权，不是所有权。它和买一个实体按键不一样，也和订阅一个云端服务不一样——云端服务下线至少还有账号和数据迁移的问题，端侧功能被撤走就是直接消失。</p>
+<h2 id="撤回机制该长什么样"><a class="markdownIt-Anchor" href="#撤回机制该长什么样"></a> 撤回机制该长什么样</h2>
+<p>我推 Hermes Atlas 知识库时，也反复遇到同一类问题：一个功能该不该保留，往往是内部数据决定的，用户只能在功能消失之后才知道结果。</p>
+<p>Plaud 那台设备的用户也遇到过类似的事。这家做 AI 录音硬件的公司产品线很干净，但 AI 录音这件事本身让用户感到不安。</p>
+<p>这些产品的共同点是：AI 能力的呈现方式会诱导用户预期。用户看到相机里有个提示构图的功能，就会假设它长期可用。用户看到 AI 耳机能实时做语音处理，就会假设这个能力是产品的一部分。</p>
+<p>Google 在 Camera Coach 上做的其实是一次缩窄。它没有把 AI 塞进用户没准备好的地方，而是在推送之后收回来。方向是对的，方式有问题。</p>
+<p>一个合理的撤回机制应该包含三样东西。第一，撤回原因要说清楚，至少说明是使用率、效果还是资源问题。第二，给出替代路径，哪怕是把功能迁到云端或者换一种触发方式。第三，保留数据与用户习惯。</p>
 <blockquote>
-<p>已确认的信息只有“撤下什么、何时撤下、影响哪些设备”；最关键的“为什么”仍然缺席。</p>
+<p>用户可以对功能不满意，但不能只被告知功能要走。</p>
 </blockquote>
-<p>我去年12月2日写的《Google内部路线图要把搜索改造成个人代理》，提到Google正在把搜索、聊天机器人和AI代理逐步合并。代理能力越接近系统入口，功能错误的影响就越难局部修复。Camera Coach仍位于相机应用内，权限和业务范围相对有限，但它提醒Google，发布机制必须赶在能力扩张之前成熟。</p>
-<p>治理不该依赖用户在收到邮件后提出质疑。Google如果真想兑现Pixel作为长期系统平台的承诺，就该让每次AI功能撤回都留下可核验的记录：测试是否通过，责任由谁确认，发布依据是什么，退出条件又是什么。</p>
-<p>我还不知道Google会不会公开这些信息。现有RSS摘要没有给出答案。也许Camera Coach只是少数设备上的一次小调整。也许问题会随着Pixel 11后续销售继续扩大。到2027年，Google能够留下的答案，比这次沉默更值得观察。</p>
+<p>我到现在也没搞明白，Camera Coach 的移除到底是使用率问题还是成本问题。邮件和公开说明都没给答案。这个空白本身就是我关注它的原因。</p>
+<p>Google 撤掉 Camera Coach 那天，我在想一件更远的事：这几年大模型能力的进展速度，超过了产品治理的进展速度。模型可以在几周内迭代出新能力，但产品承诺、撤回机制、用户预期管理，这些东西的迭代周期还是以年计。</p>
+<p>两套速度撞在一起，模糊地带就会扩大。Pixel 这次撞出来的坑，是第一次被公开摆到台面上。</p>
+<p>我不认为 Google 会因此停下 AI 功能的推送。但下一次用户被告知某个 AI 功能「不再提供」时，希望那封邮件能多写几行。</p>
 ]]></content>
       <categories>
         <category>AI</category>
@@ -49866,11 +49876,13 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <h2 id="真正昂贵的部分是没产出结果的调用"><a class="markdownIt-Anchor" href="#真正昂贵的部分是没产出结果的调用"></a> 真正昂贵的部分，是没产出结果的调用</h2>
 <p>一个智能体任务通常包含规划、检索、工具调用、反思和重试。任何一环缺少边界，都可能把一次请求扩成多轮链路。</p>
 <p>Strands Evals 的公开资料提供了一个方向。它强调利用前沿模型的规划、思维链、工具调用和反思能力，同时 Strands Agents 被定位为面向生产环境智能体的开源工具包。规划与反思能扩展能力，也能扩大调用量。</p>
-<p>我最初以为“更强的推理”会自然带来更高成功率。看完这些资料后，我更关注每次推理是否服务于可验证结果。资料中检索到的 Strands 相关条目甚至出现 “8 grid” 这类无关内容。搜索结果混入无关条目，本身就是噪声治理的例子：上下文越多，不代表判断越准。</p>
+<p>我最初以为“更强的推理”会自然带来更高成功率。看完这些资料后，我更关注每次推理是否服务于可验证结果。这个框架里新增的优化模块叫 strands_evals.optimization，做的事是自动搜索出更优的智能体治理参数组合。</p>
+<p>它的约束条件写得比多数框架都直接：优化器以任务通过率为目标，同时必须把 token 消耗控制在预算内。还有一条容易被忽略的要求，训练、验证、测试三份数据必须分开使用，否则搜出来的参数只是记住了测试集。</p>
 <p><span class="hl">我的 mem-md 召回命中率约 9%。</span>这个数字让我很早就明白，多塞上下文并不等于多给信息。智能体治理也不能靠“把所有材料都带上”解决。</p>
 <blockquote>
 <p>一次无效检索的代价，不只是一轮 token。它还可能污染下一步判断。</p>
 </blockquote>
+<p>这组数字也解释了「治理」两个字的分量。在 τ²-bench telecom 任务上，仅优化治理参数就把通过率从 60% 拉到 99%，同时 token 用量还下降 16%。在 Terminal-Bench 2.1 上，token 用量下降 71%，通过率保持在基线上下 5 个百分点以内。</p>
 <p>我到现在也没搞明白，一个通用框架该替每种智能体设多少轮次上限。固定阈值容易僵化，不设阈值又无法控制成本。答案也许应按任务风险、工具成本和可验证性分层，而不是所有任务共用一套流程。</p>
 <h2 id="治理框架要管住调用链而非只管权限"><a class="markdownIt-Anchor" href="#治理框架要管住调用链而非只管权限"></a> 治理框架要管住调用链，而非只管权限</h2>
 <p>有效的治理至少要覆盖四件事：限制工具范围，记录输入输出，识别重复动作，按结果终止流程。</p>
@@ -49878,6 +49890,7 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>第二层是预算。一次任务可使用多少 token、重试几次、允许多少轮反思，需要有明确预算。没有预算的智能体，会把“再想一次”当成默认策略。</p>
 <p>第三层是观测。每次调用都要留下模型、工具、token、耗时和结果。治理团队才能区分必要调用与重复调用，也能识别哪条分支持续消耗资源。</p>
 <p>第四层是评估。Strands Evals 这类评测体系的价值，在于把最终成功率与过程成本一起记录。只看任务通过率，会掩盖“靠 10 次调用换来 1 次成功”的路径。</p>
+<p>这一点在实践中还绑着一个纪律。优化器的输出会包含完整的测试任务日志，这类日志不能提交进版本库。原因是数据集一旦外泄，后续的评测数字就失去了对照意义，团队之间也就无法判断优化是否真的有效。</p>
 <p><span class="hl">《低成本模型冲击正在重写AI应用成本结构》强调输出速度最高提升30%。</span>速度会影响体验，任务成本决定商业边界。更便宜、更快的模型进入链路后，若调用次数失控，整体账单仍可能上升。</p>
 <blockquote>
 <p>治理成熟后，一次失败不应只是一条错误日志。它应成为下一轮策略调整的输入。</p>
@@ -49897,12 +49910,12 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
     <url>/AI/b5a863e6.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="录音结束隐私风险才刚开始"><a class="markdownIt-Anchor" href="#录音结束隐私风险才刚开始"></a> 录音结束，隐私风险才刚开始</h2>
 <p>Plaud 这次暴露的问题，发生在录音、转写和摘要之后。用户真正承担的风险，是设备替我们保存了一份可以检索、复制和传播的个人档案。</p>
-<p>RSS 原始摘要提到，Plaud 于 12 月 15th 发现一起“网络安全事件”，攻击者实际访问了相关数据。泄露内容可能包括完整录音、转录文本，或者 AI 摘要。更麻烦的是，原话、衍生文本和模型整理出的结论可以同时泄露。</p>
-<p>我最初以为，这只是一次普通的云存储配置失误。设备负责采集，App 负责转写，云端负责生成摘要，几个环节分开看都很常见。看到“完整录音、转录和 AI 摘要”可能同时落入攻击者手里后，我改变了看法。风险点已经从一次文件下载，扩展到整条处理链。</p>
+<p>Plaud 在 12 月 15 日发现一起「网络安全事件」，攻击者实际访问了相关数据。泄露内容可能包括完整录音、转录文本，或者 AI 摘要。更麻烦的是，原话、衍生文本和模型整理出的结论可以同时泄露。</p>
+<p>我最初以为，这只是一次普通的云存储配置失误。设备负责采集，App 负责转写，云端负责生成摘要，几个环节分开看都很常见。看到「完整录音、转录和 AI 摘要」可能同时落入攻击者手里后，我改变了看法。风险点已经从一次文件下载，扩展到整条处理链。</p>
 <blockquote>
 <p>一次泄露拿走的是音频，完整处理链泄露拿走的是可复用的个人上下文。</p>
 </blockquote>
-<p>Plaud 官网称自己是“1 AI”纪要品牌，面向全球用户提供录音、转录和摘要服务。搜索结果中的另一份官方表述称，已有“2.5M”专业人士信任该产品。RSS 原始摘要则称其拥有“3 million”用户 worldwide，并可能已跨越 half a billion dollars 的累计销售额。</p>
+<p>Plaud 官网称自己是全球领先的 AI 纪要品牌，面向全球用户提供录音、转录和摘要服务。官方另一份表述称，已有 250 万专业人士信任该产品，累计用户数达 300 万，累计销售额可能已跨越 5 亿美元。</p>
 <p>这些数字说明它已经进入真实生活。医生问诊、律师访谈、客户会议、销售谈判，都可能被这类设备记录。设备越流行，采集范围越广。一次云端攻击触及的也不再是少量测试账号。</p>
 <p>我还在意一个容易被忽略的差别。录音设备保存的是声音，转写保存的是语义，AI 摘要保存的是对语义的再加工。前两者接近原始证据，最后一种却更容易传播和误读。它会把一次谈话压缩成几句标签，再把这些标签交给更多系统使用。</p>
 <p><span class="hl">录音、转写和摘要连在一起后，隐私产品卖出的其实是个人上下文。</span></p>
@@ -49912,20 +49925,23 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>我在《Nothing Ear Note暴露AI耳机生态的真实胜负手》（2026-11-24）里拆过类似结构。那篇文章关注的是耳机如何成为个人上下文采集器。这次 Plaud 的事件让我多看到一个层面：采集设备越靠近工作流程，用户对数据流向的判断就越依赖厂商说明。</p>
 <p>官方宣传强调捕获、提炼和应用智能。隐私说明必须回答另一组问题：谁能看到原始录音，转写保存多久，摘要由谁生成，删除录音后能否同步删除衍生内容，导出功能又会把数据带到哪里。</p>
 <p><span class="hl">用户点击一次录音，实际授权的可能是一整套跨设备、跨模型的数据处理。</span></p>
-<p>这也是我不太愿意接受“功能强大，所以风险可以接受”的原因。产品价值可以解释用户为什么开启麦克风，却不能替厂商免除最小化采集、明确授权和及时删除的责任。</p>
+<p>这也是我不太愿意接受「功能强大，所以风险可以接受」的原因。产品价值可以解释用户为什么开启麦克风，却不能替厂商免除最小化采集、明确授权和及时删除的责任。</p>
 <blockquote>
 <p>用户得到 1 份纪要，厂商同时获得了声音、语义与可再利用的个人背景。</p>
 </blockquote>
 <p>我还想到自己正在做的 Hermes Atlas 知识库。它依赖真实踩坑记录、GitHub 和小红书，也需要处理公开信息与个人判断之间的边界。mem-md 的召回命中率约 9%，这个痛点反而让我更注意一点：系统保存的东西越多，错误被重新召回的机会也会增加。</p>
-<p>录音设备没有命中率的公开数字。但同类问题很清楚。原始音频留在系统里，错误会留下。转写错了，错误会被复制。摘要再错一次，它已经变成一段看似整齐的“结论”。</p>
+<p>录音设备没有命中率的公开数字。但同类问题很清楚。原始音频留在系统里，错误会留下。转写错了，错误会被复制。摘要再错一次，它已经变成一段看似整齐的「结论」。</p>
 <h2 id="数据泄露只是事故信任结构出了问题"><a class="markdownIt-Anchor" href="#数据泄露只是事故信任结构出了问题"></a> 数据泄露只是事故，信任结构出了问题</h2>
 <p>Plaud 宣布数据泄露，并承认攻击者实际访问了数据，至少说明用户不能把服务稳定性当成隐私保障。安全能力必须经得住真实攻击，宣传语替代不了独立验证。</p>
+<p>公司公布的处置动作有明确步骤：已经关闭未授权访问，通知了执法部门，聘请了独立网络安全专家核查，并确认对 AWS 云存储的未授权访问已完成修复。受影响的用户会被直接联系，并获得 90 天额外服务期。</p>
 <p>我到现在也没搞明白，这次事件中最难修复的部分是技术，还是产品激励。</p>
 <p>技术问题通常有明确路径。修补漏洞、轮换凭证、限制访问、排查日志、通知用户。删除记录也有具体动作。可产品激励更麻烦。录音越多，云端处理越多，AI 摘要越有价值。用户留存与数据积累很容易形成循环。</p>
 <p>《Google放弃强推AI摘要暴露搜索生态信任危机》（2026-12-18）讨论的是 Google 给流量来源、版权方和学校留下退出权。Plaud 面对的用户更直接。他们需要会议纪要，也需要确认自己的谈话没有变成别人的训练素材或商业档案。</p>
 <blockquote>
 <p>AI 服务每增加 1 次自动处理，就会多出 1 个新的派生副本。</p>
 </blockquote>
+<p>这次事件留下一个仍未回答的问题：受影响的用户到底有多少。Plaud 没有公布受影响的客户数量，也没有说明被访问的文件规模，以及访问持续了多长时间。公司只说会直接联系受影响的用户。</p>
+<p>这个空白本身就是问题的组成部分。一场已经确认的入侵，规模不明，就无法评估用户需要采取什么行动，也无法判断这属于个例还是系统性漏洞。</p>
 <p>因此，修复不能止于封住这次入口。产品至少需要给用户几个硬控制：按录音查看权限，关闭云端转写，删除全部衍生数据，导出时明确内容范围。任何一项长期藏在多层设置里，用户就很难真正收回权限。</p>
 <p>我也认同这类设备会继续发展。会议录音、语音入口和行动清单，本来就有真实需求。风险不会因为用户更谨慎就自动消失。环境噪声、他人不知情、忘记删除、账号共享，都会让谨慎失效。</p>
 <p>&lt;Plaud 这次事件给行业留下一个很清楚的问题：智能设备采集了人声之后，谁应该拥有这些内容，又该由谁决定它们何时消失？&gt;</p>
@@ -49941,26 +49957,28 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
   <entry>
     <title>AI正在发现超越专家直觉的数学规律</title>
     <url>/AI/fb2a5d8d.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="异常公式把问题推回了人类边界"><a class="markdownIt-Anchor" href="#异常公式把问题推回了人类边界"></a> 异常公式把问题推回了人类边界</h2>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="黎曼猜想和一种叫张量几何的方法"><a class="markdownIt-Anchor" href="#黎曼猜想和一种叫张量几何的方法"></a> 黎曼猜想和一种叫「张量几何」的方法</h2>
 <p>一条反常的数学公式，最值得追问的是它从哪里来。</p>
-<p>RSS 原始摘要只有一句话：AI 可能正在提出自己的想法，其中甚至包括一种奇怪的新数学。这个判断来自来源自述，缺少论文、模型和实验细节。它能确认方向，不能替我们确认结论。</p>
-<p>我最初把这类消息理解成模型生成内容的又一次升级。后来，我更在意公式本身能否通过独立验证。公式看起来陌生，和公式带来新知识，中间隔着一段很长的路。</p>
+<p>TechCrunch 的报道给出了一个具体的例子。OpenAI 的智能体用一种被称作「张量几何」的方法，解决了一个逻辑电路相关的问题，随后把这个方法用到代数问题上，最后用在了黎曼猜想上。黎曼猜想是数学界最著名的未解难题之一，这个 167 年的老问题本身就是一块试金石。</p>
+<p>报道还提到另一条线。Anthropic 的一名研究人员在三周前就宣布给出了一个黎曼猜想的证明，用的是 Claude。两条路线独立推进到同一个目标，学术界的归功之争随之出现。</p>
+<p>牛津大学的数学家 James Maynard 评论说，这些系统正在构建真正的理论，虽然那些数学在他看来「非常奇怪」。这句话的分量在于，评价者不是外行，而是一位在该领域有分量的研究者。</p>
 <blockquote>
-<p>AI 发现了一个公式，只说明候选答案离开了训练材料。</p>
+<p>专家看不懂，不等于专家否定。它说明产生的认知结构超出了专家现有的工具箱。</p>
 </blockquote>
-<p>专家直觉也有边界。数学家的直觉建立在长期训练和大量失败上，模型则在庞大样本中寻找结构。两者都能撞上有效关系，也可能一起误判。</p>
-<p>区别在于验证成本。直觉无法写出推导，模型却可能提交一整条证明。它也可能把缺失的条件藏在漂亮表达里。</p>
+<p>我最初把这类消息理解成模型生成内容的又一次升级。后来，我更在意公式本身能否通过独立验证。公式看起来陌生，和公式带来新知识，中间隔着一段很长的路。</p>
+<p>专家直觉也有边界。数学家的直觉建立在长期训练和大量失败上，模型则在庞大样本中寻找结构。两者都能撞上有效关系，也可能一起误判。区别在于验证成本：直觉无法写出推导，模型却可能提交一整条证明；它也可能把缺失的条件藏在漂亮表达里。</p>
 <p><span class="hl">异常公式的价值，在于暴露人类尚未组织清楚的结构。</span></p>
 <p>它若没有可检验的结论，就只是一段值得记录的输出。若能引导新的证明，它才进入了科学发现的流程。</p>
 <h2 id="从生成答案到提出问题"><a class="markdownIt-Anchor" href="#从生成答案到提出问题"></a> 从生成答案到提出问题</h2>
 <p>模型最容易被展示的能力是解题。给定题目、条件和目标，它负责给出答案。提出问题需要另一种能力：发现现有表述无法解释的异常。</p>
+<p>报道里有个细节值得留意。Maynard 描述这些系统时说，它们不是照着教科书找答案，而是在把看起来不相干的领域拼到一起，产出一些没有人教过它的东西。这个描述和数学研究的实际体感是吻合的，跨领域迁移往往比在单一领域内深挖更容易产生意外。</p>
 <p>我的 blog-daily 工具链里，有自建 AI 味检测器和 Writing DNA 蒸馏脚本。它们能识别句式偏差，也能抽取写作习惯。工具帮我处理表达，无法替我判断一个结论有没有依据。</p>
 <p>这和数学发现的路径很像。自动推理系统可以从一个前提继续推出许多后果。人类负责选择值得检查的分支，再把检验结果写回知识体系。</p>
 <p>我正在做 Hermes Atlas 知识库，方向属于信息差套利。三个核心问题还没答出来：解决什么问题、谁付钱、怎么收钱。模型可以帮我列候选答案，却不能替真实使用者的选择负责。</p>
 <blockquote>
 <p>能生成 100 万 Token 上下文，不等于能解决一个具体问题。</p>
 </blockquote>
-<p>今天可用的模型已经很多。腾讯元宝接入混元 Hy3 preview 和 DeepSeek 模型，Kimi K3.2 Flash 支持 100 万 Token 上下文窗口及原生图像和视频输入，阿里千问也把 Qwen 大模型作为主要入口。能力边界在扩张，判断责任仍在使用者手里。</p>
+<p>今天可用的模型已经很多。Kimi K3.2 Flash 支持 100 万 Token 上下文窗口及原生图像和视频输入，阿里千问也把 Qwen 大模型作为主要入口。能力边界在扩张，判断责任仍在使用者手里。</p>
 <p>数学规律尤其考验这种责任。一个异常公式可能很美，也可能只在特殊参数下成立。若忽略定义域、边界条件与反例，生成过程再复杂，也无法补上逻辑缺口。</p>
 <p><span class="hl">发现规律需要提问，确立规律需要共同承担错误成本。</span></p>
 <h2 id="新科学需要一条可重复的路"><a class="markdownIt-Anchor" href="#新科学需要一条可重复的路"></a> 新科学需要一条可重复的路</h2>
@@ -49969,9 +49987,10 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p>这个比例提醒我，输入数量不能证明知识已经进入行动。AI 生成的公式同样如此。数量、复杂度和表达流畅度，都不能代替验证记录。</p>
 <p>一条合格的新发现路径，至少要保留原始问题、公式、推导、计算过程和失败反例。模型版本变化后，结论还应能重新得到。否则它更适合作为研究线索。</p>
 <blockquote>
-<p>687 本书对应 18 本可验证下游，17 本没有留下可用成果。</p>
+<p>687 本书对应 18 本可验证下游，669 本没有留下可用成果。</p>
 </blockquote>
-<p>我现在还无法判断，那句“奇怪的新数学”最终会留下定理、实验工具，还是只留下一个演示视频。这段不确定性很重要。它让讨论回到证据：原始输出是什么，谁检查过推导，哪些条件成立。</p>
+<p>我现在还无法判断，那条通向黎曼猜想的路最终会留下定理、实验工具，还是只留下一个演示视频。这段不确定性很重要。它让讨论回到证据：原始输出是什么，谁检查过推导，哪些条件成立。</p>
+<p>报道里还提到一个细节：Tao 在今年 1 月做过一个类比，把最新模型比作一个把考试内容全背下来、却没真正理解概念的聪明学生。这个类比精准地指向了能力边界。会做题和会提问，是两种不同的东西。</p>
 <p><span class="hl">AI 给出异常公式之后，工作的重点应转向证明、复现与公开质疑。</span></p>
 <p>下一步该怎样划分人类和 AI 在发现中的责任？数学家负责提出更精确的问题，还是模型负责持续生成新的候选结构？</p>
 <p>我暂时没有答案。答案也许不会来自更强的模型，而来自一条更能保存反例、重复验证和公开失败的研究流程。</p>
@@ -49986,18 +50005,18 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
   <entry>
     <title>Awesome仓库失宠揭示开源正从收藏转向交付</title>
     <url>/%E6%8A%80%E6%9C%AF/9a36d573.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="星标仍在增长交付却没有发生"><a class="markdownIt-Anchor" href="#星标仍在增长交付却没有发生"></a> 星标仍在增长，交付却没有发生</h2>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="入口清单正在贬值"><a class="markdownIt-Anchor" href="#入口清单正在贬值"></a> 入口清单正在贬值</h2>
 <p>GitHub 上的 Awesome 仓库解决过一个真实问题。开发者刚进入某个领域，需要一份可信的入口清单。Awesome Java、Awesome Python、Awesome Rust 把教程、工具和文档集中起来，收藏一次，就能少走很多弯路。</p>
-<p>这类仓库的生命力主要来自两个指标：Star 数量和收藏数。搜索结果里，一个项目显示“2025年9月26日 · 文章浏览阅读5.1k次，点赞11次，收藏10次”，很容易被理解成仍有稳定需求。数字不大，但足以说明它不是无人问津。</p>
-<p>问题在于，Star 记录的是“我以后可能看”，收藏记录的是“我已经找到一个入口”。两者都没有证明用户正在使用其中列出的项目，也没有证明维护者承担了持续交付。</p>
-<p>我写博客时也收集过技术资料。结果很直接：687 本书里，只有 18 本产出了可验证的下游，剩下 669 本没有用上。收藏行为与知识转化之间，本来就隔着很长的距离。</p>
+<p>但阮一峰在最新一期周刊里把这个习惯判了死刑。他的理由有两条：这类清单更新不及时，很快就会过时；更重要的是，AI 搜索已经取代了查阅功能，有人会专门对着 AI 提问、让 AI 去筛选当前最好的工具。既然查找这一步被模型接管了，静态清单就没有必要继续维护。</p>
+<p>他给出的替代方案也很直接：不再做资料汇总，改做个人知识笔记和观点分享。信息的价值从「替人找」转到「替人判断」。</p>
 <blockquote>
 <p>Star 可以衡量可见度，收藏可以衡量兴趣。两者都无法替代项目被安装、被使用、被付费。</p>
 </blockquote>
+<p>我写博客时也收集过技术资料，结果很直接。687 本书里，只有 18 本产出了可验证的下游，剩下 669 本没有用上。收藏行为与知识转化之间，本来就隔着很长的距离。</p>
 <h2 id="ai-降低了入口价值却没有接管交付"><a class="markdownIt-Anchor" href="#ai-降低了入口价值却没有接管交付"></a> AI 降低了入口价值，却没有接管交付</h2>
 <p>我最初把 Awesome 仓库的式微理解成过时问题。软件每天更新，静态清单容易失效。这个解释成立，却只触及表面。</p>
 <p>更关键的变化发生在使用入口。读者现在可以直接向 AI 提问，由模型整理当前工具、解释取舍，再生成一个适合眼前任务的方案。手工维护目录需要反复查证，模型可以即时组合信息。信息筛选的单位也因此改变：过去需要一份长期清单，现在更像一次按需检索。</p>
-<p>周刊讨论区投稿的项目，大部分已经由 AI 生成。数量多到人工难以筛选，读者看到后也未必会安装。<span class="hl">来源里提到，代理 AI 内容制作的 Doomers AI 每次推广报价20万起，费用还包含视频制作和平台推广。</span>这个案例说明，围绕生成能力已经出现明确的商业服务。</p>
+<p>周刊讨论区投稿的项目，大部分已经由 AI 生成。数量多到人工难以筛选，读者看到后也未必会安装。<span class="hl">代理 AI 内容制作的 Doomers AI 每次推广报价 20 万美元起，费用还包含视频制作和平台推广。</span>这个案例说明，围绕生成能力已经出现明确的商业服务。</p>
 <p>但生成能力增强，并不会自动让工具变得可靠。代码能生成，依赖冲突、版本兼容、部署、监控和后续维护仍要有人负责。AI 降低了第一版成本，也增加了大量候选方案。候选越多，验证、集成和长期维护越重要。</p>
 <p>我更愿意把开源项目的价值重新分成两层。底层是目录和代码生成，它越来越容易；上层是稳定交付、真实采用和持续维护，它仍然昂贵。Awesome 仓库过去集中在前一层，市场回报却经常按后一层计算。</p>
 <blockquote>
@@ -50005,15 +50024,16 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 </blockquote>
 <h2 id="真正的生意来自结果而非收藏"><a class="markdownIt-Anchor" href="#真正的生意来自结果而非收藏"></a> 真正的生意来自结果，而非收藏</h2>
 <p>一个项目拥有许多 Star，仍可能没有用户，更没有收入。反过来，一个仓库只有少量 Star，也可能直接解决企业愿意付费的问题。</p>
-<p>RSS 里提到的法国硬件项目很能说明这种落差。作者没有设计过电路板，也不使用 CAD 软件，借助 AI 完成产品设计和硬件方案，在深圳用 15 天做出空气质量监测器。产品定价199美元。这个故事证明 AI 已能压缩原型制作时间，却没有证明市场已经接受这个价格。</p>
-<p>同一份材料里还有一款 4090 显卡热水器。<span class="hl">产品不能购买，只能按月租借，每月租金799美元；把算力出租后，每月可得600美元收入，真实使用成本为每月199美元。</span>这个案例更接近商业闭环：用户得到设备，厂商得到硬件溢价，闲置算力产生收入，AI 代理负责持续制作和推广内容。</p>
-<p>两笔“199美元”指向两种完全不同的价值。一个是单个产品的售价，一个来自租金与算力收入相减后的实际成本。它们不能混为一谈。收藏量也无法替用户完成这笔计算。</p>
-<p>我推“一人公司”时，卡点一直很具体：解决什么问题、谁付钱、怎么收钱。Hermes Atlas 知识库也做过真实踩坑记录，但目前仍需要回答这三个问题。这个过程让我更警惕把注意力、Star 和阅读量误当成需求。热度只能带来一次访问，付费来自可验证的结果。</p>
+<p>周刊提到的法国硬件项目很能说明这种落差。作者没有设计过电路板，也不使用 CAD 软件，借助 AI 完成产品设计和硬件方案，在深圳用 15 天做出空气质量监测器。产品定价 199 美元。这个故事证明 AI 已能压缩原型制作时间，却没有证明市场已经接受这个价格。</p>
+<p>同一份材料里还有一款 4090 显卡热水器。<span class="hl">产品不能购买，只能按月租借，每月租金 799 美元；把算力出租后，每月可得 600 美元收入，真实使用成本为每月 199 美元。</span>这个案例更接近商业闭环：用户得到设备，厂商得到硬件溢价，闲置算力产生收入，AI 代理负责持续制作和推广内容。</p>
+<p>两笔「199 美元」指向两种完全不同的价值。一个是单个产品的售价，一个来自租金与算力收入相减后的实际成本。它们不能混为一谈。收藏量也无法替用户完成这笔计算。</p>
+<p>我推「一人公司」时，卡点一直很具体：解决什么问题、谁付钱、怎么收钱。Hermes Atlas 知识库也做过真实踩坑记录，但目前仍需要回答这三个问题。这个过程让我更警惕把注意力、Star 和阅读量误当成需求。热度只能带来一次访问，付费来自可验证的结果。</p>
 <blockquote>
 <p>商业价值落在持续结果上：设备能运行，模型能部署，服务有人续费。</p>
 </blockquote>
 <h2 id="开源正在从收藏转向交付"><a class="markdownIt-Anchor" href="#开源正在从收藏转向交付"></a> 开源正在从收藏转向交付</h2>
 <p>Awesome 仓库不会立刻消失。主题页仍然容易浏览，经典清单也仍有搜索价值。变化发生在新项目的评价标准里。越来越多人会跳过目录，直接安装、试用、部署，然后判断项目是否值得留下。</p>
+<p>这正好对应阮一峰那个「从汇总到判断」的转向。清单的价值在于替你省下筛选的时间，当筛选本身变得廉价，清单就没有溢价了。而观点和判断无法被批量生成，只能由具体的人承担。</p>
 <p>我还没完全想清楚，开源项目会不会形成更清晰的分层。生成代码会继续贬值，稳定版本、可重复构建和故障处理可能成为新的核心指标。维护者也会更强调安装量、生产环境采用率和付费支持。</p>
 <p>开放的问题留在这里：当 Star 不再代表用户，公开仓库还能靠什么建立信任？也许答案不是更多标签，而是更窄的承诺、连续的版本和可以核验的交付记录。</p>
 <blockquote>
@@ -50028,23 +50048,24 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
       </tags>
   </entry>
   <entry>
-    <title>英伟达押注的AI独角兽，正面临断供风险</title>
+    <title>英伟达停止兜底，AI独角兽的融资瓶颈随之收紧</title>
     <url>/AI/3395b732.html</url>
-    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="英伟达的算力生意正在变成独角兽的融资瓶颈"><a class="markdownIt-Anchor" href="#英伟达的算力生意正在变成独角兽的融资瓶颈"></a> 英伟达的算力生意，正在变成独角兽的融资瓶颈</h2>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="/assets/js/Meting.min.js"></script><h2 id="生态繁荣者变成融资瓶颈"><a class="markdownIt-Anchor" href="#生态繁荣者变成融资瓶颈"></a> 生态繁荣者变成融资瓶颈</h2>
 <p>我最初以为，Neocloud 只是另一种云服务。它买下英伟达芯片，再把算力租给模型公司。这层生意看起来很轻：客户付钱，机房运转，利润留在服务商手里。</p>
-<p>看到 The Verge 的原始摘要后，我改变了看法。英伟达投资了 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta 和 IREN 等公司。CoreWeave 上市时，英伟达既是投资者，也是它的第四大客户，还曾在 IPO 濒临失败时出手相助。</p>
+<p>看完 The Verge 的报道后，我改变了看法。英伟达投资了 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta 和 IREN 等 8 家公司。CoreWeave 上市时，英伟达既是投资者，也是它的第四大客户，还曾在 IPO 濒临失败时出手相助。</p>
 <p>这组关系很关键。芯片商扶起了算力租赁商，算力租赁商再向 AI 公司出租算力。生态因此繁荣起来。风险也沿着这条链条积聚。</p>
 <blockquote>
 <p>供应商同时投资客户、支持上市，还承接订单。它提供的已经不只是芯片。</p>
 </blockquote>
 <p>生态繁荣者变成融资瓶颈，变化发生在这几个关系叠在一起之后。</p>
-<h2 id="断供风险来自同一张订单簿"><a class="markdownIt-Anchor" href="#断供风险来自同一张订单簿"></a> 断供风险来自同一张订单簿</h2>
+<h2 id="融资压力来自同一张订单簿"><a class="markdownIt-Anchor" href="#融资压力来自同一张订单簿"></a> 融资压力来自同一张订单簿</h2>
 <p>Neocloud 的商业模式依赖持续采购英伟达芯片。订单规模越大，它们越容易向资本市场证明需求，也能拿到更便宜的资金。资金又用来购买更多芯片，形成循环。</p>
 <p>这条循环在需求充足时运转得很好。模型公司需要训练和推理算力，Neocloud 可以把英伟达 GPU 包装成客户需要的云服务。英伟达获得大量芯片订单，Neocloud 获得收入和估值。</p>
 <p>我原先把这种关系理解成互惠。现在看，英伟达同时握着供给和需求两端。它决定谁能获得芯片，也通过投资影响谁有能力继续购买芯片。</p>
 <blockquote>
 <p>一旦客户需求转弱，Neocloud 最先遇到的会是已有订单和融资承诺能否继续兑现。</p>
 </blockquote>
+<p>CoreWeave 过去一年的债务增加了 2 倍多。彭博分析师估算，它明年预计支出约 460 亿美元，现金消耗超过 270 亿美元。正因如此，它近期增发 30 亿美元股权。哥伦比亚商学院教授 Mattan Griffel 的判断很直接：CoreWeave 能发股就不会发债。</p>
 <p>这类公司很难只靠调整业务节奏缓冲风险。服务器、数据中心和长期采购合同都具有明显成本。GPU 可以出租，却不能在没有需求时恢复原值。</p>
 <p>我还没想清楚，风险最终会落在哪一端。可能是融资能力较弱的 Neocloud 先出问题，也可能是依赖单一供应商的企业客户发现可替代的算力很少。芯片供给稳定下来，也可能让部分公司的成本结构失去缓冲。</p>
 <p>无论哪一种，融资瓶颈已经形成。它来自供应商对生态的深度参与。</p>
@@ -50055,11 +50076,14 @@ antd 5 逼我把 <code>slice(-1)</code> 那种靠「数组最后一个元素」�
 <p><span class="hl">供应关系一旦被包装成融资故事，芯片订单就同时承担了收入证明和信用放大两种功能。</span></p>
 <p>这也是我与《裸金属的终局不是通用算力而是软件定义资源》（2026）里的判断出现了新摩擦。那篇文章强调软件重新定义物理资源，核心问题是资源怎样被调度、隔离和交付。今天的 Neocloud 提醒我，软件能力之外，还要看底层硬件由谁供给，以及供给者是否同时参与上层融资。</p>
 <p>英伟达的投资让新公司更容易起步，也把它们的命运更紧地绑在英伟达的产品周期上。采购节奏、资本成本和芯片分配，任何一项变化都会影响 Neocloud。依赖越深，经营自主空间越小。</p>
-<h2 id="生态繁荣之后供应商开始收回定价权"><a class="markdownIt-Anchor" href="#生态繁荣之后供应商开始收回定价权"></a> 生态繁荣之后，供应商开始收回定价权</h2>
+<h2 id="英伟达开始收回定价权"><a class="markdownIt-Anchor" href="#英伟达开始收回定价权"></a> 英伟达开始收回定价权</h2>
 <p>我关心的是，AI 公司拿到的究竟是开放供应链，还是由英伟达参与塑造的融资渠道。</p>
 <p>如果芯片供给由多家厂商竞争，Neocloud 可以比较产品、采购成本和交付周期。单一供应商占据关键位置时，采购方很难用谈判改善条件。Neocloud 自身的估值和融资，又会反过来影响 AI 公司的选择。</p>
+<p>英伟达接下来的一条决定会放大这个影响。黄仁勋在众议院情报委员会说，如果采用直接出租芯片的模式，云服务商就不能转卖自己不拥有的系统。这意味着对部分 Neocloud 来说，供应商会变成竞争者。</p>
 <p><span class="hl">当供应方同时帮助客户融资，芯片采购就不再是一项普通经营决策，它会决定下游企业能否获得算力。</span></p>
 <p>这不会让英伟达失去生态优势。恰恰相反，它说明这种支持很有效。投资可以扶植客户，客户可以扩大需求，需求又能带来更多订单。问题出现在支持无法永远替代真实需求时。</p>
+<p>我还注意到一个更具体的期限。Nscale 至少背着 90 亿美元债务，另有 3.4 亿美元可转债，上市时会转成股权。如果它 2 月前拿不到融资，Anthropic 可以取消订单。Marc Rubinstein 由此预测，2027 年至少 1 家 Neocloud 会破产。</p>
+<p>Gartner 的预测更狠：到 2030 年，只有 20% 的现有 Neocloud 会继续独立运营。剩下的会被整合，或者被直接收购走资产。</p>
 <p>我到现在也没有答案：这种关系会沉淀为稳定的产业分工，还是会在融资收紧时集中暴露。或许下一阶段真正要观察的，不只是 Neocloud 能否拿到更多芯片，而是它们能否在不再依靠供应商信用背书的情况下，证明客户确实愿意长期付费。</p>
 <p>融资可以买来第一批 GPU。持续经营才能决定下一批订单从哪里来。</p>
 ]]></content>
